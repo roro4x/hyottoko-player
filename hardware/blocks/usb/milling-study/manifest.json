@@ -1,0 +1,46 @@
+{
+  "status": "DIAGNOSTIC_ARTIFACTS_VERIFIED_MANUFACTURING_OPEN",
+  "design_ready": false,
+  "checks": {
+    "unchanged_original_pad_definitions": true,
+    "native_xy_section_parity": true,
+    "nominal_collision_free_candidates": 3,
+    "drc_violations": {
+      "copper_edge_clearance": 16
+    },
+    "unconnected_items": 6,
+    "z_parity_proven": false,
+    "fabricator_qualified": false,
+    "component_tolerance_clearance_qualified": false
+  },
+  "files_sha256": {
+    "docs/datasheets/gct-usb4500-drawing.pdf": "5bb1cce99b10718bb005201edfdf6c8a480ccbbbddf9bec69d4a5a3ed18143e9",
+    "docs/research/sources/usb4500-manufacturing-2026-10-22.json": "8ef574bf76f3d2ee0375206de3120b65ca6e21b89ce05d92de353cc2b89462f9",
+    "hardware/blocks/usb/milling-study/README.md": "bc656837f364099995c4b3a2ae064ad440d87a91813a5796a694617ae7d9f8d1",
+    "hardware/blocks/usb/milling-study/drc.json": "be469052f2a4ab2742b08aaa1af4cf6f3bef896c1185d55e7470bb1ce1ba5cdc",
+    "hardware/blocks/usb/milling-study/fabrication-note.md": "9dc24be19787fd00eedae97083815137339beb558edaf5406b0799ed0ad6ebe8",
+    "hardware/blocks/usb/milling-study/fp-lib-table": "b05d982530fd26fab5c177746c18d07e1ec3e9491f54747fee4392e818bd013d",
+    "hardware/blocks/usb/milling-study/geometry.json": "feab4ab4920b5d9e0cf111948f445a50595639cc7b67acfb88a81a97e154c1b7",
+    "hardware/blocks/usb/milling-study/libraries/HyottokoUSB.pretty/USB_C_GCT_USB4500_R050_EDGE_COPPER_DRAFT.kicad_mod": "eb857bf42740a3343b1b19d03d7e131b47e12ac62bd3a45f3c2b9dfc39fde80d",
+    "hardware/blocks/usb/milling-study/milling-preview.png": "0a1c94d4e3606b2f42b07cdb7cceb823252740fe1a791f94195d5513bbb2f8e2",
+    "hardware/blocks/usb/milling-study/milling-preview.svg": "c1e40aaff95d28676fb6dc156994702d4da588e48d4759777f9360bea64f9c6f",
+    "hardware/blocks/usb/milling-study/native-board.step": "4e2bfaa69c2970ea2352063384ee6ec779619a65dfca935b2ef691c2e733b438",
+    "hardware/blocks/usb/milling-study/native-layered.step": "02b3eb9b20405ff653189432c3ca4d31e47faff3fb14909c1445ec14fc5abb6b",
+    "hardware/blocks/usb/milling-study/native-preview.svg": "1486ac18807461b254ed44462daf8417122eafa25c93ed8de63a11026ce8c789",
+    "hardware/blocks/usb/milling-study/usb4500-r050.kicad_pcb": "4dbb5d66c1aa42925605e33fd89027a459a3b1c84a50bd3b7534d1c767c2003e",
+    "hardware/rev-c/libraries/Hyottoko.pretty/USB_C_GCT_USB4500_16P_MidMount_DRAFT.kicad_mod": "14f33c23c57ff047f26e1eb167d2bdccc013943a8fb9c9e131e383b1c2e869db",
+    "mechanical/check_usb4500_native_step.py": "fb31f0e1c71e2c7a02444cd7ae66be28725f8654aa0052226ccc6c94da91df74",
+    "mechanical/reports/check_usb4500_native_step.execution.json": "51c6fc6d5b281b78f7cc3e2811280ae8e71795db3df02b43f1be9601218d6332",
+    "mechanical/reports/study_usb4500_milling.execution.json": "258adc5a173d0a3d1fdc42b7aba546f83afc5e7d19976d6d841b9e1a2a0009ef",
+    "mechanical/reports/usb4500-milling/native-parity.json": "892f9d9ec16562bf04a48c1c7b75ab520cf916a73adf2c7607dcff0873a691ae",
+    "mechanical/reports/usb4500-milling/relieved-r050.step": "6faba0f95c320e302947b212746353d41b058340694e53fd21af91d173ffdf3c",
+    "mechanical/reports/usb4500-milling/report.json": "f4ff48224f982d13226cb9f967b62cd5a83705515a0d4c7a5c33dee258afe4fb",
+    "mechanical/reports/usb4500-milling/rounded-r025.step": "1ea7fd9b5cba8903b23c2aa1e6fc91da6e4ec7f7b817594fbc209c0b158ad7da",
+    "mechanical/reports/usb4500-milling/rounded-r050.step": "d56ffcc17dbb0469bbcf39468f7680d231dd075e353bfeeccddb15b1af1d89dc",
+    "mechanical/study_usb4500_milling.py": "50841f196ffa91e034142eb518afc1aed2cafc30c5cf3416a30626f9e3c12374",
+    "scripts/build_usb4500_milling_coupon.py": "c3787f15a687f0ccfba6502b6c96a1cea7b7142e8e73921b2e75486003428f59",
+    "scripts/collect_usb4500_milling_artifacts.py": "f35b80e3ec70303694adb872b1e0a349672e18483787eaaf1ee1741ebc84feef",
+    "scripts/render_usb4500_milling.py": "07a5e163c915990496b6030ecb6b9bd8e041d3743fcd4736af116bdd81f00b80",
+    "scripts/run_freecad_headless.py": "60d8c48d817077b3ac15b5095e739dbc66996e3c07edfd36bffeac5a151ea856"
+  }
+}

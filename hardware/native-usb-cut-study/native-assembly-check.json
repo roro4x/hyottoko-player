@@ -1,0 +1,1784 @@
+{
+  "status": "NATIVE_USB_CUT_CLOSED_CASE_NOMINAL_FIT_PASS",
+  "design_ready": false,
+  "fabrication_ready": false,
+  "main_source_board_modified": false,
+  "variants": [
+    {
+      "name": "oem-row",
+      "native_board_valid": true,
+      "native_board_solids": 1,
+      "native_board_bbox_mm": [
+        1.2,
+        -53.5,
+        0.7558,
+        47.3,
+        -1.2,
+        1.4849999999999999
+      ],
+      "nominal_usb_intersection_mm3": 0.0,
+      "board_diff_from_previous_diagnostic_added_removed_mm3": [
+        0.0,
+        0.0
+      ],
+      "assembly_checks": [
+        {
+          "object": "SW3PrintedPusher",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "SW4PrintedPusher",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "SW5PrintedPusher",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "SW6PrintedPusher",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "SW7PrintedPusher",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "LowerShell",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "UpperShell",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "NominalUSB4500",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "U1Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "J5Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "SW1Envelope",
+          "intersection_mm3": 37.14738400798595,
+          "previous_diagnostic_intersection_mm3": 37.147384007985956,
+          "is_inherited_full_courtyard_peg_depth_proxy": true
+        },
+        {
+          "object": "J2Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "U2Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C1Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C2Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C20Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C3Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R3Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R4Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R31Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R5Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R6Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R30Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C8Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C9Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C10Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R8Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R9Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R25Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R12Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R13Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C12Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C11Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R14Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R15Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R16Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R17Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R18Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "Q1Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C18Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R28Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R29Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R26Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R27Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R1Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R2Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R10Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R11Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "Q2Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R19Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R20Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R21Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R22Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R23Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C13Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C14Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C15Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C17Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "D1Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R24Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C16Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "U3Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "L1Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C4Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C19Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C6Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C7Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C5Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R7Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "U901Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "U902Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "U903Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "U904Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "D901Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "J902Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C901Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C902Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C903Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C904Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C905Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R901Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R902Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R903Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R904Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R905Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R906Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R907Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R908Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R909Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "SW3Envelope",
+          "intersection_mm3": 34.78079120384072,
+          "previous_diagnostic_intersection_mm3": 34.78079120384072,
+          "is_inherited_full_courtyard_peg_depth_proxy": true
+        },
+        {
+          "object": "SW4Envelope",
+          "intersection_mm3": 34.78079120384072,
+          "previous_diagnostic_intersection_mm3": 34.78079120384072,
+          "is_inherited_full_courtyard_peg_depth_proxy": true
+        },
+        {
+          "object": "SW5Envelope",
+          "intersection_mm3": 34.78079120384072,
+          "previous_diagnostic_intersection_mm3": 34.78079120384072,
+          "is_inherited_full_courtyard_peg_depth_proxy": true
+        },
+        {
+          "object": "SW6Envelope",
+          "intersection_mm3": 34.78079120384072,
+          "previous_diagnostic_intersection_mm3": 34.78079120384072,
+          "is_inherited_full_courtyard_peg_depth_proxy": true
+        },
+        {
+          "object": "SW7Envelope",
+          "intersection_mm3": 34.78079120384071,
+          "previous_diagnostic_intersection_mm3": 34.7807912038407,
+          "is_inherited_full_courtyard_peg_depth_proxy": true
+        },
+        {
+          "object": "UnselectedBatteryVolume",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "LocalBareMaskPatch1",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "LocalBareMaskPatch2",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "LocalBareMaskPatch3",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "LeftHorizontalScrew",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "FrontHorizontalScrew",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "RearHorizontalScrew",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "RightFrontHorizontalScrew",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "RightRearHorizontalScrew",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "LeadRoutingReserve1",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "LeadRoutingReserve2",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        }
+      ],
+      "contact_overlap_actual_native_lands": [
+        {
+          "source_face": 59,
+          "tail_bbox_mm": [
+            43.525,
+            -8.95046877263256,
+            1.5200000000000045,
+            43.724999999999994,
+            -8.25,
+            1.520000000000005
+          ],
+          "tail_area_mm2": 0.14009375452650644,
+          "native_land_overlap_area_mm2": 0.10009375452650815,
+          "fraction": 0.71447692200704
+        },
+        {
+          "source_face": 63,
+          "tail_bbox_mm": [
+            39.949999999999996,
+            -8.95046877263256,
+            1.520000000000003,
+            40.15,
+            -8.25,
+            1.5200000000000036
+          ],
+          "tail_area_mm2": 0.14009375452651204,
+          "native_land_overlap_area_mm2": 0.10009375452651215,
+          "fraction": 0.7144769220070399
+        },
+        {
+          "source_face": 67,
+          "tail_bbox_mm": [
+            40.449999999999996,
+            -8.95046877263256,
+            1.5200000000000031,
+            40.65,
+            -8.25,
+            1.5200000000000038
+          ],
+          "tail_area_mm2": 0.14009375452651204,
+          "native_land_overlap_area_mm2": 0.10009375452651212,
+          "fraction": 0.7144769220070397
+        },
+        {
+          "source_face": 71,
+          "tail_bbox_mm": [
+            41.449999999999996,
+            -8.95046877263256,
+            1.5200000000000036,
+            41.64999999999999,
+            -8.25,
+            1.5200000000000042
+          ],
+          "tail_area_mm2": 0.1400937545265133,
+          "native_land_overlap_area_mm2": 0.10009375452651303,
+          "fraction": 0.7144769220070399
+        },
+        {
+          "source_face": 75,
+          "tail_bbox_mm": [
+            42.47499999999999,
+            -8.95150444078461,
+            1.5200000000000093,
+            42.67499999999999,
+            -8.25,
+            1.5200000000000098
+          ],
+          "tail_area_mm2": 0.14030088815692235,
+          "native_land_overlap_area_mm2": 0.10030088815692222,
+          "fraction": 0.7148984548461209
+        },
+        {
+          "source_face": 77,
+          "tail_bbox_mm": [
+            37.125,
+            -8.951504440784621,
+            1.5200000000000071,
+            37.325,
+            -8.25,
+            1.5200000000000076
+          ],
+          "tail_area_mm2": 0.1403008881569223,
+          "native_land_overlap_area_mm2": 0.1003008881569224,
+          "fraction": 0.7148984548461225
+        },
+        {
+          "source_face": 83,
+          "tail_bbox_mm": [
+            39.449999999999996,
+            -8.95150444078461,
+            1.520000000000008,
+            39.65,
+            -8.25,
+            1.5200000000000087
+          ],
+          "tail_area_mm2": 0.140300888156915,
+          "native_land_overlap_area_mm2": 0.10030088815691725,
+          "fraction": 0.714898454846123
+        },
+        {
+          "source_face": 87,
+          "tail_bbox_mm": [
+            43.274999999999984,
+            -8.95150444078461,
+            1.5200000000000096,
+            43.474999999999994,
+            -8.25,
+            1.5200000000000098
+          ],
+          "tail_area_mm2": 0.1403008881569225,
+          "native_land_overlap_area_mm2": 0.1003008881569226,
+          "fraction": 0.714898454846123
+        },
+        {
+          "source_face": 104,
+          "tail_bbox_mm": [
+            38.44999999999999,
+            -8.95150444078461,
+            1.5200000000000076,
+            38.65,
+            -8.25,
+            1.520000000000008
+          ],
+          "tail_area_mm2": 0.14030088815692238,
+          "native_land_overlap_area_mm2": 0.10030088815692238,
+          "fraction": 0.714898454846122
+        },
+        {
+          "source_face": 108,
+          "tail_bbox_mm": [
+            41.94999999999999,
+            -8.95150444078461,
+            1.5200000000000091,
+            42.14999999999999,
+            -8.25,
+            1.5200000000000096
+          ],
+          "tail_area_mm2": 0.14030088815692235,
+          "native_land_overlap_area_mm2": 0.10030088815692222,
+          "fraction": 0.7148984548461209
+        },
+        {
+          "source_face": 112,
+          "tail_bbox_mm": [
+            37.925,
+            -8.95150444078461,
+            1.5200000000000073,
+            38.125,
+            -8.25,
+            1.5200000000000078
+          ],
+          "tail_area_mm2": 0.14030088815692238,
+          "native_land_overlap_area_mm2": 0.10030088815692235,
+          "fraction": 0.7148984548461218
+        },
+        {
+          "source_face": 116,
+          "tail_bbox_mm": [
+            40.94999999999999,
+            -8.95150444078461,
+            1.5200000000000087,
+            41.14999999999999,
+            -8.25,
+            1.5200000000000093
+          ],
+          "tail_area_mm2": 0.14030088815692204,
+          "native_land_overlap_area_mm2": 0.10030088815692215,
+          "fraction": 0.714898454846122
+        },
+        {
+          "source_face": 119,
+          "tail_bbox_mm": [
+            36.875,
+            -8.95046877263256,
+            1.5200000000000018,
+            37.074999999999996,
+            -8.25,
+            1.5200000000000025
+          ],
+          "tail_area_mm2": 0.1400937545265115,
+          "native_land_overlap_area_mm2": 0.1000937545265117,
+          "fraction": 0.7144769220070396
+        },
+        {
+          "source_face": 124,
+          "tail_bbox_mm": [
+            38.949999999999996,
+            -8.95046877263256,
+            1.5200000000000027,
+            39.15,
+            -8.25,
+            1.5200000000000033
+          ],
+          "tail_area_mm2": 0.14009375452651232,
+          "native_land_overlap_area_mm2": 0.10009375452651234,
+          "fraction": 0.7144769220070399
+        },
+        {
+          "source_face": 128,
+          "tail_bbox_mm": [
+            42.724999999999994,
+            -8.95046877263256,
+            1.5200000000000042,
+            42.925,
+            -8.25,
+            1.520000000000005
+          ],
+          "tail_area_mm2": 0.14009375452651246,
+          "native_land_overlap_area_mm2": 0.10009375452651251,
+          "fraction": 0.7144769220070404
+        },
+        {
+          "source_face": 132,
+          "tail_bbox_mm": [
+            37.675,
+            -8.95046877263256,
+            1.520000000000002,
+            37.875,
+            -8.25,
+            1.520000000000003
+          ],
+          "tail_area_mm2": 0.14009375452651235,
+          "native_land_overlap_area_mm2": 0.10009375452651237,
+          "fraction": 0.7144769220070399
+        }
+      ],
+      "min_tail_overlap_area_fraction": 0.7144769220070396,
+      "pin_identity_or_solder_strength_proven": false
+    },
+    {
+      "name": "clearance-row",
+      "native_board_valid": true,
+      "native_board_solids": 1,
+      "native_board_bbox_mm": [
+        1.2,
+        -53.5,
+        0.7558,
+        47.3,
+        -1.2,
+        1.4849999999999999
+      ],
+      "nominal_usb_intersection_mm3": 0.0,
+      "board_diff_from_previous_diagnostic_added_removed_mm3": [
+        0.0,
+        0.0
+      ],
+      "assembly_checks": [
+        {
+          "object": "SW3PrintedPusher",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "SW4PrintedPusher",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "SW5PrintedPusher",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "SW6PrintedPusher",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "SW7PrintedPusher",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "LowerShell",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "UpperShell",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "NominalUSB4500",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "U1Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "J5Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "SW1Envelope",
+          "intersection_mm3": 37.14738400798595,
+          "previous_diagnostic_intersection_mm3": 37.147384007985956,
+          "is_inherited_full_courtyard_peg_depth_proxy": true
+        },
+        {
+          "object": "J2Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "U2Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C1Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C2Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C20Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C3Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R3Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R4Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R31Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R5Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R6Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R30Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C8Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C9Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C10Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R8Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R9Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R25Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R12Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R13Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C12Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C11Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R14Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R15Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R16Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R17Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R18Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "Q1Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C18Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R28Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R29Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R26Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R27Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R1Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R2Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R10Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R11Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "Q2Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R19Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R20Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R21Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R22Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R23Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C13Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C14Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C15Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C17Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "D1Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R24Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C16Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "U3Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "L1Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C4Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C19Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C6Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C7Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C5Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R7Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "U901Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "U902Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "U903Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "U904Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "D901Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "J902Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C901Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C902Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C903Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C904Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "C905Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R901Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R902Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R903Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R904Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R905Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R906Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R907Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R908Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "R909Envelope",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "SW3Envelope",
+          "intersection_mm3": 34.78079120384072,
+          "previous_diagnostic_intersection_mm3": 34.78079120384072,
+          "is_inherited_full_courtyard_peg_depth_proxy": true
+        },
+        {
+          "object": "SW4Envelope",
+          "intersection_mm3": 34.78079120384072,
+          "previous_diagnostic_intersection_mm3": 34.78079120384072,
+          "is_inherited_full_courtyard_peg_depth_proxy": true
+        },
+        {
+          "object": "SW5Envelope",
+          "intersection_mm3": 34.78079120384072,
+          "previous_diagnostic_intersection_mm3": 34.78079120384072,
+          "is_inherited_full_courtyard_peg_depth_proxy": true
+        },
+        {
+          "object": "SW6Envelope",
+          "intersection_mm3": 34.78079120384072,
+          "previous_diagnostic_intersection_mm3": 34.78079120384072,
+          "is_inherited_full_courtyard_peg_depth_proxy": true
+        },
+        {
+          "object": "SW7Envelope",
+          "intersection_mm3": 34.78079120384071,
+          "previous_diagnostic_intersection_mm3": 34.7807912038407,
+          "is_inherited_full_courtyard_peg_depth_proxy": true
+        },
+        {
+          "object": "UnselectedBatteryVolume",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "LocalBareMaskPatch1",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "LocalBareMaskPatch2",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "LocalBareMaskPatch3",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "LeftHorizontalScrew",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "FrontHorizontalScrew",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "RearHorizontalScrew",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "RightFrontHorizontalScrew",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "RightRearHorizontalScrew",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "LeadRoutingReserve1",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        },
+        {
+          "object": "LeadRoutingReserve2",
+          "intersection_mm3": 0.0,
+          "previous_diagnostic_intersection_mm3": 0.0,
+          "is_inherited_full_courtyard_peg_depth_proxy": false
+        }
+      ],
+      "contact_overlap_actual_native_lands": [
+        {
+          "source_face": 59,
+          "tail_bbox_mm": [
+            43.525,
+            -8.95046877263256,
+            1.5200000000000045,
+            43.724999999999994,
+            -8.25,
+            1.520000000000005
+          ],
+          "tail_area_mm2": 0.14009375452650644,
+          "native_land_overlap_area_mm2": 0.06009375452650985,
+          "fraction": 0.42895384401407993
+        },
+        {
+          "source_face": 63,
+          "tail_bbox_mm": [
+            39.949999999999996,
+            -8.95046877263256,
+            1.520000000000003,
+            40.15,
+            -8.25,
+            1.5200000000000036
+          ],
+          "tail_area_mm2": 0.14009375452651204,
+          "native_land_overlap_area_mm2": 0.06009375452651226,
+          "fraction": 0.42895384401408
+        },
+        {
+          "source_face": 67,
+          "tail_bbox_mm": [
+            40.449999999999996,
+            -8.95046877263256,
+            1.5200000000000031,
+            40.65,
+            -8.25,
+            1.5200000000000038
+          ],
+          "tail_area_mm2": 0.14009375452651204,
+          "native_land_overlap_area_mm2": 0.060093754526512236,
+          "fraction": 0.4289538440140798
+        },
+        {
+          "source_face": 71,
+          "tail_bbox_mm": [
+            41.449999999999996,
+            -8.95046877263256,
+            1.5200000000000036,
+            41.64999999999999,
+            -8.25,
+            1.5200000000000042
+          ],
+          "tail_area_mm2": 0.1400937545265133,
+          "native_land_overlap_area_mm2": 0.060093754526512784,
+          "fraction": 0.42895384401407993
+        },
+        {
+          "source_face": 75,
+          "tail_bbox_mm": [
+            42.47499999999999,
+            -8.95150444078461,
+            1.5200000000000093,
+            42.67499999999999,
+            -8.25,
+            1.5200000000000098
+          ],
+          "tail_area_mm2": 0.14030088815692235,
+          "native_land_overlap_area_mm2": 0.06030088815692226,
+          "fraction": 0.4297969096922431
+        },
+        {
+          "source_face": 77,
+          "tail_bbox_mm": [
+            37.125,
+            -8.951504440784621,
+            1.5200000000000071,
+            37.325,
+            -8.25,
+            1.5200000000000076
+          ],
+          "tail_area_mm2": 0.1403008881569223,
+          "native_land_overlap_area_mm2": 0.0603008881569225,
+          "fraction": 0.42979690969224504
+        },
+        {
+          "source_face": 83,
+          "tail_bbox_mm": [
+            39.449999999999996,
+            -8.95150444078461,
+            1.520000000000008,
+            39.65,
+            -8.25,
+            1.5200000000000087
+          ],
+          "tail_area_mm2": 0.140300888156915,
+          "native_land_overlap_area_mm2": 0.060300888156919315,
+          "fraction": 0.42979690969224466
+        },
+        {
+          "source_face": 87,
+          "tail_bbox_mm": [
+            43.274999999999984,
+            -8.95150444078461,
+            1.5200000000000096,
+            43.474999999999994,
+            -8.25,
+            1.5200000000000098
+          ],
+          "tail_area_mm2": 0.1403008881569225,
+          "native_land_overlap_area_mm2": 0.06030088815692253,
+          "fraction": 0.4297969096922446
+        },
+        {
+          "source_face": 104,
+          "tail_bbox_mm": [
+            38.44999999999999,
+            -8.95150444078461,
+            1.5200000000000076,
+            38.65,
+            -8.25,
+            1.520000000000008
+          ],
+          "tail_area_mm2": 0.14030088815692238,
+          "native_land_overlap_area_mm2": 0.060300888156922396,
+          "fraction": 0.42979690969224404
+        },
+        {
+          "source_face": 108,
+          "tail_bbox_mm": [
+            41.94999999999999,
+            -8.95150444078461,
+            1.5200000000000091,
+            42.14999999999999,
+            -8.25,
+            1.5200000000000096
+          ],
+          "tail_area_mm2": 0.14030088815692235,
+          "native_land_overlap_area_mm2": 0.06030088815692226,
+          "fraction": 0.4297969096922431
+        },
+        {
+          "source_face": 112,
+          "tail_bbox_mm": [
+            37.925,
+            -8.95150444078461,
+            1.5200000000000073,
+            38.125,
+            -8.25,
+            1.5200000000000078
+          ],
+          "tail_area_mm2": 0.14030088815692238,
+          "native_land_overlap_area_mm2": 0.060300888156922375,
+          "fraction": 0.4297969096922439
+        },
+        {
+          "source_face": 116,
+          "tail_bbox_mm": [
+            40.94999999999999,
+            -8.95150444078461,
+            1.5200000000000087,
+            41.14999999999999,
+            -8.25,
+            1.5200000000000093
+          ],
+          "tail_area_mm2": 0.14030088815692204,
+          "native_land_overlap_area_mm2": 0.06030088815692226,
+          "fraction": 0.42979690969224404
+        },
+        {
+          "source_face": 119,
+          "tail_bbox_mm": [
+            36.875,
+            -8.95046877263256,
+            1.5200000000000018,
+            37.074999999999996,
+            -8.25,
+            1.5200000000000025
+          ],
+          "tail_area_mm2": 0.1400937545265115,
+          "native_land_overlap_area_mm2": 0.060093754526511986,
+          "fraction": 0.4289538440140797
+        },
+        {
+          "source_face": 124,
+          "tail_bbox_mm": [
+            38.949999999999996,
+            -8.95046877263256,
+            1.5200000000000027,
+            39.15,
+            -8.25,
+            1.5200000000000033
+          ],
+          "tail_area_mm2": 0.14009375452651232,
+          "native_land_overlap_area_mm2": 0.06009375452651234,
+          "fraction": 0.4289538440140797
+        },
+        {
+          "source_face": 128,
+          "tail_bbox_mm": [
+            42.724999999999994,
+            -8.95046877263256,
+            1.5200000000000042,
+            42.925,
+            -8.25,
+            1.520000000000005
+          ],
+          "tail_area_mm2": 0.14009375452651246,
+          "native_land_overlap_area_mm2": 0.06009375452651252,
+          "fraction": 0.4289538440140806
+        },
+        {
+          "source_face": 132,
+          "tail_bbox_mm": [
+            37.675,
+            -8.95046877263256,
+            1.520000000000002,
+            37.875,
+            -8.25,
+            1.520000000000003
+          ],
+          "tail_area_mm2": 0.14009375452651235,
+          "native_land_overlap_area_mm2": 0.06009375452651239,
+          "fraction": 0.42895384401408
+        }
+      ],
+      "min_tail_overlap_area_fraction": 0.4289538440140797,
+      "pin_identity_or_solder_strength_proven": false
+    }
+  ],
+  "limits": [
+    "Actual nominal CAD only, not maximum manufacturer bodies or manufacturing/placement tolerances",
+    "Shifted lands are not GCT recommended geometry; overlap area is not a solder-joint acceptance criterion",
+    "Six existing switch envelopes reserve peg depth under entire courtyard and overlap both native and previous diagnostic PCB; exact pegs/body models not represented",
+    "Battery and complete mechanical/electrical qualifications remain open"
+  ],
+  "source_sha256": {
+    "mechanical/check_native_usb_cut_assembly.py": "6d4026fa0a8bde9de7f9711a9302f471b470a6fa27a725e13e61ecacab31bb41",
+    "mechanical/five-screw-case-study/five-screw-study.FCStd": "0fa9a6b2096a6a908c1b2dd47853414d16517ea51640aee11fcac779dfea7f71",
+    "mechanical/components/usb4500-reference/USB4500-03-0-A_REVA.step": "0b31bb16ecb77c09baa2f7e07a1f27610197645a3a6a61bfd3f64729c42b5d72",
+    "hardware/native-usb-cut-study/native-copper-check.json": "4bf3f6ff619335ba4db58c6aaf7a2cce1cc8a5976c2af7d9f540ab56bb898430"
+  },
+  "artifact_sha256": {
+    "hardware/native-usb-cut-study/oem-row/native-pcb-case.FCStd": "87fc87b8e862486ca249fba9944df9e617556c516b38b6420703f41a446a3fa5",
+    "hardware/native-usb-cut-study/oem-row/usb-mesh.json": "7b80922ecb6e1a828b89a71fc54fcf5b681234440c5a0faf2b020e4a16f46ed2",
+    "hardware/native-usb-cut-study/oem-row/board-native.step": "1fae73017757d4144dc65f0e4d9d5f889966232b78f0bb33a83c9e309cd12ded",
+    "hardware/native-usb-cut-study/clearance-row/native-pcb-case.FCStd": "594cd7e8a85ee01ccbba6dde4f96086c3d1803cc673d0bdad08bcec9815db4d1",
+    "hardware/native-usb-cut-study/clearance-row/usb-mesh.json": "7b80922ecb6e1a828b89a71fc54fcf5b681234440c5a0faf2b020e4a16f46ed2",
+    "hardware/native-usb-cut-study/clearance-row/board-native.step": "94dd1640c1ca385db54ef36ac036183cfedc72e25994b59ca0e952867c3095b8"
+  }
+}

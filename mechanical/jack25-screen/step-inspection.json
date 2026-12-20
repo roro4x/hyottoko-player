@@ -1,0 +1,46 @@
+{
+  "status": "OFFICIAL_STEP_INSPECTED",
+  "case_fit_qualified": false,
+  "module": "SJ1-2533-SMT-TR",
+  "whole": {
+    "min": [
+      -4.645000550981,
+      -1.850000000047205,
+      -10.399999999999999
+    ],
+    "max": [
+      4.845,
+      1.9843857005360614,
+      1.2000000000000086
+    ],
+    "size": [
+      9.490000550981,
+      3.834385700583266,
+      11.600000000000007
+    ]
+  },
+  "solids": [
+    {
+      "min": [
+        -4.645000550981,
+        -1.850000000047205,
+        -10.399999999999999
+      ],
+      "max": [
+        4.845,
+        1.9843857005360614,
+        1.2000000000000086
+      ],
+      "size": [
+        9.490000550981,
+        3.834385700583266,
+        11.600000000000007
+      ]
+    }
+  ],
+  "source_sha256": "37c49f375c9ed57bec44e811fe32cfccfcd86842b0047209c962141b22581221",
+  "limits": [
+    "Nominal vendor geometry only; drawing tolerances and full PCB/case stack not applied",
+    "Do not mistake nominal body height for whole connector including front barrel/pegs"
+  ]
+}

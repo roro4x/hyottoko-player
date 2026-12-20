@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "scope": "Native pcbnew pad geometry and charge-only J1 net mapping versus GCT A1 drawing; NOT production approval",
+  "native_pad_objects": 20,
+  "logical_contact_numbers": 16,
+  "physical_contact_lands": 12,
+  "paste_apertures": 12,
+  "plated_shell_slots": 4,
+  "all_shared_lands_same_net": true,
+  "pcb_thickness_mm": 0.8,
+  "cutout_defined": false,
+  "design_ready": false,
+  "source_drawing": "docs/datasheets/gct-usb4500-drawing.pdf A1 2023-05-31",
+  "footprint_sha256": "14f33c23c57ff047f26e1eb167d2bdccc013943a8fb9c9e131e383b1c2e869db",
+  "gates": [
+    "Exact rear cutout contour and radii",
+    "PCB fabricator slot and copper-to-edge rules",
+    "Stencil/assembly and 3D fit",
+    "Current drawing update and supplier revision correlation"
+  ]
+}

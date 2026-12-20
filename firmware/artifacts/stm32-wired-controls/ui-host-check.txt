@@ -1,0 +1,1 @@
+UI IRQ/foreground queue PASS:GPIO mapping,bounce,5 keys,long single-event,wrap,chords,overflow->pause

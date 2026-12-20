@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "returncode": 0,
+  "output": "{\n  \"status\": \"REOPENED_RETENTION_CAD_AND_EXPORTS_PASS\",\n  \"exports\": [\n    {\n      \"object\": \"LowerShell\",\n      \"STEP_volume_error_mm3\": 6.433197086153086e-07,\n      \"STL_bbox_error_mm\": 7.629394502828291e-07\n    },\n    {\n      \"object\": \"UpperShell\",\n      \"STEP_volume_error_mm3\": 1.2869350030086935e-10,\n      \"STL_bbox_error_mm\": 6.210803985573499e-05\n    }\n  ]\n}",
+  "elapsed_s": 0.5371875830169301,
+  "source": "/Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/check_pcb_spring_retention.py",
+  "source_sha256": "d86c63d149f47651c90bd5991c68e7b9b833762a9adfca325a3b8dbf50bfec70",
+  "engine": "/Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd",
+  "engine_sha256": "67a66f17b663637bcf022330b37559813e65417e2a96f9da1bb3ae34cad08b60"
+}

@@ -1,0 +1,91 @@
+{
+  "design_ready": false,
+  "status": "NOMINAL_FIT_ONLY_TOLERANCE_NOT_QUALIFIED",
+  "nominal_free_gap_mm": 0.2053199999999995,
+  "sum_of_adverse_Z_errors_budget_for_positive_free_gap_mm": 0.2053199999999995,
+  "sum_of_adverse_Z_errors_budget_for_0p05_free_gap_mm": 0.15531999999999951,
+  "Z_scenarios": [
+    {
+      "label": "Nominal",
+      "signed_free_gap_mm": 0.2053199999999995,
+      "preload_risk": false,
+      "assumed_errors_mm": {
+        "PCB_positive_thickness": 0,
+        "support": 0,
+        "button_height": 0,
+        "solder": 0,
+        "contact_plane": 0
+      }
+    },
+    {
+      "label": "PCB+0.10",
+      "signed_free_gap_mm": 0.1053199999999995,
+      "preload_risk": false,
+      "assumed_errors_mm": {
+        "PCB_positive_thickness": 0.1,
+        "support": 0,
+        "button_height": 0,
+        "solder": 0,
+        "contact_plane": 0
+      }
+    },
+    {
+      "label": "PCB+0.10, support+0.05, contact plane-0.05",
+      "signed_free_gap_mm": 0.005319999999999492,
+      "preload_risk": false,
+      "assumed_errors_mm": {
+        "PCB_positive_thickness": 0.1,
+        "support": 0.05,
+        "button_height": 0,
+        "solder": 0,
+        "contact_plane": -0.05
+      }
+    },
+    {
+      "label": "Same plus switch height+0.10",
+      "signed_free_gap_mm": -0.09468000000000051,
+      "preload_risk": true,
+      "assumed_errors_mm": {
+        "PCB_positive_thickness": 0.1,
+        "support": 0.05,
+        "button_height": 0.1,
+        "solder": 0,
+        "contact_plane": -0.05
+      }
+    },
+    {
+      "label": "Same plus switch height+0.20",
+      "signed_free_gap_mm": -0.19468000000000052,
+      "preload_risk": true,
+      "assumed_errors_mm": {
+        "PCB_positive_thickness": 0.1,
+        "support": 0.05,
+        "button_height": 0.2,
+        "solder": 0,
+        "contact_plane": -0.05
+      }
+    }
+  ],
+  "radial_fit_scenarios": [
+    {
+      "guide_bore_radius_error_mm": 0,
+      "pusher_outer_radius_error_mm": 0,
+      "radial_gap_mm": 0.3
+    },
+    {
+      "guide_bore_radius_error_mm": -0.1,
+      "pusher_outer_radius_error_mm": 0.1,
+      "radial_gap_mm": 0.1
+    }
+  ],
+  "limits": [
+    "Error values are sensitivity assumptions, not specified printer or OEM tolerances",
+    "Actual FDM calibration, switch maximum dimensions, solder height and soldermask stack not qualified",
+    "Zero clearance is not a validated sliding fit; return force, friction and tilt unresolved"
+  ],
+  "source_sha256": {
+    "scripts/render_alps_actuator_study.py": "f4cce226c4b068c2784e3992e7955ff6ed510f245f109080ceb85a786f451ce6",
+    "mechanical/alps-actuator-study/assembly-check.json": "71ea33689fc47b5a205d95cbc27e555e19a473e480775b72feb262ca74d436e2",
+    "mechanical/alps-actuator-study/saved-sections.json": "e42fbd643ef7068fd865850aa8dc78a4532ab965a3c3260703244b013eaf45df"
+  }
+}

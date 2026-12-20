@@ -1,0 +1,475 @@
+{
+  "status": "CORE_REVIEW_SCHEMATIC",
+  "parts": [
+    {
+      "reference": "U101",
+      "value": "STM32L496RET6",
+      "mpn": "STM32L496RET6",
+      "footprint": "Package_QFP:LQFP-64_10x10mm_P0.5mm",
+      "qualification": "Native pin map checked; retail candidate documented; full board/power/firmware open",
+      "pins": {
+        "1": "+3V3",
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": "HSE_IN",
+        "6": null,
+        "7": "MCU_NRST",
+        "8": "BATTERY_ADC",
+        "9": "BATTERY_SENSE_ENABLE",
+        "10": "CHARGE_N",
+        "11": "USB_PGOOD_N",
+        "12": "GND",
+        "13": "+3V3",
+        "14": null,
+        "15": null,
+        "16": null,
+        "17": null,
+        "18": "GND",
+        "19": "+3V3",
+        "20": "SD_CS_N",
+        "21": "SD_SCK",
+        "22": "SD_MISO",
+        "23": "SD_MOSI",
+        "24": "SD_DETECT_N",
+        "25": null,
+        "26": "AUDIO_RESET_N",
+        "27": null,
+        "28": null,
+        "29": null,
+        "30": null,
+        "31": "GND",
+        "32": "+3V3",
+        "33": "TEMPERATURE_OK",
+        "34": "CHARGE_INHIBIT",
+        "35": null,
+        "36": null,
+        "37": "BTN_PLAY_N",
+        "38": "BTN_PREV_N",
+        "39": "BTN_NEXT_N",
+        "40": "BTN_VOL_UP_N",
+        "41": "MCU_I2S_BCLK",
+        "42": "MCU_I2S_LRCLK",
+        "43": "MCU_I2S_DOUT",
+        "44": null,
+        "45": null,
+        "46": "MCU_SWDIO",
+        "47": "GND",
+        "48": "+3V3",
+        "49": "MCU_SWCLK",
+        "50": null,
+        "51": "BTN_VOL_DOWN_N",
+        "52": "STATUS_LED_CONTROL",
+        "53": null,
+        "54": null,
+        "55": null,
+        "56": null,
+        "57": null,
+        "58": "I2C_SCL",
+        "59": "I2C_SDA",
+        "60": "MCU_BOOT0",
+        "61": null,
+        "62": null,
+        "63": "GND",
+        "64": "+3V3"
+      },
+      "in_bom": true
+    },
+    {
+      "reference": "Y101",
+      "value": "KC3225K22.5792C10E00",
+      "mpn": "KC3225K22.5792C10E00",
+      "footprint": "Hyottoko:Oscillator_Kyocera_KC3225K",
+      "qualification": "ChipDip 8004959722 MOQ1; datasheet reviewed; HSE bypass input",
+      "pins": {
+        "1": "+3V3",
+        "2": "GND",
+        "3": "HSE_SOURCE",
+        "4": "+3V3"
+      },
+      "in_bom": true
+    },
+    {
+      "reference": "R101",
+      "value": "0R / HSE link",
+      "mpn": "RC0603JR-070RL",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "qualification": "Exact MPN and procurement pending",
+      "pins": {
+        "1": "HSE_SOURCE",
+        "2": "HSE_IN"
+      },
+      "in_bom": true
+    },
+    {
+      "reference": "C110",
+      "value": "100n / Y101",
+      "mpn": "",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "qualification": "Exact MPN and procurement pending",
+      "pins": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "in_bom": true
+    },
+    {
+      "reference": "R102",
+      "value": "10k / BOOT0",
+      "mpn": "RC0603FR-0710KL",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "qualification": "Exact MPN and procurement pending",
+      "pins": {
+        "1": "MCU_BOOT0",
+        "2": "GND"
+      },
+      "in_bom": true
+    },
+    {
+      "reference": "R103",
+      "value": "10k / NRST",
+      "mpn": "RC0603FR-0710KL",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "qualification": "Exact MPN and procurement pending",
+      "pins": {
+        "1": "+3V3",
+        "2": "MCU_NRST"
+      },
+      "in_bom": true
+    },
+    {
+      "reference": "C109",
+      "value": "100n / NRST",
+      "mpn": "",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "qualification": "Exact MPN and procurement pending",
+      "pins": {
+        "1": "MCU_NRST",
+        "2": "GND"
+      },
+      "in_bom": true
+    },
+    {
+      "reference": "R104",
+      "value": "2.2k / I2C",
+      "mpn": "RC0603FR-072K2L",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "qualification": "Exact MPN and procurement pending",
+      "pins": {
+        "1": "+3V3",
+        "2": "I2C_SCL"
+      },
+      "in_bom": true
+    },
+    {
+      "reference": "R105",
+      "value": "2.2k / I2C",
+      "mpn": "RC0603FR-072K2L",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "qualification": "Exact MPN and procurement pending",
+      "pins": {
+        "1": "+3V3",
+        "2": "I2C_SDA"
+      },
+      "in_bom": true
+    },
+    {
+      "reference": "R106",
+      "value": "100k / codec reset",
+      "mpn": "RC0603FR-07100KL",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "qualification": "Exact MPN and procurement pending",
+      "pins": {
+        "1": "AUDIO_RESET_N",
+        "2": "GND"
+      },
+      "in_bom": true
+    },
+    {
+      "reference": "C101",
+      "value": "100n / VDD pin19",
+      "mpn": "",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "qualification": "Exact MPN and procurement pending",
+      "pins": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "in_bom": true
+    },
+    {
+      "reference": "C102",
+      "value": "100n / VDD pin32",
+      "mpn": "",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "qualification": "Exact MPN and procurement pending",
+      "pins": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "in_bom": true
+    },
+    {
+      "reference": "C103",
+      "value": "100n / VDD pin64",
+      "mpn": "",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "qualification": "Exact MPN and procurement pending",
+      "pins": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "in_bom": true
+    },
+    {
+      "reference": "C104",
+      "value": "4.7u / bulk",
+      "mpn": "",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "qualification": "Exact MPN and procurement pending",
+      "pins": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "in_bom": true
+    },
+    {
+      "reference": "C105",
+      "value": "100n / VBAT",
+      "mpn": "",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "qualification": "Exact MPN and procurement pending",
+      "pins": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "in_bom": true
+    },
+    {
+      "reference": "C106",
+      "value": "100n / VDDUSB",
+      "mpn": "",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "qualification": "Exact MPN and procurement pending",
+      "pins": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "in_bom": true
+    },
+    {
+      "reference": "C107",
+      "value": "1u / VDDA",
+      "mpn": "",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "qualification": "Exact MPN and procurement pending",
+      "pins": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "in_bom": true
+    },
+    {
+      "reference": "C108",
+      "value": "100n / VDDA",
+      "mpn": "",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "qualification": "Exact MPN and procurement pending",
+      "pins": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "in_bom": true
+    },
+    {
+      "reference": "R111",
+      "value": "33R / SAI source",
+      "mpn": "RC0603FR-0733RL",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "qualification": "Exact MPN and procurement pending",
+      "pins": {
+        "1": "MCU_I2S_BCLK",
+        "2": "I2S_BCLK"
+      },
+      "in_bom": true
+    },
+    {
+      "reference": "R112",
+      "value": "33R / SAI source",
+      "mpn": "RC0603FR-0733RL",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "qualification": "Exact MPN and procurement pending",
+      "pins": {
+        "1": "MCU_I2S_LRCLK",
+        "2": "I2S_LRCLK"
+      },
+      "in_bom": true
+    },
+    {
+      "reference": "R113",
+      "value": "33R / SAI source",
+      "mpn": "RC0603FR-0733RL",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "qualification": "Exact MPN and procurement pending",
+      "pins": {
+        "1": "MCU_I2S_DOUT",
+        "2": "I2S_DOUT"
+      },
+      "in_bom": true
+    },
+    {
+      "reference": "TP101",
+      "value": "+3V3",
+      "mpn": "",
+      "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+      "qualification": "Copper test pad; programmer access with case open",
+      "pins": {
+        "1": "+3V3"
+      },
+      "in_bom": false
+    },
+    {
+      "reference": "TP102",
+      "value": "GND",
+      "mpn": "",
+      "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+      "qualification": "Copper test pad; programmer access with case open",
+      "pins": {
+        "1": "GND"
+      },
+      "in_bom": false
+    },
+    {
+      "reference": "TP103",
+      "value": "MCU_SWDIO",
+      "mpn": "",
+      "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+      "qualification": "Copper test pad; programmer access with case open",
+      "pins": {
+        "1": "MCU_SWDIO"
+      },
+      "in_bom": false
+    },
+    {
+      "reference": "TP104",
+      "value": "MCU_SWCLK",
+      "mpn": "",
+      "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+      "qualification": "Copper test pad; programmer access with case open",
+      "pins": {
+        "1": "MCU_SWCLK"
+      },
+      "in_bom": false
+    },
+    {
+      "reference": "TP105",
+      "value": "MCU_NRST",
+      "mpn": "",
+      "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+      "qualification": "Copper test pad; programmer access with case open",
+      "pins": {
+        "1": "MCU_NRST"
+      },
+      "in_bom": false
+    },
+    {
+      "reference": "FLG101",
+      "value": "PWR_FLAG",
+      "mpn": "",
+      "footprint": "",
+      "qualification": "Review boundary: rail supplied by future power sheet; not proof of regulator",
+      "pins": {
+        "1": "+3V3"
+      },
+      "in_bom": false
+    },
+    {
+      "reference": "FLG102",
+      "value": "PWR_FLAG",
+      "mpn": "",
+      "footprint": "",
+      "qualification": "Review boundary: rail supplied by future power sheet; not proof of regulator",
+      "pins": {
+        "1": "GND"
+      },
+      "in_bom": false
+    }
+  ],
+  "expected_mcu_pins": {
+    "1": "+3V3",
+    "2": null,
+    "3": null,
+    "4": null,
+    "5": "HSE_IN",
+    "6": null,
+    "7": "MCU_NRST",
+    "8": "BATTERY_ADC",
+    "9": "BATTERY_SENSE_ENABLE",
+    "10": "CHARGE_N",
+    "11": "USB_PGOOD_N",
+    "12": "GND",
+    "13": "+3V3",
+    "14": null,
+    "15": null,
+    "16": null,
+    "17": null,
+    "18": "GND",
+    "19": "+3V3",
+    "20": "SD_CS_N",
+    "21": "SD_SCK",
+    "22": "SD_MISO",
+    "23": "SD_MOSI",
+    "24": "SD_DETECT_N",
+    "25": null,
+    "26": "AUDIO_RESET_N",
+    "27": null,
+    "28": null,
+    "29": null,
+    "30": null,
+    "31": "GND",
+    "32": "+3V3",
+    "33": "TEMPERATURE_OK",
+    "34": "CHARGE_INHIBIT",
+    "35": null,
+    "36": null,
+    "37": "BTN_PLAY_N",
+    "38": "BTN_PREV_N",
+    "39": "BTN_NEXT_N",
+    "40": "BTN_VOL_UP_N",
+    "41": "MCU_I2S_BCLK",
+    "42": "MCU_I2S_LRCLK",
+    "43": "MCU_I2S_DOUT",
+    "44": null,
+    "45": null,
+    "46": "MCU_SWDIO",
+    "47": "GND",
+    "48": "+3V3",
+    "49": "MCU_SWCLK",
+    "50": null,
+    "51": "BTN_VOL_DOWN_N",
+    "52": "STATUS_LED_CONTROL",
+    "53": null,
+    "54": null,
+    "55": null,
+    "56": null,
+    "57": null,
+    "58": "I2C_SCL",
+    "59": "I2C_SDA",
+    "60": "MCU_BOOT0",
+    "61": null,
+    "62": null,
+    "63": "GND",
+    "64": "+3V3"
+  },
+  "oscillator_native_pin_names": {
+    "1": "EN",
+    "2": "GND",
+    "3": "OUT",
+    "4": "Vdd"
+  },
+  "scope": "Core only: external SD/buttons/charger and codec reside outside this project",
+  "source_sha256": {
+    "scripts/build_stm32_wired_core.py": "0367a97085efe7b0cd61d93870b66f0a5a72c86b421f05e99b0b9a7766191ddc",
+    "hardware/stm32-jack25/interface-contract/pin-clock-contract.json": "6c73a6935ab997883006cedfebe32fed340240b85d38677eeb20269a8a8bdc3e"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "status": "NATIVE_KICAD_MECHANICAL_PLATES_REOPEN_PASS",
+  "kicad_version": "10.0.7",
+  "plates": [
+    {
+      "variant": "Left",
+      "quantity": 2,
+      "pcb": "Retainer-Left.kicad_pcb",
+      "outline_xy_mm": [
+        6.7,
+        5.0
+      ],
+      "holes_mm": [
+        {
+          "x": 2.2,
+          "y": 2.5,
+          "d": 1.4
+        },
+        {
+          "x": 5.7,
+          "y": 2.5,
+          "d": 1.0
+        }
+      ],
+      "pcb_sha256": "b0c2b285cf0a52baccd45cbeca0127b53826fee55b5ef1fb4a35cb912715bab6"
+    },
+    {
+      "variant": "Right",
+      "quantity": 2,
+      "pcb": "Retainer-Right.kicad_pcb",
+      "outline_xy_mm": [
+        6.5,
+        5.0
+      ],
+      "holes_mm": [
+        {
+          "x": 4.3,
+          "y": 2.5,
+          "d": 1.4
+        },
+        {
+          "x": 1.0,
+          "y": 2.5,
+          "d": 1.0
+        }
+      ],
+      "pcb_sha256": "4584cb904e4422450397dde2a5ce3a09f48869472813941cb8f52a04a7ab79e1"
+    }
+  ],
+  "laminate_thickness_mm": 1.0,
+  "electrical_board": false,
+  "approved_for_fabrication": false,
+  "limits": [
+    "Separate mechanical FR4 parts, not the main STM32 PCB",
+    "Laminate grade, thickness/drill/profile tolerances and supplier panelization are not selected"
+  ],
+  "sha256": {
+    "scripts/build_jack25_fr4_retainers.py": "0b462929168f3003acb8944af6c96af0669104c78cc26bbb8075d309abbe84d0",
+    "mechanical/jack25-fr4-retention/retention-study.json": "801048dff3873e628490f2bc818c8d776613cd10c2dbc5059ba482c12d0b2948"
+  }
+}

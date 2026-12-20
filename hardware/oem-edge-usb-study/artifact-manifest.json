@@ -1,0 +1,38 @@
+{
+  "status": "OEM_LAND_NATIVE_GEOMETRY_PASS_FACTORY_PROCESS_UNAPPROVED",
+  "design_ready": false,
+  "fabrication_ready": false,
+  "main_source_pcb_modified": false,
+  "factory_exception_approved": false,
+  "solder_joint_qualified": false,
+  "scope": "OEM SMD geometry retained, exact boundary contact audited,50nets connected, nominal STEP fit; no factory/process or tolerance qualification",
+  "prior_manifests_checked": {
+    "hardware/layout-study/artifact-manifest.json": 129,
+    "hardware/native-usb-cut-study/artifact-manifest.json": 31,
+    "mechanical/five-screw-case-study/artifact-manifest.json": 30
+  },
+  "files": {
+    "hardware/oem-edge-usb-study/README.md": "8e07fb10403a9fb0130ab5a9774ebec402027a25b89dfb9433580723f8c6fca8",
+    "hardware/oem-edge-usb-study/manufacturing-source-review.json": "66c58f6d87cc4f75f7c1cc17e4467ca506dbcf428deee84b0cb302184b1b40bd",
+    "hardware/oem-edge-usb-study/native-assembly-check.json": "704a0b2b280cec0f0d5dabfcb50276a0a1319026d73f01ebeb0541ff0f949e4d",
+    "hardware/oem-edge-usb-study/native-copper-check.json": "24bf2924469301f5b52d88482ced6cb5b3c3dcdc0fdbb263ddcb8823cf8ff0ba",
+    "hardware/oem-edge-usb-study/native-variant-input.json": "435b3191aa8efc65890c4dedfe1b27dbaa8c461aebda0505fc0c570c34a5160a",
+    "hardware/oem-edge-usb-study/oem-edge/board-native.step": "9e846dfd4851b37e6ce90027f513201100c87d2a7166fb639071a13a4be4c8d4",
+    "hardware/oem-edge-usb-study/oem-edge/drc.json": "1ce0945ce58ef48fdfbab19a6011000c2f8f77926245761a45f12ddda3ae8914",
+    "hardware/oem-edge-usb-study/oem-edge/fp-lib-table": "bc29363547b5e1b2c161382fed380655c6489f94b1d5fa107b9de1910be24fe9",
+    "hardware/oem-edge-usb-study/oem-edge/hyottoko-usb-cut.kicad_dru": "236547204501b37312751c37a9229d0f589e557e6ff89e3efc8b983c48f341d1",
+    "hardware/oem-edge-usb-study/oem-edge/hyottoko-usb-cut.kicad_pcb": "2d31bf826a151fba2b0417c38c334bd838dc46215fe8bf84c788fde31cd5333d",
+    "hardware/oem-edge-usb-study/oem-edge/hyottoko-usb-cut.kicad_pro": "4f7bd855f7561b716e2465323915459a6a68aa84d6b36d3189d12ce76c4f126c",
+    "hardware/oem-edge-usb-study/oem-edge/native-pcb-case.FCStd": "3d07a8f42ed115898cd6de8beed65ae2f70e2745a4f883183e8ac1b86cf1d383",
+    "hardware/oem-edge-usb-study/oem-edge/usb-mesh.json": "7b80922ecb6e1a828b89a71fc54fcf5b681234440c5a0faf2b020e4a16f46ed2",
+    "hardware/oem-edge-usb-study/oem-edge-usb-preview.png": "3ee9fbf2a7092445e26f73dcca9d54fb9da83e28489ce8720375988df0feb2b4",
+    "hardware/oem-edge-usb-study/oem-edge-usb-preview.svg": "aeac69fb89b111420ddc6f983ce76f85c771a2238f3a2dce51b2d2136ce71d63",
+    "hardware/oem-edge-usb-study/preview-render.json": "fc03524a3ed90956be9cd82357ab6bd54b1b037839cf742a30aec59104da5876",
+    "mechanical/check_oem_edge_usb_assembly.py": "752a0987a678671567389a36a2544ac4a63b1f5ec4b4e8b121de41e375db52e1",
+    "mechanical/reports/check_oem_edge_usb_assembly.execution.json": "921eff2fcfc48bf6f0fa8894053cf69f4e5e630747c9b2780ae9cc07d6c06502",
+    "scripts/build_oem_edge_usb_study.py": "963f575c9218f934b9cc6df516b1fbb50b0b05f3b0d2cc21b7949a2e2e552ae6",
+    "scripts/check_oem_edge_usb_study.py": "6af1a4624d0350fe51236b129a6e5e35017b5f9ba4b80b986b29deec8f341ff5",
+    "scripts/collect_oem_edge_usb_study.py": "f6115b9f9a77f202849db67fb45c1a32efae053dc5ac712815f8b2af024ab208",
+    "scripts/render_oem_edge_usb_study.py": "975ea80aa96bb50c7ece5f82192a59f4e108f7c630c39e6edff802d2381d8aed"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "status": "READ_ONLY_FSCK_PASS",
+  "cases": [
+    {
+      "path": "firmware/artifacts/stm32-playback-images/stereo44100_128.img",
+      "status": "PASS",
+      "output": "** /Users/aldnsnk/Documents/dev/hyottoko-player/firmware/artifacts/stm32-playback-images/stereo44100_128.img\n** Phase 1 - Preparing FAT\n** Phase 2 - Checking Directories\n** Phase 3 - Checking for Orphan Clusters\nWarning: 5 files, 34356 KiB free (68713 clusters)\n",
+      "canonical_unchanged": true
+    },
+    {
+      "path": "firmware/artifacts/stm32-playback-images/stereo48000_320.img",
+      "status": "PASS",
+      "output": "** /Users/aldnsnk/Documents/dev/hyottoko-player/firmware/artifacts/stm32-playback-images/stereo48000_320.img\n** Phase 1 - Preparing FAT\n** Phase 2 - Checking Directories\n** Phase 3 - Checking for Orphan Clusters\nWarning: 5 files, 34322 KiB free (68645 clusters)\n",
+      "canonical_unchanged": true
+    },
+    {
+      "path": "firmware/artifacts/stm32-playback-images/stereo32000_192.img",
+      "status": "PASS",
+      "output": "** /Users/aldnsnk/Documents/dev/hyottoko-player/firmware/artifacts/stm32-playback-images/stereo32000_192.img\n** Phase 1 - Preparing FAT\n** Phase 2 - Checking Directories\n** Phase 3 - Checking for Orphan Clusters\nWarning: 5 files, 34344 KiB free (68689 clusters)\n",
+      "canonical_unchanged": true
+    },
+    {
+      "path": "firmware/artifacts/stm32-playback-images/mono22050_64.img",
+      "status": "PASS",
+      "output": "** /Users/aldnsnk/Documents/dev/hyottoko-player/firmware/artifacts/stm32-playback-images/mono22050_64.img\n** Phase 1 - Preparing FAT\n** Phase 2 - Checking Directories\n** Phase 3 - Checking for Orphan Clusters\nWarning: 5 files, 34368 KiB free (68737 clusters)\n",
+      "canonical_unchanged": true
+    },
+    {
+      "path": "firmware/artifacts/stm32-playback-images/stereo44100_long.img",
+      "status": "PASS",
+      "output": "** /Users/aldnsnk/Documents/dev/hyottoko-player/firmware/artifacts/stm32-playback-images/stereo44100_long.img\n** Phase 1 - Preparing FAT\n** Phase 2 - Checking Directories\n** Phase 3 - Checking for Orphan Clusters\nWarning: 5 files, 34088 KiB free (68177 clusters)\n",
+      "canonical_unchanged": true
+    }
+  ]
+}

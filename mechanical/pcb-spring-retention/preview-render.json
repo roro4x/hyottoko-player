@@ -1,0 +1,15 @@
+{
+  "design_ready": false,
+  "scope": "Actual saved CAD sections, FEM elemental stresses and LP envelope; no failure criterion",
+  "runtime": {
+    "numpy": "2.5.4",
+    "matplotlib": "3.11.2"
+  },
+  "source_sha256": {
+    "scripts/render_pcb_spring_retention.py": "394987502aea57316a17da059a48b3fd1feb5a0f0a5c69a1aa4f2305e51248a6",
+    "mechanical/pcb-spring-retention/saved-sections.json": "3975c6ceda0a7646ab7f6cb4681219a643e0409aacef95661a404dc9b352670d",
+    "mechanical/pcb-spring-retention/contact-fem-report.json": "a708d1e90f462b23c9416338195e1de2a04685f9af00ea0d786e92149117709f",
+    "mechanical/pcb-spring-retention/contact-fields.npz": "387eb75ea8bd2984ea1ec5b348a7456fef8d67a8103c84dafdcb2bd65428b7fb",
+    "mechanical/pcb-spring-retention/rigid-capture-check.json": "5057ed61b9573166acca9a3f55b045e51bca40d5d996ee49d2bbc88d220b1ff7"
+  }
+}

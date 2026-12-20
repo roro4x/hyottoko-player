@@ -1,0 +1,72 @@
+[
+  {
+    "name": "stereo44100_128",
+    "rate": 44100,
+    "channels": 2,
+    "bitrate_kbps": 128,
+    "input_frames": 15435,
+    "sha256": "f580d16ee43cec484a4ac672bd6d8dc93d1534430d703fd5fdcf4b0a02d9960d",
+    "bytes": 6269,
+    "signal_hz": [
+      997,
+      1511
+    ],
+    "peak_amplitude": [
+      0.25,
+      0.15
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "name": "stereo48000_320",
+    "rate": 48000,
+    "channels": 2,
+    "bitrate_kbps": 320,
+    "input_frames": 16800,
+    "sha256": "9ebf4b895b066cbf8103b58440c18bbb794afd4c3099a3f420f02f06a71d49c5",
+    "bytes": 15360,
+    "signal_hz": [
+      997,
+      1511
+    ],
+    "peak_amplitude": [
+      0.25,
+      0.15
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "name": "stereo32000_192",
+    "rate": 32000,
+    "channels": 2,
+    "bitrate_kbps": 192,
+    "input_frames": 11200,
+    "sha256": "603dd33ba3af704c0e3229684077070afcc0d46b4f7480dc391f57a26b71123c",
+    "bytes": 9504,
+    "signal_hz": [
+      997,
+      1511
+    ],
+    "peak_amplitude": [
+      0.25,
+      0.15
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "name": "mono22050_64",
+    "rate": 22050,
+    "channels": 1,
+    "bitrate_kbps": 64,
+    "input_frames": 7717,
+    "sha256": "30ad19d8230210f7bef4b2bcbbfe5cc56d201a9d369a8e02ca0c53d080485aa7",
+    "bytes": 3343,
+    "signal_hz": [
+      997
+    ],
+    "peak_amplitude": [
+      0.25
+    ],
+    "license": "CC0-1.0"
+  }
+]

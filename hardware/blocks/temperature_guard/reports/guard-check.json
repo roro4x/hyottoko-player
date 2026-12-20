@@ -1,0 +1,89 @@
+{
+  "status": "PASS",
+  "connected_pins_checked": 56,
+  "independent_critical_pins": 43,
+  "resistor_values_checked": 9,
+  "erc_violations": 0,
+  "ignored_erc_rules": [],
+  "static_probe_cases": {
+    "room_25c": {
+      "ina_v": 0.5253893748666525,
+      "inb_v": 0.3066993812673352,
+      "window_ok": true,
+      "charge_disable_after_logic_settled": false
+    },
+    "probe_open": {
+      "ina_v": 1.0169316539335123,
+      "inb_v": 0.5936403055957051,
+      "window_ok": false,
+      "charge_disable_after_logic_settled": true
+    },
+    "probe_short": {
+      "ina_v": 0.0,
+      "inb_v": 0.0,
+      "window_ok": false,
+      "charge_disable_after_logic_settled": true
+    },
+    "cold_0c": {
+      "ina_v": 0.7601786682462104,
+      "inb_v": 0.4437591210574324,
+      "window_ok": false,
+      "charge_disable_after_logic_settled": true
+    },
+    "hot_45c": {
+      "ina_v": 0.34995795294365556,
+      "inb_v": 0.20429017557624563,
+      "window_ok": false,
+      "charge_disable_after_logic_settled": true
+    }
+  },
+  "healthy_supply_logic": {
+    "ready_high_min_v": 2.2217736585,
+    "ready_low_max_v": 0.4,
+    "schmitt_high_comparison_bound_v": 1.92,
+    "schmitt_low_comparison_bound_v": 0.56,
+    "buffer_high_min_v": 2.375,
+    "buffer_low_max_v": 0.1,
+    "inverter_vih_v": 1.7,
+    "inverter_vil_v": 0.7,
+    "ce_high_min_v_with_10ua_output_allowance": 2.9674715999999997,
+    "ce_low_max_v_at_100ua": 0.1,
+    "ce_max_low_load_a": 8.324473700974286e-05,
+    "ce_vih_v": 1.4,
+    "ce_vil_v": 0.4,
+    "supervisor_reference_release_max_v": 2.42407375,
+    "minimum_healthy_reference_v": 2.475,
+    "reset_delay_ct_open_ms": [
+      12,
+      20,
+      28
+    ],
+    "resistor_bound_fraction_with_tcr": 0.01656499999999994,
+    "bounds_scope": "Initial 1% plus 100ppm/C over -40..85C, excluding aging/assembly. Healthy supply only. Schmitt comparison conservatively uses neighbouring 2.3/3V table entries; normal OD leakage 10uA is an allowance. Startup/brownout not proved."
+  },
+  "integrated_in_rev_c": true,
+  "integrated_critical_pin_checks": 49,
+  "native_ts_bias_range_v_with_tcr": [
+    0.7080732000000001,
+    0.7929207
+  ],
+  "hardware_tested": false,
+  "design_ready": false,
+  "errors": [],
+  "source_sha256": {
+    "scripts/selected_passives.py": "926d9cb4d10f340264a901a4da9e1e714fc91b980ce5088286ea9b0d98a7beac",
+    "docs/research/sources/chipdip-resistors.json": "9d50f33b0b137f636c0e687573882bf001b398c04dffd3543d96704280f376d8",
+    "docs/research/sources/chipdip-capacitors.json": "fefe04105826a857af00ef6975a0e0c3031b3bd120cce0756a33200fff044e81",
+    "scripts/build_temperature_guard.py": "cdcbecaedee1476ea47c1b5084871e13d9697d78d9ebf023f9f6303bd085db05",
+    "scripts/check_temperature_guard.py": "0a8d09fceb23f2d1d0df6c5f5089a1c4ed7836d08885332474861f02133f941e",
+    "scripts/charging_temperature_budget.py": "d65c6022f81fe82cff57213ab2f278afceb086d0d02eb0db35bd8104198d8fbf",
+    "scripts/schematic_connections.py": "2c4aba06fa0ba6b24a45d3579e974dae6fbc08d4244aba9f7ed7e261c0f54564",
+    "scripts/build_bluetooth_revision.py": "e60dfdd752c0085d5b7e9a32e7fbdfa6d8c48cf3b01f19ad6a82a7fabdf4ee5b",
+    "hardware/rev-c/temperature_guard.kicad_sch": "b156707a96556a05b5b78b66b976c8060080ad8252a0080b64a61c24029cbd48",
+    "hardware/rev-c/power.kicad_sch": "3b019f067daa9298c4ac702c6f50c8d031dde7969287d53893102f31ad62945d",
+    "hardware/rev-c/reports/hyottoko-bt-rev-c.net": "18940ae68ee3da1d081dafd990441aa8aa6c616d27faac0807d68cfbfa202769",
+    "hardware/blocks/temperature_guard/hyottoko-temperature-guard.kicad_sch": "9da46adc781e3720dfca1548c1cfe84c1d0e8926c0ae06de0a44ee1f49b29f41",
+    "hardware/blocks/temperature_guard/reports/temperature-guard.net": "b559786f7fb2e71b6e1b66c1822c515867e30510b59d504a71ebdba10f613244"
+  },
+  "scope": "Netlist/pin types/nominal fault polarity and healthy-rail margins only; not SPICE, startup, thermal coupling, RF, mechanics or charger qualification"
+}

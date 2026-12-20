@@ -1,0 +1,15 @@
+{
+  "source": "/Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/components/SJ-3502-SMT-TR.step",
+  "manufacturer": "Same Sky",
+  "bounding_box": {
+    "xmin": -4.95,
+    "xmax": 4.95,
+    "ymin": -2.25,
+    "ymax": 2.25,
+    "zmin": -12.5,
+    "zmax": 1.9999999999999998
+  },
+  "solids": 4,
+  "valid": true,
+  "scope": "Nominal supplier CAD only. Drawing tolerances are not included."
+}

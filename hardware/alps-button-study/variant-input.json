@@ -1,0 +1,111 @@
+{
+  "design_ready": false,
+  "replacement_adopted_in_main": false,
+  "board": "hardware/alps-button-study/hyottoko-alps.kicad_pcb",
+  "board_sha256": "561b87e41931c3a5673259778c4a612805405a7c380fd09732a0a311c7876109",
+  "buttons": [
+    {
+      "ref": "SW4",
+      "origin_mm": [
+        14.1,
+        49.5
+      ],
+      "pad_numbers_to_old_physical_corner": {
+        "1": "1",
+        "2": "2",
+        "3": "4",
+        "4": "3"
+      },
+      "old_NPTH_holes_removed": 2,
+      "nominal_height_mm": 2.5
+    },
+    {
+      "ref": "SW3",
+      "origin_mm": [
+        5.6,
+        49.5
+      ],
+      "pad_numbers_to_old_physical_corner": {
+        "1": "1",
+        "2": "2",
+        "3": "4",
+        "4": "3"
+      },
+      "old_NPTH_holes_removed": 2,
+      "nominal_height_mm": 2.5
+    },
+    {
+      "ref": "SW5",
+      "origin_mm": [
+        22.6,
+        49.5
+      ],
+      "pad_numbers_to_old_physical_corner": {
+        "1": "1",
+        "2": "2",
+        "3": "4",
+        "4": "3"
+      },
+      "old_NPTH_holes_removed": 2,
+      "nominal_height_mm": 2.5
+    },
+    {
+      "ref": "SW7",
+      "origin_mm": [
+        39.6,
+        49.5
+      ],
+      "pad_numbers_to_old_physical_corner": {
+        "1": "1",
+        "2": "2",
+        "3": "4",
+        "4": "3"
+      },
+      "old_NPTH_holes_removed": 2,
+      "nominal_height_mm": 2.5
+    },
+    {
+      "ref": "SW6",
+      "origin_mm": [
+        31.1,
+        49.5
+      ],
+      "pad_numbers_to_old_physical_corner": {
+        "1": "1",
+        "2": "2",
+        "3": "4",
+        "4": "3"
+      },
+      "old_NPTH_holes_removed": 2,
+      "nominal_height_mm": 2.5
+    }
+  ],
+  "added_tail_segments": 20,
+  "contact_pairs": [
+    [
+      "1",
+      "2"
+    ],
+    [
+      "3",
+      "4"
+    ]
+  ],
+  "land_derivation_mm": {
+    "x_centres": 2.075,
+    "y_centres": 1.075,
+    "pad_width": 1.05,
+    "pad_height": 0.6499999999999999
+  },
+  "limits": [
+    "USB edge process exception inherited, still unapproved",
+    "No schematic regeneration or actuator qualification",
+    "10nF directly across switch requires capacitive discharge/current assessment; RC not redesigned"
+  ],
+  "source_sha256": {
+    "hardware/oem-edge-usb-study/oem-edge/hyottoko-usb-cut.kicad_pcb": "2d31bf826a151fba2b0417c38c334bd838dc46215fe8bf84c788fde31cd5333d",
+    "scripts/build_alps_button_study.py": "d7ae1e380787a0d2657a1bcdba450bbf6f142b313bb8184a3d1fa82fcb4090b6",
+    "docs/research/sources/alps-button-study-2026-10-22/land.gif": "0e10f5aa7cce2adfa36bfaf64b88d72fde52db9efd7df796e41e5c35cf8ff4c9",
+    "docs/research/sources/alps-button-study-2026-10-22/circuit.gif": "5b042ca48a96ed712b7a2209340da8e33b29a8a712e5f96cbe140233e833bf18"
+  }
+}

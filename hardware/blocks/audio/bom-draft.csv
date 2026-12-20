@@ -1,0 +1,23 @@
+reference,value,mpn,footprint,qualification
+U201,TLV320AIC3206IRSBR,TLV320AIC3206IRSBR,Hyottoko:WQFN_TI_RSB0040B,Candidate; RSB pin map reviewed; full integration pending
+U202,TPS7A2018PDBVR,TPS7A2018PDBVR,Package_TO_SOT_SMD:SOT-23-5,Candidate; RF supplier under order; thermal review pending
+C201,4.7u 10V X7R,,Capacitor_SMD:C_0805_2012Metric,MPN qualification pending
+C202,4.7u 10V X7R,,Capacitor_SMD:C_0805_2012Metric,MPN qualification pending
+C203,100n 10V X7R,,Capacitor_SMD:C_0603_1608Metric,MPN qualification pending
+C204,100n 10V X7R,,Capacitor_SMD:C_0603_1608Metric,MPN qualification pending
+C205,100n 10V X7R,,Capacitor_SMD:C_0603_1608Metric,MPN qualification pending
+C206,100n 10V X7R,,Capacitor_SMD:C_0603_1608Metric,MPN qualification pending
+C207,100n 10V X7R,,Capacitor_SMD:C_0603_1608Metric,MPN qualification pending
+C208,100n 10V X7R,,Capacitor_SMD:C_0603_1608Metric,MPN qualification pending
+C209,10u 10V X7R / CP,,Capacitor_SMD:C_0805_2012Metric,MPN qualification pending
+C210,2.2u 10V X7R / FLY,,Capacitor_SMD:C_0805_2012Metric,MPN qualification pending
+C211,2.2u 10V X7R / HOLD,,Capacitor_SMD:C_0805_2012Metric,MPN qualification pending
+C212,10u 10V X7R / REF,,Capacitor_SMD:C_0805_2012Metric,MPN qualification pending
+C213,100n 10V X7R,,Capacitor_SMD:C_0603_1608Metric,MPN qualification pending
+R201,0R / return at jack,,Resistor_SMD:R_0603_1608Metric,MPN qualification pending
+R202,0R / Kelvin sense,,Resistor_SMD:R_0603_1608Metric,MPN qualification pending
+R203,100k / reset default LOW,,Resistor_SMD:R_0603_1608Metric,MPN qualification pending
+R204,100k / unused GPIO,,Resistor_SMD:R_0603_1608Metric,MPN qualification pending
+R205,4.7k / I2C pullup,,Resistor_SMD:R_0603_1608Metric,MPN qualification pending
+R206,4.7k / I2C pullup,,Resistor_SMD:R_0603_1608Metric,MPN qualification pending
+D201,"PESD5V0S2BT,215","PESD5V0S2BT,215",Package_TO_SOT_SMD:SOT-23,Candidate; AN-CHIP under order MOQ50; device ESD rating does not certify assembled player

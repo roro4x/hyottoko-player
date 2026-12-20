@@ -1,0 +1,109 @@
+{
+  "design_ready": false,
+  "shoes": [
+    {
+      "center_x_mm": 9.85,
+      "contact_region_kicad_xy_mm": [
+        8.85,
+        52.0,
+        10.85,
+        52.4
+      ],
+      "top_copper_clearance_at_least_mm": 0.2
+    },
+    {
+      "center_x_mm": 18.35,
+      "contact_region_kicad_xy_mm": [
+        17.35,
+        52.0,
+        19.35,
+        52.4
+      ],
+      "top_copper_clearance_at_least_mm": 0.2
+    },
+    {
+      "center_x_mm": 26.85,
+      "contact_region_kicad_xy_mm": [
+        25.85,
+        52.0,
+        27.85,
+        52.4
+      ],
+      "top_copper_clearance_at_least_mm": 0.2
+    },
+    {
+      "center_x_mm": 35.35,
+      "contact_region_kicad_xy_mm": [
+        34.35,
+        52.0,
+        36.35,
+        52.4
+      ],
+      "top_copper_clearance_at_least_mm": 0.2
+    }
+  ],
+  "front_shoe": {
+    "center_x_mm": 31.0,
+    "width_mm": 6.0,
+    "contact_region_kicad_xy_mm": [
+      28.0,
+      2.3,
+      34.0,
+      2.7
+    ],
+    "top_copper_clearance_at_least_mm": 0.2
+  },
+  "spring_geometry": {
+    "root_wall_u_mm": [
+      -0.4,
+      0
+    ],
+    "root_top_z_mm": 3.1,
+    "leaf_tip_u_mm": 1.7,
+    "leaf_bottom_z_mm": 1.7,
+    "leaf_top_z_mm": 2.1,
+    "root_fillet_radius_mm": 0.4,
+    "shoe_center_u_z_mm": [
+      1.5,
+      1.7
+    ],
+    "shoe_radius_mm": 0.2,
+    "out_of_plane_width_mm": 2.0,
+    "u_mapping": "CAD Y=-53.7+u; positive u points inward from rear wall",
+    "root_clamp_reference": "z=3.1,u=-0.4..0; local rigid frame only"
+  },
+  "side_locator_boxes_kicad_xyz_mm": [
+    [
+      47.5,
+      25.5,
+      0.4,
+      48.1,
+      28.0,
+      1.6
+    ],
+    [
+      47.5,
+      45.5,
+      0.4,
+      48.1,
+      48.0,
+      1.6
+    ]
+  ],
+  "PCB_z_shift_from_alps_actuator_mm": -0.1,
+  "nominal_FCu_z_mm": 1.39468,
+  "nominal_bare_top_mask_z_mm": 1.39016,
+  "nominal_shoe_bottom_z_mm": 1.5,
+  "nominal_upward_free_gap_mm": 0.10983999999999994,
+  "PCB_bbox_kicad_xy_mm": [
+    1.2,
+    1.2,
+    47.3,
+    53.5
+  ],
+  "source_sha256": {
+    "scripts/prepare_pcb_spring_retention.py": "599f53dd37109f0577df275548356f002f42222d5b8baf2b1762345df566dd7a",
+    "hardware/alps-rc-study/hyottoko-alps-rc.kicad_pcb": "7f078a37be56b0b619ed9825b95c6d38782d4a09913717085cceb34db9203a44",
+    "mechanical/alps-actuator-study/assembly-check.json": "71ea33689fc47b5a205d95cbc27e555e19a473e480775b72feb262ca74d436e2"
+  }
+}

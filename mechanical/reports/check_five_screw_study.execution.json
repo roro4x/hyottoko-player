@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "returncode": 0,
+  "output": "{\n  \"status\": \"REOPENED_FIVE_SCREW_ASSEMBLY_PASS\",\n  \"print_ready\": false,\n  \"design_ready\": false,\n  \"repeated_intersection_checks\": 1005,\n  \"exports\": [\n    {\n      \"name\": \"LowerShell\",\n      \"step_volume_error_mm3\": 5.594170033873525e-07,\n      \"stl_bbox_error_mm\": 7.629394502828291e-07\n    },\n    {\n      \"name\": \"UpperShell\",\n      \"step_volume_error_mm3\": 2.7284841053187847e-12,\n      \"stl_bbox_error_mm\": 7.629394502828291e-07\n    }\n  ],\n  \"prior_manifests_checked\": {\n    \"hardware/layout-study/artifact-manifest.json\": 129,\n    \"mechanical/side-fastener-study/artifact-manifest.json\": 23,\n    \"mechanical/right-hook-study/artifact-manifest.json\": 20,\n    \"mechanical/retention-analysis/artifact-manifest.json\": 25\n  },\n  \"source_sha256\": {\n    \"mechanical/check_five_screw_study.py\": \"32ed5e5d595a555ffbfca1dec494df3d4891c9a2330fd1e2ae839d3f722e3645\",\n    \"mechanical/five-screw-case-study/five-screw-check.json\": \"4bd6ac5fed647022277ccb417e50b3c20b80cacc9a65b3a7fbb61b956b23f6c0\",\n    \"mechanical/five-screw-case-study/five-screw-study.FCStd\": \"0fa9a6b2096a6a908c1b2dd47853414d16517ea51640aee11fcac779dfea7f71\"\n  },\n  \"artifact_sha256\": {\n    \"mechanical/five-screw-case-study/saved-sections.json\": \"217245d4f47f9514f6d499f8020718ccd5f47f857552eceea5deada440fa8bd4\"\n  }\n}",
+  "elapsed_s": 1.9492262080020737,
+  "source": "/Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/check_five_screw_study.py",
+  "source_sha256": "32ed5e5d595a555ffbfca1dec494df3d4891c9a2330fd1e2ae839d3f722e3645",
+  "engine": "/Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd",
+  "engine_sha256": "67a66f17b663637bcf022330b37559813e65417e2a96f9da1bb3ae34cad08b60"
+}

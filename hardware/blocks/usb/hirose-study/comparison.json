@@ -1,0 +1,140 @@
+{
+  "status": "COMPARATIVE_NOMINAL_GEOMETRY_SCREEN",
+  "design_ready": false,
+  "main_pcb_modified": false,
+  "main_pcb_sha256": "277fd68799208ec378c56fd86d4c2a773f453c12963cfb8b0031d06b7ef94100",
+  "scope": "Native catalog-derived pad/slot/edge geometry and DRC comparison. Not body STEP fit, manufacturer-approved custom lands, stencil, 4.9mm enclosure or process acceptance.",
+  "variants": [
+    {
+      "variant": "edge-0.5",
+      "configured_edge_rule_mm": 0.5,
+      "native_drc_errors": 22,
+      "warnings": 0,
+      "unconnected_shell_items": 3,
+      "lower_shell_land_width_mm": 1.1,
+      "nominal_lower_shell_edge_gap_mm": 0.1750000000000007,
+      "nominal_minimum_lower_shell_annular_ring_mm": 0.30000000000000004,
+      "catalog_land_width_preserved": true,
+      "lower_shell_positive_x_pad": {
+        "center_mm": [
+          25.4,
+          20.0
+        ],
+        "size_mm": [
+          1.1,
+          2.4
+        ],
+        "drill_mm": [
+          0.5,
+          1.8
+        ]
+      }
+    },
+    {
+      "variant": "edge-0.2",
+      "configured_edge_rule_mm": 0.2,
+      "native_drc_errors": 2,
+      "warnings": 0,
+      "unconnected_shell_items": 3,
+      "lower_shell_land_width_mm": 1.1,
+      "nominal_lower_shell_edge_gap_mm": 0.1750000000000007,
+      "nominal_minimum_lower_shell_annular_ring_mm": 0.30000000000000004,
+      "catalog_land_width_preserved": true,
+      "lower_shell_positive_x_pad": {
+        "center_mm": [
+          25.4,
+          20.0
+        ],
+        "size_mm": [
+          1.1,
+          2.4
+        ],
+        "drill_mm": [
+          0.5,
+          1.8
+        ]
+      }
+    },
+    {
+      "variant": "edge-0.15",
+      "configured_edge_rule_mm": 0.15,
+      "native_drc_errors": 0,
+      "warnings": 0,
+      "unconnected_shell_items": 3,
+      "lower_shell_land_width_mm": 1.1,
+      "nominal_lower_shell_edge_gap_mm": 0.1750000000000007,
+      "nominal_minimum_lower_shell_annular_ring_mm": 0.30000000000000004,
+      "catalog_land_width_preserved": true,
+      "lower_shell_positive_x_pad": {
+        "center_mm": [
+          25.4,
+          20.0
+        ],
+        "size_mm": [
+          1.1,
+          2.4
+        ],
+        "drill_mm": [
+          0.5,
+          1.8
+        ]
+      }
+    },
+    {
+      "variant": "edge-0.2-shell-1.0",
+      "configured_edge_rule_mm": 0.2,
+      "native_drc_errors": 0,
+      "warnings": 0,
+      "unconnected_shell_items": 3,
+      "lower_shell_land_width_mm": 1.0,
+      "nominal_lower_shell_edge_gap_mm": 0.22499999999999787,
+      "nominal_minimum_lower_shell_annular_ring_mm": 0.25,
+      "catalog_land_width_preserved": false,
+      "lower_shell_positive_x_pad": {
+        "center_mm": [
+          25.4,
+          20.0
+        ],
+        "size_mm": [
+          1.0,
+          2.4
+        ],
+        "drill_mm": [
+          0.5,
+          1.8
+        ]
+      }
+    }
+  ],
+  "source_sha256": {
+    "docs/datasheets/hirose-cx-catalog-chipdip.pdf": "334f9d3e31867517cdca569899a2595f7a2b5701a51a842b45f4bfc85e68ac53",
+    "docs/research/sources/cx90m-usb/selection.json": "826fbf3ceea0ec2b88aade2ed6de00df2f186363d1688e58af09c2dfa5a097fa",
+    "hardware/blocks/usb/hirose-study/edge-0.15/cx90m-coupon.kicad_pcb": "03a44190abdd203d4549a25b78ab1819e48afdaf0b74913e8ac9b3d393a52a66",
+    "hardware/blocks/usb/hirose-study/edge-0.15/cx90m-coupon.kicad_pro": "6caecd147af5d76c5ad786ee5d7d6fa54b7c903e4a2c497ce515394d7b282f25",
+    "hardware/blocks/usb/hirose-study/edge-0.15/drc.json": "c53e3c7f3989e411dded571a6f2ce6b5870d39c9e56ff62242d237d9e1b7740a",
+    "hardware/blocks/usb/hirose-study/edge-0.15/fp-lib-table": "b6350f6a9634f27d676b2be0b34860055be817b676fd2cd891fb8648bbafbd70",
+    "hardware/blocks/usb/hirose-study/edge-0.15/geometry.json": "c96f36f7a5bb58057fe88d8e5757c00e3ceb5cc2a7b1ff14fdbad1d23c62b2af",
+    "hardware/blocks/usb/hirose-study/edge-0.2/cx90m-coupon.kicad_pcb": "8dea8be056aa626a154260dcc5714be0eccd15373bcc1110d99f371b730072af",
+    "hardware/blocks/usb/hirose-study/edge-0.2/cx90m-coupon.kicad_pro": "afa4346e9697b9696d0dd7a6960227701afb41fb730d47db7100cd6cc9b8113b",
+    "hardware/blocks/usb/hirose-study/edge-0.2/drc.json": "9200eb5fb170794ea887d2bca79c47128eb6f5e98d6d2cc66a83efbe646408a5",
+    "hardware/blocks/usb/hirose-study/edge-0.2/fp-lib-table": "b6350f6a9634f27d676b2be0b34860055be817b676fd2cd891fb8648bbafbd70",
+    "hardware/blocks/usb/hirose-study/edge-0.2/geometry.json": "349133930d34011086b3d57216dde1feeddea4098bb0adf5fd7aa292e40aad9b",
+    "hardware/blocks/usb/hirose-study/edge-0.2-shell-1.0/cx90m-coupon.kicad_pcb": "bcebdebe3dd430be8545ab3990206f47d8c77d5c01e46defb398f15a58b5aa49",
+    "hardware/blocks/usb/hirose-study/edge-0.2-shell-1.0/cx90m-coupon.kicad_pro": "afa4346e9697b9696d0dd7a6960227701afb41fb730d47db7100cd6cc9b8113b",
+    "hardware/blocks/usb/hirose-study/edge-0.2-shell-1.0/drc.json": "3d11e39717e20af21e8bcdbcfc5c892ba75118eeae69b483d2d9f8af5c3963e9",
+    "hardware/blocks/usb/hirose-study/edge-0.2-shell-1.0/fp-lib-table": "b6350f6a9634f27d676b2be0b34860055be817b676fd2cd891fb8648bbafbd70",
+    "hardware/blocks/usb/hirose-study/edge-0.2-shell-1.0/geometry.json": "bc9a390a1d04973c1e482ee432863bb1e5c9633e207d5f8521a6fd3dbbb6c8a5",
+    "hardware/blocks/usb/hirose-study/edge-0.5/cx90m-coupon.kicad_pcb": "d24d197bd386f82e899aecf775a07c210cb04befc625545b5ecb4eafddc4921e",
+    "hardware/blocks/usb/hirose-study/edge-0.5/cx90m-coupon.kicad_pro": "3064252634212ae545bd08d656483cf42e04594ed1d8a7556fe738e48403023c",
+    "hardware/blocks/usb/hirose-study/edge-0.5/drc.json": "6d8b8ca5d93d928a3475a95f7e6b36da5e6c77785b0fd0581b3403053279fa5f",
+    "hardware/blocks/usb/hirose-study/edge-0.5/fp-lib-table": "b6350f6a9634f27d676b2be0b34860055be817b676fd2cd891fb8648bbafbd70",
+    "hardware/blocks/usb/hirose-study/edge-0.5/geometry.json": "d1cf18571c743e0122ba0aeb99ff7dd61724a51a5b8e689c99cb3e8e2c9dc303",
+    "hardware/layout-study/artifact-manifest.json": "dab078c09c02e1bfd0aba683112dcbc43602bd3da4c6149feb767e6783023dcc",
+    "hardware/layout-study/hyottoko-xy-study.kicad_pcb": "277fd68799208ec378c56fd86d4c2a773f453c12963cfb8b0031d06b7ef94100",
+    "hardware/stackup-study/stackup-coupon.kicad_pro": "3064252634212ae545bd08d656483cf42e04594ed1d8a7556fe738e48403023c",
+    "hardware/stackup-study/stackup.json": "3793961c75cf5c565013a543aca23664a2111fab9b7325cad9cf78890abf245d",
+    "scripts/build_cx90m_candidate.py": "805eb46d2facf0c9d0b77968a8e046c4453a6b07c04083fe32f141c261afc424",
+    "scripts/check_cx90m_candidate.py": "fead5f26a07985ce18198d3574ee0d0fc5417798b0c0520da1a412e06770a99c",
+    "scripts/pcb_stackup.py": "f67961627c9276f884c28a0e6e47adae6240f730fe188c22c3787452bf2a1ebe"
+  }
+}

@@ -1,0 +1,6 @@
+(version 1)
+# Engineering variant, not GCT recommended land pattern or fabrication release.
+# Only J1 SMD contacts use routed-edge0.2mm; all other objects retain0.5mm.
+(rule "J1 SMD routed-edge engineering candidate"
+ (condition "A.Type == 'Pad' && A.Pad_Type == 'SMD' && A.memberOfFootprint('J1')")
+ (constraint edge_clearance (min 0.2mm)))

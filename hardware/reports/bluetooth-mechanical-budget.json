@@ -1,0 +1,124 @@
+{
+  "status": "preliminary common-plane study; NOT qualified",
+  "design_ready": false,
+  "external_target_mm": [
+    86,
+    54.7,
+    4.9
+  ],
+  "printed_panel_assumption_mm_each": 0.4,
+  "pcb_top_copper_mm": 1.5200000000000002,
+  "pcb_nominal_copper_and_dielectric_mm": 0.7992,
+  "pcb_cad_all_layer_sum_mm": 0.82968,
+  "stackup_profile": "JLC04081H-3313",
+  "pcb_plane_selection": "Midpoint of independent USB lower/upper envelope including assumed solder stand-off maximum",
+  "usb_solder_standoff_scenario_mm": [
+    0,
+    0.1
+  ],
+  "objects": [
+    {
+      "part": "DM3D-SF microSD socket",
+      "bottom": 1.5200000000000002,
+      "top": 3.3000000000000003,
+      "source": "Hirose EDC3-156814 sheet1 height1.55+/-0.13; solder0.10 assumed; inserted card/access reviewed separately",
+      "bottom_gap_mm": 1.12,
+      "top_gap_mm": 1.2,
+      "min_gap_mm": 1.12,
+      "min_gap_after_assumed_0p05_panel_and_0p05_plane_errors_mm": 1.02
+    },
+    {
+      "part": "PTS841 GKP body and assumed peg depth",
+      "bottom": 0.7200000000000002,
+      "top": 3.0700000000000003,
+      "source": "C&K height1.25+/-0.20; nominal peg0.50, peg reserve0.80 ASSUMED, solder0.10 assumed; actuator/overtravel/printed pusher unqualified",
+      "bottom_gap_mm": 0.32,
+      "top_gap_mm": 1.43,
+      "min_gap_mm": 0.32,
+      "min_gap_after_assumed_0p05_panel_and_0p05_plane_errors_mm": 0.22
+    },
+    {
+      "part": "PCM12SMTR assumed body and peg envelope",
+      "bottom": 0.7200000000000002,
+      "top": 3.3200000000000003,
+      "source": "C&K nominal height1.40 and peg0.50; body1.70 and peg0.80 engineering reserves, NOT manufacturer maxima; solder0.10 assumed; slide clearance unqualified",
+      "bottom_gap_mm": 0.32,
+      "top_gap_mm": 1.18,
+      "min_gap_mm": 0.32,
+      "min_gap_after_assumed_0p05_panel_and_0p05_plane_errors_mm": 0.22
+    },
+    {
+      "part": "JST ACH assumed reserved body height",
+      "bottom": 1.5200000000000002,
+      "top": 3.62,
+      "source": "JST nominal mated height 1.4mm; engineering reserve2.0mm and solder0.10mm ASSUMED, not manufacturer maxima; plug/wires/assembly clearance excluded",
+      "bottom_gap_mm": 1.12,
+      "top_gap_mm": 0.88,
+      "min_gap_mm": 0.88,
+      "min_gap_after_assumed_0p05_panel_and_0p05_plane_errors_mm": 0.78
+    },
+    {
+      "part": "KP-1608SURC status LED",
+      "bottom": 1.5200000000000002,
+      "top": 2.7200000000000006,
+      "source": "Kingbright V19A p1 explicit height 1.1mm MAX; solder allowance0.10 assumed; optical path not qualified",
+      "bottom_gap_mm": 1.12,
+      "top_gap_mm": 1.78,
+      "min_gap_mm": 1.12,
+      "min_gap_after_assumed_0p05_panel_and_0p05_plane_errors_mm": 1.02
+    },
+    {
+      "part": "ESP32-MINI-1-N4",
+      "bottom": 1.5200000000000002,
+      "top": 4.17,
+      "source": "Espressif v1.8 physical dimensions:2.4+/-0.15; solder allowance0.10 assumed",
+      "bottom_gap_mm": 1.12,
+      "top_gap_mm": 0.33,
+      "min_gap_mm": 0.33,
+      "min_gap_after_assumed_0p05_panel_and_0p05_plane_errors_mm": 0.23
+    },
+    {
+      "part": "USB4500 shell independent extrema",
+      "bottom": 0.5200000000000002,
+      "top": 4.38,
+      "source": "GCT A1 drawing; underhang0.8+0.2; upper3.36-0.6; solder stand-off0..0.10mm engineering scenario, not a qualified assembly tolerance",
+      "bottom_gap_mm": 0.12,
+      "top_gap_mm": 0.12,
+      "min_gap_mm": 0.12,
+      "min_gap_after_assumed_0p05_panel_and_0p05_plane_errors_mm": 0.02
+    },
+    {
+      "part": "PCB lower coating proxy with factory thickness tolerance",
+      "bottom": 0.6055600000000002,
+      "top": 1.5352400000000002,
+      "source": "JLC04081H-3313 nominal Cu+dielectric0.7992; factory generic tolerance+0.1mm applied conservatively plus mask0.01524mm proxy; mask maximum/definition unqualified",
+      "bottom_gap_mm": 0.2056,
+      "top_gap_mm": 2.9648,
+      "min_gap_mm": 0.2056,
+      "min_gap_after_assumed_0p05_panel_and_0p05_plane_errors_mm": 0.1056
+    }
+  ],
+  "excluded": [
+    "external print tolerance and warpage",
+    "panel stiffness and closure retention",
+    "USB solder/placement and datum correlation",
+    "antenna keepout and XY packing",
+    "battery and pack protection/NTC",
+    "control motion, card insertion/removal and enclosure openings",
+    "coatings/decor",
+    "component footprints and board cutout validation"
+  ],
+  "interpretation": "Positive local gaps establish only a candidate top-copper plane. Mask maximum, solder stand-off, factory thickness definition and print tolerances are unqualified. Nothing proves the complete closed case or outer dimensions after printing.",
+  "source_sha256": {
+    "scripts/bluetooth_mechanical_budget.py": "eb16ef67e4d77bc49cac7d5e112fa29a3af57d27eeed0d93bf4255f5d1867da4",
+    "hardware/stackup-study/stackup.json": "3793961c75cf5c565013a543aca23664a2111fab9b7325cad9cf78890abf245d",
+    "docs/research/sources/status-led.json": "3ce2fa9b516cade7e1c620b1cc6cc89fa45b49f104754e51157d235cb12325f2",
+    "docs/research/sources/battery-connection/selection.json": "aa27016a27cb2086d383a92fc4d01643aca08d32b9e7fbc192373e8a4f13c243",
+    "docs/research/sources/controls-z-and-card-access.json": "c69404e32b132f34868d261098a095f834a5e47ace353397d1ed0151fc68b121",
+    "docs/datasheets/kingbright-kp-1608surc-v19a.pdf": "2226c0b2c9db24728243472078e363495c88864cb4cc6604ee7dedba5481c9fe",
+    "docs/datasheets/gct-usb4500-drawing.pdf": "5bb1cce99b10718bb005201edfdf6c8a480ccbbbddf9bec69d4a5a3ed18143e9",
+    "docs/datasheets/hirose-dm3d-sf-drawing.pdf": "ea2cf1d30b80504654f23bd3facc30b8ab2783a5a5172952a8a1b0249e69d395",
+    "docs/datasheets/ck-pcm12smtr.pdf": "1c2ca483dd7a2399181d55c75a0352ecf0e76f002516d1d6ecd5e5bdaa26ed69",
+    "docs/datasheets/ck-pts841-2022-p2.png": "9089c410d4240767060caa99ea081e7b2f9ff46e9374600bce46e605bb8c21a5"
+  }
+}

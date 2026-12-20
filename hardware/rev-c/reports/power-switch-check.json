@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "design_ready": false,
+  "hardware_tested": false,
+  "mpn": "PCM12SMTR",
+  "native_reader": "10.0.7",
+  "signal_pads": 3,
+  "unnumbered_mechanical_lands": 4,
+  "npth_holes": 2,
+  "common_contact": "2",
+  "position1_connected": [
+    "1",
+    "2"
+  ],
+  "position2_connected": [
+    "2",
+    "3"
+  ],
+  "drawing": "docs/datasheets/ck-pcm12smtr.pdf, 2022-03-16, page 2",
+  "nominal_height_mm": 1.4,
+  "guaranteed_max_height_mm": null,
+  "nominal_pin_protrusion_mm": 0.5,
+  "nominal_actuator_travel_mm": 1.5,
+  "ideal_contact_current_at_vsys_4p5_a": 4.090909090909091e-05,
+  "overlap_current_limit_a_with_resistor_tolerance": 0.0004592305337279314,
+  "ideal_en_high_at_vsys_1p8_v": 1.6302834801416015,
+  "limits": [
+    "Ideal resistor-divider calculation excludes unspecified intermediate-voltage EN leakage",
+    "Silver contacts: maximum 0.3A rating does not prove switching reliability at about 41uA",
+    "1.4mm is a nominal drawing dimension, not a guaranteed maximum",
+    "Actuator, travel stops, support, mounting tolerances and full printed case not designed/qualified",
+    "Four unnumbered lands are mechanical solder pads, no electrical shell net inferred"
+  ],
+  "source_sha256": {
+    "scripts/check_power_switch.py": "213b91df712eab1ce178edb1ee9286712ca9881d4f41bbc2d94bd21359ee8292",
+    "hardware/rev-c/reports/hyottoko-bt-rev-c.net": "18940ae68ee3da1d081dafd990441aa8aa6c616d27faac0807d68cfbfa202769",
+    "hardware/rev-c/libraries/Hyottoko.pretty/SW_CK_PCM12SMTR_DRAFT.kicad_mod": "71fffc1e20f6855b6d1eaa3d4ba604b528965a6b0d48351e3f700d053c0d458f",
+    "docs/datasheets/ck-pcm12smtr.pdf": "1c2ca483dd7a2399181d55c75a0352ecf0e76f002516d1d6ecd5e5bdaa26ed69"
+  }
+}

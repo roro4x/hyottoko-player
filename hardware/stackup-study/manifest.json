@@ -1,0 +1,31 @@
+{
+  "status": "EXPLICIT_NOMINAL_STACKUP_EVIDENCE_VERIFIED",
+  "design_ready": false,
+  "fabrication_stackup_qualified": false,
+  "closed_enclosure_qualified": false,
+  "nominal_copper_datum_verified": true,
+  "mask_export_parity": false,
+  "source_profile": "JLC04081H-3313",
+  "files_sha256": {
+    "docs/research/sources/jlcpcb-0p8-stackup-ax.txt": "60096d7eeda21cf3e8276e3a1b5f43a50f1ed066af671605584312814b9d9af1",
+    "hardware/layout-study/artifact-manifest.json": "74edb54eee2ba54fbaf602764646a415631c897a848bb20f1194a1a96a377a9d",
+    "hardware/reports/bluetooth-mechanical-budget.json": "abf6ae43580e1b5fdd04371016611f877b32205cf5484bd903358a62d0d76d80",
+    "hardware/stackup-study/README.md": "08dbdb0021d1b9367f2d91613ad4af419bad2564ecfe8ce476ced81ff58dcd3f",
+    "hardware/stackup-study/connector-layered-assembly.step": "6712561edf16d341ebdc135e1f46cfc73a0b14c13404db58eeef879ec7502d37",
+    "hardware/stackup-study/coupon-provenance.json": "7ee67331a56f66eba1834f16503d995ace434e4b91dbd62263a380e9e5ba4037",
+    "hardware/stackup-study/native-datum-check.json": "4fb95a5b3ada85b8f73eacc4ccd9d60bfe7f90af6e9c7aa6c13b9ef0face6c7d",
+    "hardware/stackup-study/native-layered.step": "0c54cc2b575974f9aef892d7f09467859dff7e723cd398b93f8fd2112a4fb009",
+    "hardware/stackup-study/stackup-and-budget.png": "77f3d6761a6359228f04a11c435017ae8a43f4b7e5bdd0cb728e012e5e6b1e31",
+    "hardware/stackup-study/stackup-and-budget.svg": "6890f70e117c8fa2008505a79e2ce6cc709f061e2b0dd470467874d4b261979c",
+    "hardware/stackup-study/stackup-coupon.kicad_pcb": "26477e2db1c2ab7962daf72b2fe5cb57c1ca4ed4d148f2bc748c451e0a378ca4",
+    "hardware/stackup-study/stackup-coupon.kicad_pro": "3064252634212ae545bd08d656483cf42e04594ed1d8a7556fe738e48403023c",
+    "hardware/stackup-study/stackup.json": "3793961c75cf5c565013a543aca23664a2111fab9b7325cad9cf78890abf245d",
+    "mechanical/check_explicit_stackup.py": "4c29404c01fdd7124a54be2fdc89db365d875f1692010e3a5ac802e3f44d4f2d",
+    "mechanical/reports/check_explicit_stackup.execution.json": "a1d0d13086689039aaae40e4196580a1c23be0385fc5b260176edd924107b0a1",
+    "scripts/bluetooth_mechanical_budget.py": "8fb98f07af42c2697ee5b245fa6b7b5eba33e9db1f7cd519eb407749fbb4c916",
+    "scripts/build_stackup_coupon.py": "2c2e339d9808290bfdb6989527727969cf81995b36661e7394e3154d67b6047f",
+    "scripts/collect_stackup_artifacts.py": "3a68584b92be5152a232f7d8dc51c93eb100a4f6e86e44cfc5c150cb05807090",
+    "scripts/pcb_stackup.py": "f67961627c9276f884c28a0e6e47adae6240f730fe188c22c3787452bf2a1ebe",
+    "scripts/render_stackup_study.py": "dcc4c0ed8275b9e3990371a3e4890c0f14040a4ae1700076b94d34e9f5249c56"
+  }
+}

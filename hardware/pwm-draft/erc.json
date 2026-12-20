@@ -1,0 +1,56 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-22T13:50:00",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.7",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/b9a74712-e5a5-5d70-96e1-74c889e3b1e4",
+            "violations": []
+        },
+        {
+            "path": "/Power path/",
+            "uuid_path": "/b9a74712-e5a5-5d70-96e1-74c889e3b1e4/a11909bb-3164-5f2d-a674-f04a3a2fe518",
+            "violations": []
+        },
+        {
+            "path": "/ESP32 controller/",
+            "uuid_path": "/b9a74712-e5a5-5d70-96e1-74c889e3b1e4/c429c50b-ca12-5abb-aee0-390c2971815d",
+            "violations": []
+        },
+        {
+            "path": "/Storage and controls/",
+            "uuid_path": "/b9a74712-e5a5-5d70-96e1-74c889e3b1e4/169bd83b-625a-5118-8591-c264ada75a54",
+            "violations": []
+        },
+        {
+            "path": "/Independent temperature guard/",
+            "uuid_path": "/b9a74712-e5a5-5d70-96e1-74c889e3b1e4/8cefd90c-c606-5142-8314-57aeee8116c7",
+            "violations": []
+        }
+    ],
+    "source": "hyottoko-player-draft.kicad_sch"
+}

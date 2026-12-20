@@ -1,0 +1,1065 @@
+{
+  "status": "WHOLE_CARD_CONDITIONAL_SHELL_STUDY",
+  "design_ready": false,
+  "print_ready": false,
+  "main_pcb_modified": false,
+  "full_functional_prototype": false,
+  "case_outer_mm": [
+    86,
+    54.7,
+    4.9
+  ],
+  "panel_assumption_mm": 0.4,
+  "wall_assumption_mm": 1.0,
+  "corner_radius_assumption_mm": 1.2,
+  "draft_usb_port_bbox_mm": [
+    35.4,
+    -1.2,
+    0.4,
+    45.2,
+    0.19999999999999996,
+    4.500000000000001
+  ],
+  "usb_port_preserves_both_full_panel_skins": true,
+  "comparison_outer_radius2_board_to_lower_intersection_mm3": 0.013200667782639787,
+  "joint": {
+    "type": "draft overlapping labyrinth",
+    "radial_gap_mm": 0.2,
+    "axial_gap_mm": 0.15,
+    "retention_designed": false
+  },
+  "native_body_height_mm": 0.7292000000000001,
+  "native_full_copper_plane_mm": 1.5200000000000002,
+  "native_pcb_bbox_mm": [
+    1.2,
+    -53.5,
+    0.7558000000000002,
+    47.3,
+    -1.2,
+    1.4850000000000003
+  ],
+  "usb_bbox_mm": [
+    34.5248893571891,
+    -8.951504440784621,
+    0.7243362938564148,
+    46.07511064281089,
+    -1.7499999998485933,
+    3.8843362938564203
+  ],
+  "usb_raw_to_case_matrix": [
+    [
+      -1.0,
+      0.0,
+      0.0,
+      40.8
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      -1.75
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      1.5200000000000002
+    ]
+  ],
+  "nominal_usb_front_recess_mm": 1.7499999998485933,
+  "nominal_recess_is_plug_fit_certificate": false,
+  "usb_intersection_native_as_is_mm3": 18.24755989600865,
+  "usb_intersection_diagnostic_notch_mm3": 0.0,
+  "diagnostic_notch_is_authoritative_pcb": false,
+  "printed_pusher_count": 5,
+  "printed_pushers_are_functionally_qualified": false,
+  "component_courtyard_height_envelopes": 86,
+  "other_height_engineering_reserve_mm": 1.5,
+  "case_intersection_checks": [
+    {
+      "a": "U1Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U1Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "J5Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "J5Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW1Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW1Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "J2Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "J2Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U2Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U2Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C1Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C1Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C2Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C2Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C20Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C20Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C3Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C3Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R3Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R3Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R4Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R4Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R31Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R31Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R5Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R5Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R6Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R6Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R30Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R30Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C8Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C8Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C9Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C9Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C10Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C10Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R8Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R8Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R9Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R9Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R25Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R25Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R12Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R12Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R13Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R13Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C12Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C12Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C11Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C11Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R14Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R14Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R15Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R15Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R16Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R16Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R17Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R17Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R18Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R18Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "Q1Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "Q1Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C18Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C18Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R28Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R28Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R29Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R29Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R26Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R26Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R27Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R27Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R1Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R1Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R2Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R2Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R10Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R10Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R11Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R11Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "Q2Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "Q2Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R19Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R19Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R20Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R20Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R21Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R21Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R22Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R22Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R23Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R23Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C13Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C13Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C14Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C14Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C15Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C15Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C17Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C17Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "D1Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "D1Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R24Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R24Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C16Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C16Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U3Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U3Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "L1Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "L1Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C4Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C4Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C19Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C19Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C6Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C6Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C7Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C7Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C5Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C5Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R7Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R7Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U901Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U901Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U902Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U902Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U903Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U903Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U904Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U904Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "D901Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "D901Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "J902Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "J902Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C901Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C901Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C902Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C902Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C903Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C903Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C904Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C904Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C905Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C905Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R901Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R901Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R902Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R902Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R903Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R903Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R904Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R904Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R905Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R905Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R906Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R906Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R907Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R907Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R908Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R908Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R909Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R909Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW3Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW3Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW4Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW4Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW5Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW5Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW6Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW6Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW7Envelope",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW7Envelope",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "NativePCB_AsIs",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "NativePCB_AsIs",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "NominalUSB4500",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "NominalUSB4500",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW3PrintedPusher",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW3PrintedPusher",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW4PrintedPusher",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW4PrintedPusher",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW5PrintedPusher",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW5PrintedPusher",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW6PrintedPusher",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW6PrintedPusher",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW7PrintedPusher",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW7PrintedPusher",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    }
+  ],
+  "case_intersection_conflicts": [],
+  "conditional_card_access_checks": [
+    {
+      "envelope": "card_access_envelope_bbox_xyz_mm",
+      "shell": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "envelope": "card_access_envelope_bbox_xyz_mm",
+      "shell": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "envelope": "withdrawal_sweep_bbox_xyz_mm",
+      "shell": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "envelope": "withdrawal_sweep_bbox_xyz_mm",
+      "shell": "UpperShell",
+      "intersection_mm3": 0.0
+    }
+  ],
+  "card_access_is_manufacturer_maximum_proof": false,
+  "native_full_board_shape_checked": true,
+  "step_roundtrip_solids": 97,
+  "step_sha256": "fc390c1c1946f392e5eabd3d5b48cd8996ec495625bf0e96e22a8601bb67d465",
+  "limits": [
+    "Draft geometry only: joint retention, support datum, panel strength and print tolerances unqualified",
+    "USB notch exists only in diagnostic assembly; main copper-edge/tolerance conflicts remain",
+    "Courtyards and assigned heights are conservative scenarios, not91 manufacturer maximum-body models",
+    "Battery is unselected; no leads/protection/NTC/swelling/retention or thermal qualification",
+    "Printed pushers are captive placeholders, no guaranteed actuation/overtravel; SW1 coupling and LED optics pending",
+    "USB plug/overmould engagement and SD finger access remain unqualified",
+    "STLs are draft review artifacts, not a manufacturing release"
+  ],
+  "source_sha256": {
+    "mechanical/build_closed_case_study.py": "a0579bfa901333143a5a40a519197ee8a6369a0b99f2cbc6d34f3805965226bf",
+    "hardware/layout-study/packing-report.json": "b99a55258d807145fa0b9893d4cc745dfdc21b9ec64a1bec33ad4b31737d334b",
+    "hardware/reports/bluetooth-mechanical-budget.json": "238639a63cd5e2e9548f142b1b6ebc34dbe05a6a80f73cc30fc506c285a7f48f",
+    "hardware/stackup-study/stackup.json": "3793961c75cf5c565013a543aca23664a2111fab9b7325cad9cf78890abf245d",
+    "mechanical/closed-case-study/main-board-native.step": "d52e525302088d42c5b158e41c6fb5228de0ee61cca42c3445408f90e630bbf8",
+    "mechanical/components/usb4500-reference/USB4500-03-0-A_REVA.step": "0b31bb16ecb77c09baa2f7e07a1f27610197645a3a6a61bfd3f64729c42b5d72",
+    "mechanical/sd-card-access-study/access-coupon-check.json": "72af02551262523dfb550f8689b2841af4046c025b75aeed960c0189eafd8dec"
+  }
+}

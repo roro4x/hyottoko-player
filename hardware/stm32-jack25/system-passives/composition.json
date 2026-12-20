@@ -1,0 +1,1230 @@
+{
+  "status": "INTEGRATED_CIRCUIT_WITH_EXACT_PASSIVE_CANDIDATES",
+  "design_ready": false,
+  "PCB_created": false,
+  "functional_sheets": 7,
+  "symbols": 140,
+  "BOM_rows": 127,
+  "sources": {
+    "power": {
+      "path": "hardware/pwm-draft/power.kicad_sch",
+      "sha256": "4d294fd5e4a363d2309aa8b74e6222c38e90ba9f4adafd1908fefbc4617710d4"
+    },
+    "controller": {
+      "path": "hardware/stm32-jack25/controller/hyottoko-stm32-core.kicad_sch",
+      "sha256": "28e5eb1f7b755b2fdcc6159fb8fae16af71e23f553e8fa2078209833f0cbc7d0"
+    },
+    "audio": {
+      "path": "hardware/blocks/audio/hyottoko-audio.kicad_sch",
+      "sha256": "ea8cd05f3258ae733c57c5bcc1dcbc8c448553aeb13464fe95596016601ead99"
+    },
+    "storage_controls": {
+      "path": "hardware/pwm-draft/storage_controls.kicad_sch",
+      "sha256": "96a8576d52d5650dae1a81e5c9eda46a3784cac040252dbfb8758cef79f73519"
+    },
+    "temperature_guard": {
+      "path": "hardware/pwm-draft/temperature_guard.kicad_sch",
+      "sha256": "91cefab0b81a299b664f2a530f08767442405d03f4cbe9a20e2e058c22103af4"
+    },
+    "monitor": {
+      "generated_by": "scripts/build_stm32_wired_system.py",
+      "builder_sha256": "229e2e590a97932a9146aa8c3a0239a75921748af3d5c7f243f3ac6566e52fb8"
+    },
+    "headphone": {
+      "generated_by": "scripts/build_stm32_wired_system.py",
+      "builder_sha256": "229e2e590a97932a9146aa8c3a0239a75921748af3d5c7f243f3ac6566e52fb8"
+    }
+  },
+  "expected_components": {
+    "J1": {
+      "sheet": "power",
+      "pins": {
+        "A1": "GND",
+        "A4": "VBUS",
+        "A5": "CC1",
+        "A6": null,
+        "A7": null,
+        "A8": null,
+        "A9": "VBUS",
+        "A12": "GND",
+        "B1": "GND",
+        "B4": "VBUS",
+        "B5": "CC2",
+        "B6": null,
+        "B7": null,
+        "B8": null,
+        "B9": "VBUS",
+        "B12": "GND",
+        "SH": "GND"
+      }
+    },
+    "R1": {
+      "sheet": "power",
+      "pins": {
+        "1": "CC1",
+        "2": "GND"
+      }
+    },
+    "R2": {
+      "sheet": "power",
+      "pins": {
+        "1": "CC2",
+        "2": "GND"
+      }
+    },
+    "C1": {
+      "sheet": "power",
+      "pins": {
+        "1": "VBUS",
+        "2": "GND"
+      }
+    },
+    "U2": {
+      "sheet": "power",
+      "pins": {
+        "1": "CHG_TS_BIAS",
+        "2": "VBAT_PROTECTED",
+        "3": "VBAT_PROTECTED",
+        "4": "CHG_DISABLE",
+        "5": "GND",
+        "6": "USB_ILIM_MODE",
+        "7": "USB_PGOOD_N",
+        "8": "GND",
+        "9": "CHARGE_N",
+        "10": "VSYS",
+        "11": "VSYS",
+        "12": "CHG_ILIM",
+        "13": "VBUS",
+        "14": null,
+        "15": null,
+        "16": "CHG_ISET",
+        "17": "GND"
+      }
+    },
+    "R3": {
+      "sheet": "power",
+      "pins": {
+        "1": "CHG_ISET",
+        "2": "GND"
+      }
+    },
+    "R4": {
+      "sheet": "power",
+      "pins": {
+        "1": "CHG_ILIM",
+        "2": "GND"
+      }
+    },
+    "R5": {
+      "sheet": "power",
+      "pins": {
+        "1": "USB_ILIM_MODE",
+        "2": "GND"
+      }
+    },
+    "C2": {
+      "sheet": "power",
+      "pins": {
+        "1": "VBAT_PROTECTED",
+        "2": "GND"
+      }
+    },
+    "C3": {
+      "sheet": "power",
+      "pins": {
+        "1": "VSYS",
+        "2": "GND"
+      }
+    },
+    "J2": {
+      "sheet": "power",
+      "pins": {
+        "1": "VBAT_PROTECTED",
+        "2": "GND"
+      }
+    },
+    "SW1": {
+      "sheet": "power",
+      "pins": {
+        "1": "REG_EN_ON",
+        "2": "REG_EN",
+        "3": "GND"
+      }
+    },
+    "R6": {
+      "sheet": "power",
+      "pins": {
+        "1": "REG_EN",
+        "2": "GND"
+      }
+    },
+    "U3": {
+      "sheet": "power",
+      "pins": {
+        "1": "+3V3",
+        "2": "SW_L2",
+        "3": "GND",
+        "4": "SW_L1",
+        "5": "VSYS",
+        "6": "REG_EN",
+        "7": "VSYS",
+        "8": "REG_VINA",
+        "9": "GND",
+        "10": "+3V3",
+        "11": "GND"
+      }
+    },
+    "R7": {
+      "sheet": "power",
+      "pins": {
+        "1": "VSYS",
+        "2": "REG_VINA"
+      }
+    },
+    "L1": {
+      "sheet": "power",
+      "pins": {
+        "1": "SW_L1",
+        "2": "SW_L2"
+      }
+    },
+    "C4": {
+      "sheet": "power",
+      "pins": {
+        "1": "VSYS",
+        "2": "GND"
+      }
+    },
+    "C5": {
+      "sheet": "power",
+      "pins": {
+        "1": "REG_VINA",
+        "2": "GND"
+      }
+    },
+    "C6": {
+      "sheet": "power",
+      "pins": {
+        "1": "+3V3",
+        "2": "GND"
+      }
+    },
+    "C7": {
+      "sheet": "power",
+      "pins": {
+        "1": "+3V3",
+        "2": "GND"
+      }
+    },
+    "#FLG01": {
+      "sheet": "power",
+      "pins": {
+        "1": "VBUS"
+      }
+    },
+    "#FLG02": {
+      "sheet": "power",
+      "pins": {
+        "1": "GND"
+      }
+    },
+    "#FLG03": {
+      "sheet": "power",
+      "pins": {
+        "1": "REG_VINA"
+      }
+    },
+    "R30": {
+      "sheet": "power",
+      "pins": {
+        "1": "VSYS",
+        "2": "REG_EN_ON"
+      }
+    },
+    "R31": {
+      "sheet": "power",
+      "pins": {
+        "1": "CHG_TS_BIAS",
+        "2": "GND"
+      }
+    },
+    "C19": {
+      "sheet": "power",
+      "pins": {
+        "1": "VSYS",
+        "2": "GND"
+      }
+    },
+    "C20": {
+      "sheet": "power",
+      "pins": {
+        "1": "VBAT_PROTECTED",
+        "2": "GND"
+      }
+    },
+    "U101": {
+      "sheet": "controller",
+      "pins": {
+        "1": "+3V3",
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": "HSE_IN",
+        "6": null,
+        "7": "MCU_NRST",
+        "8": "BATTERY_ADC",
+        "9": "BATTERY_SENSE_ENABLE",
+        "10": "CHARGE_N",
+        "11": "USB_PGOOD_N",
+        "12": "GND",
+        "13": "+3V3",
+        "14": null,
+        "15": null,
+        "16": null,
+        "17": null,
+        "18": "GND",
+        "19": "+3V3",
+        "20": "SD_CS_N",
+        "21": "SD_SCK_MCU",
+        "22": "SD_MISO",
+        "23": "SD_MOSI_MCU",
+        "24": "SD_DETECT_N",
+        "25": null,
+        "26": "AUDIO_RESET_N",
+        "27": null,
+        "28": null,
+        "29": null,
+        "30": null,
+        "31": "GND",
+        "32": "+3V3",
+        "33": "TEMPERATURE_OK",
+        "34": "CHARGE_INHIBIT",
+        "35": null,
+        "36": null,
+        "37": "BTN_PLAY_N",
+        "38": "BTN_PREV_N",
+        "39": "BTN_NEXT_N",
+        "40": "BTN_VOL_UP_N",
+        "41": "MCU_I2S_BCLK",
+        "42": "MCU_I2S_LRCLK",
+        "43": "MCU_I2S_DOUT",
+        "44": null,
+        "45": null,
+        "46": "MCU_SWDIO",
+        "47": "GND",
+        "48": "+3V3",
+        "49": "MCU_SWCLK",
+        "50": null,
+        "51": "BTN_VOL_DOWN_N",
+        "52": "STATUS_LED_CONTROL",
+        "53": null,
+        "54": null,
+        "55": null,
+        "56": null,
+        "57": null,
+        "58": "I2C_SCL",
+        "59": "I2C_SDA",
+        "60": "MCU_BOOT0",
+        "61": null,
+        "62": null,
+        "63": "GND",
+        "64": "+3V3"
+      }
+    },
+    "Y101": {
+      "sheet": "controller",
+      "pins": {
+        "1": "+3V3",
+        "2": "GND",
+        "3": "HSE_SOURCE",
+        "4": "+3V3"
+      }
+    },
+    "R101": {
+      "sheet": "controller",
+      "pins": {
+        "1": "HSE_SOURCE",
+        "2": "HSE_IN"
+      }
+    },
+    "C110": {
+      "sheet": "controller",
+      "pins": {
+        "1": "+3V3",
+        "2": "GND"
+      }
+    },
+    "R102": {
+      "sheet": "controller",
+      "pins": {
+        "1": "MCU_BOOT0",
+        "2": "GND"
+      }
+    },
+    "R103": {
+      "sheet": "controller",
+      "pins": {
+        "1": "+3V3",
+        "2": "MCU_NRST"
+      }
+    },
+    "C109": {
+      "sheet": "controller",
+      "pins": {
+        "1": "MCU_NRST",
+        "2": "GND"
+      }
+    },
+    "R104": {
+      "sheet": "controller",
+      "pins": {
+        "1": "+3V3",
+        "2": "I2C_SCL"
+      }
+    },
+    "R105": {
+      "sheet": "controller",
+      "pins": {
+        "1": "+3V3",
+        "2": "I2C_SDA"
+      }
+    },
+    "R106": {
+      "sheet": "controller",
+      "pins": {
+        "1": "AUDIO_RESET_N",
+        "2": "GND"
+      }
+    },
+    "C101": {
+      "sheet": "controller",
+      "pins": {
+        "1": "+3V3",
+        "2": "GND"
+      }
+    },
+    "C102": {
+      "sheet": "controller",
+      "pins": {
+        "1": "+3V3",
+        "2": "GND"
+      }
+    },
+    "C103": {
+      "sheet": "controller",
+      "pins": {
+        "1": "+3V3",
+        "2": "GND"
+      }
+    },
+    "C104": {
+      "sheet": "controller",
+      "pins": {
+        "1": "+3V3",
+        "2": "GND"
+      }
+    },
+    "C105": {
+      "sheet": "controller",
+      "pins": {
+        "1": "+3V3",
+        "2": "GND"
+      }
+    },
+    "C106": {
+      "sheet": "controller",
+      "pins": {
+        "1": "+3V3",
+        "2": "GND"
+      }
+    },
+    "C107": {
+      "sheet": "controller",
+      "pins": {
+        "1": "+3V3",
+        "2": "GND"
+      }
+    },
+    "C108": {
+      "sheet": "controller",
+      "pins": {
+        "1": "+3V3",
+        "2": "GND"
+      }
+    },
+    "R111": {
+      "sheet": "controller",
+      "pins": {
+        "1": "MCU_I2S_BCLK",
+        "2": "I2S_BCLK"
+      }
+    },
+    "R112": {
+      "sheet": "controller",
+      "pins": {
+        "1": "MCU_I2S_LRCLK",
+        "2": "I2S_LRCLK"
+      }
+    },
+    "R113": {
+      "sheet": "controller",
+      "pins": {
+        "1": "MCU_I2S_DOUT",
+        "2": "I2S_DOUT"
+      }
+    },
+    "TP101": {
+      "sheet": "controller",
+      "pins": {
+        "1": "+3V3"
+      }
+    },
+    "TP102": {
+      "sheet": "controller",
+      "pins": {
+        "1": "GND"
+      }
+    },
+    "TP103": {
+      "sheet": "controller",
+      "pins": {
+        "1": "MCU_SWDIO"
+      }
+    },
+    "TP104": {
+      "sheet": "controller",
+      "pins": {
+        "1": "MCU_SWCLK"
+      }
+    },
+    "TP105": {
+      "sheet": "controller",
+      "pins": {
+        "1": "MCU_NRST"
+      }
+    },
+    "U201": {
+      "sheet": "audio",
+      "pins": {
+        "1": "GND",
+        "2": "GND",
+        "3": "AUDIO_RESET_N",
+        "4": "AUDIO_GPIO_UNUSED",
+        "5": "GND",
+        "6": "I2S_BCLK",
+        "7": "I2S_LRCLK",
+        "8": "I2S_DOUT",
+        "9": null,
+        "10": "+3V3",
+        "11": "GND",
+        "12": "GND",
+        "13": "I2C_SCL",
+        "14": "I2C_SDA",
+        "15": null,
+        "16": "GND",
+        "17": "AUDIO_ANALOG_UNUSED",
+        "18": "AUDIO_ANALOG_UNUSED",
+        "19": "AUDIO_ANALOG_UNUSED",
+        "20": "AUDIO_ANALOG_UNUSED",
+        "21": "GND",
+        "22": "AUDIO_REF",
+        "23": null,
+        "24": "AUDIO_ANALOG_UNUSED",
+        "25": "AUDIO_ANALOG_UNUSED",
+        "26": null,
+        "27": null,
+        "28": "HP_SENSE",
+        "29": "+1V8_AUDIO",
+        "30": "+3V3",
+        "31": "HP_L",
+        "32": "+1V8_AUDIO",
+        "33": "HP_R",
+        "34": null,
+        "35": "AUDIO_VNEG",
+        "36": "AUDIO_FLY_N",
+        "37": "GND",
+        "38": "AUDIO_FLY_P",
+        "39": "+1V8_AUDIO",
+        "40": "+1V8_AUDIO",
+        "41": "GND"
+      }
+    },
+    "U202": {
+      "sheet": "audio",
+      "pins": {
+        "1": "+3V3",
+        "2": "GND",
+        "3": "+3V3",
+        "4": null,
+        "5": "+1V8_AUDIO"
+      }
+    },
+    "C201": {
+      "sheet": "audio",
+      "pins": {
+        "1": "+3V3",
+        "2": "GND"
+      }
+    },
+    "C202": {
+      "sheet": "audio",
+      "pins": {
+        "1": "+1V8_AUDIO",
+        "2": "GND"
+      }
+    },
+    "C203": {
+      "sheet": "audio",
+      "pins": {
+        "1": "+3V3",
+        "2": "GND"
+      }
+    },
+    "C204": {
+      "sheet": "audio",
+      "pins": {
+        "1": "+3V3",
+        "2": "GND"
+      }
+    },
+    "C205": {
+      "sheet": "audio",
+      "pins": {
+        "1": "+1V8_AUDIO",
+        "2": "GND"
+      }
+    },
+    "C206": {
+      "sheet": "audio",
+      "pins": {
+        "1": "+1V8_AUDIO",
+        "2": "GND"
+      }
+    },
+    "C207": {
+      "sheet": "audio",
+      "pins": {
+        "1": "+1V8_AUDIO",
+        "2": "GND"
+      }
+    },
+    "C208": {
+      "sheet": "audio",
+      "pins": {
+        "1": "+1V8_AUDIO",
+        "2": "GND"
+      }
+    },
+    "C209": {
+      "sheet": "audio",
+      "pins": {
+        "1": "+1V8_AUDIO",
+        "2": "GND"
+      }
+    },
+    "C210": {
+      "sheet": "audio",
+      "pins": {
+        "1": "AUDIO_FLY_P",
+        "2": "AUDIO_FLY_N"
+      }
+    },
+    "C211": {
+      "sheet": "audio",
+      "pins": {
+        "1": "AUDIO_VNEG",
+        "2": "GND"
+      }
+    },
+    "C212": {
+      "sheet": "audio",
+      "pins": {
+        "1": "AUDIO_REF",
+        "2": "GND"
+      }
+    },
+    "C213": {
+      "sheet": "audio",
+      "pins": {
+        "1": "AUDIO_ANALOG_UNUSED",
+        "2": "GND"
+      }
+    },
+    "R201": {
+      "sheet": "audio",
+      "pins": {
+        "1": "HP_RETURN",
+        "2": "GND"
+      }
+    },
+    "R202": {
+      "sheet": "audio",
+      "pins": {
+        "1": "HP_SENSE",
+        "2": "HP_RETURN"
+      }
+    },
+    "R204": {
+      "sheet": "audio",
+      "pins": {
+        "1": "AUDIO_GPIO_UNUSED",
+        "2": "GND"
+      }
+    },
+    "D201": {
+      "sheet": "audio",
+      "pins": {
+        "1": "HP_L",
+        "2": "HP_R",
+        "3": "GND"
+      }
+    },
+    "J5": {
+      "sheet": "storage_controls",
+      "pins": {
+        "1": "SD_DAT2",
+        "2": "SD_CS_N",
+        "3": "SD_MOSI",
+        "4": "+3V3",
+        "5": "SD_SCK",
+        "6": "GND",
+        "7": "SD_MISO",
+        "8": "SD_DAT1",
+        "SH": "GND",
+        "9": "SD_DETECT_N",
+        "10": "GND"
+      }
+    },
+    "R12": {
+      "sheet": "storage_controls",
+      "pins": {
+        "1": "SD_SCK_MCU",
+        "2": "SD_SCK"
+      }
+    },
+    "R13": {
+      "sheet": "storage_controls",
+      "pins": {
+        "1": "SD_MOSI_MCU",
+        "2": "SD_MOSI"
+      }
+    },
+    "C11": {
+      "sheet": "storage_controls",
+      "pins": {
+        "1": "+3V3",
+        "2": "GND"
+      }
+    },
+    "C12": {
+      "sheet": "storage_controls",
+      "pins": {
+        "1": "+3V3",
+        "2": "GND"
+      }
+    },
+    "R25": {
+      "sheet": "storage_controls",
+      "pins": {
+        "1": "+3V3",
+        "2": "SD_MOSI"
+      }
+    },
+    "R14": {
+      "sheet": "storage_controls",
+      "pins": {
+        "1": "+3V3",
+        "2": "SD_CS_N"
+      }
+    },
+    "R15": {
+      "sheet": "storage_controls",
+      "pins": {
+        "1": "+3V3",
+        "2": "SD_MISO"
+      }
+    },
+    "R16": {
+      "sheet": "storage_controls",
+      "pins": {
+        "1": "+3V3",
+        "2": "SD_DAT1"
+      }
+    },
+    "R17": {
+      "sheet": "storage_controls",
+      "pins": {
+        "1": "+3V3",
+        "2": "SD_DAT2"
+      }
+    },
+    "R18": {
+      "sheet": "storage_controls",
+      "pins": {
+        "1": "+3V3",
+        "2": "SD_DETECT_N"
+      }
+    },
+    "SW3": {
+      "sheet": "storage_controls",
+      "pins": {
+        "1": "KEY_PREV_SW_N",
+        "2": "KEY_PREV_SW_N",
+        "3": "GND",
+        "4": "GND"
+      }
+    },
+    "R19": {
+      "sheet": "storage_controls",
+      "pins": {
+        "1": "+3V3",
+        "2": "BTN_PREV_N"
+      }
+    },
+    "C13": {
+      "sheet": "storage_controls",
+      "pins": {
+        "1": "BTN_PREV_N",
+        "2": "GND"
+      }
+    },
+    "SW4": {
+      "sheet": "storage_controls",
+      "pins": {
+        "1": "KEY_SW_NEXT_SW_N",
+        "2": "KEY_SW_NEXT_SW_N",
+        "3": "GND",
+        "4": "GND"
+      }
+    },
+    "R20": {
+      "sheet": "storage_controls",
+      "pins": {
+        "1": "+3V3",
+        "2": "BTN_NEXT_N"
+      }
+    },
+    "C14": {
+      "sheet": "storage_controls",
+      "pins": {
+        "1": "BTN_NEXT_N",
+        "2": "GND"
+      }
+    },
+    "SW5": {
+      "sheet": "storage_controls",
+      "pins": {
+        "1": "KEY_PLAY_SW_N",
+        "2": "KEY_PLAY_SW_N",
+        "3": "GND",
+        "4": "GND"
+      }
+    },
+    "R21": {
+      "sheet": "storage_controls",
+      "pins": {
+        "1": "+3V3",
+        "2": "BTN_PLAY_N"
+      }
+    },
+    "C15": {
+      "sheet": "storage_controls",
+      "pins": {
+        "1": "BTN_PLAY_N",
+        "2": "GND"
+      }
+    },
+    "SW6": {
+      "sheet": "storage_controls",
+      "pins": {
+        "1": "KEY_VOL_DOWN_SW_N",
+        "2": "KEY_VOL_DOWN_SW_N",
+        "3": "GND",
+        "4": "GND"
+      }
+    },
+    "R22": {
+      "sheet": "storage_controls",
+      "pins": {
+        "1": "+3V3",
+        "2": "BTN_VOL_DOWN_N"
+      }
+    },
+    "C16": {
+      "sheet": "storage_controls",
+      "pins": {
+        "1": "BTN_VOL_DOWN_N",
+        "2": "GND"
+      }
+    },
+    "SW7": {
+      "sheet": "storage_controls",
+      "pins": {
+        "1": "KEY_VOL_UP_SW_N",
+        "2": "KEY_VOL_UP_SW_N",
+        "3": "GND",
+        "4": "GND"
+      }
+    },
+    "R23": {
+      "sheet": "storage_controls",
+      "pins": {
+        "1": "+3V3",
+        "2": "BTN_VOL_UP_N"
+      }
+    },
+    "C17": {
+      "sheet": "storage_controls",
+      "pins": {
+        "1": "BTN_VOL_UP_N",
+        "2": "GND"
+      }
+    },
+    "R24": {
+      "sheet": "storage_controls",
+      "pins": {
+        "1": "STATUS_LED_CONTROL",
+        "2": "LED_ANODE"
+      }
+    },
+    "D1": {
+      "sheet": "storage_controls",
+      "pins": {
+        "1": "GND",
+        "2": "LED_ANODE"
+      }
+    },
+    "R32": {
+      "sheet": "storage_controls",
+      "pins": {
+        "1": "BTN_PREV_N",
+        "2": "KEY_PREV_SW_N"
+      }
+    },
+    "R33": {
+      "sheet": "storage_controls",
+      "pins": {
+        "1": "BTN_NEXT_N",
+        "2": "KEY_SW_NEXT_SW_N"
+      }
+    },
+    "R34": {
+      "sheet": "storage_controls",
+      "pins": {
+        "1": "BTN_PLAY_N",
+        "2": "KEY_PLAY_SW_N"
+      }
+    },
+    "R35": {
+      "sheet": "storage_controls",
+      "pins": {
+        "1": "BTN_VOL_DOWN_N",
+        "2": "KEY_VOL_DOWN_SW_N"
+      }
+    },
+    "R36": {
+      "sheet": "storage_controls",
+      "pins": {
+        "1": "BTN_VOL_UP_N",
+        "2": "KEY_VOL_UP_SW_N"
+      }
+    },
+    "R901": {
+      "sheet": "temperature_guard",
+      "pins": {
+        "1": "VBUS",
+        "2": "TEMP_REF"
+      }
+    },
+    "D901": {
+      "sheet": "temperature_guard",
+      "pins": {
+        "1": "TEMP_REF",
+        "2": "GND",
+        "3": null
+      }
+    },
+    "R902": {
+      "sheet": "temperature_guard",
+      "pins": {
+        "1": "TEMP_REF",
+        "2": "GUARD_NTC"
+      }
+    },
+    "TH901": {
+      "sheet": "temperature_guard",
+      "pins": {
+        "1": "GUARD_NTC",
+        "2": "GND"
+      }
+    },
+    "J902": {
+      "sheet": "temperature_guard",
+      "pins": {
+        "1": "GUARD_NTC",
+        "2": "GND"
+      }
+    },
+    "R903": {
+      "sheet": "temperature_guard",
+      "pins": {
+        "1": "GUARD_NTC",
+        "2": "TEMP_HOT"
+      }
+    },
+    "R904": {
+      "sheet": "temperature_guard",
+      "pins": {
+        "1": "TEMP_HOT",
+        "2": "GND"
+      }
+    },
+    "R905": {
+      "sheet": "temperature_guard",
+      "pins": {
+        "1": "GUARD_NTC",
+        "2": "TEMP_COLD"
+      }
+    },
+    "R906": {
+      "sheet": "temperature_guard",
+      "pins": {
+        "1": "TEMP_COLD",
+        "2": "GND"
+      }
+    },
+    "U901": {
+      "sheet": "temperature_guard",
+      "pins": {
+        "1": "TEMP_WINDOW_OK",
+        "2": "GND",
+        "3": "TEMP_HOT",
+        "4": "TEMP_COLD",
+        "5": "VBUS",
+        "6": "TEMP_WINDOW_OK"
+      }
+    },
+    "R907": {
+      "sheet": "temperature_guard",
+      "pins": {
+        "1": "VBUS",
+        "2": "TEMP_WINDOW_OK"
+      }
+    },
+    "U902": {
+      "sheet": "temperature_guard",
+      "pins": {
+        "1": "TEMP_READY",
+        "2": "GND",
+        "3": "TEMP_WINDOW_OK",
+        "4": null,
+        "5": "TEMP_REF",
+        "6": "VBUS"
+      }
+    },
+    "R908": {
+      "sheet": "temperature_guard",
+      "pins": {
+        "1": "TEMP_REF",
+        "2": "TEMP_READY"
+      }
+    },
+    "U904": {
+      "sheet": "temperature_guard",
+      "pins": {
+        "1": null,
+        "2": "TEMP_READY",
+        "3": "GND",
+        "4": "TEMP_READY_FAST",
+        "5": "TEMP_REF"
+      }
+    },
+    "U903": {
+      "sheet": "temperature_guard",
+      "pins": {
+        "2": "TEMP_READY_FAST",
+        "3": "GND",
+        "4": "CHG_DISABLE",
+        "5": "TEMP_REF",
+        "1": null
+      }
+    },
+    "R909": {
+      "sheet": "temperature_guard",
+      "pins": {
+        "1": "VBUS",
+        "2": "CHG_DISABLE"
+      }
+    },
+    "C901": {
+      "sheet": "temperature_guard",
+      "pins": {
+        "1": "TEMP_REF",
+        "2": "GND"
+      }
+    },
+    "C902": {
+      "sheet": "temperature_guard",
+      "pins": {
+        "1": "VBUS",
+        "2": "GND"
+      }
+    },
+    "C903": {
+      "sheet": "temperature_guard",
+      "pins": {
+        "1": "VBUS",
+        "2": "GND"
+      }
+    },
+    "C904": {
+      "sheet": "temperature_guard",
+      "pins": {
+        "1": "TEMP_REF",
+        "2": "GND"
+      }
+    },
+    "C905": {
+      "sheet": "temperature_guard",
+      "pins": {
+        "1": "TEMP_REF",
+        "2": "GND"
+      }
+    },
+    "TP901": {
+      "sheet": "temperature_guard",
+      "pins": {
+        "1": "VBUS"
+      }
+    },
+    "TP902": {
+      "sheet": "temperature_guard",
+      "pins": {
+        "1": "GND"
+      }
+    },
+    "TP903": {
+      "sheet": "temperature_guard",
+      "pins": {
+        "1": "CHG_DISABLE"
+      }
+    },
+    "#FLG902": {
+      "sheet": "temperature_guard",
+      "pins": {
+        "1": "TEMP_REF"
+      }
+    },
+    "R10": {
+      "sheet": "monitor",
+      "pins": {
+        "1": "+3V3",
+        "2": "CHARGE_N"
+      }
+    },
+    "R11": {
+      "sheet": "monitor",
+      "pins": {
+        "1": "+3V3",
+        "2": "USB_PGOOD_N"
+      }
+    },
+    "Q1": {
+      "sheet": "monitor",
+      "pins": {
+        "1": "SENSE_GATE",
+        "2": "VBAT_PROTECTED",
+        "3": "VBAT_SENSE_SW"
+      }
+    },
+    "Q2": {
+      "sheet": "monitor",
+      "pins": {
+        "1": "BATTERY_SENSE_ENABLE",
+        "2": "GND",
+        "3": "SENSE_GATE"
+      }
+    },
+    "R26": {
+      "sheet": "monitor",
+      "pins": {
+        "1": "VBAT_PROTECTED",
+        "2": "SENSE_GATE"
+      }
+    },
+    "R27": {
+      "sheet": "monitor",
+      "pins": {
+        "1": "BATTERY_SENSE_ENABLE",
+        "2": "GND"
+      }
+    },
+    "R28": {
+      "sheet": "monitor",
+      "pins": {
+        "1": "VBAT_SENSE_SW",
+        "2": "BATTERY_ADC"
+      }
+    },
+    "R29": {
+      "sheet": "monitor",
+      "pins": {
+        "1": "BATTERY_ADC",
+        "2": "GND"
+      }
+    },
+    "C18": {
+      "sheet": "monitor",
+      "pins": {
+        "1": "BATTERY_ADC",
+        "2": "GND"
+      }
+    },
+    "J201": {
+      "sheet": "headphone",
+      "pins": {
+        "3": "HP_R",
+        "1": "HP_RETURN",
+        "2": "HP_L"
+      }
+    }
+  },
+  "removed_audio_parts": [
+    "R203",
+    "R205",
+    "R206"
+  ],
+  "net_aliases": {
+    "core": {
+      "SD_SCK": "SD_SCK_MCU",
+      "SD_MOSI": "SD_MOSI_MCU"
+    },
+    "storage": {
+      "SD_CS": "SD_CS_N",
+      "KEY_PLAY_N": "BTN_PLAY_N",
+      "KEY_PREV_N": "BTN_PREV_N",
+      "KEY_NEXT_N": "BTN_NEXT_N",
+      "KEY_VOL_UP_N": "BTN_VOL_UP_N",
+      "KEY_VOL_DOWN_N": "BTN_VOL_DOWN_N",
+      "LED_STATUS": "STATUS_LED_CONTROL"
+    },
+    "battery_sense": {
+      "BAT_ADC": "BATTERY_ADC",
+      "BAT_SENSE_EN": "BATTERY_SENSE_ENABLE"
+    }
+  },
+  "open_interfaces": [
+    "TEMPERATURE_OK",
+    "CHARGE_INHIBIT"
+  ],
+  "limits": [
+    "No battery selected, no new load qualification or new PCB",
+    "Source sheets and their open analog, charging, ESD and mechanical qualifications remain applicable",
+    "MCU guard telemetry/inhibit interfaces intentionally not tied to VBUS/2.5V guard outputs",
+    "No source-sheet ERC or old PCB results are reused as proof of the new system"
+  ],
+  "source_sha256": {
+    "scripts/build_stm32_wired_system.py": "229e2e590a97932a9146aa8c3a0239a75921748af3d5c7f243f3ac6566e52fb8"
+  },
+  "parent": "hardware/stm32-jack25/system"
+}

@@ -1,0 +1,19 @@
+{
+  "status": "NOMINAL_SUPPORT_GEOMETRY_AND_NATIVE_COPPER_SCREEN_PASS",
+  "design_ready": false,
+  "print_ready": false,
+  "retention_designed": false,
+  "files": {
+    "mechanical/mount-site-study/README.md": "c609259aefeadfceec504ace7da3a4b5c0b099a635a90a0acd207ea058aa4d60",
+    "mechanical/mount-site-study/mount-sites.json": "6b8198ccf732b8586f89e862776636e964e148a347298217ba45b77d3d6de376",
+    "mechanical/mount-site-study/bottom-support-check.json": "d5ea8aa7c770796e430edf1a23d70f3dc4395f1e701f231f0ab34371a8fc9175",
+    "mechanical/mount-site-study/independent-check.json": "70a994c8606294447e8baccb38d6fe33237bbcde5460de0d4d55cbad27c8e2b9",
+    "mechanical/mount-site-study/bottom-support-study.FCStd": "8c66f9f7b90b2fd8c152b4dbd722ac73bd41aeac0b6f3e55120f9c65ae2a21d2",
+    "mechanical/mount-site-study/supported-lower-shell.step": "6c00f7ba535ef59fbd21837555835006c40d71dce3dd24b28b04658aa4a1fc41",
+    "mechanical/mount-site-study/supported-lower-shell-DRAFT.stl": "8f133a192c3ddf8e5fc7fbbd652a632b59ad4994a6a000494cb7dadb2fcc9902",
+    "scripts/screen_case_mount_sites.py": "7cb0c9a1a30ba8c69dd8e0fcae8d04f85061e30e9bb5dec4ef5aefc08b27ec17",
+    "scripts/check_mount_site_study.py": "bd7842e6832a20ffd510ed7b77fc9325d640818b032f4c0b30432a3c631779b5",
+    "mechanical/build_bottom_support_study.py": "ea6433352c6b0eeb7c76117c50f2d0e25094825783b03fbb6e50b938176d74ae",
+    "mechanical/reports/build_bottom_support_study.execution.json": "6d484efe6b7306f32681d627565f91a4740b4bf52040060ad8e9b6bdf8a8f3a5"
+  }
+}

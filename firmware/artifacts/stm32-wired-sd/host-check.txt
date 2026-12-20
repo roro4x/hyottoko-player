@@ -1,0 +1,1 @@
+{"status":"PASS","card_modes":3,"init_io_injections":59,"read_io_injections":10,"protocol_faults":8,"read_faults":6,"csd_clock_8mhz":true,"capacity_2tib_boundary":true,"write_commands":0}

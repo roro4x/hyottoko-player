@@ -1,0 +1,5 @@
+import FreeCAD, sys, os
+p=os.path.join(FreeCAD.getUserAppDataDir(),'Mod','FreeCADMCP')
+if p not in sys.path: sys.path.insert(0,p)
+from rpc_server import rpc_server
+FreeCAD.Console.PrintMessage(rpc_server.start_rpc_server()+'\n')

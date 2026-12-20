@@ -1,0 +1,23 @@
+{
+  "status": "NATIVE_PASSIVE_REVISION_PARITY_PASS",
+  "design_ready": false,
+  "native_components": 136,
+  "pin_net_memberships_unchanged": 448,
+  "native_footprints_loaded": 135,
+  "missing_MPN": [],
+  "missing_direct_datasheet_URL": [],
+  "ERC_errors": 0,
+  "ERC_warnings": 2,
+  "exact_candidate_assignments": 26,
+  "limits": [
+    "Part numbers and document links do not qualify current stock, lifecycle, effective capacitance or circuit behavior",
+    "No new PCB, battery or startup qualification"
+  ],
+  "sha256": {
+    "scripts/check_stm32_wired_passives.py": "d2f650f7835d9ae391494fc91fcd641edb051a02171727d41a084c39a60830eb",
+    "hardware/stm32-jack25/system/system.net": "a481ba0b2aee117e77708bf0c6f89b4cec5cca3e860cbba14a80da16bf698b43",
+    "hardware/stm32-jack25/system-passives/system.net": "9795a8647597ffe2f0930ac3844e5bb3bfaa8810c0b510d48549844d3a389baa",
+    "hardware/stm32-jack25/system-passives/erc.json": "5ee789fa7189aeeb5fa5b24c0d9d63381d4b6344821645c17927c2d248ecf230",
+    "hardware/stm32-jack25/system-passives/bom-draft.csv": "be026f84f346afc43568de6bfc79c878a5bd61f21e634b4c1312f14b5976ffcf"
+  }
+}

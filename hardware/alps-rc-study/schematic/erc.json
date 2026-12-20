@@ -1,0 +1,39 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-22T11:41:28",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.7",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/b9a74712-e5a5-5d70-96e1-74c889e3b1e4",
+            "violations": []
+        },
+        {
+            "path": "/Power path/",
+            "uuid_path": "/b9a74712-e5a5-5d70-96e1-74c889e3b1e4/a11909bb-3164-5f2d-a674-f04a3a2fe518",
+            "violations": []
+        },
+        {
+            "path": "/ESP32 controller/",
+            "uuid_path": "/b9a74712-e5a5-5d70-96e1-74c889e3b1e4/c429c50b-ca12-5abb-aee0-390c2971815d",
+            "violations": []
+        },
+        {
+            "path": "/Storage and controls/",
+            "uuid_path": "/b9a74712-e5a5-5d70-96e1-74c889e3b1e4/169bd83b-625a-5118-8591-c264ada75a54",
+            "violations": []
+        },
+        {
+            "path": "/Independent temperature guard/",
+            "uuid_path": "/b9a74712-e5a5-5d70-96e1-74c889e3b1e4/8cefd90c-c606-5142-8314-57aeee8116c7",
+            "violations": []
+        }
+    ],
+    "source": "hyottoko-bt-rev-c.kicad_sch"
+}

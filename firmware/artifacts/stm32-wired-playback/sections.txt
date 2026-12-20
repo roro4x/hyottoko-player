@@ -1,0 +1,21 @@
+/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/artifacts/stm32-wired-playback/hyottoko-stm32-playback.elf  :
+section              size        addr
+.isr_vector           428   134217728
+.text              263876   134218160
+.ARM.exidx              8   134482036
+.data                1032   536870912
+.bss                98400   536871944
+.ARM.attributes        50           0
+.debug_info         78716           0
+.debug_abbrev       13319           0
+.debug_loclists     47608           0
+.debug_aranges       1512           0
+.debug_rnglists      5198           0
+.debug_macro       133515           0
+.debug_line         60486           0
+.debug_str         737895           0
+.debug_frame         4588           0
+.debug_line_str       148           0
+Total             1446779
+
+

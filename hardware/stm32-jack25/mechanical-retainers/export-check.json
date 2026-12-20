@@ -1,0 +1,25 @@
+{
+  "status": "MECHANICAL_GERBER_EXCELLON_PARITY_PASS",
+  "variants": [
+    {
+      "variant": "Left",
+      "closed_profile": true,
+      "holes_match": true,
+      "copper_empty": true,
+      "drc_violations": 0
+    },
+    {
+      "variant": "Right",
+      "closed_profile": true,
+      "holes_match": true,
+      "copper_empty": true,
+      "drc_violations": 0
+    }
+  ],
+  "approved_for_fabrication": false,
+  "scope": "Two local FR4 plates; excludes supplier capability, tolerances and all main player electronics",
+  "sha256": {
+    "scripts/check_jack25_fr4_exports.py": "3188417c0b67cdd2b603966dd52f61a2e8237d900cc8e58fbb42e894fada850e",
+    "hardware/stm32-jack25/mechanical-retainers/native-check.json": "590444b94b29d4110b0e633b0003ec02012d927c298c87e21941b856034f12f5"
+  }
+}

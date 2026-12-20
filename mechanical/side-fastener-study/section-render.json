@@ -1,0 +1,9 @@
+{
+  "method": "Saved FreeCAD section edges; actual outlines, not an exact screw model",
+  "design_ready": false,
+  "source_sha256": {
+    "scripts/render_side_fastener_sections.py": "1e96382f953053107bc292fb109312581912109bcff956c830b7bbab37726523",
+    "mechanical/side-fastener-study/saved-sections.json": "3ffcb099b64ffd73ad5000cda7d2e4bf127b51be9f225c7e0e58e15eca13ed76",
+    "mechanical/side-fastener-study/saved-export-check.json": "6542c541cdc9fea3efc03661ef03b75c7126ce31d9f35df522fba424b8105f55"
+  }
+}

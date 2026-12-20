@@ -1,0 +1,1 @@
+(sym_lib_table (lib (name "Espressif") (type "KiCad") (uri "${KIPRJMOD}/libraries/Espressif.kicad_sym") (options "") (descr "Manufacturer symbol snapshot")) (lib (name "Hyottoko") (type "KiCad") (uri "${KIPRJMOD}/libraries/Hyottoko.kicad_sym") (options "") (descr "Project symbols")))

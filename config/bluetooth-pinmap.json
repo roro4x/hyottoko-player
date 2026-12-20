@@ -1,0 +1,26 @@
+{
+  "revision": "rev-c-draft-01",
+  "module": "ESP32-MINI-1-N4",
+  "bindings": [
+    {"name":"SD_SCK", "gpio":18, "pad":"30", "net":"SD_SCK_MCU"},
+    {"name":"SD_MOSI", "gpio":23, "pad":"31", "net":"SD_MOSI_MCU"},
+    {"name":"SD_MISO", "gpio":19, "pad":"32", "net":"SD_MISO"},
+    {"name":"SD_CS", "gpio":21, "pad":"34", "net":"SD_CS"},
+    {"name":"SD_DETECT_N", "gpio":34, "pad":"9", "net":"SD_DETECT_N"},
+    {"name":"KEY_PREV_N", "gpio":25, "pad":"13", "net":"KEY_PREV_N"},
+    {"name":"KEY_NEXT_N", "gpio":26, "pad":"14", "net":"KEY_NEXT_N"},
+    {"name":"KEY_PLAY_N", "gpio":27, "pad":"15", "net":"KEY_PLAY_N"},
+    {"name":"KEY_VOL_DOWN_N", "gpio":32, "pad":"11", "net":"KEY_VOL_DOWN_N"},
+    {"name":"KEY_VOL_UP_N", "gpio":33, "pad":"12", "net":"KEY_VOL_UP_N"},
+    {"name":"LED_STATUS", "gpio":22, "pad":"33", "net":"LED_STATUS"},
+    {"name":"CHARGE_N", "gpio":35, "pad":"10", "net":"CHARGE_N"},
+    {"name":"USB_PGOOD_N", "gpio":36, "pad":"4", "net":"USB_PGOOD_N"},
+    {"name":"BAT_ADC", "gpio":39, "pad":"7", "net":"BAT_ADC"},
+    {"name":"BAT_SENSE_EN", "gpio":4, "pad":"22", "net":"BAT_SENSE_EN"},
+    {"name":"UART_RX", "gpio":3, "pad":"35", "net":"UART_RX"},
+    {"name":"UART_TX", "gpio":1, "pad":"36", "net":"UART_TX"}
+  ],
+  "input_only_external_pull": [34,35,36,39],
+  "boot_strap_gpio": [0,2,5,12,15],
+  "status": "Draft, does not qualify electrical thresholds or layout; probe currently uses SD only"
+}

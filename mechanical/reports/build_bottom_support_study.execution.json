@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "returncode": 0,
+  "output": "Recompute......\n\u001b[32;1m\n*******************************************************************\n******        Statistics on Transfer (Write)                 ******\u001b[0m\n\u001b[32;1m\n*******************************************************************\n******        Transfer Mode = 0  I.E.  As Is       ******\u001b[0m\n\u001b[32;1m******        Transferring Shape, ShapeType = 0                      ******\u001b[0m\n\u001b[32;1m** WorkSession : Sending all data\u001b[0m\n\u001b[32;1m Step File Name : /Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/mount-site-study/supported-lower-shell.step(1385 ents)  Write  Done\u001b[0m\n{\n  \"status\": \"NOMINAL_HOLELESS_BOTTOM_SUPPORT_STUDY\",\n  \"support_centers_kicad_xy_mm\": [\n    [\n      9.5,\n      11.5\n    ],\n    [\n      43.0,\n      33.5\n    ],\n    [\n      6.5,\n      39.5\n    ]\n  ],\n  \"support_above_floor_mm\": 0.32531999999999994,\n  \"uniform_proxy_would_leave_gap_mm\": 0.019759999999999778,\n  \"combined_positive_support_and_inward_roof_error_budget_for_0p2_gap_mm\": 0.02999999999999961\n}\nsaving......",
+  "elapsed_s": 0.5523832909821067,
+  "source": "/Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/build_bottom_support_study.py",
+  "source_sha256": "ea6433352c6b0eeb7c76117c50f2d0e25094825783b03fbb6e50b938176d74ae",
+  "engine": "/Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd",
+  "engine_sha256": "67a66f17b663637bcf022330b37559813e65417e2a96f9da1bb3ae34cad08b60"
+}

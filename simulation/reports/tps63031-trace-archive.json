@@ -1,0 +1,9 @@
+{
+  "uncompressed_path": "simulation/reports/tps63031-first-transient.dat",
+  "uncompressed_bytes": 103847508,
+  "uncompressed_sha256": "b130dc2dd250120e4909c8b04f5b232731537b0e233f8dc8d3cf22bfb14ae160",
+  "archive_path": "simulation/reports/tps63031-first-transient.dat.gz",
+  "archive_bytes": 19532172,
+  "archive_sha256": "70198eb39f73a3b62a78c7b085d061a6dfc7800e1436147af9cd6e8dbcfb2e5a",
+  "lossless_verified": true
+}

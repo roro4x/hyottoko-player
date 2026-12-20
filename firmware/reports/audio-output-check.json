@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "scope": "Actual C PCM renderer and ring on host; no hardware sound/timing proof",
+  "source_sha256": {
+    "firmware/bluetooth/main/audio_output.c": "cfe106630373958d8e83990549a9f340edf7dbed471460c9715db7a83fef305b",
+    "firmware/bluetooth/main/audio_output.h": "5daa0b65839f0b8b043c62f85c512d6addc50c13a501319c5f0c077e06c23ff7",
+    "firmware/bluetooth/main/bt_pcm.c": "e2805c8f4a0cc9b474a80dbd10030e5e8e5e0f8730c3372bb86a0486e78485e3",
+    "firmware/bluetooth/main/bt_pcm.h": "4426c28a78e8488cb33e181109c6efbc0261b68db598c2767731a0f56ede8774",
+    "firmware/tests/audio_output_test.c": "f258962e716b6b76228dcf79d121f166f0445c0d351589223856d37b7516691f",
+    "firmware/bluetooth/main/pairing_tone.c": "efa78aaf91e01bc9fa6e8b5ed467ef2ba0e3437794957cd7b0f25a6eb15d019e",
+    "firmware/bluetooth/main/pairing_tone.h": "c0568f4f951d1b05fc45a9d73f8be5012f93578bb5992d395c111577f2019896"
+  },
+  "checks": [
+    "Signed little-endian min/max samples",
+    "Gain range and saturating ramp",
+    "Pause fade and exact read cursor freeze",
+    "Resume from remaining PCM",
+    "Mute keeps playback time",
+    "Offline gate consumes no PCM",
+    "Flush resets gain and discards queued PCM",
+    "Underrun zeros",
+    "Track discard is acknowledged while offline or paused; gain restarts from zero",
+    "Audition replaces music PCM; no track consumption while probe is active, even during pause/offline",
+    "Probe completion requires both rendered pulses; discard acknowledgement remains live",
+    "Reject/accept probe restores normal offline/pause/music routing with gain restart"
+  ]
+}

@@ -1,0 +1,128 @@
+Reference,Value,MPN,Footprint,Qualification,sheet,on_board
+J1,USB-C / USB4500-03-0-A,USB4500-03-0-A,Hyottoko:USB_C_GCT_USB4500_16P_MidMount_DRAFT,"Zener qty1 1409RUB 4-6weeks checked 2026-10-21; DRAFT footprint; cutout, current drawing correlation and assembly open",power,yes
+R1,5.1k 1%,RC0603FR-075K1L,Resistor_SMD:R_0603_1608Metric,"Yageo RC_L 1%, 100ppm/C; ChipDip 9002075741 checked 2026-10-21; MOQ 1; physical qualification open",power,yes
+R2,5.1k 1%,RC0603FR-075K1L,Resistor_SMD:R_0603_1608Metric,"Yageo RC_L 1%, 100ppm/C; ChipDip 9002075741 checked 2026-10-21; MOQ 1; physical qualification open",power,yes
+C1,4.7u 25V X7R,GRM21BR71E475KA73L,Capacitor_SMD:C_0805_2012Metric,Murata X7R 10%; manufacturer dimensions reviewed; startup/effective capacitance untested; ChipDip 8048835643 checked 2026-10-21; MOQ 1; physical qualification open,power,yes
+U2,BQ24074RGTR,BQ24074RGTR,Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm,"Independent temperature guard controls CE; TS bias R31 is not a sensor. Startup, timing and thermal coupling untested",power,yes
+R3,8.66k 1%,RC0603FR-078K66L,Resistor_SMD:R_0603_1608Metric,"Yageo RC_L 1%, 100ppm/C; ChipDip 8001904964 checked 2026-10-21; MOQ 1; physical qualification open",power,yes
+R4,1.18k 1%,RC0603FR-071K18L,Resistor_SMD:R_0603_1608Metric,"Yageo RC_L 1%, 100ppm/C; ChipDip 8004162073 checked 2026-10-21; MOQ 1; physical qualification open",power,yes
+R5,100k 1%,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,"Yageo RC_L 1%, 100ppm/C; ChipDip 9000632023 checked 2026-10-21; MOQ 10; physical qualification open",power,yes
+C2,10u 10V X5R,GRM21BR61A106KE19L,Capacitor_SMD:C_0805_2012Metric,"Murata X5R 10%; DC-bias reviewed, local parallel bulk required; startup/layout untested; ChipDip 579851680 checked 2026-10-21; MOQ 5; physical qualification open",power,yes
+C3,10u 10V X5R,GRM21BR61A106KE19L,Capacitor_SMD:C_0805_2012Metric,"Murata X5R 10%; DC-bias reviewed, local parallel bulk required; startup/layout untested; ChipDip 579851680 checked 2026-10-21; MOQ 5; physical qualification open",power,yes
+J2,BATT INPUT / JST ACH,BM02B-ACHSS-GAN-ETF(LF)(SN),Connector_JST:JST_ACH_BM02B-ACHSS-GAN-ETF_1x02-1MP_P1.20mm_Vertical,ChipDip 8075654448 qty1 240RUB checked 2026-10-22; JST ACH 1.4mm nominal mated; protected pack BT1 and harness geometry/OD/crimp unqualified,power,yes
+SW1,POWER / PCM12SMTR,PCM12SMTR,Hyottoko:SW_CK_PCM12SMTR_DRAFT,Zener qty1 232RUB 4-6weeks checked 2026-10-21; native footprint versus C&K 2022 drawing reviewed; low-current/actuator/assembly untested,power,yes
+R6,100k 1%,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,"Yageo RC_L 1%, 100ppm/C; ChipDip 9000632023 checked 2026-10-21; MOQ 10; physical qualification open",power,yes
+U3,TPS63031DSKR,TPS63031DSKR,Package_SON:WSON-10-1EP_2.5x2.5mm_P0.5mm_EP1.2x2mm,"PS/SYNC tied to VSYS (VIN), forced fixed frequency; isolated typical-model load-step verified; full supply, light-load and RF qualification open",power,yes
+R7,0R,RC0603JR-070RL,Resistor_SMD:R_0603_1608Metric,"Yageo RC0603 jumper <50mOhm, rated 1A; no percent tolerance claim; ChipDip 9000152357 checked 2026-10-21; MOQ 10; physical qualification open",power,yes
+L1,1.5uH LPS3015-152MRC,LPS3015-152MRC,Hyottoko:L_Coilcraft_LPS3015,CANDIDATE: manufacturer land pattern; sourcing documented; layout/thermal review pending,power,yes
+C4,10u 10V X5R,GRM21BR61A106KE19L,Capacitor_SMD:C_0805_2012Metric,"Murata X5R 10%; DC-bias reviewed, local parallel bulk required; startup/layout untested; ChipDip 579851680 checked 2026-10-21; MOQ 5; physical qualification open",power,yes
+C5,100n 16V X7R,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,Murata X7R 10%; lifecycle/effective capacitance qualification open; ChipDip 9000121487 checked 2026-10-21; MOQ 5; physical qualification open,power,yes
+C6,10u 10V X5R,GRM21BR61A106KE19L,Capacitor_SMD:C_0805_2012Metric,"Murata X5R 10%; DC-bias reviewed, local parallel bulk required; startup/layout untested; ChipDip 579851680 checked 2026-10-21; MOQ 5; physical qualification open",power,yes
+C7,10u 10V X5R,GRM21BR61A106KE19L,Capacitor_SMD:C_0805_2012Metric,"Murata X5R 10%; DC-bias reviewed, local parallel bulk required; startup/layout untested; ChipDip 579851680 checked 2026-10-21; MOQ 5; physical qualification open",power,yes
+R30,10k 1%,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,"Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open",power,yes
+R31,10k 1%,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,"Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open",power,yes
+C19,10u 10V X5R,GRM21BR61A106KE19L,Capacitor_SMD:C_0805_2012Metric,"Murata X5R 10%; DC-bias reviewed, local parallel bulk required; startup/layout untested; ChipDip 579851680 checked 2026-10-21; MOQ 5; physical qualification open",power,yes
+C20,10u 10V X5R,GRM21BR61A106KE19L,Capacitor_SMD:C_0805_2012Metric,"Murata X5R 10%; DC-bias reviewed, local parallel bulk required; startup/layout untested; ChipDip 579851680 checked 2026-10-21; MOQ 5; physical qualification open",power,yes
+U101,STM32L496RET6,STM32L496RET6,Package_QFP:LQFP-64_10x10mm_P0.5mm,Native pin map checked; retail candidate documented; full board/power/firmware open,controller,yes
+Y101,KC3225K22.5792C10E00,KC3225K22.5792C10E00,Hyottoko:Oscillator_Kyocera_KC3225K,ChipDip 8004959722 MOQ1; datasheet reviewed; HSE bypass input,controller,yes
+R101,0R / HSE link,RC0603JR-070RL,Resistor_SMD:R_0603_1608Metric,Exact MPN and procurement pending,controller,yes
+C110,100n / Y101,,Capacitor_SMD:C_0603_1608Metric,Exact MPN and procurement pending,controller,yes
+R102,10k / BOOT0,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,Exact MPN and procurement pending,controller,yes
+R103,10k / NRST,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,Exact MPN and procurement pending,controller,yes
+C109,100n / NRST,,Capacitor_SMD:C_0603_1608Metric,Exact MPN and procurement pending,controller,yes
+R104,2.2k / I2C,RC0603FR-072K2L,Resistor_SMD:R_0603_1608Metric,Exact MPN and procurement pending,controller,yes
+R105,2.2k / I2C,RC0603FR-072K2L,Resistor_SMD:R_0603_1608Metric,Exact MPN and procurement pending,controller,yes
+R106,100k / codec reset,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,Exact MPN and procurement pending,controller,yes
+C101,100n / VDD pin19,,Capacitor_SMD:C_0603_1608Metric,Exact MPN and procurement pending,controller,yes
+C102,100n / VDD pin32,,Capacitor_SMD:C_0603_1608Metric,Exact MPN and procurement pending,controller,yes
+C103,100n / VDD pin64,,Capacitor_SMD:C_0603_1608Metric,Exact MPN and procurement pending,controller,yes
+C104,4.7u / bulk,,Capacitor_SMD:C_0603_1608Metric,Exact MPN and procurement pending,controller,yes
+C105,100n / VBAT,,Capacitor_SMD:C_0603_1608Metric,Exact MPN and procurement pending,controller,yes
+C106,100n / VDDUSB,,Capacitor_SMD:C_0603_1608Metric,Exact MPN and procurement pending,controller,yes
+C107,1u / VDDA,,Capacitor_SMD:C_0603_1608Metric,Exact MPN and procurement pending,controller,yes
+C108,100n / VDDA,,Capacitor_SMD:C_0603_1608Metric,Exact MPN and procurement pending,controller,yes
+R111,33R / SAI source,RC0603FR-0733RL,Resistor_SMD:R_0603_1608Metric,Exact MPN and procurement pending,controller,yes
+R112,33R / SAI source,RC0603FR-0733RL,Resistor_SMD:R_0603_1608Metric,Exact MPN and procurement pending,controller,yes
+R113,33R / SAI source,RC0603FR-0733RL,Resistor_SMD:R_0603_1608Metric,Exact MPN and procurement pending,controller,yes
+U201,TLV320AIC3206IRSBR,TLV320AIC3206IRSBR,Hyottoko:WQFN_TI_RSB0040B,Candidate; RSB pin map reviewed; full integration pending,audio,yes
+U202,TPS7A2018PDBVR,TPS7A2018PDBVR,Package_TO_SOT_SMD:SOT-23-5,Candidate; RF supplier under order; thermal review pending,audio,yes
+C201,4.7u 10V X7R,,Capacitor_SMD:C_0805_2012Metric,MPN qualification pending,audio,yes
+C202,4.7u 10V X7R,,Capacitor_SMD:C_0805_2012Metric,MPN qualification pending,audio,yes
+C203,100n 10V X7R,,Capacitor_SMD:C_0603_1608Metric,MPN qualification pending,audio,yes
+C204,100n 10V X7R,,Capacitor_SMD:C_0603_1608Metric,MPN qualification pending,audio,yes
+C205,100n 10V X7R,,Capacitor_SMD:C_0603_1608Metric,MPN qualification pending,audio,yes
+C206,100n 10V X7R,,Capacitor_SMD:C_0603_1608Metric,MPN qualification pending,audio,yes
+C207,100n 10V X7R,,Capacitor_SMD:C_0603_1608Metric,MPN qualification pending,audio,yes
+C208,100n 10V X7R,,Capacitor_SMD:C_0603_1608Metric,MPN qualification pending,audio,yes
+C209,10u 10V X7R / CP,,Capacitor_SMD:C_0805_2012Metric,MPN qualification pending,audio,yes
+C210,2.2u 10V X7R / FLY,,Capacitor_SMD:C_0805_2012Metric,MPN qualification pending,audio,yes
+C211,2.2u 10V X7R / HOLD,,Capacitor_SMD:C_0805_2012Metric,MPN qualification pending,audio,yes
+C212,10u 10V X7R / REF,,Capacitor_SMD:C_0805_2012Metric,MPN qualification pending,audio,yes
+C213,100n 10V X7R,,Capacitor_SMD:C_0603_1608Metric,MPN qualification pending,audio,yes
+R201,0R / return at jack,,Resistor_SMD:R_0603_1608Metric,MPN qualification pending,audio,yes
+R202,0R / Kelvin sense,,Resistor_SMD:R_0603_1608Metric,MPN qualification pending,audio,yes
+R204,100k / unused GPIO,,Resistor_SMD:R_0603_1608Metric,MPN qualification pending,audio,yes
+D201,"PESD5V0S2BT,215","PESD5V0S2BT,215",Package_TO_SOT_SMD:SOT-23,Candidate; AN-CHIP under order MOQ50; device ESD rating does not certify assembled player,audio,yes
+J5,DM3D-SF,DM3D-SF,Connector_Card:microSD_HC_Hirose_DM3D-SF,pin map reviewed; procurement and geometry qualification pending,storage_controls,yes
+R12,22R,RC0603FR-0722RL,Resistor_SMD:R_0603_1608Metric,"Yageo RC_L 1%, 100ppm/C; ChipDip 9000365451 checked 2026-10-21; MOQ 1; physical qualification open",storage_controls,yes
+R13,22R,RC0603FR-0722RL,Resistor_SMD:R_0603_1608Metric,"Yageo RC_L 1%, 100ppm/C; ChipDip 9000365451 checked 2026-10-21; MOQ 1; physical qualification open",storage_controls,yes
+C11,10u 10V X5R,GRM21BR61A106KE19L,Capacitor_SMD:C_0805_2012Metric,"Murata X5R 10%; DC-bias reviewed, local parallel bulk required; startup/layout untested; ChipDip 579851680 checked 2026-10-21; MOQ 5; physical qualification open",storage_controls,yes
+C12,100n 16V X7R,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,Murata X7R 10%; lifecycle/effective capacitance qualification open; ChipDip 9000121487 checked 2026-10-21; MOQ 5; physical qualification open,storage_controls,yes
+R25,10k 1%,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,"Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open",storage_controls,yes
+R14,10k 1%,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,"Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open",storage_controls,yes
+R15,10k 1%,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,"Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open",storage_controls,yes
+R16,10k 1%,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,"Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open",storage_controls,yes
+R17,10k 1%,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,"Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open",storage_controls,yes
+R18,10k 1%,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,"Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open",storage_controls,yes
+SW3,SKRPACE010,SKRPACE010,HyottokoAlps:SW_ALPS_SKRPACE010_CANDIDATE,Eicom pack10 retail offer; actuator/maximum dimensional tolerance open,storage_controls,yes
+R19,10k 1%,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,"Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open",storage_controls,yes
+C13,10n 50V X7R,GRM188R71H103KA01D,Capacitor_SMD:C_0603_1608Metric,"Murata X7R 10%; phase-out noted, prototype stock offer documented; physical qualification open; ChipDip 238964796 checked 2026-10-21; MOQ 5; physical qualification open",storage_controls,yes
+SW4,SKRPACE010,SKRPACE010,HyottokoAlps:SW_ALPS_SKRPACE010_CANDIDATE,Eicom pack10 retail offer; actuator/maximum dimensional tolerance open,storage_controls,yes
+R20,10k 1%,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,"Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open",storage_controls,yes
+C14,10n 50V X7R,GRM188R71H103KA01D,Capacitor_SMD:C_0603_1608Metric,"Murata X7R 10%; phase-out noted, prototype stock offer documented; physical qualification open; ChipDip 238964796 checked 2026-10-21; MOQ 5; physical qualification open",storage_controls,yes
+SW5,SKRPACE010,SKRPACE010,HyottokoAlps:SW_ALPS_SKRPACE010_CANDIDATE,Eicom pack10 retail offer; actuator/maximum dimensional tolerance open,storage_controls,yes
+R21,10k 1%,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,"Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open",storage_controls,yes
+C15,10n 50V X7R,GRM188R71H103KA01D,Capacitor_SMD:C_0603_1608Metric,"Murata X7R 10%; phase-out noted, prototype stock offer documented; physical qualification open; ChipDip 238964796 checked 2026-10-21; MOQ 5; physical qualification open",storage_controls,yes
+SW6,SKRPACE010,SKRPACE010,HyottokoAlps:SW_ALPS_SKRPACE010_CANDIDATE,Eicom pack10 retail offer; actuator/maximum dimensional tolerance open,storage_controls,yes
+R22,10k 1%,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,"Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open",storage_controls,yes
+C16,10n 50V X7R,GRM188R71H103KA01D,Capacitor_SMD:C_0603_1608Metric,"Murata X7R 10%; phase-out noted, prototype stock offer documented; physical qualification open; ChipDip 238964796 checked 2026-10-21; MOQ 5; physical qualification open",storage_controls,yes
+SW7,SKRPACE010,SKRPACE010,HyottokoAlps:SW_ALPS_SKRPACE010_CANDIDATE,Eicom pack10 retail offer; actuator/maximum dimensional tolerance open,storage_controls,yes
+R23,10k 1%,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,"Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open",storage_controls,yes
+C17,10n 50V X7R,GRM188R71H103KA01D,Capacitor_SMD:C_0603_1608Metric,"Murata X7R 10%; phase-out noted, prototype stock offer documented; physical qualification open; ChipDip 238964796 checked 2026-10-21; MOQ 5; physical qualification open",storage_controls,yes
+R24,2.2k 1%,RC0603FR-072K2L,Resistor_SMD:R_0603_1608Metric,"Yageo RC_L 1%, 100ppm/C; ChipDip 9000432404 checked 2026-10-21; MOQ 1; physical qualification open",storage_controls,yes
+D1,KP-1608SURC / RED,KP-1608SURC,Hyottoko:LED_Kingbright_KP1608SURC,ChipDip 952352225 qty1 30RUB Moscow stock checked 2026-10-22; Kingbright functional K=pad1; low-current visibility/optics/lot polarity and assembly unqualified,storage_controls,yes
+R32,330 1%,RC0402FR-07330RL,Resistor_SMD:R_0402_1005Metric,Series RC discharge limiter; Eicom retail; passive model only,storage_controls,yes
+R33,330 1%,RC0402FR-07330RL,Resistor_SMD:R_0402_1005Metric,Series RC discharge limiter; Eicom retail; passive model only,storage_controls,yes
+R34,330 1%,RC0402FR-07330RL,Resistor_SMD:R_0402_1005Metric,Series RC discharge limiter; Eicom retail; passive model only,storage_controls,yes
+R35,330 1%,RC0402FR-07330RL,Resistor_SMD:R_0402_1005Metric,Series RC discharge limiter; Eicom retail; passive model only,storage_controls,yes
+R36,330 1%,RC0402FR-07330RL,Resistor_SMD:R_0402_1005Metric,Series RC discharge limiter; Eicom retail; passive model only,storage_controls,yes
+R901,3.3k 1%,RC0603FR-073K3L,Resistor_SMD:R_0603_1608Metric,"Yageo RC_L 1%, 100ppm/C; ChipDip 9000235308 checked 2026-10-21; MOQ 10; physical qualification open",temperature_guard,yes
+D901,LM4040AIM3-2.5/NOPB,LM4040AIM3-2.5/NOPB,Hyottoko:TI_DBZ0003A,ChipDip qty1 offer 9000038819 verified 2026-10-21; package/assembly and physical operation untested,temperature_guard,yes
+R902,10k 1%,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,"Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open",temperature_guard,yes
+TH901,103JT-025 / remote sensor,103JT-025,,Off-board sensor; ChipDip qty1 offer verified; thermal attachment pending,temperature_guard,no
+R903,130k 1%,RC0603FR-07130KL,Resistor_SMD:R_0603_1608Metric,"Yageo RC_L 1%, 100ppm/C; ChipDip 9000176514 checked 2026-10-21; MOQ 10; physical qualification open",temperature_guard,yes
+R904,100k 1%,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,"Yageo RC_L 1%, 100ppm/C; ChipDip 9000632023 checked 2026-10-21; MOQ 10; physical qualification open",temperature_guard,yes
+R905,294k 1%,RC0603FR-07294KL,Resistor_SMD:R_0603_1608Metric,"Yageo RC_L 1%, 100ppm/C; ChipDip 8007699324 checked 2026-10-21; MOQ 1; physical qualification open",temperature_guard,yes
+R906,100k 1%,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,"Yageo RC_L 1%, 100ppm/C; ChipDip 9000632023 checked 2026-10-21; MOQ 10; physical qualification open",temperature_guard,yes
+U901,TLV6710DDCR,TLV6710DDCR,Hyottoko:TI_DDC0006A,ChipDip qty1 offer 8020505313 verified 2026-10-21; package/assembly and physical operation untested,temperature_guard,yes
+R907,100k 1%,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,"Yageo RC_L 1%, 100ppm/C; ChipDip 9000632023 checked 2026-10-21; MOQ 10; physical qualification open",temperature_guard,yes
+U902,TPS3808G25DBVR,TPS3808G25DBVR,Hyottoko:TI_DBV0006A,ChipDip qty1 offer 8060016283 verified 2026-10-21; package/assembly and physical operation untested,temperature_guard,yes
+R908,47k 1%,RC0603FR-0747KL,Resistor_SMD:R_0603_1608Metric,"Yageo RC_L 1%, 100ppm/C; ChipDip 9002235999 checked 2026-10-21; MOQ 1; physical qualification open",temperature_guard,yes
+U904,SN74LVC1G17DBVR,SN74LVC1G17DBVR,Hyottoko:TI_DBV0005A,ChipDip qty1 offer 9000022735 verified 2026-10-21; package/assembly and physical operation untested,temperature_guard,yes
+U903,SN74LVC1G06DBVR,SN74LVC1G06DBVR,Hyottoko:TI_DBV0005A,ChipDip qty1 offer 9001599898 verified 2026-10-21; package/assembly and physical operation untested,temperature_guard,yes
+R909,68k 1%,RC0603FR-0768KL,Resistor_SMD:R_0603_1608Metric,"Yageo RC_L 1%, 100ppm/C; ChipDip 9000350305 checked 2026-10-21; MOQ 10; physical qualification open",temperature_guard,yes
+C901,100n 16V X7R,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,Murata X7R 10%; lifecycle/effective capacitance qualification open; ChipDip 9000121487 checked 2026-10-21; MOQ 5; physical qualification open,temperature_guard,yes
+C902,100n 16V X7R,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,Murata X7R 10%; lifecycle/effective capacitance qualification open; ChipDip 9000121487 checked 2026-10-21; MOQ 5; physical qualification open,temperature_guard,yes
+C903,100n 16V X7R,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,Murata X7R 10%; lifecycle/effective capacitance qualification open; ChipDip 9000121487 checked 2026-10-21; MOQ 5; physical qualification open,temperature_guard,yes
+C904,100n 16V X7R,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,Murata X7R 10%; lifecycle/effective capacitance qualification open; ChipDip 9000121487 checked 2026-10-21; MOQ 5; physical qualification open,temperature_guard,yes
+C905,100n 16V X7R,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,Murata X7R 10%; lifecycle/effective capacitance qualification open; ChipDip 9000121487 checked 2026-10-21; MOQ 5; physical qualification open,temperature_guard,yes
+R10,10k 1%,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,"Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open",monitor,yes
+R11,10k 1%,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,"Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open",monitor,yes
+Q1,"BSS84,215","BSS84,215",Package_TO_SOT_SMD:SOT-23,candidate,monitor,yes
+Q2,"2N7002,215","2N7002,215",Package_TO_SOT_SMD:SOT-23,candidate,monitor,yes
+R26,1M 1%,RC0603FR-071ML,Resistor_SMD:R_0603_1608Metric,"Yageo RC_L 1%, 100ppm/C; ChipDip 9000348749 checked 2026-10-21; MOQ 10; physical qualification open",monitor,yes
+R27,100k 1%,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,"Yageo RC_L 1%, 100ppm/C; ChipDip 9000632023 checked 2026-10-21; MOQ 10; physical qualification open",monitor,yes
+R28,100k 1%,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,"Yageo RC_L 1%, 100ppm/C; ChipDip 9000632023 checked 2026-10-21; MOQ 10; physical qualification open",monitor,yes
+R29,100k 1%,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,"Yageo RC_L 1%, 100ppm/C; ChipDip 9000632023 checked 2026-10-21; MOQ 10; physical qualification open",monitor,yes
+C18,100n 16V X7R,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,Murata X7R 10%; lifecycle/effective capacitance qualification open; ChipDip 9000121487 checked 2026-10-21; MOQ 5; physical qualification open,monitor,yes
+J201,SJ1-2533-SMT-TR,SJ1-2533-SMT-TR,Hyottoko:Jack_2.5mm_SJ1-2533-SMT-TR_Current_DRAFT,ChipDip8063979940 qty1 documented; PCN/current nominal STEP reviewed; mounting not qualified,headphone,yes

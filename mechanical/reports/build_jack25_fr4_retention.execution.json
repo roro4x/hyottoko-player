@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "returncode": 0,
+  "output": "Recompute......\n\u001b[32;1m\n*******************************************************************\n******        Statistics on Transfer (Write)                 ******\u001b[0m\n\u001b[32;1m\n*******************************************************************\n******        Transfer Mode = 0  I.E.  As Is       ******\u001b[0m\n\u001b[32;1m******        Transferring Shape, ShapeType = 0                      ******\u001b[0m\n\u001b[32;1m** WorkSession : Sending all data\u001b[0m\n\u001b[32;1m Step File Name : /Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/jack25-fr4-retention/jack25-fr4-retention.step(21023 ents)  Write  Done\u001b[0m\n{\n  \"status\": \"LOCAL_RETENTION_GEOMETRY_PASS_NOT_QUALIFIED\",\n  \"valid_shapes\": 20,\n  \"min_vertical_roof_gap_mm\": 0.09499999999999975\n}",
+  "elapsed_s": 1.2712562910164706,
+  "source": "/Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/build_jack25_fr4_retention.py",
+  "source_sha256": "70acf0c25cc68b47e2277523a382fc45043792b9e0711a6003b5a8f268dac77d",
+  "engine": "/Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd",
+  "engine_sha256": "67a66f17b663637bcf022330b37559813e65417e2a96f9da1bb3ae34cad08b60"
+}

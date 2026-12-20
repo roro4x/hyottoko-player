@@ -1,0 +1,143 @@
+{
+  "status": "HOST_SIGNAL_AND_CONTRACT_PASS",
+  "design_ready": false,
+  "hardware_tested": false,
+  "scope": "Actual C module on host; ASan/UBSan boundary/chunk/EOF tests plus synthetic-tone measurements; not Xtensa runtime, MP3 compatibility, SD or radio proof",
+  "state_bytes": 552,
+  "coefficient_flash_bytes": 49920,
+  "output_hz": 44100,
+  "criteria": {
+    "passband_gain_error_max_db": 0.1,
+    "passband_snr_min_db": 60,
+    "tested_alias_and_image_rejection_min_db": 60
+  },
+  "measurements": [
+    {
+      "source_hz": 8000,
+      "tone_hz": 1000,
+      "gain_error_db": -0.00024036466251531766,
+      "snr_vs_ideal_db": 86.94515410129978
+    },
+    {
+      "source_hz": 8000,
+      "tone_hz": 2800,
+      "gain_error_db": -0.0008260222769884404,
+      "snr_vs_ideal_db": 78.88308665596202
+    },
+    {
+      "source_hz": 11025,
+      "tone_hz": 1000,
+      "gain_error_db": -3.936230520995875e-05,
+      "snr_vs_ideal_db": 86.83137146444591
+    },
+    {
+      "source_hz": 11025,
+      "tone_hz": 3800,
+      "gain_error_db": 8.144088494754799e-05,
+      "snr_vs_ideal_db": 86.74649265047904
+    },
+    {
+      "source_hz": 12000,
+      "tone_hz": 1000,
+      "gain_error_db": -0.00019683104717081008,
+      "snr_vs_ideal_db": 87.49067865877811
+    },
+    {
+      "source_hz": 12000,
+      "tone_hz": 4200,
+      "gain_error_db": -0.0007692684362411439,
+      "snr_vs_ideal_db": 79.40825811342218
+    },
+    {
+      "source_hz": 16000,
+      "tone_hz": 1000,
+      "gain_error_db": 1.5928478095806933e-05,
+      "snr_vs_ideal_db": 86.94839124347241
+    },
+    {
+      "source_hz": 16000,
+      "tone_hz": 5600,
+      "gain_error_db": -0.0008260222769363617,
+      "snr_vs_ideal_db": 78.88308665642435
+    },
+    {
+      "source_hz": 22050,
+      "tone_hz": 1000,
+      "gain_error_db": -2.4526836782298965e-05,
+      "snr_vs_ideal_db": 87.34053602996156
+    },
+    {
+      "source_hz": 22050,
+      "tone_hz": 7700,
+      "gain_error_db": -0.00011440947945917013,
+      "snr_vs_ideal_db": 87.82127618418748
+    },
+    {
+      "source_hz": 24000,
+      "tone_hz": 1000,
+      "gain_error_db": -0.000170096555373358,
+      "snr_vs_ideal_db": 87.66589232882373
+    },
+    {
+      "source_hz": 24000,
+      "tone_hz": 8400,
+      "gain_error_db": -0.0007692684362372863,
+      "snr_vs_ideal_db": 79.40825811369518
+    },
+    {
+      "source_hz": 32000,
+      "tone_hz": 1000,
+      "gain_error_db": -1.5358982749058986e-06,
+      "snr_vs_ideal_db": 86.61604111667353
+    },
+    {
+      "source_hz": 32000,
+      "tone_hz": 11200,
+      "gain_error_db": -0.0008260222769103224,
+      "snr_vs_ideal_db": 78.88308665586865
+    },
+    {
+      "source_hz": 44100,
+      "tone_hz": 1000,
+      "gain_error_db": -3.318494336092239e-05,
+      "snr_vs_ideal_db": 89.19266818478447
+    },
+    {
+      "source_hz": 44100,
+      "tone_hz": 15400,
+      "gain_error_db": -0.00015175107544307918,
+      "snr_vs_ideal_db": 89.22641533670985
+    },
+    {
+      "source_hz": 48000,
+      "tone_hz": 1000,
+      "gain_error_db": -0.00012261831733480303,
+      "snr_vs_ideal_db": 87.32295721411722
+    },
+    {
+      "source_hz": 48000,
+      "tone_hz": 16800,
+      "gain_error_db": -0.0003877663451626109,
+      "snr_vs_ideal_db": 81.97096515023817
+    }
+  ],
+  "48k_23khz_alias_rejection_db": 86.57224531213423,
+  "8k_7khz_image_rejection_db": 112.96015130620182,
+  "contracts": "All 9 MP3 rates: exact lengths, chunk/capacity invariance, DC, mono/stereo isolation, 44.1k bit-exact and EOF/reset PASS; state=552 bytes",
+  "algorithm_reference": "https://www.dsprelated.com/freebooks/pasp/Windowed_Sinc_Interpolation.html",
+  "limits": [
+    "Test tones do not prove all signals or audible transparency",
+    "Alias/image figures measure specific tone bins, not broadband dynamic range",
+    "Clipping can occur near full scale because reconstruction filters can overshoot",
+    "48 input-frame lookahead, plus producer queue; not gapless",
+    "Realtime CPU/heap/stack on ESP32 unmeasured"
+  ],
+  "source_sha256": {
+    "scripts/verify_sample_rate.py": "5bb45db81667cf9a203aa5bcb0fb8a74990217141468f1abe4c749cb1b2af1bf",
+    "scripts/generate_sample_rate_coeffs.py": "3cc2b0384c275a3aa658d278331a78ee8c1d592369d3f6897c218956d61d6247",
+    "firmware/tests/sample_rate_test.c": "ae08e2814efdaa7a1dd20aef55348c01185cf5031c5856279dafa527462d1879",
+    "firmware/bluetooth/main/sample_rate.c": "a36df41ea3e673d4bf5e89786086348b98b7842af16bbd7ce492b0a1749028d4",
+    "firmware/bluetooth/main/sample_rate.h": "74e1e15c8598cebf4150cb61ed352ed3f79d4816ac500c36a07d742b653b2faa",
+    "firmware/bluetooth/main/sample_rate_coeffs.h": "16cc25297fc9ddc8ff847a0cb5eae3e537670366735a4560300f335025ec6d1e"
+  }
+}

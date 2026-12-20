@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "reader": "KiCad 10.0.7 native pcbnew",
+  "pads": [
+    {
+      "number": "1",
+      "x_mm": -2.0,
+      "y_mm": -0.75,
+      "width_mm": 1.2,
+      "height_mm": 0.9,
+      "drill_mm": 0.0
+    },
+    {
+      "number": "2",
+      "x_mm": 2.0,
+      "y_mm": -0.75,
+      "width_mm": 1.2,
+      "height_mm": 0.9,
+      "drill_mm": 0.0
+    },
+    {
+      "number": "3",
+      "x_mm": 2.0,
+      "y_mm": 0.75,
+      "width_mm": 1.2,
+      "height_mm": 0.9,
+      "drill_mm": 0.0
+    },
+    {
+      "number": "4",
+      "x_mm": -2.0,
+      "y_mm": 0.75,
+      "width_mm": 1.2,
+      "height_mm": 0.9,
+      "drill_mm": 0.0
+    },
+    {
+      "number": "",
+      "x_mm": 0.0,
+      "y_mm": -0.9,
+      "width_mm": 0.8,
+      "height_mm": 0.8,
+      "drill_mm": 0.8
+    },
+    {
+      "number": "",
+      "x_mm": 0.0,
+      "y_mm": 0.9,
+      "width_mm": 0.8,
+      "height_mm": 0.8,
+      "drill_mm": 0.8
+    }
+  ],
+  "design_ready": false,
+  "scope": "Native parser and physical pad count; not solder or assembly validation"
+}

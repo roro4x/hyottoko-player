@@ -1,0 +1,173 @@
+{
+  "status": "LINKED_ARM_SAI_DMA_ZERO_MODEL_PASS",
+  "cases": [
+    {
+      "case": "dma_disable",
+      "result": "PASS",
+      "state": [
+        3,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "sai_disable",
+      "result": "PASS",
+      "state": [
+        3,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "fifo_timeout",
+      "result": "PASS",
+      "state": [
+        3,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "wrong_request",
+      "result": "PASS",
+      "state": [
+        3,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "clock_at_start",
+      "result": "PASS",
+      "state": [
+        3,
+        7,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "underrun_at_start",
+      "result": "PASS",
+      "state": [
+        3,
+        6,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "default_zeros",
+      "result": "PASS",
+      "stereo_frames": 1536,
+      "DMA_transfers": 3075,
+      "state": [
+        2,
+        0,
+        3,
+        3
+      ]
+    },
+    {
+      "case": "pattern_RAM_probe",
+      "result": "PASS",
+      "stereo_frames": 1536,
+      "DMA_transfers": 3075,
+      "state": [
+        2,
+        0,
+        3,
+        3
+      ]
+    },
+    {
+      "case": "negative_adjacent_slots_detected",
+      "result": "PASS",
+      "mismatches": 1535
+    },
+    {
+      "case": "dma_error",
+      "result": "PASS",
+      "state": [
+        3,
+        4,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "late_irq",
+      "result": "PASS",
+      "state": [
+        3,
+        5,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "underrun",
+      "result": "PASS",
+      "state": [
+        3,
+        6,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "clock_error",
+      "result": "PASS",
+      "state": [
+        3,
+        7,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "NMI_Handler",
+      "result": "PASS",
+      "state": [
+        3,
+        8,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "HardFault_Handler",
+      "result": "PASS",
+      "state": [
+        3,
+        8,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "negative_no_MINC_detected",
+      "result": "PASS"
+    }
+  ],
+  "full_player": false,
+  "hardware_executed": false,
+  "limits": [
+    "FIFO/DMA are ideal models, no bus arbitration or cycle-accurate request/interrupt timing",
+    "IRQ bodies invoked directly after checking NVIC enables/vectors; no exception stacking",
+    "Patterns injected into paused emulated RAM for verification; target firmware supplies only zeros",
+    "No producer refill/ownership, codec release, I2C, SPI/card, MP3 or acoustic proof",
+    "Stuck acknowledgement failures prove detection, not repair of a faulty physical peripheral"
+  ],
+  "sha256": {
+    "scripts/emulate_stm32_stream.py": "908b8c3796eaa6a661738431454f60eb62705eb29bd74c8b88c4d44f28d89942",
+    "firmware/artifacts/stm32-wired-stream/hyottoko-stm32-stream.elf": "c970dcd5e10ba98afd85c7d7b93a12890e49e9bbb18948df12d2b6e9fef450ba",
+    "firmware/artifacts/stm32-wired-stream/hyottoko-stm32-stream.bin": "f788650bb94328a6325292e5cb2f443e43eb9b509ed1c622c8229013adb2ccb6",
+    "scripts/check_stm32_wired_serial_audio.py": "093edaf899a4d2349fb3227c102b81fbe30b1d9a34ca99fcc23ef9cd2cdbd97f"
+  }
+}

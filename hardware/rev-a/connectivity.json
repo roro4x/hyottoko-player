@@ -1,0 +1,979 @@
+[
+  {
+    "reference": "J1",
+    "value": "USB-C / MPN UNRELEASED",
+    "library_id": "Connector:USB_C_Receptacle_USB2.0_16P",
+    "mpn": "",
+    "footprint": "",
+    "sheet": "power",
+    "qualification": "OPEN: mid-mount MPN/footprint required",
+    "pins": {
+      "A1": "GND",
+      "A4": "VBUS",
+      "A5": "CC1",
+      "A6": null,
+      "A7": null,
+      "A8": null,
+      "A9": "VBUS",
+      "A12": "GND",
+      "B1": "GND",
+      "B4": "VBUS",
+      "B5": "CC2",
+      "B6": null,
+      "B7": null,
+      "B8": null,
+      "B9": "VBUS",
+      "B12": "GND",
+      "SH": "GND"
+    }
+  },
+  {
+    "reference": "R1",
+    "value": "5.1k 1%",
+    "library_id": "Device:R",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "power",
+    "qualification": "candidate",
+    "pins": {
+      "1": "CC1",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "R2",
+    "value": "5.1k 1%",
+    "library_id": "Device:R",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "power",
+    "qualification": "candidate",
+    "pins": {
+      "1": "CC2",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "C1",
+    "value": "1u 16V X7R",
+    "library_id": "Device:C",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "sheet": "power",
+    "qualification": "candidate",
+    "pins": {
+      "1": "VBUS",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "U2",
+    "value": "BQ24074RGTR",
+    "library_id": "Battery_Management:BQ24074RGT",
+    "mpn": "BQ24074RGTR",
+    "footprint": "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm",
+    "sheet": "power",
+    "qualification": "candidate",
+    "pins": {
+      "1": "BAT_NTC",
+      "2": "VBAT_PROTECTED",
+      "3": "VBAT_PROTECTED",
+      "4": "GND",
+      "5": "GND",
+      "6": "USB_ILIM_MODE",
+      "7": "USB_PGOOD_N",
+      "8": "GND",
+      "9": "CHARGE_N",
+      "10": "VSYS",
+      "11": "VSYS",
+      "12": "CHG_ILIM",
+      "13": "VBUS",
+      "14": null,
+      "15": null,
+      "16": "CHG_ISET",
+      "17": "GND"
+    }
+  },
+  {
+    "reference": "R3",
+    "value": "8.87k 1%",
+    "library_id": "Device:R",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "power",
+    "qualification": "candidate",
+    "pins": {
+      "1": "CHG_ISET",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "R4",
+    "value": "1.18k 1%",
+    "library_id": "Device:R",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "power",
+    "qualification": "candidate",
+    "pins": {
+      "1": "CHG_ILIM",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "R5",
+    "value": "100k 1%",
+    "library_id": "Device:R",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "power",
+    "qualification": "candidate",
+    "pins": {
+      "1": "USB_ILIM_MODE",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "C2",
+    "value": "4.7u 10V X5R",
+    "library_id": "Device:C",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "sheet": "power",
+    "qualification": "candidate",
+    "pins": {
+      "1": "VBAT_PROTECTED",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "C3",
+    "value": "4.7u 10V X5R",
+    "library_id": "Device:C",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "sheet": "power",
+    "qualification": "candidate",
+    "pins": {
+      "1": "VSYS",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "J2",
+    "value": "PROTECTED LiPo + NTC",
+    "library_id": "Connector_Generic:Conn_01x03",
+    "mpn": "",
+    "footprint": "",
+    "sheet": "power",
+    "qualification": "OPEN: protected pack and connection mechanism",
+    "pins": {
+      "1": "VBAT_PROTECTED",
+      "2": "BAT_NTC",
+      "3": "GND"
+    }
+  },
+  {
+    "reference": "SW1",
+    "value": "POWER / MPN UNRELEASED",
+    "library_id": "Switch:SW_SPDT",
+    "mpn": "",
+    "footprint": "",
+    "sheet": "power",
+    "qualification": "OPEN: physical low-profile switch",
+    "pins": {
+      "1": "VSYS",
+      "2": "REG_EN",
+      "3": "GND"
+    }
+  },
+  {
+    "reference": "R6",
+    "value": "100k 1%",
+    "library_id": "Device:R",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "power",
+    "qualification": "candidate",
+    "pins": {
+      "1": "REG_EN",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "U3",
+    "value": "TPS63031DSKR",
+    "library_id": "Regulator_Switching:TPS63031DSK",
+    "mpn": "TPS63031DSKR",
+    "footprint": "Package_SON:WSON-10-1EP_2.5x2.5mm_P0.5mm_EP1.2x2mm",
+    "sheet": "power",
+    "qualification": "candidate",
+    "pins": {
+      "1": "+3V3",
+      "2": "SW_L2",
+      "3": "GND",
+      "4": "SW_L1",
+      "5": "VSYS",
+      "6": "REG_EN",
+      "7": "GND",
+      "8": "REG_VINA",
+      "9": "GND",
+      "10": "+3V3",
+      "11": "GND"
+    }
+  },
+  {
+    "reference": "R7",
+    "value": "0R",
+    "library_id": "Device:R",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "power",
+    "qualification": "candidate",
+    "pins": {
+      "1": "VSYS",
+      "2": "REG_VINA"
+    }
+  },
+  {
+    "reference": "L1",
+    "value": "1.5uH LPS3015-152MRC",
+    "library_id": "Device:L",
+    "mpn": "LPS3015-152MRC",
+    "footprint": "Hyottoko:L_Coilcraft_LPS3015",
+    "sheet": "power",
+    "qualification": "CANDIDATE: manufacturer land pattern; sourcing documented; layout/thermal review pending",
+    "pins": {
+      "1": "SW_L1",
+      "2": "SW_L2"
+    }
+  },
+  {
+    "reference": "C4",
+    "value": "10u 10V X5R",
+    "library_id": "Device:C",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "sheet": "power",
+    "qualification": "candidate",
+    "pins": {
+      "1": "VSYS",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "C5",
+    "value": "100n 16V X7R",
+    "library_id": "Device:C",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "sheet": "power",
+    "qualification": "candidate",
+    "pins": {
+      "1": "REG_VINA",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "C6",
+    "value": "10u 10V X5R",
+    "library_id": "Device:C",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "sheet": "power",
+    "qualification": "candidate",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "C7",
+    "value": "10u 10V X5R",
+    "library_id": "Device:C",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "sheet": "power",
+    "qualification": "candidate",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "#FLG01",
+    "value": "PWR_FLAG",
+    "library_id": "power:PWR_FLAG",
+    "mpn": "",
+    "footprint": "",
+    "sheet": "power",
+    "qualification": "candidate",
+    "pins": {
+      "1": "VBUS"
+    }
+  },
+  {
+    "reference": "#FLG02",
+    "value": "PWR_FLAG",
+    "library_id": "power:PWR_FLAG",
+    "mpn": "",
+    "footprint": "",
+    "sheet": "power",
+    "qualification": "candidate",
+    "pins": {
+      "1": "GND"
+    }
+  },
+  {
+    "reference": "#FLG03",
+    "value": "PWR_FLAG",
+    "library_id": "power:PWR_FLAG",
+    "mpn": "",
+    "footprint": "",
+    "sheet": "power",
+    "qualification": "candidate",
+    "pins": {
+      "1": "REG_VINA"
+    }
+  },
+  {
+    "reference": "U1",
+    "value": "ESP32-MINI-1-N4",
+    "library_id": "Espressif:ESP32-MINI-1",
+    "mpn": "ESP32-MINI-1-N4",
+    "footprint": "Hyottoko:ESP32-MINI-1",
+    "sheet": "controller",
+    "qualification": "candidate",
+    "pins": {
+      "1": "GND",
+      "30": "SD_SCK_MCU",
+      "31": "SD_MOSI_MCU",
+      "42": "GND",
+      "47": "GND",
+      "38": "GND",
+      "39": "GND",
+      "40": "GND",
+      "41": "GND",
+      "43": "GND",
+      "44": "GND",
+      "45": "GND",
+      "46": "GND",
+      "48": "GND",
+      "49": "GND",
+      "50": "GND",
+      "51": "GND",
+      "52": "GND",
+      "53": "GND",
+      "54": "GND",
+      "55": "GND",
+      "2": "GND",
+      "3": "+3V3",
+      "4": "USB_PGOOD_N",
+      "5": null,
+      "6": null,
+      "7": "BAT_ADC",
+      "8": "ESP_EN",
+      "9": "SD_DETECT_N",
+      "10": "CHARGE_N",
+      "11": "KEY_VOL_DOWN_N",
+      "12": "KEY_VOL_UP_N",
+      "13": "KEY_PREV_N",
+      "14": "KEY_NEXT_N",
+      "15": "KEY_PLAY_N",
+      "16": null,
+      "17": null,
+      "18": null,
+      "19": null,
+      "20": null,
+      "21": "ESP_BOOT_N",
+      "22": "BAT_SENSE_EN",
+      "23": null,
+      "24": null,
+      "25": null,
+      "26": null,
+      "27": "GND",
+      "28": null,
+      "29": null,
+      "32": "SD_MISO",
+      "33": "LED_STATUS",
+      "34": "SD_CS",
+      "35": "UART_RX",
+      "36": "UART_TX",
+      "37": null
+    }
+  },
+  {
+    "reference": "C8",
+    "value": "10u 10V X5R",
+    "library_id": "Device:C",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "sheet": "controller",
+    "qualification": "candidate",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "C9",
+    "value": "100n 16V X7R",
+    "library_id": "Device:C",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "sheet": "controller",
+    "qualification": "candidate",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "R8",
+    "value": "10k 1%",
+    "library_id": "Device:R",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "controller",
+    "qualification": "candidate",
+    "pins": {
+      "1": "+3V3",
+      "2": "ESP_EN"
+    }
+  },
+  {
+    "reference": "C10",
+    "value": "1u 10V X7R",
+    "library_id": "Device:C",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "sheet": "controller",
+    "qualification": "candidate",
+    "pins": {
+      "1": "ESP_EN",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "R9",
+    "value": "10k 1%",
+    "library_id": "Device:R",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "controller",
+    "qualification": "candidate",
+    "pins": {
+      "1": "+3V3",
+      "2": "ESP_BOOT_N"
+    }
+  },
+  {
+    "reference": "J3",
+    "value": "3.3V UART JIG / NO VBUS",
+    "library_id": "Connector_Generic:Conn_01x06",
+    "mpn": "",
+    "footprint": "",
+    "sheet": "controller",
+    "qualification": "OPEN: pogo contact footprint; no fitted header",
+    "pins": {
+      "1": "GND",
+      "2": "+3V3",
+      "3": "UART_RX",
+      "4": "UART_TX",
+      "5": "ESP_EN",
+      "6": "ESP_BOOT_N"
+    }
+  },
+  {
+    "reference": "R10",
+    "value": "10k 1%",
+    "library_id": "Device:R",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "controller",
+    "qualification": "candidate",
+    "pins": {
+      "1": "+3V3",
+      "2": "CHARGE_N"
+    }
+  },
+  {
+    "reference": "R11",
+    "value": "10k 1%",
+    "library_id": "Device:R",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "controller",
+    "qualification": "candidate",
+    "pins": {
+      "1": "+3V3",
+      "2": "USB_PGOOD_N"
+    }
+  },
+  {
+    "reference": "Q1",
+    "value": "BSS84,215",
+    "library_id": "Transistor_FET:BSS84",
+    "mpn": "BSS84,215",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "sheet": "controller",
+    "qualification": "candidate",
+    "pins": {
+      "1": "SENSE_GATE",
+      "2": "VBAT_PROTECTED",
+      "3": "VBAT_SENSE_SW"
+    }
+  },
+  {
+    "reference": "Q2",
+    "value": "2N7002,215",
+    "library_id": "Transistor_FET:2N7002",
+    "mpn": "2N7002,215",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "sheet": "controller",
+    "qualification": "candidate",
+    "pins": {
+      "1": "BAT_SENSE_EN",
+      "2": "GND",
+      "3": "SENSE_GATE"
+    }
+  },
+  {
+    "reference": "R26",
+    "value": "1M 1%",
+    "library_id": "Device:R",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "controller",
+    "qualification": "candidate",
+    "pins": {
+      "1": "VBAT_PROTECTED",
+      "2": "SENSE_GATE"
+    }
+  },
+  {
+    "reference": "R27",
+    "value": "100k 1%",
+    "library_id": "Device:R",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "controller",
+    "qualification": "candidate",
+    "pins": {
+      "1": "BAT_SENSE_EN",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "R28",
+    "value": "100k 1%",
+    "library_id": "Device:R",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "controller",
+    "qualification": "candidate",
+    "pins": {
+      "1": "VBAT_SENSE_SW",
+      "2": "BAT_ADC"
+    }
+  },
+  {
+    "reference": "R29",
+    "value": "100k 1%",
+    "library_id": "Device:R",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "controller",
+    "qualification": "candidate",
+    "pins": {
+      "1": "BAT_ADC",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "C18",
+    "value": "100n 16V X7R",
+    "library_id": "Device:C",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "sheet": "controller",
+    "qualification": "candidate",
+    "pins": {
+      "1": "BAT_ADC",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "J5",
+    "value": "DM3D-SF",
+    "library_id": "Hyottoko:DM3D_SF",
+    "mpn": "DM3D-SF",
+    "footprint": "Connector_Card:microSD_HC_Hirose_DM3D-SF",
+    "sheet": "storage_controls",
+    "qualification": "pin map reviewed; procurement and geometry qualification pending",
+    "pins": {
+      "1": "SD_DAT2",
+      "2": "SD_CS",
+      "3": "SD_MOSI",
+      "4": "+3V3",
+      "5": "SD_SCK",
+      "6": "GND",
+      "7": "SD_MISO",
+      "8": "SD_DAT1",
+      "SH": "GND",
+      "9": "SD_DETECT_N",
+      "10": "GND"
+    }
+  },
+  {
+    "reference": "R12",
+    "value": "22R",
+    "library_id": "Device:R",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "candidate",
+    "pins": {
+      "1": "SD_SCK_MCU",
+      "2": "SD_SCK"
+    }
+  },
+  {
+    "reference": "R13",
+    "value": "22R",
+    "library_id": "Device:R",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "candidate",
+    "pins": {
+      "1": "SD_MOSI_MCU",
+      "2": "SD_MOSI"
+    }
+  },
+  {
+    "reference": "C11",
+    "value": "10u 10V X5R",
+    "library_id": "Device:C",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "sheet": "storage_controls",
+    "qualification": "candidate",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "C12",
+    "value": "100n 16V X7R",
+    "library_id": "Device:C",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "candidate",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "R25",
+    "value": "10k 1%",
+    "library_id": "Device:R",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "candidate",
+    "pins": {
+      "1": "+3V3",
+      "2": "SD_MOSI"
+    }
+  },
+  {
+    "reference": "R14",
+    "value": "10k 1%",
+    "library_id": "Device:R",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "candidate",
+    "pins": {
+      "1": "+3V3",
+      "2": "SD_CS"
+    }
+  },
+  {
+    "reference": "R15",
+    "value": "10k 1%",
+    "library_id": "Device:R",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "candidate",
+    "pins": {
+      "1": "+3V3",
+      "2": "SD_MISO"
+    }
+  },
+  {
+    "reference": "R16",
+    "value": "10k 1%",
+    "library_id": "Device:R",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "candidate",
+    "pins": {
+      "1": "+3V3",
+      "2": "SD_DAT1"
+    }
+  },
+  {
+    "reference": "R17",
+    "value": "10k 1%",
+    "library_id": "Device:R",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "candidate",
+    "pins": {
+      "1": "+3V3",
+      "2": "SD_DAT2"
+    }
+  },
+  {
+    "reference": "R18",
+    "value": "10k 1%",
+    "library_id": "Device:R",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "candidate",
+    "pins": {
+      "1": "+3V3",
+      "2": "SD_DETECT_N"
+    }
+  },
+  {
+    "reference": "SW3",
+    "value": "PREV / MPN OPEN",
+    "library_id": "Switch:SW_Push",
+    "mpn": "",
+    "footprint": "",
+    "sheet": "storage_controls",
+    "qualification": "OPEN: low-profile physical button",
+    "pins": {
+      "1": "KEY_PREV_N",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "R19",
+    "value": "10k 1%",
+    "library_id": "Device:R",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "candidate",
+    "pins": {
+      "1": "+3V3",
+      "2": "KEY_PREV_N"
+    }
+  },
+  {
+    "reference": "C13",
+    "value": "10n 16V",
+    "library_id": "Device:C",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "candidate",
+    "pins": {
+      "1": "KEY_PREV_N",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "SW4",
+    "value": "NEXT / MPN OPEN",
+    "library_id": "Switch:SW_Push",
+    "mpn": "",
+    "footprint": "",
+    "sheet": "storage_controls",
+    "qualification": "OPEN: low-profile physical button",
+    "pins": {
+      "1": "KEY_NEXT_N",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "R20",
+    "value": "10k 1%",
+    "library_id": "Device:R",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "candidate",
+    "pins": {
+      "1": "+3V3",
+      "2": "KEY_NEXT_N"
+    }
+  },
+  {
+    "reference": "C14",
+    "value": "10n 16V",
+    "library_id": "Device:C",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "candidate",
+    "pins": {
+      "1": "KEY_NEXT_N",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "SW5",
+    "value": "PLAY / PAIR / MPN OPEN",
+    "library_id": "Switch:SW_Push",
+    "mpn": "",
+    "footprint": "",
+    "sheet": "storage_controls",
+    "qualification": "OPEN: low-profile physical button",
+    "pins": {
+      "1": "KEY_PLAY_N",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "R21",
+    "value": "10k 1%",
+    "library_id": "Device:R",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "candidate",
+    "pins": {
+      "1": "+3V3",
+      "2": "KEY_PLAY_N"
+    }
+  },
+  {
+    "reference": "C15",
+    "value": "10n 16V",
+    "library_id": "Device:C",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "candidate",
+    "pins": {
+      "1": "KEY_PLAY_N",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "SW6",
+    "value": "VOL- / MPN OPEN",
+    "library_id": "Switch:SW_Push",
+    "mpn": "",
+    "footprint": "",
+    "sheet": "storage_controls",
+    "qualification": "OPEN: low-profile physical button",
+    "pins": {
+      "1": "KEY_VOL_DOWN_N",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "R22",
+    "value": "10k 1%",
+    "library_id": "Device:R",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "candidate",
+    "pins": {
+      "1": "+3V3",
+      "2": "KEY_VOL_DOWN_N"
+    }
+  },
+  {
+    "reference": "C16",
+    "value": "10n 16V",
+    "library_id": "Device:C",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "candidate",
+    "pins": {
+      "1": "KEY_VOL_DOWN_N",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "SW7",
+    "value": "VOL+ / MPN OPEN",
+    "library_id": "Switch:SW_Push",
+    "mpn": "",
+    "footprint": "",
+    "sheet": "storage_controls",
+    "qualification": "OPEN: low-profile physical button",
+    "pins": {
+      "1": "KEY_VOL_UP_N",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "R23",
+    "value": "10k 1%",
+    "library_id": "Device:R",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "candidate",
+    "pins": {
+      "1": "+3V3",
+      "2": "KEY_VOL_UP_N"
+    }
+  },
+  {
+    "reference": "C17",
+    "value": "10n 16V",
+    "library_id": "Device:C",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "candidate",
+    "pins": {
+      "1": "KEY_VOL_UP_N",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "R24",
+    "value": "2.2k 1%",
+    "library_id": "Device:R",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "candidate",
+    "pins": {
+      "1": "LED_STATUS",
+      "2": "LED_ANODE"
+    }
+  },
+  {
+    "reference": "D1",
+    "value": "STATUS LED / low-current",
+    "library_id": "Device:LED",
+    "mpn": "",
+    "footprint": "LED_SMD:LED_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "OPEN: LED MPN and lightpipe",
+    "pins": {
+      "1": "GND",
+      "2": "LED_ANODE"
+    }
+  }
+]

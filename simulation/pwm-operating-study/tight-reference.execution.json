@@ -1,0 +1,23 @@
+{
+  "deck": "/Users/aldnsnk/Documents/dev/hyottoko-player/simulation/pwm-operating-study/tight-reference.cir",
+  "deck_sha256": "06cb796c7e662184a6d780b909fd489131ce721ccd04280f68c607fd6ba398f5",
+  "engine": "/Applications/KiCad/KiCad.app/Contents/Frameworks/libngspice.0.dylib",
+  "engine_sha256": "8f1f7fc039c97666d09fcaefe35500710f74238f1e01d2de1fe20a82e06f4b71",
+  "elapsed_s": 409.661487416,
+  "command_status": {
+    "load": 0,
+    "run": 0,
+    "write": 0
+  },
+  "controlled_exit_events": [],
+  "error_messages": [],
+  "output_exists": true,
+  "output_sha256": "fdf72be1ca94cca553429f2bd07485d68fc56a500c40f4bfd6b6bbe0901bfb5d",
+  "vectors": [
+    "v(VSYS)",
+    "v(OUT)",
+    "i(L_POWER)",
+    "i(V_BAT)"
+  ],
+  "scope": "Execution evidence only; output acceptance and model applicability require separate review"
+}

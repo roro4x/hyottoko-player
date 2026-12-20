@@ -1,0 +1,5596 @@
+{
+  "status": "FIVE_SIDE_SCREWS_CONDITIONAL_GEOMETRY_PASS",
+  "design_ready": false,
+  "print_ready": false,
+  "main_pcb_modified": false,
+  "battery_bom_selected": false,
+  "strength_qualified": false,
+  "case_outer_mm": [
+    86,
+    54.7,
+    4.9
+  ],
+  "panel_mm": 0.4,
+  "screw_count": 5,
+  "object_count": 106,
+  "battery_body_bbox_mm": [
+    50.1,
+    -50.5,
+    0.65,
+    81.1,
+    -8.0,
+    4.15
+  ],
+  "battery_body_measurement_force_gf": 300,
+  "battery_free_state_envelope_qualified": false,
+  "boss_battery_gaps_mm": [
+    45.1,
+    3.0066592756745814,
+    0.19999999999999574,
+    0.20000000000000284,
+    0.20000000000000284
+  ],
+  "seating_contact_areas_mm2": [
+    1.3744467859427656,
+    1.3744467859427647,
+    1.3744467860068545,
+    1.3744467859231482,
+    1.3744467859231455
+  ],
+  "new_boss_end_mm": 4.7,
+  "tip_end_min_margin_scenario_mm": 0.28,
+  "length_plus_minus_0p25_is_supplier_spec": false,
+  "thread_major_void_is_pilot_drill": false,
+  "wire_reserve_diameter_mm": 1.2,
+  "wire_reserve_centerline_lengths_mm": [
+    70.87875959474385,
+    70.87875959474385
+  ],
+  "wire_reserve_is_actual_selected_cable": false,
+  "wire_reserve_transition_to_J2_present": false,
+  "case_and_new_body_checks": [
+    {
+      "a": "SW3PrintedPusher",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW3PrintedPusher",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW3PrintedPusher",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW3PrintedPusher",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW3PrintedPusher",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW3PrintedPusher",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW3PrintedPusher",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW3PrintedPusher",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW3PrintedPusher",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW3PrintedPusher",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW4PrintedPusher",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW4PrintedPusher",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW4PrintedPusher",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW4PrintedPusher",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW4PrintedPusher",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW4PrintedPusher",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW4PrintedPusher",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW4PrintedPusher",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW4PrintedPusher",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW4PrintedPusher",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW5PrintedPusher",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW5PrintedPusher",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW5PrintedPusher",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW5PrintedPusher",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW5PrintedPusher",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW5PrintedPusher",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW5PrintedPusher",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW5PrintedPusher",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW5PrintedPusher",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW5PrintedPusher",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW6PrintedPusher",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW6PrintedPusher",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW6PrintedPusher",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW6PrintedPusher",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW6PrintedPusher",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW6PrintedPusher",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW6PrintedPusher",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW6PrintedPusher",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW6PrintedPusher",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW6PrintedPusher",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW7PrintedPusher",
+      "b": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW7PrintedPusher",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW7PrintedPusher",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW7PrintedPusher",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW7PrintedPusher",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW7PrintedPusher",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW7PrintedPusher",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW7PrintedPusher",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW7PrintedPusher",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW7PrintedPusher",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "NominalUSB4500",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "DiagnosticPCB_WithNotch",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "U1Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "J5Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "SW1Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "J2Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "U2Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C1Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C2Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C20Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C3Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R3Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R4Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R31Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R5Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R6Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R30Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C8Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C9Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C10Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R8Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R9Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R25Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R12Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R13Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C12Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C11Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R14Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R15Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R16Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R17Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R18Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "Q1Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C18Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R28Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R29Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R26Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R27Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R1Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R2Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R10Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R11Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "Q2Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R19Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R20Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R21Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R22Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R23Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C13Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C14Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C15Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C17Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "D1Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R24Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C16Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "U3Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "L1Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C4Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C19Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C6Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C7Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C5Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R7Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "U901Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "U902Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "U903Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "U904Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "D901Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "J902Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C901Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C902Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C903Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C904Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C905Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R901Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R902Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R903Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R904Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R905Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R906Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R907Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R908Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R909Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "SW3Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "SW4Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "SW5Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "SW6Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "SW7Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "LocalBareMaskPatch1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "LocalBareMaskPatch2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "LocalBareMaskPatch3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "NominalUSB4500",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "DiagnosticPCB_WithNotch",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "U1Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "J5Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "SW1Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "J2Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "U2Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C1Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C2Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C20Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C3Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R3Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R4Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R31Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R5Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R6Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R30Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C8Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C9Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C10Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R8Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R9Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R25Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R12Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R13Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C12Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C11Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R14Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R15Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R16Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R17Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R18Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "Q1Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C18Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R28Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R29Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R26Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R27Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R1Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R2Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R10Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R11Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "Q2Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R19Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R20Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R21Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R22Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R23Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C13Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C14Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C15Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C17Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "D1Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R24Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C16Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "U3Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "L1Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C4Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C19Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C6Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C7Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C5Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R7Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "U901Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "U902Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "U903Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "U904Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "D901Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "J902Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C901Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C902Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C903Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C904Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C905Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R901Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R902Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R903Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R904Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R905Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R906Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R907Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R908Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R909Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "SW3Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "SW4Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "SW5Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "SW6Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "SW7Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "LocalBareMaskPatch1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "LocalBareMaskPatch2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "LocalBareMaskPatch3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "NominalUSB4500",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "NominalUSB4500",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "NominalUSB4500",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "NominalUSB4500",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "NominalUSB4500",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "NominalUSB4500",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "NominalUSB4500",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "NominalUSB4500",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "DiagnosticPCB_WithNotch",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "DiagnosticPCB_WithNotch",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "DiagnosticPCB_WithNotch",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "DiagnosticPCB_WithNotch",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "DiagnosticPCB_WithNotch",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "DiagnosticPCB_WithNotch",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "DiagnosticPCB_WithNotch",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "DiagnosticPCB_WithNotch",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U1Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U1Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U1Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U1Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U1Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U1Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U1Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U1Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "J5Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "J5Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "J5Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "J5Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "J5Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "J5Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "J5Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "J5Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW1Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW1Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW1Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW1Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW1Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW1Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW1Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW1Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "J2Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "J2Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "J2Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "J2Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "J2Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "J2Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "J2Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "J2Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U2Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U2Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U2Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U2Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U2Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U2Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U2Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U2Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C1Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C1Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C1Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C1Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C1Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C1Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C1Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C1Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C2Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C2Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C2Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C2Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C2Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C2Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C2Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C2Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C20Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C20Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C20Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C20Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C20Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C20Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C20Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C20Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C3Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C3Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C3Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C3Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C3Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C3Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C3Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C3Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R3Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R3Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R3Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R3Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R3Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R3Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R3Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R3Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R4Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R4Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R4Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R4Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R4Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R4Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R4Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R4Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R31Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R31Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R31Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R31Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R31Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R31Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R31Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R31Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R5Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R5Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R5Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R5Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R5Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R5Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R5Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R5Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R6Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R6Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R6Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R6Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R6Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R6Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R6Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R6Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R30Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R30Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R30Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R30Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R30Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R30Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R30Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R30Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C8Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C8Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C8Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C8Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C8Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C8Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C8Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C8Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C9Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C9Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C9Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C9Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C9Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C9Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C9Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C9Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C10Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C10Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C10Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C10Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C10Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C10Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C10Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C10Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R8Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R8Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R8Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R8Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R8Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R8Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R8Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R8Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R9Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R9Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R9Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R9Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R9Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R9Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R9Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R9Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R25Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R25Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R25Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R25Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R25Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R25Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R25Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R25Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R12Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R12Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R12Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R12Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R12Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R12Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R12Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R12Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R13Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R13Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R13Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R13Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R13Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R13Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R13Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R13Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C12Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C12Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C12Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C12Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C12Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C12Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C12Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C12Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C11Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C11Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C11Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C11Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C11Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C11Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C11Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C11Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R14Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R14Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R14Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R14Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R14Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R14Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R14Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R14Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R15Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R15Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R15Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R15Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R15Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R15Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R15Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R15Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R16Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R16Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R16Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R16Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R16Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R16Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R16Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R16Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R17Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R17Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R17Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R17Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R17Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R17Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R17Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R17Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R18Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R18Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R18Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R18Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R18Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R18Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R18Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R18Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "Q1Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "Q1Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "Q1Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "Q1Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "Q1Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "Q1Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "Q1Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "Q1Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C18Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C18Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C18Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C18Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C18Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C18Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C18Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C18Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R28Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R28Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R28Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R28Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R28Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R28Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R28Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R28Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R29Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R29Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R29Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R29Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R29Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R29Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R29Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R29Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R26Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R26Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R26Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R26Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R26Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R26Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R26Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R26Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R27Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R27Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R27Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R27Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R27Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R27Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R27Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R27Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R1Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R1Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R1Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R1Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R1Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R1Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R1Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R1Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R2Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R2Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R2Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R2Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R2Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R2Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R2Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R2Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R10Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R10Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R10Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R10Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R10Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R10Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R10Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R10Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R11Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R11Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R11Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R11Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R11Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R11Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R11Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R11Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "Q2Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "Q2Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "Q2Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "Q2Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "Q2Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "Q2Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "Q2Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "Q2Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R19Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R19Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R19Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R19Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R19Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R19Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R19Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R19Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R20Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R20Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R20Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R20Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R20Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R20Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R20Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R20Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R21Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R21Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R21Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R21Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R21Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R21Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R21Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R21Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R22Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R22Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R22Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R22Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R22Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R22Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R22Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R22Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R23Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R23Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R23Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R23Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R23Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R23Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R23Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R23Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C13Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C13Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C13Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C13Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C13Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C13Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C13Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C13Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C14Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C14Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C14Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C14Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C14Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C14Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C14Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C14Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C15Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C15Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C15Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C15Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C15Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C15Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C15Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C15Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C17Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C17Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C17Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C17Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C17Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C17Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C17Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C17Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "D1Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "D1Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "D1Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "D1Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "D1Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "D1Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "D1Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "D1Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R24Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R24Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R24Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R24Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R24Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R24Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R24Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R24Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C16Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C16Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C16Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C16Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C16Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C16Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C16Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C16Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U3Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U3Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U3Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U3Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U3Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U3Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U3Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U3Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "L1Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "L1Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "L1Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "L1Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "L1Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "L1Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "L1Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "L1Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C4Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C4Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C4Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C4Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C4Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C4Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C4Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C4Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C19Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C19Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C19Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C19Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C19Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C19Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C19Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C19Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C6Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C6Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C6Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C6Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C6Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C6Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C6Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C6Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C7Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C7Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C7Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C7Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C7Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C7Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C7Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C7Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C5Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C5Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C5Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C5Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C5Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C5Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C5Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C5Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R7Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R7Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R7Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R7Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R7Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R7Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R7Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R7Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U901Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U901Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U901Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U901Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U901Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U901Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U901Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U901Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U902Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U902Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U902Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U902Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U902Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U902Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U902Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U902Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U903Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U903Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U903Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U903Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U903Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U903Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U903Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U903Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U904Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U904Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U904Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U904Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U904Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U904Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U904Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U904Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "D901Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "D901Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "D901Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "D901Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "D901Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "D901Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "D901Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "D901Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "J902Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "J902Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "J902Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "J902Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "J902Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "J902Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "J902Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "J902Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C901Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C901Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C901Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C901Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C901Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C901Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C901Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C901Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C902Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C902Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C902Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C902Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C902Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C902Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C902Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C902Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C903Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C903Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C903Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C903Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C903Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C903Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C903Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C903Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C904Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C904Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C904Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C904Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C904Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C904Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C904Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C904Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C905Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C905Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C905Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C905Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C905Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C905Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C905Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C905Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R901Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R901Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R901Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R901Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R901Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R901Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R901Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R901Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R902Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R902Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R902Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R902Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R902Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R902Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R902Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R902Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R903Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R903Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R903Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R903Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R903Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R903Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R903Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R903Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R904Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R904Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R904Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R904Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R904Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R904Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R904Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R904Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R905Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R905Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R905Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R905Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R905Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R905Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R905Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R905Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R906Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R906Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R906Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R906Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R906Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R906Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R906Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R906Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R907Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R907Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R907Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R907Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R907Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R907Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R907Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R907Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R908Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R908Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R908Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R908Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R908Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R908Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R908Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R908Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R909Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R909Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R909Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R909Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R909Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R909Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R909Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R909Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW3Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW3Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW3Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW3Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW3Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW3Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW3Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW3Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW4Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW4Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW4Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW4Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW4Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW4Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW4Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW4Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW5Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW5Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW5Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW5Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW5Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW5Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW5Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW5Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW6Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW6Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW6Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW6Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW6Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW6Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW6Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW6Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW7Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW7Envelope",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW7Envelope",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW7Envelope",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW7Envelope",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW7Envelope",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW7Envelope",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW7Envelope",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "LocalBareMaskPatch1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "LocalBareMaskPatch2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "LocalBareMaskPatch3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LocalBareMaskPatch1",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LocalBareMaskPatch1",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LocalBareMaskPatch1",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LocalBareMaskPatch1",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LocalBareMaskPatch1",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LocalBareMaskPatch1",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LocalBareMaskPatch1",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LocalBareMaskPatch2",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LocalBareMaskPatch2",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LocalBareMaskPatch2",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LocalBareMaskPatch2",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LocalBareMaskPatch2",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LocalBareMaskPatch2",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LocalBareMaskPatch2",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LocalBareMaskPatch3",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LocalBareMaskPatch3",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LocalBareMaskPatch3",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LocalBareMaskPatch3",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LocalBareMaskPatch3",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LocalBareMaskPatch3",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LocalBareMaskPatch3",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LeftHorizontalScrew",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LeftHorizontalScrew",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LeftHorizontalScrew",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LeftHorizontalScrew",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LeftHorizontalScrew",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LeftHorizontalScrew",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "FrontHorizontalScrew",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "FrontHorizontalScrew",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "FrontHorizontalScrew",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "FrontHorizontalScrew",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "FrontHorizontalScrew",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "RearHorizontalScrew",
+      "b": "RightFrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "RearHorizontalScrew",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "RearHorizontalScrew",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "RearHorizontalScrew",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "RightFrontHorizontalScrew",
+      "b": "RightRearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "RightFrontHorizontalScrew",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "RightFrontHorizontalScrew",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "RightRearHorizontalScrew",
+      "b": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "RightRearHorizontalScrew",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LeadRoutingReserve1",
+      "b": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    }
+  ],
+  "case_conflicts": [],
+  "head_length_endpoint_checks": [
+    {
+      "name": "Left",
+      "head_mm": 2.3,
+      "length_scenario_mm": 3.75,
+      "max_intersection_mm3": 0.0
+    },
+    {
+      "name": "Left",
+      "head_mm": 2.06,
+      "length_scenario_mm": 4.25,
+      "max_intersection_mm3": 0.0
+    },
+    {
+      "name": "Front",
+      "head_mm": 2.3,
+      "length_scenario_mm": 3.75,
+      "max_intersection_mm3": 0.0
+    },
+    {
+      "name": "Front",
+      "head_mm": 2.06,
+      "length_scenario_mm": 4.25,
+      "max_intersection_mm3": 0.0
+    },
+    {
+      "name": "Rear",
+      "head_mm": 2.3,
+      "length_scenario_mm": 3.75,
+      "max_intersection_mm3": 0.0
+    },
+    {
+      "name": "Rear",
+      "head_mm": 2.06,
+      "length_scenario_mm": 4.25,
+      "max_intersection_mm3": 0.0
+    },
+    {
+      "name": "RightFront",
+      "head_mm": 2.3,
+      "length_scenario_mm": 3.75,
+      "max_intersection_mm3": 0.0
+    },
+    {
+      "name": "RightFront",
+      "head_mm": 2.06,
+      "length_scenario_mm": 4.25,
+      "max_intersection_mm3": 0.0
+    },
+    {
+      "name": "RightRear",
+      "head_mm": 2.3,
+      "length_scenario_mm": 3.75,
+      "max_intersection_mm3": 0.0
+    },
+    {
+      "name": "RightRear",
+      "head_mm": 2.06,
+      "length_scenario_mm": 4.25,
+      "max_intersection_mm3": 0.0
+    }
+  ],
+  "panel_boolean_checks": [
+    {
+      "panel": "Lower",
+      "added_mm3": 0.0,
+      "removed_mm3": 0.0
+    },
+    {
+      "panel": "Upper",
+      "added_mm3": 0.0,
+      "removed_mm3": 0.0
+    }
+  ],
+  "opening_sweep_lift_interval_mm": [
+    0,
+    5
+  ],
+  "opening_coverage_checks": [
+    {
+      "name": "UpperShell",
+      "uncovered_mm3": 0.0
+    },
+    {
+      "name": "SW3PrintedPusher",
+      "uncovered_mm3": 0.0
+    },
+    {
+      "name": "SW4PrintedPusher",
+      "uncovered_mm3": 0.0
+    },
+    {
+      "name": "SW5PrintedPusher",
+      "uncovered_mm3": 0.0
+    },
+    {
+      "name": "SW6PrintedPusher",
+      "uncovered_mm3": 0.0
+    },
+    {
+      "name": "SW7PrintedPusher",
+      "uncovered_mm3": 0.0
+    }
+  ],
+  "opening_swept_cover_checks": [
+    {
+      "name": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "NominalUSB4500",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "DiagnosticPCB_WithNotch",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "U1Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "J5Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "SW1Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "J2Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "U2Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "C1Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "C2Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "C20Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "C3Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "R3Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "R4Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "R31Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "R5Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "R6Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "R30Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "C8Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "C9Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "C10Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "R8Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "R9Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "R25Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "R12Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "R13Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "C12Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "C11Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "R14Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "R15Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "R16Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "R17Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "R18Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Q1Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "C18Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "R28Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "R29Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "R26Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "R27Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "R1Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "R2Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "R10Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "R11Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Q2Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "R19Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "R20Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "R21Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "R22Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "R23Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "C13Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "C14Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "C15Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "C17Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "D1Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "R24Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "C16Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "U3Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "L1Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "C4Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "C19Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "C6Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "C7Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "C5Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "R7Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "U901Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "U902Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "U903Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "U904Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "D901Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "J902Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "C901Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "C902Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "C903Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "C904Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "C905Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "R901Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "R902Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "R903Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "R904Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "R905Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "R906Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "R907Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "R908Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "R909Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "SW3Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "SW4Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "SW5Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "SW6Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "SW7Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "LocalBareMaskPatch1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "LocalBareMaskPatch2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "LocalBareMaskPatch3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "LeadRoutingReserve1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "LeadRoutingReserve2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "InsertedSDConditional",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "SDWithdrawalConditional",
+      "intersection_mm3": 0.0
+    }
+  ],
+  "continuous_opening_proof_scope": "All saved lid and five pushers within conservative vertical prism cover; +Z translation0..5mm after all five screws removed. Zero positive intersection allows exact face contact. Conditional nominal geometry only; no print tolerance or screwdriver sweep proof.",
+  "limits": [
+    "Body max dimensions measured under300gf, not free-state swelling clearance",
+    "Actual battery320mA limit, charger103mA profile and temperature range require electrical review",
+    "AWG24 factory leads and JST SYP housing do not directly match board ACH; transition absent",
+    "M1.2 thread pullout, torque, PETG creep and0.4mm panel stiffness remain unqualified",
+    "Diagnostic USB PCB notch only; authoritative PCB/copper unchanged",
+    "PCB upper retention, pusher strokes, SW1 actuator, light path and component maximum models remain open"
+  ],
+  "source_sha256": {
+    "mechanical/build_five_screw_study.py": "22bb424dfaa0d7ed1562d2cd67bed209c7ed85e4b596e93a20c746e8727dfe60",
+    "mechanical/side-fastener-study/side-fastener-study.FCStd": "9d714ab3fb4355ca065052eb628cbcc0aa63f3228fb115137f3bd0bfbbd7422a",
+    "mechanical/five-screw-case-study/battery-candidate.json": "36526d83a1dd7e688d6c22cfd6a91153f2056e79c2b0a1cb1d9832e1fdb9cb65",
+    "mechanical/side-fastener-study/fastener-source.json": "fdd64d0dd1727ca5132f59b55ebd3cff285a1130171a0594677e5d4145e055e2"
+  },
+  "artifact_sha256": {
+    "mechanical/five-screw-case-study/five-screw-study.FCStd": "0fa9a6b2096a6a908c1b2dd47853414d16517ea51640aee11fcac779dfea7f71",
+    "mechanical/five-screw-case-study/lower-five-screws-DRAFT.step": "4c7a98b4ee27687d75b9eac5a46957b5d00636e2648ea7d28c71a5fbcf1de2a2",
+    "mechanical/five-screw-case-study/lower-five-screws-DRAFT.stl": "b031b1fd6019679b71d9b21d6b4ceee3715f1c224a7cd4180e07d5e66377f46e",
+    "mechanical/five-screw-case-study/upper-five-screws-DRAFT.step": "135754fefaa2aae8722bef9941d0b9f4da97762ff73e1b537fad8a81065c9992",
+    "mechanical/five-screw-case-study/upper-five-screws-DRAFT.stl": "3823902b0d1217795e0d3b264319f547bf0d9936d53b29790be633ab5f781245",
+    "mechanical/five-screw-case-study/scene-mesh.json": "3fa813e1484690bf404f28d9a5db4812b6fc88e9ea2dbc5f89c325fb161fc75f"
+  }
+}

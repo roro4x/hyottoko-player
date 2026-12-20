@@ -1,0 +1,307 @@
+[
+  {
+    "reference": "U201",
+    "value": "TLV320AIC3206IRSBR",
+    "mpn": "TLV320AIC3206IRSBR",
+    "footprint": "Hyottoko:WQFN_TI_RSB0040B",
+    "qualification": "Candidate; RSB pin map reviewed; full integration pending",
+    "pins": {
+      "1": "GND",
+      "2": "GND",
+      "3": "AUDIO_RESET_N",
+      "4": "AUDIO_GPIO_UNUSED",
+      "5": "GND",
+      "6": "I2S_BCLK",
+      "7": "I2S_LRCLK",
+      "8": "I2S_DOUT",
+      "9": null,
+      "10": "+3V3",
+      "11": "GND",
+      "12": "GND",
+      "13": "I2C_SCL",
+      "14": "I2C_SDA",
+      "15": null,
+      "16": "GND",
+      "17": "AUDIO_ANALOG_UNUSED",
+      "18": "AUDIO_ANALOG_UNUSED",
+      "19": "AUDIO_ANALOG_UNUSED",
+      "20": "AUDIO_ANALOG_UNUSED",
+      "21": "GND",
+      "22": "AUDIO_REF",
+      "23": null,
+      "24": "AUDIO_ANALOG_UNUSED",
+      "25": "AUDIO_ANALOG_UNUSED",
+      "26": null,
+      "27": null,
+      "28": "HP_SENSE",
+      "29": "+1V8_AUDIO",
+      "30": "+3V3",
+      "31": "HP_L",
+      "32": "+1V8_AUDIO",
+      "33": "HP_R",
+      "34": null,
+      "35": "AUDIO_VNEG",
+      "36": "AUDIO_FLY_N",
+      "37": "GND",
+      "38": "AUDIO_FLY_P",
+      "39": "+1V8_AUDIO",
+      "40": "+1V8_AUDIO",
+      "41": "GND"
+    }
+  },
+  {
+    "reference": "U202",
+    "value": "TPS7A2018PDBVR",
+    "mpn": "TPS7A2018PDBVR",
+    "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+    "qualification": "Candidate; RF supplier under order; thermal review pending",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND",
+      "3": "+3V3",
+      "4": null,
+      "5": "+1V8_AUDIO"
+    }
+  },
+  {
+    "reference": "C201",
+    "value": "4.7u 10V X7R",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "qualification": "MPN qualification pending",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "C202",
+    "value": "4.7u 10V X7R",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "qualification": "MPN qualification pending",
+    "pins": {
+      "1": "+1V8_AUDIO",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "C203",
+    "value": "100n 10V X7R",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "qualification": "MPN qualification pending",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "C204",
+    "value": "100n 10V X7R",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "qualification": "MPN qualification pending",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "C205",
+    "value": "100n 10V X7R",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "qualification": "MPN qualification pending",
+    "pins": {
+      "1": "+1V8_AUDIO",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "C206",
+    "value": "100n 10V X7R",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "qualification": "MPN qualification pending",
+    "pins": {
+      "1": "+1V8_AUDIO",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "C207",
+    "value": "100n 10V X7R",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "qualification": "MPN qualification pending",
+    "pins": {
+      "1": "+1V8_AUDIO",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "C208",
+    "value": "100n 10V X7R",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "qualification": "MPN qualification pending",
+    "pins": {
+      "1": "+1V8_AUDIO",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "C209",
+    "value": "10u 10V X7R / CP",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "qualification": "MPN qualification pending",
+    "pins": {
+      "1": "+1V8_AUDIO",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "C210",
+    "value": "2.2u 10V X7R / FLY",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "qualification": "MPN qualification pending",
+    "pins": {
+      "1": "AUDIO_FLY_P",
+      "2": "AUDIO_FLY_N"
+    }
+  },
+  {
+    "reference": "C211",
+    "value": "2.2u 10V X7R / HOLD",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "qualification": "MPN qualification pending",
+    "pins": {
+      "1": "AUDIO_VNEG",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "C212",
+    "value": "10u 10V X7R / REF",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "qualification": "MPN qualification pending",
+    "pins": {
+      "1": "AUDIO_REF",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "C213",
+    "value": "100n 10V X7R",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "qualification": "MPN qualification pending",
+    "pins": {
+      "1": "AUDIO_ANALOG_UNUSED",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "R201",
+    "value": "0R / return at jack",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "qualification": "MPN qualification pending",
+    "pins": {
+      "1": "HP_RETURN",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "R202",
+    "value": "0R / Kelvin sense",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "qualification": "MPN qualification pending",
+    "pins": {
+      "1": "HP_SENSE",
+      "2": "HP_RETURN"
+    }
+  },
+  {
+    "reference": "R203",
+    "value": "100k / reset default LOW",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "qualification": "MPN qualification pending",
+    "pins": {
+      "1": "AUDIO_RESET_N",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "R204",
+    "value": "100k / unused GPIO",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "qualification": "MPN qualification pending",
+    "pins": {
+      "1": "AUDIO_GPIO_UNUSED",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "R205",
+    "value": "4.7k / I2C pullup",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "qualification": "MPN qualification pending",
+    "pins": {
+      "1": "I2C_SCL",
+      "2": "+3V3"
+    }
+  },
+  {
+    "reference": "R206",
+    "value": "4.7k / I2C pullup",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "qualification": "MPN qualification pending",
+    "pins": {
+      "1": "I2C_SDA",
+      "2": "+3V3"
+    }
+  },
+  {
+    "reference": "D201",
+    "value": "PESD5V0S2BT,215",
+    "mpn": "PESD5V0S2BT,215",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "qualification": "Candidate; AN-CHIP under order MOQ50; device ESD rating does not certify assembled player",
+    "pins": {
+      "1": "HP_L",
+      "2": "HP_R",
+      "3": "GND"
+    }
+  },
+  {
+    "reference": "#FLG201",
+    "value": "PWR_FLAG",
+    "mpn": "",
+    "footprint": "",
+    "qualification": "MPN qualification pending",
+    "pins": {
+      "1": "+3V3"
+    }
+  },
+  {
+    "reference": "#FLG202",
+    "value": "PWR_FLAG",
+    "mpn": "",
+    "footprint": "",
+    "qualification": "MPN qualification pending",
+    "pins": {
+      "1": "GND"
+    }
+  }
+]

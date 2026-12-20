@@ -1,0 +1,440 @@
+{
+  "status": "NATIVE_VARIANT_GRAPH_AND_DRC_REVIEWED",
+  "design_ready": false,
+  "fabrication_ready": false,
+  "variants": [
+    {
+      "name": "oem-edge",
+      "complete_nets": 50,
+      "active_physical_pads": 300,
+      "graph": [
+        {
+          "net": "+3V3",
+          "physical_pads": 26,
+          "tracks_vias": 105
+        },
+        {
+          "net": "BAT_ADC",
+          "physical_pads": 4,
+          "tracks_vias": 13
+        },
+        {
+          "net": "BAT_SENSE_EN",
+          "physical_pads": 3,
+          "tracks_vias": 30
+        },
+        {
+          "net": "CC1",
+          "physical_pads": 2,
+          "tracks_vias": 10
+        },
+        {
+          "net": "CC2",
+          "physical_pads": 2,
+          "tracks_vias": 32
+        },
+        {
+          "net": "CHARGE_N",
+          "physical_pads": 3,
+          "tracks_vias": 38
+        },
+        {
+          "net": "CHG_DISABLE",
+          "physical_pads": 4,
+          "tracks_vias": 17
+        },
+        {
+          "net": "CHG_ILIM",
+          "physical_pads": 2,
+          "tracks_vias": 10
+        },
+        {
+          "net": "CHG_ISET",
+          "physical_pads": 2,
+          "tracks_vias": 3
+        },
+        {
+          "net": "CHG_TS_BIAS",
+          "physical_pads": 2,
+          "tracks_vias": 7
+        },
+        {
+          "net": "ESP_BOOT_N",
+          "physical_pads": 3,
+          "tracks_vias": 7
+        },
+        {
+          "net": "ESP_EN",
+          "physical_pads": 4,
+          "tracks_vias": 13
+        },
+        {
+          "net": "GND",
+          "physical_pads": 108,
+          "tracks_vias": 199
+        },
+        {
+          "net": "GUARD_NTC",
+          "physical_pads": 4,
+          "tracks_vias": 16
+        },
+        {
+          "net": "KEY_NEXT_N",
+          "physical_pads": 5,
+          "tracks_vias": 37
+        },
+        {
+          "net": "KEY_PLAY_N",
+          "physical_pads": 5,
+          "tracks_vias": 49
+        },
+        {
+          "net": "KEY_PREV_N",
+          "physical_pads": 5,
+          "tracks_vias": 29
+        },
+        {
+          "net": "KEY_VOL_DOWN_N",
+          "physical_pads": 5,
+          "tracks_vias": 38
+        },
+        {
+          "net": "KEY_VOL_UP_N",
+          "physical_pads": 5,
+          "tracks_vias": 43
+        },
+        {
+          "net": "LED_ANODE",
+          "physical_pads": 2,
+          "tracks_vias": 3
+        },
+        {
+          "net": "LED_STATUS",
+          "physical_pads": 2,
+          "tracks_vias": 18
+        },
+        {
+          "net": "REG_EN",
+          "physical_pads": 3,
+          "tracks_vias": 19
+        },
+        {
+          "net": "REG_EN_ON",
+          "physical_pads": 2,
+          "tracks_vias": 8
+        },
+        {
+          "net": "REG_VINA",
+          "physical_pads": 3,
+          "tracks_vias": 4
+        },
+        {
+          "net": "SD_CS",
+          "physical_pads": 3,
+          "tracks_vias": 24
+        },
+        {
+          "net": "SD_DAT1",
+          "physical_pads": 2,
+          "tracks_vias": 9
+        },
+        {
+          "net": "SD_DAT2",
+          "physical_pads": 2,
+          "tracks_vias": 8
+        },
+        {
+          "net": "SD_DETECT_N",
+          "physical_pads": 3,
+          "tracks_vias": 19
+        },
+        {
+          "net": "SD_MISO",
+          "physical_pads": 3,
+          "tracks_vias": 24
+        },
+        {
+          "net": "SD_MOSI",
+          "physical_pads": 3,
+          "tracks_vias": 21
+        },
+        {
+          "net": "SD_MOSI_MCU",
+          "physical_pads": 2,
+          "tracks_vias": 3
+        },
+        {
+          "net": "SD_SCK",
+          "physical_pads": 2,
+          "tracks_vias": 9
+        },
+        {
+          "net": "SD_SCK_MCU",
+          "physical_pads": 2,
+          "tracks_vias": 1
+        },
+        {
+          "net": "SENSE_GATE",
+          "physical_pads": 3,
+          "tracks_vias": 12
+        },
+        {
+          "net": "SW_L1",
+          "physical_pads": 2,
+          "tracks_vias": 3
+        },
+        {
+          "net": "SW_L2",
+          "physical_pads": 2,
+          "tracks_vias": 3
+        },
+        {
+          "net": "TEMP_COLD",
+          "physical_pads": 3,
+          "tracks_vias": 8
+        },
+        {
+          "net": "TEMP_HOT",
+          "physical_pads": 3,
+          "tracks_vias": 12
+        },
+        {
+          "net": "TEMP_READY",
+          "physical_pads": 3,
+          "tracks_vias": 14
+        },
+        {
+          "net": "TEMP_READY_FAST",
+          "physical_pads": 2,
+          "tracks_vias": 6
+        },
+        {
+          "net": "TEMP_REF",
+          "physical_pads": 10,
+          "tracks_vias": 34
+        },
+        {
+          "net": "TEMP_WINDOW_OK",
+          "physical_pads": 4,
+          "tracks_vias": 17
+        },
+        {
+          "net": "UART_RX",
+          "physical_pads": 2,
+          "tracks_vias": 9
+        },
+        {
+          "net": "UART_TX",
+          "physical_pads": 2,
+          "tracks_vias": 9
+        },
+        {
+          "net": "USB_ILIM_MODE",
+          "physical_pads": 2,
+          "tracks_vias": 13
+        },
+        {
+          "net": "USB_PGOOD_N",
+          "physical_pads": 3,
+          "tracks_vias": 43
+        },
+        {
+          "net": "VBAT_PROTECTED",
+          "physical_pads": 7,
+          "tracks_vias": 32
+        },
+        {
+          "net": "VBAT_SENSE_SW",
+          "physical_pads": 2,
+          "tracks_vias": 23
+        },
+        {
+          "net": "VBUS",
+          "physical_pads": 14,
+          "tracks_vias": 46
+        },
+        {
+          "net": "VSYS",
+          "physical_pads": 8,
+          "tracks_vias": 24
+        }
+      ],
+      "changed_track_via_objects": 9,
+      "all_j1_pad_geometry_matches_original": true,
+      "smd_copper_nominal_outside_board_area_mm2": 0,
+      "drc_errors": 0,
+      "drc_warnings": 2,
+      "unconnected": 0,
+      "ground_area_mm2": 1979.595305867162,
+      "antenna_fill_intersection_mm2": 0,
+      "j1_smd_pads": [
+        {
+          "number": "A1",
+          "net": "GND",
+          "bbox_kicad_xy_mm": [
+            43.2,
+            8.45,
+            43.8,
+            9.55
+          ]
+        },
+        {
+          "number": "A4",
+          "net": "VBUS",
+          "bbox_kicad_xy_mm": [
+            42.400000000000006,
+            8.45,
+            43.0,
+            9.55
+          ]
+        },
+        {
+          "number": "A5",
+          "net": "CC1",
+          "bbox_kicad_xy_mm": [
+            41.4,
+            8.45,
+            41.699999999999996,
+            9.55
+          ]
+        },
+        {
+          "number": "A6",
+          "net": "unconnected-(J1-D+-PadA6)",
+          "bbox_kicad_xy_mm": [
+            40.4,
+            8.45,
+            40.699999999999996,
+            9.55
+          ]
+        },
+        {
+          "number": "A7",
+          "net": "unconnected-(J1-D--PadA7)",
+          "bbox_kicad_xy_mm": [
+            39.9,
+            8.45,
+            40.199999999999996,
+            9.55
+          ]
+        },
+        {
+          "number": "A8",
+          "net": "unconnected-(J1-SBU1-PadA8)",
+          "bbox_kicad_xy_mm": [
+            38.9,
+            8.45,
+            39.199999999999996,
+            9.55
+          ]
+        },
+        {
+          "number": "A9",
+          "net": "VBUS",
+          "bbox_kicad_xy_mm": [
+            37.6,
+            8.45,
+            38.199999999999996,
+            9.55
+          ]
+        },
+        {
+          "number": "A12",
+          "net": "GND",
+          "bbox_kicad_xy_mm": [
+            36.800000000000004,
+            8.45,
+            37.4,
+            9.55
+          ]
+        },
+        {
+          "number": "B1",
+          "net": "GND",
+          "bbox_kicad_xy_mm": [
+            36.800000000000004,
+            8.45,
+            37.4,
+            9.55
+          ]
+        },
+        {
+          "number": "B4",
+          "net": "VBUS",
+          "bbox_kicad_xy_mm": [
+            37.6,
+            8.45,
+            38.199999999999996,
+            9.55
+          ]
+        },
+        {
+          "number": "B5",
+          "net": "CC2",
+          "bbox_kicad_xy_mm": [
+            38.4,
+            8.45,
+            38.699999999999996,
+            9.55
+          ]
+        },
+        {
+          "number": "B6",
+          "net": "unconnected-(J1-D+-PadB6)",
+          "bbox_kicad_xy_mm": [
+            39.4,
+            8.45,
+            39.699999999999996,
+            9.55
+          ]
+        },
+        {
+          "number": "B7",
+          "net": "unconnected-(J1-D--PadB7)",
+          "bbox_kicad_xy_mm": [
+            40.9,
+            8.45,
+            41.199999999999996,
+            9.55
+          ]
+        },
+        {
+          "number": "B8",
+          "net": "unconnected-(J1-SBU2-PadB8)",
+          "bbox_kicad_xy_mm": [
+            41.9,
+            8.45,
+            42.199999999999996,
+            9.55
+          ]
+        },
+        {
+          "number": "B9",
+          "net": "VBUS",
+          "bbox_kicad_xy_mm": [
+            42.400000000000006,
+            8.45,
+            43.0,
+            9.55
+          ]
+        },
+        {
+          "number": "B12",
+          "net": "GND",
+          "bbox_kicad_xy_mm": [
+            43.2,
+            8.45,
+            43.8,
+            9.55
+          ]
+        }
+      ]
+    }
+  ],
+  "source_sha256": {
+    "scripts/check_oem_edge_usb_study.py": "6af1a4624d0350fe51236b129a6e5e35017b5f9ba4b80b986b29deec8f341ff5",
+    "hardware/oem-edge-usb-study/native-variant-input.json": "435b3191aa8efc65890c4dedfe1b27dbaa8c461aebda0505fc0c570c34a5160a",
+    "hardware/oem-edge-usb-study/oem-edge/hyottoko-usb-cut.kicad_pcb": "2d31bf826a151fba2b0417c38c334bd838dc46215fe8bf84c788fde31cd5333d",
+    "hardware/oem-edge-usb-study/oem-edge/drc.json": "1ce0945ce58ef48fdfbab19a6011000c2f8f77926245761a45f12ddda3ae8914"
+  }
+}

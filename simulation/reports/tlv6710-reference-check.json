@@ -1,0 +1,113 @@
+{
+  "status": "PASS",
+  "scope": "TI TLV6710 reference-input pulse test, 12V supply and 3.3V pullups; not the integrated 5V temperature-guard circuit",
+  "data_points": 8399,
+  "last_time_s": 0.0003,
+  "settled_windows": [
+    {
+      "start_s": 3.5e-05,
+      "stop_s": 4.5e-05,
+      "expected_outa_high": true,
+      "samples": 135,
+      "status": "PASS"
+    },
+    {
+      "start_s": 8e-05,
+      "stop_s": 9.5e-05,
+      "expected_outa_high": false,
+      "samples": 277,
+      "status": "PASS"
+    },
+    {
+      "start_s": 0.000135,
+      "stop_s": 0.000145,
+      "expected_outa_high": true,
+      "samples": 148,
+      "status": "PASS"
+    },
+    {
+      "start_s": 0.00018,
+      "stop_s": 0.00019500000000000002,
+      "expected_outa_high": false,
+      "samples": 273,
+      "status": "PASS"
+    },
+    {
+      "start_s": 0.00023500000000000002,
+      "stop_s": 0.000245,
+      "expected_outa_high": true,
+      "samples": 148,
+      "status": "PASS"
+    },
+    {
+      "start_s": 0.00028000000000000003,
+      "stop_s": 0.000295,
+      "expected_outa_high": false,
+      "samples": 273,
+      "status": "PASS"
+    }
+  ],
+  "output_edges": {
+    "OUTA": [
+      {
+        "time_s": 2.812594243535e-05,
+        "high": true
+      },
+      {
+        "time_s": 5.991485980677e-05,
+        "high": false
+      },
+      {
+        "time_s": 0.0001281333333312,
+        "high": true
+      },
+      {
+        "time_s": 0.0001599148598068,
+        "high": false
+      },
+      {
+        "time_s": 0.0002281333333312,
+        "high": true
+      },
+      {
+        "time_s": 0.0002599148598068,
+        "high": false
+      }
+    ],
+    "OUTB": [
+      {
+        "time_s": 2.810554055431e-05,
+        "high": false
+      },
+      {
+        "time_s": 5.994333333208e-05,
+        "high": true
+      },
+      {
+        "time_s": 0.0001281048598068,
+        "high": false
+      },
+      {
+        "time_s": 0.0001599433333321,
+        "high": true
+      },
+      {
+        "time_s": 0.0002281048598068,
+        "high": false
+      },
+      {
+        "time_s": 0.0002599433333321,
+        "high": true
+      }
+    ]
+  },
+  "model_limits": "TI typical-only model. Measured model timing is not a guaranteed device delay or complete startup/temperature bound.",
+  "hardware_tested": false,
+  "design_ready": false,
+  "source_sha256": {
+    "scripts/analyze_spice_reference.py": "b47889fb65155a3e27cef0e3cccbe37dea2c6578ca763edc0a23d2fdeea7f540",
+    "simulation/reports/tlv6710-vendor-reference.dat": "43adb37efaf9e403832da4f6c1a015632fd2435a39f4b285fa68b1c9318062b7",
+    "simulation/decks/tlv6710-vendor-reference.cir": "8992be244a49cadd9f1f4bd6f6d3a7d033d1e3e8f1ec7ac6fba3e4795b919c04",
+    "simulation/vendor/tlv6710/original/tlv6710.lib": "f2386a1a973fefb0a65096f5cab9d9287a52c8ad5538b6b72cb4c98310955e67"
+  }
+}

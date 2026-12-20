@@ -1,0 +1,21 @@
+{
+  "deck": "/Users/aldnsnk/Documents/dev/hyottoko-player/simulation/decks/tps63031-first-transient.cir",
+  "deck_sha256": "daf2e29d2fd38b30384991af3626723b2b225e80d131149fa405b5643e82316e",
+  "engine": "/Applications/KiCad/KiCad.app/Contents/Frameworks/libngspice.0.dylib",
+  "elapsed_s": 159.915477584,
+  "command_status": {
+    "load": 0,
+    "run": 0,
+    "write": 0
+  },
+  "controlled_exit_events": [],
+  "error_messages": [],
+  "output_exists": true,
+  "vectors": [
+    "v(VSYS)",
+    "v(EN)",
+    "v(OUT)",
+    "i(L_POWER)"
+  ],
+  "scope": "Execution evidence only; output acceptance and model applicability require separate review"
+}

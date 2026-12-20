@@ -1,0 +1,589 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-22T10:28:01",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.7",
+    "schematic_parity": [],
+    "source": "hyottoko-usb-cut.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Нарушение отступа от контура платы (ограничение настроек контура зазор 0.5000 mm; текущий 0.3750 mm)",
+            "items": [
+                {
+                    "description": "Сегмент на Edge.Cuts",
+                    "pos": {
+                        "x": 36.18,
+                        "y": 8.45
+                    },
+                    "uuid": "6f5e56d6-d601-47ca-8ba1-de6a62b3224b"
+                },
+                {
+                    "description": "Дорожка [GND] на F.Cu, длина 0.6500 mm",
+                    "pos": {
+                        "x": 43.5,
+                        "y": 9.0
+                    },
+                    "uuid": "366566b0-21c0-4bbc-b8b6-ff99dba95f3c"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Нарушение отступа от контура платы (ограничение настроек контура зазор 0.5000 mm; текущий 0.3750 mm)",
+            "items": [
+                {
+                    "description": "Сегмент на Edge.Cuts",
+                    "pos": {
+                        "x": 36.18,
+                        "y": 8.45
+                    },
+                    "uuid": "6f5e56d6-d601-47ca-8ba1-de6a62b3224b"
+                },
+                {
+                    "description": "Дорожка [GND] на F.Cu, длина 0.6500 mm",
+                    "pos": {
+                        "x": 37.1,
+                        "y": 9.0
+                    },
+                    "uuid": "3969111d-6088-4d3c-9fef-be0d6863b91e"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Нарушение отступа от контура платы (ограничение настроек контура зазор 0.5000 mm; текущий 0.3750 mm)",
+            "items": [
+                {
+                    "description": "Сегмент на Edge.Cuts",
+                    "pos": {
+                        "x": 36.18,
+                        "y": 8.45
+                    },
+                    "uuid": "6f5e56d6-d601-47ca-8ba1-de6a62b3224b"
+                },
+                {
+                    "description": "Дорожка [VBUS] на F.Cu, длина 1.2000 mm",
+                    "pos": {
+                        "x": 37.9,
+                        "y": 9.0
+                    },
+                    "uuid": "8f5e3b7f-e5b7-454b-9efa-38e640b8461e"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Нарушение отступа от контура платы (ограничение настроек контура зазор 0.5000 mm; текущий 0.3750 mm)",
+            "items": [
+                {
+                    "description": "Сегмент на Edge.Cuts",
+                    "pos": {
+                        "x": 36.18,
+                        "y": 8.45
+                    },
+                    "uuid": "6f5e56d6-d601-47ca-8ba1-de6a62b3224b"
+                },
+                {
+                    "description": "Дорожка [VBUS] на F.Cu, длина 1.2000 mm",
+                    "pos": {
+                        "x": 42.7,
+                        "y": 9.0
+                    },
+                    "uuid": "fd03b950-f9e1-4018-94b5-98b2f0c38dbb"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Нарушение отступа от контура платы (ограничение настроек контура зазор 0.5000 mm; текущий 0.4500 mm)",
+            "items": [
+                {
+                    "description": "Сегмент на Edge.Cuts",
+                    "pos": {
+                        "x": 36.18,
+                        "y": 8.45
+                    },
+                    "uuid": "6f5e56d6-d601-47ca-8ba1-de6a62b3224b"
+                },
+                {
+                    "description": "Дорожка [CC1] на F.Cu, длина 0.8000 mm",
+                    "pos": {
+                        "x": 41.55,
+                        "y": 9.0
+                    },
+                    "uuid": "768dad6e-c946-40ae-bf7c-30d1e0176722"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Нарушение отступа от контура платы (ограничение настроек контура зазор 0.5000 mm; текущий 0.4500 mm)",
+            "items": [
+                {
+                    "description": "Сегмент на Edge.Cuts",
+                    "pos": {
+                        "x": 36.18,
+                        "y": 8.45
+                    },
+                    "uuid": "6f5e56d6-d601-47ca-8ba1-de6a62b3224b"
+                },
+                {
+                    "description": "Дорожка [CC2] на F.Cu, длина 0.8000 mm",
+                    "pos": {
+                        "x": 38.55,
+                        "y": 9.0
+                    },
+                    "uuid": "4a2e599d-1ecf-496b-ab9d-7cb4212a96dd"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Нарушение отступа от контура платы (ограничение настроек контура зазор 0.5000 mm; текущий 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Сегмент на Edge.Cuts",
+                    "pos": {
+                        "x": 36.18,
+                        "y": 8.45
+                    },
+                    "uuid": "6f5e56d6-d601-47ca-8ba1-de6a62b3224b"
+                },
+                {
+                    "description": "Конт. пл. A1 [GND] от J1 на F.Cu",
+                    "pos": {
+                        "x": 43.5,
+                        "y": 9.0
+                    },
+                    "uuid": "d6a2bb1c-8bfc-4174-b679-53f3256f1c4a"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Нарушение отступа от контура платы (ограничение настроек контура зазор 0.5000 mm; текущий 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Сегмент на Edge.Cuts",
+                    "pos": {
+                        "x": 36.18,
+                        "y": 8.45
+                    },
+                    "uuid": "6f5e56d6-d601-47ca-8ba1-de6a62b3224b"
+                },
+                {
+                    "description": "Конт. пл. A4 [VBUS] от J1 на F.Cu",
+                    "pos": {
+                        "x": 42.7,
+                        "y": 9.0
+                    },
+                    "uuid": "1762b925-b226-4621-aac6-b3e56971a4eb"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Нарушение отступа от контура платы (ограничение настроек контура зазор 0.5000 mm; текущий 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Сегмент на Edge.Cuts",
+                    "pos": {
+                        "x": 36.18,
+                        "y": 8.45
+                    },
+                    "uuid": "6f5e56d6-d601-47ca-8ba1-de6a62b3224b"
+                },
+                {
+                    "description": "Конт. пл. A5 [CC1] от J1 на F.Cu",
+                    "pos": {
+                        "x": 41.55,
+                        "y": 9.0
+                    },
+                    "uuid": "351f759c-7097-48fe-a925-6f1e068d5a59"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Нарушение отступа от контура платы (ограничение настроек контура зазор 0.5000 mm; текущий 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Сегмент на Edge.Cuts",
+                    "pos": {
+                        "x": 36.18,
+                        "y": 8.45
+                    },
+                    "uuid": "6f5e56d6-d601-47ca-8ba1-de6a62b3224b"
+                },
+                {
+                    "description": "Конт. пл. A6 [unconnected-(J1-D+-PadA6)] от J1 на F.Cu",
+                    "pos": {
+                        "x": 40.55,
+                        "y": 9.0
+                    },
+                    "uuid": "2b705053-f960-4879-8bdd-5ae3ff610646"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Нарушение отступа от контура платы (ограничение настроек контура зазор 0.5000 mm; текущий 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Сегмент на Edge.Cuts",
+                    "pos": {
+                        "x": 36.18,
+                        "y": 8.45
+                    },
+                    "uuid": "6f5e56d6-d601-47ca-8ba1-de6a62b3224b"
+                },
+                {
+                    "description": "Конт. пл. A7 [unconnected-(J1-D--PadA7)] от J1 на F.Cu",
+                    "pos": {
+                        "x": 40.05,
+                        "y": 9.0
+                    },
+                    "uuid": "2b0fb712-99b2-4044-838c-cf23ee25bc2e"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Нарушение отступа от контура платы (ограничение настроек контура зазор 0.5000 mm; текущий 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Сегмент на Edge.Cuts",
+                    "pos": {
+                        "x": 36.18,
+                        "y": 8.45
+                    },
+                    "uuid": "6f5e56d6-d601-47ca-8ba1-de6a62b3224b"
+                },
+                {
+                    "description": "Конт. пл. A8 [unconnected-(J1-SBU1-PadA8)] от J1 на F.Cu",
+                    "pos": {
+                        "x": 39.05,
+                        "y": 9.0
+                    },
+                    "uuid": "8e418b1c-8017-4eaa-8e63-09feaa4ff5f1"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Нарушение отступа от контура платы (ограничение настроек контура зазор 0.5000 mm; текущий 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Сегмент на Edge.Cuts",
+                    "pos": {
+                        "x": 36.18,
+                        "y": 8.45
+                    },
+                    "uuid": "6f5e56d6-d601-47ca-8ba1-de6a62b3224b"
+                },
+                {
+                    "description": "Конт. пл. A9 [VBUS] от J1 на F.Cu",
+                    "pos": {
+                        "x": 37.9,
+                        "y": 9.0
+                    },
+                    "uuid": "69c34603-bebf-4683-8d9d-2e0730bf90d6"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Нарушение отступа от контура платы (ограничение настроек контура зазор 0.5000 mm; текущий 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Сегмент на Edge.Cuts",
+                    "pos": {
+                        "x": 36.18,
+                        "y": 8.45
+                    },
+                    "uuid": "6f5e56d6-d601-47ca-8ba1-de6a62b3224b"
+                },
+                {
+                    "description": "Конт. пл. A12 [GND] от J1 на F.Cu",
+                    "pos": {
+                        "x": 37.1,
+                        "y": 9.0
+                    },
+                    "uuid": "c048dbca-3e3d-4e9e-b88b-30987cde508e"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Нарушение отступа от контура платы (ограничение настроек контура зазор 0.5000 mm; текущий 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Сегмент на Edge.Cuts",
+                    "pos": {
+                        "x": 36.18,
+                        "y": 8.45
+                    },
+                    "uuid": "6f5e56d6-d601-47ca-8ba1-de6a62b3224b"
+                },
+                {
+                    "description": "Конт. пл. B1 [GND] от J1 на F.Cu",
+                    "pos": {
+                        "x": 37.1,
+                        "y": 9.0
+                    },
+                    "uuid": "b9b3fde8-2fca-46a0-9fa1-0e5da8613647"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Нарушение отступа от контура платы (ограничение настроек контура зазор 0.5000 mm; текущий 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Сегмент на Edge.Cuts",
+                    "pos": {
+                        "x": 36.18,
+                        "y": 8.45
+                    },
+                    "uuid": "6f5e56d6-d601-47ca-8ba1-de6a62b3224b"
+                },
+                {
+                    "description": "Конт. пл. B4 [VBUS] от J1 на F.Cu",
+                    "pos": {
+                        "x": 37.9,
+                        "y": 9.0
+                    },
+                    "uuid": "b238e175-429b-4b05-a26c-18c25f35cfd2"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Нарушение отступа от контура платы (ограничение настроек контура зазор 0.5000 mm; текущий 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Сегмент на Edge.Cuts",
+                    "pos": {
+                        "x": 36.18,
+                        "y": 8.45
+                    },
+                    "uuid": "6f5e56d6-d601-47ca-8ba1-de6a62b3224b"
+                },
+                {
+                    "description": "Конт. пл. B5 [CC2] от J1 на F.Cu",
+                    "pos": {
+                        "x": 38.55,
+                        "y": 9.0
+                    },
+                    "uuid": "d5096368-7d09-4777-93e4-d99831159ff8"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Нарушение отступа от контура платы (ограничение настроек контура зазор 0.5000 mm; текущий 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Сегмент на Edge.Cuts",
+                    "pos": {
+                        "x": 36.18,
+                        "y": 8.45
+                    },
+                    "uuid": "6f5e56d6-d601-47ca-8ba1-de6a62b3224b"
+                },
+                {
+                    "description": "Конт. пл. B6 [unconnected-(J1-D+-PadB6)] от J1 на F.Cu",
+                    "pos": {
+                        "x": 39.55,
+                        "y": 9.0
+                    },
+                    "uuid": "3690bac4-f7e7-41d9-9d9b-ad19f4ae9533"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Нарушение отступа от контура платы (ограничение настроек контура зазор 0.5000 mm; текущий 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Сегмент на Edge.Cuts",
+                    "pos": {
+                        "x": 36.18,
+                        "y": 8.45
+                    },
+                    "uuid": "6f5e56d6-d601-47ca-8ba1-de6a62b3224b"
+                },
+                {
+                    "description": "Конт. пл. B7 [unconnected-(J1-D--PadB7)] от J1 на F.Cu",
+                    "pos": {
+                        "x": 41.05,
+                        "y": 9.0
+                    },
+                    "uuid": "f19835e7-6391-413d-beea-1ee07721c3fa"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Нарушение отступа от контура платы (ограничение настроек контура зазор 0.5000 mm; текущий 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Сегмент на Edge.Cuts",
+                    "pos": {
+                        "x": 36.18,
+                        "y": 8.45
+                    },
+                    "uuid": "6f5e56d6-d601-47ca-8ba1-de6a62b3224b"
+                },
+                {
+                    "description": "Конт. пл. B8 [unconnected-(J1-SBU2-PadB8)] от J1 на F.Cu",
+                    "pos": {
+                        "x": 42.05,
+                        "y": 9.0
+                    },
+                    "uuid": "89965039-af54-4f7d-9719-d09dfd8cca61"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Нарушение отступа от контура платы (ограничение настроек контура зазор 0.5000 mm; текущий 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Сегмент на Edge.Cuts",
+                    "pos": {
+                        "x": 36.18,
+                        "y": 8.45
+                    },
+                    "uuid": "6f5e56d6-d601-47ca-8ba1-de6a62b3224b"
+                },
+                {
+                    "description": "Конт. пл. B9 [VBUS] от J1 на F.Cu",
+                    "pos": {
+                        "x": 42.7,
+                        "y": 9.0
+                    },
+                    "uuid": "04f59a13-1112-4744-8d89-e64e37e56f2e"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Нарушение отступа от контура платы (ограничение настроек контура зазор 0.5000 mm; текущий 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Сегмент на Edge.Cuts",
+                    "pos": {
+                        "x": 36.18,
+                        "y": 8.45
+                    },
+                    "uuid": "6f5e56d6-d601-47ca-8ba1-de6a62b3224b"
+                },
+                {
+                    "description": "Конт. пл. B12 [GND] от J1 на F.Cu",
+                    "pos": {
+                        "x": 43.5,
+                        "y": 9.0
+                    },
+                    "uuid": "3ab1d109-365c-444d-90fc-03cd90e9280f"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Сегмент на Edge.Cuts",
+                    "pos": {
+                        "x": 1.2,
+                        "y": 6.5
+                    },
+                    "uuid": "c2bf6787-69e7-4c09-baf2-d99fb3195a52"
+                },
+                {
+                    "description": "Сегмент от U1 на F.Silkscreen",
+                    "pos": {
+                        "x": 5.6,
+                        "y": 20.4
+                    },
+                    "uuid": "b185d50b-e07f-413e-83be-ebb46c6af819"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Сегмент на Edge.Cuts",
+                    "pos": {
+                        "x": 1.2,
+                        "y": 6.5
+                    },
+                    "uuid": "c2bf6787-69e7-4c09-baf2-d99fb3195a52"
+                },
+                {
+                    "description": "Сегмент от U1 на F.Silkscreen",
+                    "pos": {
+                        "x": 18.8,
+                        "y": 1.4
+                    },
+                    "uuid": "77e1495f-bdb2-4526-a58c-53246e894c24"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        }
+    ]
+}

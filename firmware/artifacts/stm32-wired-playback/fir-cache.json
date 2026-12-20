@@ -1,0 +1,10 @@
+{
+  "status": "REACHABLE_PHASE_CACHE_GENERATED",
+  "format": "Q30 coefficients, Q14 accumulator after SMLAW",
+  "max_absolute_accumulator_bound": 1291829326,
+  "common_phases": 444,
+  "down_phases": 147,
+  "coefficient_bytes": 226944,
+  "source_sha256": "16cc25297fc9ddc8ff847a0cb5eae3e537670366735a4560300f335025ec6d1e",
+  "cache_sha256": "d29031d20634ad525d91f12bf5257057888f1faa9a2ce9c452af67f7c8c0dbef"
+}

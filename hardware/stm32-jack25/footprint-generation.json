@@ -1,0 +1,9 @@
+{
+  "status": "LOCAL_FOOTPRINT_GENERATED",
+  "design_ready": false,
+  "source_sha256": {
+    "hardware/stm32-jack25/sj12533-land-evidence.json": "5ae4be6fcc52886c3496f3aedd32b38b65576d402c87defd5271adf88106b497",
+    "scripts/build_sj12533_footprint.py": "7746d5c8f2b0acfc1bd85592dac609fd34d72a76825d333c60e52fb91a8d4ee5"
+  },
+  "footprint_sha256": "c09d87a7ac5b219f895b12b7d42f21836ccc93ffa2ef10b6d9fab57e8bfcd549"
+}

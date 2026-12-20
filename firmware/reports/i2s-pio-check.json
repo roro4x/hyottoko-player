@@ -1,0 +1,127 @@
+{
+  "status": "PASS",
+  "scope": "Assembled PIO cycle model; nominal clocks, NOT physical timing or PCM DMA queue",
+  "source_sha256": "d00544db16ed61374a580dc36445493364cb0fbf59df9f498c222f0f68325cab",
+  "instructions_hex": [
+    "6001",
+    "0840",
+    "7001",
+    "b822",
+    "7001",
+    "1844",
+    "6001",
+    "a822"
+  ],
+  "decoded_channels": 206,
+  "decoded_first_cases": [
+    {
+      "frame": 0,
+      "channel": 1,
+      "sample": 32767
+    },
+    {
+      "frame": 1,
+      "channel": 0,
+      "sample": 4660
+    },
+    {
+      "frame": 1,
+      "channel": 1,
+      "sample": -9029
+    },
+    {
+      "frame": 2,
+      "channel": 0,
+      "sample": 0
+    },
+    {
+      "frame": 2,
+      "channel": 1,
+      "sample": -1
+    },
+    {
+      "frame": 3,
+      "channel": 0,
+      "sample": 1
+    },
+    {
+      "frame": 3,
+      "channel": 1,
+      "sample": 0
+    }
+  ],
+  "bits_per_channel": 64,
+  "bits_per_frame": 128,
+  "data_bits": 16,
+  "i2s_delay_bits": 1,
+  "clocks": [
+    {
+      "target_fs_hz": 8000,
+      "sys_hz": 120000000,
+      "divider_256": 15000,
+      "nominal_fs_hz": 8000.0,
+      "nominal_error_ppm": 0.0
+    },
+    {
+      "target_fs_hz": 11025,
+      "sys_hz": 120000000,
+      "divider_256": 10884,
+      "nominal_fs_hz": 11025.358324,
+      "nominal_error_ppm": 32.501056
+    },
+    {
+      "target_fs_hz": 12000,
+      "sys_hz": 120000000,
+      "divider_256": 10000,
+      "nominal_fs_hz": 12000.0,
+      "nominal_error_ppm": 0.0
+    },
+    {
+      "target_fs_hz": 16000,
+      "sys_hz": 120000000,
+      "divider_256": 7500,
+      "nominal_fs_hz": 16000.0,
+      "nominal_error_ppm": 0.0
+    },
+    {
+      "target_fs_hz": 22050,
+      "sys_hz": 120000000,
+      "divider_256": 5442,
+      "nominal_fs_hz": 22050.716648,
+      "nominal_error_ppm": 32.501056
+    },
+    {
+      "target_fs_hz": 24000,
+      "sys_hz": 120000000,
+      "divider_256": 5000,
+      "nominal_fs_hz": 24000.0,
+      "nominal_error_ppm": 0.0
+    },
+    {
+      "target_fs_hz": 32000,
+      "sys_hz": 120000000,
+      "divider_256": 3750,
+      "nominal_fs_hz": 32000.0,
+      "nominal_error_ppm": 0.0
+    },
+    {
+      "target_fs_hz": 44100,
+      "sys_hz": 120000000,
+      "divider_256": 2721,
+      "nominal_fs_hz": 44101.433297,
+      "nominal_error_ppm": 32.501056
+    },
+    {
+      "target_fs_hz": 48000,
+      "sys_hz": 120000000,
+      "divider_256": 2500,
+      "nominal_fs_hz": 48000.0,
+      "nominal_error_ppm": 0.0
+    }
+  ],
+  "limitations": [
+    "Model assumes FIFO has data and OSR starts at a channel boundary",
+    "Only hardware zero transport exists; arbitrary PCM DMA queue not implemented",
+    "No measured GPIO setup/hold, jitter, crystal tolerance or PLL acquisition"
+  ]
+}

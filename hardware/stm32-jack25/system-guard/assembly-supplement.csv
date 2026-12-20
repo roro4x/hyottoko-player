@@ -1,0 +1,13 @@
+Reference,Item,MPN_or_spec,Quantity,Status,Source
+BT1,Protected LiPo pack,,1,NOT SELECTED; current and maximum pack dimensions require qualification,docs/research/retail-battery-decision-2026-10-22.md
+SD1,microSD medium,TS8GUSDHC10,1,Retail candidate documented; new assembly and firmware not qualified,docs/research/sd-load-budget-2026-10-22.md
+P2,JST ACH mating housing,ACHR-02V-S,1,Previous qty1/2 retail evidence; new wire routing and assembly remain open,docs/research/battery-connection-2026-10-22.md
+P2C,JST ACH contacts,SACH-003G-P0.2,2,AWG30-28 insulation OD0.50-0.63mm; crimping and chosen battery leads not qualified,docs/research/battery-connection-2026-10-22.md
+WBAT,Battery lead set,AWG28 for JST ACH; length pending,1,May be integral to final pack; avoid duplicate purchase; strain relief open,docs/research/battery-connection-2026-10-22.md
+CASE1,Printed lower tray,CUSTOM PETG,1,Jack-local CAD study only; complete case still open,mechanical/jack25-fr4-retention/jack25-fr4-retention.FCStd
+CASE2,Printed upper cover,CUSTOM PETG,1,Closed 4.9mm envelope study; USB/SD/key access and fastening still open,mechanical/jack25-fr4-retention/jack25-fr4-retention.FCStd
+RET_L,FR4 retainer left,CUSTOM 1.0mm FR4,2,Native plate file exists; laminate and manufacturing tolerances open,hardware/stm32-jack25/mechanical-retainers/Retainer-Left.kicad_pcb
+RET_R,FR4 retainer right,CUSTOM 1.0mm FR4,2,Native plate file exists; laminate and manufacturing tolerances open,hardware/stm32-jack25/mechanical-retainers/Retainer-Right.kicad_pcb
+FOOT,Printed compression foot,CUSTOM fitted PETG,4,Nominal1.52mm; final height requires fitting; local study not a released full case,mechanical/jack25-fr4-retention/README.md
+F1,Retainer screw,DIN84 M1.2x3,4,Dimensional candidate only; exact retail lot and assembly tolerances open,mechanical/jack25-fr4-retention/README.md
+F2,Retainer nut,DIN934 M1.2 AF3 height1,4,Dimensional candidate only; exact retail lot and assembly tolerances open,mechanical/jack25-fr4-retention/README.md

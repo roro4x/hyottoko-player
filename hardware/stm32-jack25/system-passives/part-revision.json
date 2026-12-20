@@ -1,0 +1,830 @@
+{
+  "status": "CANDIDATE_PART_FIELDS_APPLIED",
+  "missing_MPN_positions_assigned": 26,
+  "footprint_changes": 0,
+  "changes": [
+    {
+      "ref": "R10",
+      "before": {
+        "Reference": "R10",
+        "Value": "10k 1%",
+        "Footprint": "Resistor_SMD:R_0603_1608Metric",
+        "MPN": "RC0603FR-0710KL",
+        "Qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open",
+        "Datasheet": ""
+      },
+      "after": {
+        "Reference": "R10",
+        "Value": "10k 1%",
+        "Footprint": "Resistor_SMD:R_0603_1608Metric",
+        "MPN": "RC0603FR-0710KL",
+        "Qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open",
+        "Datasheet": "https://static.chipdip.ru/lib/663/DOC012663139.pdf"
+      }
+    },
+    {
+      "ref": "R11",
+      "before": {
+        "Reference": "R11",
+        "Value": "10k 1%",
+        "Footprint": "Resistor_SMD:R_0603_1608Metric",
+        "MPN": "RC0603FR-0710KL",
+        "Qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open",
+        "Datasheet": ""
+      },
+      "after": {
+        "Reference": "R11",
+        "Value": "10k 1%",
+        "Footprint": "Resistor_SMD:R_0603_1608Metric",
+        "MPN": "RC0603FR-0710KL",
+        "Qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open",
+        "Datasheet": "https://static.chipdip.ru/lib/663/DOC012663139.pdf"
+      }
+    },
+    {
+      "ref": "R26",
+      "before": {
+        "Reference": "R26",
+        "Value": "1M 1%",
+        "Footprint": "Resistor_SMD:R_0603_1608Metric",
+        "MPN": "RC0603FR-071ML",
+        "Qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000348749 checked 2026-10-21; MOQ 10; physical qualification open",
+        "Datasheet": ""
+      },
+      "after": {
+        "Reference": "R26",
+        "Value": "1M 1%",
+        "Footprint": "Resistor_SMD:R_0603_1608Metric",
+        "MPN": "RC0603FR-071ML",
+        "Qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000348749 checked 2026-10-21; MOQ 10; physical qualification open",
+        "Datasheet": "https://static.chipdip.ru/lib/663/DOC012663139.pdf"
+      }
+    },
+    {
+      "ref": "R27",
+      "before": {
+        "Reference": "R27",
+        "Value": "100k 1%",
+        "Footprint": "Resistor_SMD:R_0603_1608Metric",
+        "MPN": "RC0603FR-07100KL",
+        "Qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000632023 checked 2026-10-21; MOQ 10; physical qualification open",
+        "Datasheet": ""
+      },
+      "after": {
+        "Reference": "R27",
+        "Value": "100k 1%",
+        "Footprint": "Resistor_SMD:R_0603_1608Metric",
+        "MPN": "RC0603FR-07100KL",
+        "Qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000632023 checked 2026-10-21; MOQ 10; physical qualification open",
+        "Datasheet": "https://static.chipdip.ru/lib/663/DOC012663139.pdf"
+      }
+    },
+    {
+      "ref": "R28",
+      "before": {
+        "Reference": "R28",
+        "Value": "100k 1%",
+        "Footprint": "Resistor_SMD:R_0603_1608Metric",
+        "MPN": "RC0603FR-07100KL",
+        "Qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000632023 checked 2026-10-21; MOQ 10; physical qualification open",
+        "Datasheet": ""
+      },
+      "after": {
+        "Reference": "R28",
+        "Value": "100k 1%",
+        "Footprint": "Resistor_SMD:R_0603_1608Metric",
+        "MPN": "RC0603FR-07100KL",
+        "Qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000632023 checked 2026-10-21; MOQ 10; physical qualification open",
+        "Datasheet": "https://static.chipdip.ru/lib/663/DOC012663139.pdf"
+      }
+    },
+    {
+      "ref": "R29",
+      "before": {
+        "Reference": "R29",
+        "Value": "100k 1%",
+        "Footprint": "Resistor_SMD:R_0603_1608Metric",
+        "MPN": "RC0603FR-07100KL",
+        "Qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000632023 checked 2026-10-21; MOQ 10; physical qualification open",
+        "Datasheet": ""
+      },
+      "after": {
+        "Reference": "R29",
+        "Value": "100k 1%",
+        "Footprint": "Resistor_SMD:R_0603_1608Metric",
+        "MPN": "RC0603FR-07100KL",
+        "Qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000632023 checked 2026-10-21; MOQ 10; physical qualification open",
+        "Datasheet": "https://static.chipdip.ru/lib/663/DOC012663139.pdf"
+      }
+    },
+    {
+      "ref": "C18",
+      "before": {
+        "Reference": "C18",
+        "Value": "100n 16V X7R",
+        "Footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "MPN": "GRM188R71C104KA01D",
+        "Qualification": "Murata X7R 10%; lifecycle/effective capacitance qualification open; ChipDip 9000121487 checked 2026-10-21; MOQ 5; physical qualification open",
+        "Datasheet": ""
+      },
+      "after": {
+        "Reference": "C18",
+        "Value": "100n 16V X7R",
+        "Footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "MPN": "GRM188R71C104KA01D",
+        "Qualification": "Murata X7R 10%; lifecycle/effective capacitance qualification open; ChipDip 9000121487 checked 2026-10-21; MOQ 5; physical qualification open",
+        "Datasheet": "https://static.chipdip.ru/lib/893/DOC031893303.pdf"
+      }
+    },
+    {
+      "ref": "L1",
+      "before": {
+        "Reference": "L1",
+        "Value": "1.5uH LPS3015-152MRC",
+        "Footprint": "Hyottoko:L_Coilcraft_LPS3015",
+        "Datasheet": "",
+        "MPN": "LPS3015-152MRC",
+        "Qualification": "CANDIDATE: manufacturer land pattern; sourcing documented; layout/thermal review pending"
+      },
+      "after": {
+        "Reference": "L1",
+        "Value": "1.5uH LPS3015-152MRC",
+        "Footprint": "Hyottoko:L_Coilcraft_LPS3015",
+        "Datasheet": "https://www.coilcraft.com/getmedia/5d262731-85ef-4348-8ab4-1044b4fc3cb8/lps3015.pdf",
+        "MPN": "LPS3015-152MRC",
+        "Qualification": "CANDIDATE: manufacturer land pattern; sourcing documented; layout/thermal review pending"
+      }
+    },
+    {
+      "ref": "R101",
+      "before": {
+        "Reference": "R101",
+        "Value": "0R / HSE link",
+        "Footprint": "Resistor_SMD:R_0603_1608Metric",
+        "MPN": "RC0603JR-070RL",
+        "Qualification": "Exact MPN and procurement pending",
+        "Datasheet": ""
+      },
+      "after": {
+        "Reference": "R101",
+        "Value": "0R / HSE link",
+        "Footprint": "Resistor_SMD:R_0603_1608Metric",
+        "MPN": "RC0603JR-070RL",
+        "Qualification": "Exact MPN and procurement pending",
+        "Datasheet": "https://static.chipdip.ru/lib/663/DOC012663139.pdf"
+      }
+    },
+    {
+      "ref": "C110",
+      "before": {
+        "Reference": "C110",
+        "Value": "100n / Y101",
+        "Footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "MPN": "",
+        "Qualification": "Exact MPN and procurement pending",
+        "Datasheet": ""
+      },
+      "after": {
+        "Reference": "C110",
+        "Value": "100n / Y101",
+        "Footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "MPN": "GRM188R71C104KA01D",
+        "Qualification": "Prototype candidate; lifecycle and effective capacitance not fully qualified; offer evidence 2026-10-21; not physically qualified",
+        "Datasheet": "https://static.chipdip.ru/lib/893/DOC031893303.pdf"
+      }
+    },
+    {
+      "ref": "R102",
+      "before": {
+        "Reference": "R102",
+        "Value": "10k / BOOT0",
+        "Footprint": "Resistor_SMD:R_0603_1608Metric",
+        "MPN": "RC0603FR-0710KL",
+        "Qualification": "Exact MPN and procurement pending",
+        "Datasheet": ""
+      },
+      "after": {
+        "Reference": "R102",
+        "Value": "10k / BOOT0",
+        "Footprint": "Resistor_SMD:R_0603_1608Metric",
+        "MPN": "RC0603FR-0710KL",
+        "Qualification": "Exact MPN and procurement pending",
+        "Datasheet": "https://static.chipdip.ru/lib/663/DOC012663139.pdf"
+      }
+    },
+    {
+      "ref": "R103",
+      "before": {
+        "Reference": "R103",
+        "Value": "10k / NRST",
+        "Footprint": "Resistor_SMD:R_0603_1608Metric",
+        "MPN": "RC0603FR-0710KL",
+        "Qualification": "Exact MPN and procurement pending",
+        "Datasheet": ""
+      },
+      "after": {
+        "Reference": "R103",
+        "Value": "10k / NRST",
+        "Footprint": "Resistor_SMD:R_0603_1608Metric",
+        "MPN": "RC0603FR-0710KL",
+        "Qualification": "Exact MPN and procurement pending",
+        "Datasheet": "https://static.chipdip.ru/lib/663/DOC012663139.pdf"
+      }
+    },
+    {
+      "ref": "C109",
+      "before": {
+        "Reference": "C109",
+        "Value": "100n / NRST",
+        "Footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "MPN": "",
+        "Qualification": "Exact MPN and procurement pending",
+        "Datasheet": ""
+      },
+      "after": {
+        "Reference": "C109",
+        "Value": "100n / NRST",
+        "Footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "MPN": "GRM188R71C104KA01D",
+        "Qualification": "Prototype candidate; lifecycle and effective capacitance not fully qualified; offer evidence 2026-10-21; not physically qualified",
+        "Datasheet": "https://static.chipdip.ru/lib/893/DOC031893303.pdf"
+      }
+    },
+    {
+      "ref": "R104",
+      "before": {
+        "Reference": "R104",
+        "Value": "2.2k / I2C",
+        "Footprint": "Resistor_SMD:R_0603_1608Metric",
+        "MPN": "RC0603FR-072K2L",
+        "Qualification": "Exact MPN and procurement pending",
+        "Datasheet": ""
+      },
+      "after": {
+        "Reference": "R104",
+        "Value": "2.2k / I2C",
+        "Footprint": "Resistor_SMD:R_0603_1608Metric",
+        "MPN": "RC0603FR-072K2L",
+        "Qualification": "Exact MPN and procurement pending",
+        "Datasheet": "https://static.chipdip.ru/lib/663/DOC012663139.pdf"
+      }
+    },
+    {
+      "ref": "R105",
+      "before": {
+        "Reference": "R105",
+        "Value": "2.2k / I2C",
+        "Footprint": "Resistor_SMD:R_0603_1608Metric",
+        "MPN": "RC0603FR-072K2L",
+        "Qualification": "Exact MPN and procurement pending",
+        "Datasheet": ""
+      },
+      "after": {
+        "Reference": "R105",
+        "Value": "2.2k / I2C",
+        "Footprint": "Resistor_SMD:R_0603_1608Metric",
+        "MPN": "RC0603FR-072K2L",
+        "Qualification": "Exact MPN and procurement pending",
+        "Datasheet": "https://static.chipdip.ru/lib/663/DOC012663139.pdf"
+      }
+    },
+    {
+      "ref": "R106",
+      "before": {
+        "Reference": "R106",
+        "Value": "100k / codec reset",
+        "Footprint": "Resistor_SMD:R_0603_1608Metric",
+        "MPN": "RC0603FR-07100KL",
+        "Qualification": "Exact MPN and procurement pending",
+        "Datasheet": ""
+      },
+      "after": {
+        "Reference": "R106",
+        "Value": "100k / codec reset",
+        "Footprint": "Resistor_SMD:R_0603_1608Metric",
+        "MPN": "RC0603FR-07100KL",
+        "Qualification": "Exact MPN and procurement pending",
+        "Datasheet": "https://static.chipdip.ru/lib/663/DOC012663139.pdf"
+      }
+    },
+    {
+      "ref": "C101",
+      "before": {
+        "Reference": "C101",
+        "Value": "100n / VDD pin19",
+        "Footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "MPN": "",
+        "Qualification": "Exact MPN and procurement pending",
+        "Datasheet": ""
+      },
+      "after": {
+        "Reference": "C101",
+        "Value": "100n / VDD pin19",
+        "Footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "MPN": "GRM188R71C104KA01D",
+        "Qualification": "Prototype candidate; lifecycle and effective capacitance not fully qualified; offer evidence 2026-10-21; not physically qualified",
+        "Datasheet": "https://static.chipdip.ru/lib/893/DOC031893303.pdf"
+      }
+    },
+    {
+      "ref": "C102",
+      "before": {
+        "Reference": "C102",
+        "Value": "100n / VDD pin32",
+        "Footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "MPN": "",
+        "Qualification": "Exact MPN and procurement pending",
+        "Datasheet": ""
+      },
+      "after": {
+        "Reference": "C102",
+        "Value": "100n / VDD pin32",
+        "Footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "MPN": "GRM188R71C104KA01D",
+        "Qualification": "Prototype candidate; lifecycle and effective capacitance not fully qualified; offer evidence 2026-10-21; not physically qualified",
+        "Datasheet": "https://static.chipdip.ru/lib/893/DOC031893303.pdf"
+      }
+    },
+    {
+      "ref": "C103",
+      "before": {
+        "Reference": "C103",
+        "Value": "100n / VDD pin64",
+        "Footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "MPN": "",
+        "Qualification": "Exact MPN and procurement pending",
+        "Datasheet": ""
+      },
+      "after": {
+        "Reference": "C103",
+        "Value": "100n / VDD pin64",
+        "Footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "MPN": "GRM188R71C104KA01D",
+        "Qualification": "Prototype candidate; lifecycle and effective capacitance not fully qualified; offer evidence 2026-10-21; not physically qualified",
+        "Datasheet": "https://static.chipdip.ru/lib/893/DOC031893303.pdf"
+      }
+    },
+    {
+      "ref": "C104",
+      "before": {
+        "Reference": "C104",
+        "Value": "4.7u / bulk",
+        "Footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "MPN": "",
+        "Qualification": "Exact MPN and procurement pending",
+        "Datasheet": ""
+      },
+      "after": {
+        "Reference": "C104",
+        "Value": "4.7u 10V X5R / bulk",
+        "Footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "MPN": "GRM188R61A475KE15D",
+        "Qualification": "Exact retail candidate; typical DC/AC curves reviewed; MCU transient qualification open; offer evidence 2026-10-22; not physically qualified",
+        "Datasheet": "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM188R61A475KE15-01.pdf"
+      }
+    },
+    {
+      "ref": "C105",
+      "before": {
+        "Reference": "C105",
+        "Value": "100n / VBAT",
+        "Footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "MPN": "",
+        "Qualification": "Exact MPN and procurement pending",
+        "Datasheet": ""
+      },
+      "after": {
+        "Reference": "C105",
+        "Value": "100n / VBAT",
+        "Footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "MPN": "GRM188R71C104KA01D",
+        "Qualification": "Prototype candidate; lifecycle and effective capacitance not fully qualified; offer evidence 2026-10-21; not physically qualified",
+        "Datasheet": "https://static.chipdip.ru/lib/893/DOC031893303.pdf"
+      }
+    },
+    {
+      "ref": "C106",
+      "before": {
+        "Reference": "C106",
+        "Value": "100n / VDDUSB",
+        "Footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "MPN": "",
+        "Qualification": "Exact MPN and procurement pending",
+        "Datasheet": ""
+      },
+      "after": {
+        "Reference": "C106",
+        "Value": "100n / VDDUSB",
+        "Footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "MPN": "GRM188R71C104KA01D",
+        "Qualification": "Prototype candidate; lifecycle and effective capacitance not fully qualified; offer evidence 2026-10-21; not physically qualified",
+        "Datasheet": "https://static.chipdip.ru/lib/893/DOC031893303.pdf"
+      }
+    },
+    {
+      "ref": "C107",
+      "before": {
+        "Reference": "C107",
+        "Value": "1u / VDDA",
+        "Footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "MPN": "",
+        "Qualification": "Exact MPN and procurement pending",
+        "Datasheet": ""
+      },
+      "after": {
+        "Reference": "C107",
+        "Value": "1u / VDDA",
+        "Footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "MPN": "GRM188R71C105KA12D",
+        "Qualification": "Murata X7R 10%; manufacturer dimensions reviewed; startup/effective capacitance untested; offer evidence 2026-10-21; not physically qualified",
+        "Datasheet": "https://static.chipdip.ru/lib/893/DOC031893305.pdf"
+      }
+    },
+    {
+      "ref": "C108",
+      "before": {
+        "Reference": "C108",
+        "Value": "100n / VDDA",
+        "Footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "MPN": "",
+        "Qualification": "Exact MPN and procurement pending",
+        "Datasheet": ""
+      },
+      "after": {
+        "Reference": "C108",
+        "Value": "100n / VDDA",
+        "Footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "MPN": "GRM188R71C104KA01D",
+        "Qualification": "Prototype candidate; lifecycle and effective capacitance not fully qualified; offer evidence 2026-10-21; not physically qualified",
+        "Datasheet": "https://static.chipdip.ru/lib/893/DOC031893303.pdf"
+      }
+    },
+    {
+      "ref": "R111",
+      "before": {
+        "Reference": "R111",
+        "Value": "33R / SAI source",
+        "Footprint": "Resistor_SMD:R_0603_1608Metric",
+        "MPN": "RC0603FR-0733RL",
+        "Qualification": "Exact MPN and procurement pending",
+        "Datasheet": ""
+      },
+      "after": {
+        "Reference": "R111",
+        "Value": "33R / SAI source",
+        "Footprint": "Resistor_SMD:R_0603_1608Metric",
+        "MPN": "RC0603FR-0733RL",
+        "Qualification": "Exact MPN and procurement pending",
+        "Datasheet": "https://static.chipdip.ru/lib/663/DOC012663139.pdf"
+      }
+    },
+    {
+      "ref": "R112",
+      "before": {
+        "Reference": "R112",
+        "Value": "33R / SAI source",
+        "Footprint": "Resistor_SMD:R_0603_1608Metric",
+        "MPN": "RC0603FR-0733RL",
+        "Qualification": "Exact MPN and procurement pending",
+        "Datasheet": ""
+      },
+      "after": {
+        "Reference": "R112",
+        "Value": "33R / SAI source",
+        "Footprint": "Resistor_SMD:R_0603_1608Metric",
+        "MPN": "RC0603FR-0733RL",
+        "Qualification": "Exact MPN and procurement pending",
+        "Datasheet": "https://static.chipdip.ru/lib/663/DOC012663139.pdf"
+      }
+    },
+    {
+      "ref": "R113",
+      "before": {
+        "Reference": "R113",
+        "Value": "33R / SAI source",
+        "Footprint": "Resistor_SMD:R_0603_1608Metric",
+        "MPN": "RC0603FR-0733RL",
+        "Qualification": "Exact MPN and procurement pending",
+        "Datasheet": ""
+      },
+      "after": {
+        "Reference": "R113",
+        "Value": "33R / SAI source",
+        "Footprint": "Resistor_SMD:R_0603_1608Metric",
+        "MPN": "RC0603FR-0733RL",
+        "Qualification": "Exact MPN and procurement pending",
+        "Datasheet": "https://static.chipdip.ru/lib/663/DOC012663139.pdf"
+      }
+    },
+    {
+      "ref": "C201",
+      "before": {
+        "Reference": "C201",
+        "Value": "4.7u 10V X7R",
+        "Footprint": "Capacitor_SMD:C_0805_2012Metric",
+        "Datasheet": "",
+        "MPN": "",
+        "Qualification": "MPN qualification pending"
+      },
+      "after": {
+        "Reference": "C201",
+        "Value": "4.7u 25V X7R",
+        "Footprint": "Capacitor_SMD:C_0805_2012Metric",
+        "Datasheet": "https://static.chipdip.ru/lib/972/DOC031972114.pdf",
+        "MPN": "GRM21BR71E475KA73L",
+        "Qualification": "Murata X7R 10%; manufacturer dimensions reviewed; startup/effective capacitance untested; offer evidence 2026-10-21; not physically qualified"
+      }
+    },
+    {
+      "ref": "C202",
+      "before": {
+        "Reference": "C202",
+        "Value": "4.7u 10V X7R",
+        "Footprint": "Capacitor_SMD:C_0805_2012Metric",
+        "Datasheet": "",
+        "MPN": "",
+        "Qualification": "MPN qualification pending"
+      },
+      "after": {
+        "Reference": "C202",
+        "Value": "4.7u 25V X7R",
+        "Footprint": "Capacitor_SMD:C_0805_2012Metric",
+        "Datasheet": "https://static.chipdip.ru/lib/972/DOC031972114.pdf",
+        "MPN": "GRM21BR71E475KA73L",
+        "Qualification": "Murata X7R 10%; manufacturer dimensions reviewed; startup/effective capacitance untested; offer evidence 2026-10-21; not physically qualified"
+      }
+    },
+    {
+      "ref": "C203",
+      "before": {
+        "Reference": "C203",
+        "Value": "100n 10V X7R",
+        "Footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "Datasheet": "",
+        "MPN": "",
+        "Qualification": "MPN qualification pending"
+      },
+      "after": {
+        "Reference": "C203",
+        "Value": "100n 16V X7R",
+        "Footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "Datasheet": "https://static.chipdip.ru/lib/893/DOC031893303.pdf",
+        "MPN": "GRM188R71C104KA01D",
+        "Qualification": "Prototype candidate; lifecycle and effective capacitance not fully qualified; offer evidence 2026-10-21; not physically qualified"
+      }
+    },
+    {
+      "ref": "C204",
+      "before": {
+        "Reference": "C204",
+        "Value": "100n 10V X7R",
+        "Footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "Datasheet": "",
+        "MPN": "",
+        "Qualification": "MPN qualification pending"
+      },
+      "after": {
+        "Reference": "C204",
+        "Value": "100n 16V X7R",
+        "Footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "Datasheet": "https://static.chipdip.ru/lib/893/DOC031893303.pdf",
+        "MPN": "GRM188R71C104KA01D",
+        "Qualification": "Prototype candidate; lifecycle and effective capacitance not fully qualified; offer evidence 2026-10-21; not physically qualified"
+      }
+    },
+    {
+      "ref": "C205",
+      "before": {
+        "Reference": "C205",
+        "Value": "100n 10V X7R",
+        "Footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "Datasheet": "",
+        "MPN": "",
+        "Qualification": "MPN qualification pending"
+      },
+      "after": {
+        "Reference": "C205",
+        "Value": "100n 16V X7R",
+        "Footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "Datasheet": "https://static.chipdip.ru/lib/893/DOC031893303.pdf",
+        "MPN": "GRM188R71C104KA01D",
+        "Qualification": "Prototype candidate; lifecycle and effective capacitance not fully qualified; offer evidence 2026-10-21; not physically qualified"
+      }
+    },
+    {
+      "ref": "C206",
+      "before": {
+        "Reference": "C206",
+        "Value": "100n 10V X7R",
+        "Footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "Datasheet": "",
+        "MPN": "",
+        "Qualification": "MPN qualification pending"
+      },
+      "after": {
+        "Reference": "C206",
+        "Value": "100n 16V X7R",
+        "Footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "Datasheet": "https://static.chipdip.ru/lib/893/DOC031893303.pdf",
+        "MPN": "GRM188R71C104KA01D",
+        "Qualification": "Prototype candidate; lifecycle and effective capacitance not fully qualified; offer evidence 2026-10-21; not physically qualified"
+      }
+    },
+    {
+      "ref": "C207",
+      "before": {
+        "Reference": "C207",
+        "Value": "100n 10V X7R",
+        "Footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "Datasheet": "",
+        "MPN": "",
+        "Qualification": "MPN qualification pending"
+      },
+      "after": {
+        "Reference": "C207",
+        "Value": "100n 16V X7R",
+        "Footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "Datasheet": "https://static.chipdip.ru/lib/893/DOC031893303.pdf",
+        "MPN": "GRM188R71C104KA01D",
+        "Qualification": "Prototype candidate; lifecycle and effective capacitance not fully qualified; offer evidence 2026-10-21; not physically qualified"
+      }
+    },
+    {
+      "ref": "C208",
+      "before": {
+        "Reference": "C208",
+        "Value": "100n 10V X7R",
+        "Footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "Datasheet": "",
+        "MPN": "",
+        "Qualification": "MPN qualification pending"
+      },
+      "after": {
+        "Reference": "C208",
+        "Value": "100n 16V X7R",
+        "Footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "Datasheet": "https://static.chipdip.ru/lib/893/DOC031893303.pdf",
+        "MPN": "GRM188R71C104KA01D",
+        "Qualification": "Prototype candidate; lifecycle and effective capacitance not fully qualified; offer evidence 2026-10-21; not physically qualified"
+      }
+    },
+    {
+      "ref": "C209",
+      "before": {
+        "Reference": "C209",
+        "Value": "10u 10V X7R / CP",
+        "Footprint": "Capacitor_SMD:C_0805_2012Metric",
+        "Datasheet": "",
+        "MPN": "",
+        "Qualification": "MPN qualification pending"
+      },
+      "after": {
+        "Reference": "C209",
+        "Value": "10u 10V X7R / CP",
+        "Footprint": "Capacitor_SMD:C_0805_2012Metric",
+        "Datasheet": "https://static.chipdip.ru/lib/972/DOC031972018.pdf",
+        "MPN": "GRM21BR71A106KE51L",
+        "Qualification": "Exact stocked prototype candidate; typical DC/AC curves reviewed; lifecycle and audio performance open; offer evidence 2026-10-22; not physically qualified"
+      }
+    },
+    {
+      "ref": "C210",
+      "before": {
+        "Reference": "C210",
+        "Value": "2.2u 10V X7R / FLY",
+        "Footprint": "Capacitor_SMD:C_0805_2012Metric",
+        "Datasheet": "",
+        "MPN": "",
+        "Qualification": "MPN qualification pending"
+      },
+      "after": {
+        "Reference": "C210",
+        "Value": "2.2u 16V X7R / FLY",
+        "Footprint": "Capacitor_SMD:C_0805_2012Metric",
+        "Datasheet": "https://static.chipdip.ru/lib/972/DOC031972061.pdf",
+        "MPN": "GRM21BR71C225KA12L",
+        "Qualification": "TI-recommended X7R dielectric, exact retail candidate; typical DC/AC curves reviewed; charge pump behavior open; offer evidence 2026-10-22; not physically qualified"
+      }
+    },
+    {
+      "ref": "C211",
+      "before": {
+        "Reference": "C211",
+        "Value": "2.2u 10V X7R / HOLD",
+        "Footprint": "Capacitor_SMD:C_0805_2012Metric",
+        "Datasheet": "",
+        "MPN": "",
+        "Qualification": "MPN qualification pending"
+      },
+      "after": {
+        "Reference": "C211",
+        "Value": "2.2u 16V X7R / HOLD",
+        "Footprint": "Capacitor_SMD:C_0805_2012Metric",
+        "Datasheet": "https://static.chipdip.ru/lib/972/DOC031972061.pdf",
+        "MPN": "GRM21BR71C225KA12L",
+        "Qualification": "TI-recommended X7R dielectric, exact retail candidate; typical DC/AC curves reviewed; charge pump behavior open; offer evidence 2026-10-22; not physically qualified"
+      }
+    },
+    {
+      "ref": "C212",
+      "before": {
+        "Reference": "C212",
+        "Value": "10u 10V X7R / REF",
+        "Footprint": "Capacitor_SMD:C_0805_2012Metric",
+        "Datasheet": "",
+        "MPN": "",
+        "Qualification": "MPN qualification pending"
+      },
+      "after": {
+        "Reference": "C212",
+        "Value": "10u 10V X7R / REF",
+        "Footprint": "Capacitor_SMD:C_0805_2012Metric",
+        "Datasheet": "https://static.chipdip.ru/lib/972/DOC031972018.pdf",
+        "MPN": "GRM21BR71A106KE51L",
+        "Qualification": "Exact stocked prototype candidate; typical DC/AC curves reviewed; lifecycle and audio performance open; offer evidence 2026-10-22; not physically qualified"
+      }
+    },
+    {
+      "ref": "C213",
+      "before": {
+        "Reference": "C213",
+        "Value": "100n 10V X7R",
+        "Footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "Datasheet": "",
+        "MPN": "",
+        "Qualification": "MPN qualification pending"
+      },
+      "after": {
+        "Reference": "C213",
+        "Value": "100n 16V X7R",
+        "Footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "Datasheet": "https://static.chipdip.ru/lib/893/DOC031893303.pdf",
+        "MPN": "GRM188R71C104KA01D",
+        "Qualification": "Prototype candidate; lifecycle and effective capacitance not fully qualified; offer evidence 2026-10-21; not physically qualified"
+      }
+    },
+    {
+      "ref": "R201",
+      "before": {
+        "Reference": "R201",
+        "Value": "0R / return at jack",
+        "Footprint": "Resistor_SMD:R_0603_1608Metric",
+        "Datasheet": "",
+        "MPN": "",
+        "Qualification": "MPN qualification pending"
+      },
+      "after": {
+        "Reference": "R201",
+        "Value": "0R / return at jack",
+        "Footprint": "Resistor_SMD:R_0603_1608Metric",
+        "Datasheet": "https://static.chipdip.ru/lib/663/DOC012663139.pdf",
+        "MPN": "RC0603JR-070RL",
+        "Qualification": "Yageo RC0603 jumper <50mOhm, rated 1A; no percent tolerance claim; offer evidence 2026-10-21; not physically qualified"
+      }
+    },
+    {
+      "ref": "R202",
+      "before": {
+        "Reference": "R202",
+        "Value": "0R / Kelvin sense",
+        "Footprint": "Resistor_SMD:R_0603_1608Metric",
+        "Datasheet": "",
+        "MPN": "",
+        "Qualification": "MPN qualification pending"
+      },
+      "after": {
+        "Reference": "R202",
+        "Value": "0R / Kelvin sense",
+        "Footprint": "Resistor_SMD:R_0603_1608Metric",
+        "Datasheet": "https://static.chipdip.ru/lib/663/DOC012663139.pdf",
+        "MPN": "RC0603JR-070RL",
+        "Qualification": "Yageo RC0603 jumper <50mOhm, rated 1A; no percent tolerance claim; offer evidence 2026-10-21; not physically qualified"
+      }
+    },
+    {
+      "ref": "R204",
+      "before": {
+        "Reference": "R204",
+        "Value": "100k / unused GPIO",
+        "Footprint": "Resistor_SMD:R_0603_1608Metric",
+        "Datasheet": "",
+        "MPN": "",
+        "Qualification": "MPN qualification pending"
+      },
+      "after": {
+        "Reference": "R204",
+        "Value": "100k / unused GPIO",
+        "Footprint": "Resistor_SMD:R_0603_1608Metric",
+        "Datasheet": "https://static.chipdip.ru/lib/663/DOC012663139.pdf",
+        "MPN": "RC0603FR-07100KL",
+        "Qualification": "Exact prototype candidate; offer evidence 2026-10-21; not physically qualified"
+      }
+    }
+  ],
+  "design_ready": false,
+  "source_sha256": {
+    "scripts/build_stm32_wired_passives.py": "5db756d19b8cd7d9f58ae1ac85a5447344fe3a0735dbbaa827d1cb1bec709425",
+    "docs/research/sources/stm32-wired-passives-2026-10-22/selection.json": "d9c120ca02a384883b44a489c7738625f1991ee54c7997f91ab7af04d5a43a8a",
+    "hardware/stm32-jack25/system/bom-draft.csv": "2011e877a8e27315e2761a98ff26af2784028e368ece4fe5ab70d4f218f6c7c3"
+  }
+}

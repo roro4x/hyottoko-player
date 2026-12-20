@@ -1,0 +1,18 @@
+{
+  "design_ready": false,
+  "battery_selected": false,
+  "parent_manifest_sha256": {
+    "hardware/pwm-draft/artifact-manifest.json": "e668a9791be02dd476f5a222cadbc67a7fa8a4ca0fca5b95593cca1120e5cd9b",
+    "mechanical/pwm-draft/artifact-manifest.json": "ea9402769b56ef5b58a3b93658554f970c08ad4e45b4a1bb555c7e9e3723c139",
+    "mechanical/side-fastener-study/artifact-manifest.json": "d2496ce92b9d32ed427164fc387d4437e0a5418461dd692c5d76795eecd873fd",
+    "mechanical/five-screw-case-study/artifact-manifest.json": "5773ee25e4896186664e29e41976d1767212334608d5e192ed6a8948292ec454",
+    "mechanical/right-hook-study/artifact-manifest.json": "b01870808f63ea7a4e25d1ab5d24230ec92b052e4d760e2fdb4021d60ccc5a9c",
+    "simulation/pwm-operating-study/artifact-manifest.json": "f0d8a3d7c68a51bc752b3c6508e13e09ef743a04af0a0136d74f1a217eb3ee7d"
+  },
+  "files": {
+    "scripts/analyze_esp_enable_sequence.py": "a9fb53a7afcfffb54ed6ba1ba9a09d46212d74379f78762e631345660fae02df",
+    "scripts/collect_robiton_studies.py": "d6c6791a6021db250b44d1f3d11f990aff4baa5868c25d6d20857dd0b1817eed",
+    "simulation/esp-enable-replay/README.md": "457d132bce5668d55519801262bd396edef7f1d7b3c6f7667ac558ccc7be5324",
+    "simulation/esp-enable-replay/enable-replay-check.json": "552f2560deba494af4c212408623e43d8b589984b6d007ee778d3cb01aea9f3b"
+  }
+}

@@ -1,0 +1,343 @@
+{
+  "status": "PIN_ALLOCATION_DRAFT_NATIVE_SYMBOL_CHECKED",
+  "architecture_approved": true,
+  "design_ready": false,
+  "electrical_qualification": false,
+  "controller": "STM32L496RET6",
+  "module": "BM83SM1-00TB",
+  "mcu_symbol": "MCU_ST_STM32L4:STM32L496RETx",
+  "package": "LQFP64 normal regulator pinout; NOT LQFP64_SMPS",
+  "assignments": [
+    {
+      "port": "PA8",
+      "pin": "41",
+      "net": "AUDIO_SCK",
+      "function": "SAI1_SCK_A",
+      "alternate_function": "AF13",
+      "bm83_pin": "3"
+    },
+    {
+      "port": "PA9",
+      "pin": "42",
+      "net": "AUDIO_FS",
+      "function": "SAI1_FS_A",
+      "alternate_function": "AF13",
+      "bm83_pin": "2"
+    },
+    {
+      "port": "PA10",
+      "pin": "43",
+      "net": "AUDIO_DATA",
+      "function": "SAI1_SD_A",
+      "alternate_function": "AF13",
+      "bm83_pin": "1"
+    },
+    {
+      "port": "PA2",
+      "pin": "16",
+      "net": "MCU_UART_TX",
+      "function": "USART2_TX",
+      "alternate_function": "AF7",
+      "bm83_pin": "29"
+    },
+    {
+      "port": "PA3",
+      "pin": "17",
+      "net": "MCU_UART_RX",
+      "function": "USART2_RX",
+      "alternate_function": "AF7",
+      "bm83_pin": "30"
+    },
+    {
+      "port": "PA5",
+      "pin": "21",
+      "net": "SD_SCK",
+      "function": "SPI1_SCK",
+      "alternate_function": "AF5",
+      "bm83_pin": null
+    },
+    {
+      "port": "PA6",
+      "pin": "22",
+      "net": "SD_MISO",
+      "function": "SPI1_MISO",
+      "alternate_function": "AF5",
+      "bm83_pin": null
+    },
+    {
+      "port": "PA7",
+      "pin": "23",
+      "net": "SD_MOSI",
+      "function": "SPI1_MOSI",
+      "alternate_function": "AF5",
+      "bm83_pin": null
+    },
+    {
+      "port": "PA4",
+      "pin": "20",
+      "net": "SD_CS_N",
+      "function": "GPIO",
+      "alternate_function": null,
+      "bm83_pin": null
+    },
+    {
+      "port": "PC4",
+      "pin": "24",
+      "net": "SD_DETECT_N",
+      "function": "GPIO input; external pull-up",
+      "alternate_function": null,
+      "bm83_pin": null
+    },
+    {
+      "port": "PB0",
+      "pin": "26",
+      "net": "BM83_MFB_CONTROL",
+      "function": "GPIO; interface circuit pending",
+      "alternate_function": null,
+      "bm83_pin": "26"
+    },
+    {
+      "port": "PB1",
+      "pin": "27",
+      "net": "BM83_RESET_CONTROL",
+      "function": "GPIO; interface circuit pending",
+      "alternate_function": null,
+      "bm83_pin": "43"
+    },
+    {
+      "port": "PB2",
+      "pin": "28",
+      "net": "BM83_TX_IND",
+      "function": "GPIO wake input",
+      "alternate_function": null,
+      "bm83_pin": "49"
+    },
+    {
+      "port": "PC6",
+      "pin": "37",
+      "net": "BTN_PLAY_N",
+      "function": "GPIO input",
+      "alternate_function": null,
+      "bm83_pin": null
+    },
+    {
+      "port": "PC7",
+      "pin": "38",
+      "net": "BTN_PREV_N",
+      "function": "GPIO input",
+      "alternate_function": null,
+      "bm83_pin": null
+    },
+    {
+      "port": "PC8",
+      "pin": "39",
+      "net": "BTN_NEXT_N",
+      "function": "GPIO input",
+      "alternate_function": null,
+      "bm83_pin": null
+    },
+    {
+      "port": "PC9",
+      "pin": "40",
+      "net": "BTN_VOL_UP_N",
+      "function": "GPIO input",
+      "alternate_function": null,
+      "bm83_pin": null
+    },
+    {
+      "port": "PC10",
+      "pin": "51",
+      "net": "BTN_VOL_DOWN_N",
+      "function": "GPIO input",
+      "alternate_function": null,
+      "bm83_pin": null
+    },
+    {
+      "port": "PC11",
+      "pin": "52",
+      "net": "STATUS_LED_CONTROL",
+      "function": "GPIO; driver pending",
+      "alternate_function": null,
+      "bm83_pin": null
+    },
+    {
+      "port": "PC0",
+      "pin": "8",
+      "net": "BATTERY_ADC",
+      "function": "Analog input; ADC channel/filter pending",
+      "alternate_function": null,
+      "bm83_pin": null
+    },
+    {
+      "port": "PC1",
+      "pin": "9",
+      "net": "BATTERY_SENSE_ENABLE",
+      "function": "GPIO; switch circuit pending",
+      "alternate_function": null,
+      "bm83_pin": null
+    },
+    {
+      "port": "PC2",
+      "pin": "10",
+      "net": "CHARGE_N",
+      "function": "GPIO input",
+      "alternate_function": null,
+      "bm83_pin": null
+    },
+    {
+      "port": "PC3",
+      "pin": "11",
+      "net": "USB_PGOOD_N",
+      "function": "GPIO input",
+      "alternate_function": null,
+      "bm83_pin": null
+    },
+    {
+      "port": "PB12",
+      "pin": "33",
+      "net": "TEMPERATURE_OK",
+      "function": "GPIO input; hardware guard pending",
+      "alternate_function": null,
+      "bm83_pin": null
+    },
+    {
+      "port": "PB13",
+      "pin": "34",
+      "net": "CHARGE_INHIBIT",
+      "function": "GPIO; hardware guard must dominate",
+      "alternate_function": null,
+      "bm83_pin": null
+    }
+  ],
+  "reserved": {
+    "PA13": "46",
+    "PA14": "49",
+    "NRST": "7",
+    "PH3": "60",
+    "PH0": "5",
+    "PH1": "6",
+    "PC14": "3",
+    "PC15": "4",
+    "PA11": "44",
+    "PA12": "45"
+  },
+  "power_pins": {
+    "VBAT": [
+      "1"
+    ],
+    "VSSA": [
+      "12"
+    ],
+    "VDDA": [
+      "13"
+    ],
+    "VSS": [
+      "18",
+      "31",
+      "47",
+      "63"
+    ],
+    "VDDUSB": [
+      "48"
+    ],
+    "VDD": [
+      "19",
+      "32",
+      "64"
+    ]
+  },
+  "all_native_pins": {
+    "1": "VBAT",
+    "2": "PC13",
+    "3": "PC14",
+    "4": "PC15",
+    "5": "PH0",
+    "6": "PH1",
+    "7": "NRST",
+    "8": "PC0",
+    "9": "PC1",
+    "10": "PC2",
+    "11": "PC3",
+    "12": "VSSA",
+    "13": "VDDA",
+    "14": "PA0",
+    "15": "PA1",
+    "16": "PA2",
+    "17": "PA3",
+    "18": "VSS",
+    "19": "VDD",
+    "20": "PA4",
+    "21": "PA5",
+    "22": "PA6",
+    "23": "PA7",
+    "24": "PC4",
+    "25": "PC5",
+    "26": "PB0",
+    "27": "PB1",
+    "28": "PB2",
+    "29": "PB10",
+    "30": "PB11",
+    "31": "VSS",
+    "32": "VDD",
+    "33": "PB12",
+    "34": "PB13",
+    "35": "PB14",
+    "36": "PB15",
+    "37": "PC6",
+    "38": "PC7",
+    "39": "PC8",
+    "40": "PC9",
+    "41": "PA8",
+    "42": "PA9",
+    "43": "PA10",
+    "44": "PA11",
+    "45": "PA12",
+    "46": "PA13",
+    "47": "VSS",
+    "48": "VDDUSB",
+    "49": "PA14",
+    "50": "PA15",
+    "51": "PC10",
+    "52": "PC11",
+    "53": "PC12",
+    "54": "PD2",
+    "55": "PB3",
+    "56": "PB4",
+    "57": "PB5",
+    "58": "PB6",
+    "59": "PB7",
+    "60": "PH3",
+    "61": "PB8",
+    "62": "PB9",
+    "63": "VSS",
+    "64": "VDD"
+  },
+  "bm83_internal_only_pins": {
+    "24": "SYS_PWR",
+    "25": "VDD_IO"
+  },
+  "bm83_test_access": {
+    "31": "P3_4 Application/Test strap",
+    "36": "USB_DM",
+    "37": "USB_DP"
+  },
+  "clock_role": "Pending AT configuration review; SCK/FS pins support either role. No clock-master assumption qualified.",
+  "alternate_function_review": {
+    "source": "ST DS11585 Rev15",
+    "SAI1_AF13_page": 109,
+    "USART2_AF7_and_SPI1_AF5_page": 100
+  },
+  "native_library_sha256": "3c698208a9eaf5f2e363aaa12d7482d368eed13d1c35acf8beb1cfe88b5d0e9e",
+  "limits": [
+    "Pins assigned by allocation, not proof of a working MCU port",
+    "GPIO circuit polarity, safe reset levels and power sequencing unqualified",
+    "Power tree, battery, regulator limits and analog connections pending",
+    "Package pads and power pins must be checked individually in the schematic",
+    "No schematic/ERC, PCB/DRC or mechanical placement is claimed"
+  ],
+  "source_sha256": {
+    "scripts/build_bm83_stm32_contract.py": "93af116c262d3fcfa970b48c9dc6520eee09609d3f68d4f316bbbf92dedd9956",
+    "docs/research/sources/stm32-bm83-feasibility-2026-10-22/stm32l496xx-retail-mirror.pdf": "8108909919d981e6af9e2e1cd7464e1f261bb58002d3faa492b43028b2292226",
+    "docs/research/sources/architecture-rework-2026-10-22/bm83-datasheet-H.pdf": "d5c6b7b214a183056ec964481ba90925271efa5bc58b98c446c4799016888582"
+  }
+}

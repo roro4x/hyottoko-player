@@ -1,0 +1,248 @@
+stderr Warning: can't find the initialization file spinit.
+stdout ******
+stdout ** ngspice-45.2 shared library
+stdout ******
+COMMAND version
+stdout ******
+stdout ** ngspice-45.2 : Circuit level simulation program
+stdout ** Compiled with KLU Direct Linear Solver
+stdout ** The U. C. Berkeley CAD Group
+stdout ** Copyright 1985-1994, Regents of the University of California.
+stdout ** Copyright 2001-2025, The ngspice team.
+stdout ** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html
+stdout ** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html
+stdout ******
+COMMAND codemodel /Applications/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/analog.cm
+COMMAND codemodel /Applications/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/digital.cm
+COMMAND codemodel /Applications/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/spice2poly.cm
+COMMAND codemodel /Applications/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/table.cm
+COMMAND codemodel /Applications/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/tlines.cm
+COMMAND codemodel /Applications/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/xtradev.cm
+COMMAND codemodel /Applications/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/xtraevt.cm
+COMMAND set ngbehavior=ps
+COMMAND set noaskquit
+COMMAND set wr_singlescale
+COMMAND set wr_vecnames
+COMMAND set numdgt=12
+COMMAND source /Users/aldnsnk/Documents/dev/hyottoko-player/simulation/decks/tps3808-g01-compatible.cir
+stdout Note: Compatibility modes selected: ps
+stdout Circuit: ti tps3808g01 ct open timing reference: tps3808-g01-compatible
+COMMAND run
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+stdout Using SPARSE 1.3 as Direct Linear Solver
+stderr Note: Starting dynamic gmin stepping
+stderr Note: Dynamic gmin stepping completed
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout vdd                                          0
+stdout sense                                        0
+stdout mr                                           0
+stdout reset                                        0
+stdout x_sup.n18876597                     0.00155937
+stdout x_sup.n18876474                     0.00139359
+stdout x_sup.n18876779                      0.0010852
+stdout x_sup.n18466239                     0.00152541
+stdout x_sup.n18466254                     0.00185498
+stdout x_sup.n17175380                    0.000950602
+stdout x_sup.n17175257                     0.00109206
+stdout x_sup.n17175562                    0.000759978
+stdout x_sup.n19699488                              0
+stdout x_sup.n17871129                    5.01515e-09
+stdout x_sup.n17865723                            3.3
+stdout x_sup.vddint                               3.3
+stdout x_sup.n18873446                        4.10638
+stdout x_sup.n18873361                        3.49428
+stdout x_sup.n18873364                              7
+stdout x_sup.ctopen                       1.50455e-09
+stdout x_sup.n17707860                            3.3
+stdout x_sup.ctbar                            1.50157
+stdout ct                                 2.28787e-11
+stdout x_sup.n19629310                        1.82687
+stdout x_sup.n19049316                       0.100915
+stdout x_sup.n18876436                        6.73751
+stdout x_sup.n16722470                        1.45198
+stdout x_sup.n16722424                        3.02555
+stdout x_sup.n16841370                      5.587e-06
+stdout x_sup.resinitbar                           3.3
+stdout x_sup.n21590                               1.5
+stdout x_sup.n17414385                    2.29684e-06
+stdout x_sup.n17495253                            3.3
+stdout x_sup.ctvdd                        5.01515e-09
+stdout x_sup.n16722456                       0.521301
+stdout x_sup.n18466364                     0.00117345
+stdout x_sup.n18466529                    0.000773933
+stdout x_sup.mrbar_int                    4.72347e-08
+stdout x_sup.mr_int                           6.99926
+stdout x_sup.n18876496                        6.99966
+stdout x_sup.n18887313                              0
+stdout x_sup.n18876480                     0.00177567
+stdout x_sup.n17781516                            1.5
+stdout x_sup.n20834453                    4.72347e-08
+stdout x_sup.x_e9.node_e9                           1
+stdout x_sup.x_e9.edummy_e9_int1                    1
+stdout x_sup.n17005244                       0.746931
+stdout x_sup.gp8ncap                          1.83498
+stdout x_sup.n17175279                        3.29977
+stdout x_sup.n17186235                              0
+stdout x_sup.n17175263                    0.000498166
+stdout x_sup.n18466234                        3.29977
+stdout x_sup.n17032174                            3.3
+stdout x_sup.n17404182                        2.50685
+stdout x_sup.n17421609                    1.50455e-09
+stdout x_sup.n18085370                            3.3
+stdout x_sup.n17447515                    1.34607e-10
+stdout x_sup.resinit                      1.50455e-09
+stdout x_sup.n23882                               3.3
+stdout x_sup.n18873486                     0.00223286
+stdout x_sup.n18873484                     0.00141469
+stdout x_sup.n18308547                              0
+stdout x_sup.n16853286                      0.0418579
+stdout x_sup.n16848660                         3.2588
+stdout x_sup.x_e3.node_e3                           1
+stdout x_sup.x_e3.edummy_e3_int1                    1
+stdout x_sup.n16723420                        1.17757
+stdout x_sup.n16722492                        3.29978
+stdout x_sup.g1p2                                 3.3
+stdout x_sup.n17175144                     0.00113413
+stdout x_sup.n18466263                         3.2173
+stdout x_sup.l1p2                         1.50455e-08
+stdout x_sup.n16879715                            3.3
+stdout x_sup.ctcap                        1.50455e-09
+stdout x_sup.n18636473                          0.405
+stdout x_sup.n18873497                     0.00272452
+stdout x_sup.n18873481                        6.99966
+stdout x_sup.n18876476                     0.00221176
+stdout x_sup.n18876487                     0.00270343
+stdout x_sup.n17175259                     0.00164919
+stdout x_sup.n17175270                       0.001984
+stdout x_sup.n16723092                       0.479611
+stdout x_sup.n16722442                         1.1754
+stdout x_sup.n17032184                    5.01515e-09
+stdout x_sup.n17544790                    5.01515e-09
+stdout x_sup.n18873910                        3.49429
+stdout x_sup.n18873506                        6.99966
+stdout x_sup.n20976373                    4.72347e-08
+stdout x_sup.n18876471                        6.99966
+stdout x_sup.n18876354                              7
+stdout x_sup.n17489588                            3.3
+stdout x_sup.n17175254                        3.29977
+stdout x_sup.n17016632                        2.50692
+stdout x_sup.n17005787                        1.49909
+stdout x_sup.n17894786                            3.3
+stdout x_sup.n18466237                     0.00097699
+stdout x_sup.n16722430                       0.714599
+stdout x_sup.n16723138                        0.47961
+stdout x_sup.n18830356                            3.3
+stdout x_sup.n18466113                    9.03133e-09
+stdout x_sup.n18876351                        1.65158
+stdout x_sup.n16722712                       0.479611
+stdout x_sup.n18308663                              0
+stdout x_sup.n17045526                    5.01515e-09
+stdout x_sup.n17840270                        2.04918
+stdout x_sup.n17426082                    1.50455e-09
+stdout x_sup.n17623567                            3.3
+stdout x_sup.n18466143                          0.405
+stdout x_sup.x_e1.node_e1                           1
+stdout x_sup.x_e1.edummy_e1_int1                    1
+stdout x_sup.n18525749                              0
+stdout x_sup.n18873789                     0.00112409
+stdout x_sup.n17488789                            3.3
+stdout x_sup.n19625576                              5
+stdout x_sup.clk                          5.01515e-09
+stdout x_sup.n17426117                            3.3
+stdout x_sup.n17032330                        1.83492
+stdout x_sup.n19268120                            3.3
+stdout x_sup.n18830470                    5.01515e-09
+stdout x_sup.n17445946                            3.3
+stdout x_sup.n18466665                            3.3
+stdout x_sup.n17045517                            3.3
+stdout x_sup.lp8cap                           1.65003
+stdout x_sup.n18873607                     0.00165478
+stdout x_sup.n17426080                    8.54914e-07
+stdout x_sup.n23375643                           1.23
+stdout x_sup.n19088687                        2.50071
+stdout x_sup.n16860207                            3.3
+stdout x_sup.n16853518                    0.000534468
+stdout x_sup.n18873490                      0.0020503
+stdout x_sup.n17426135                           1.65
+stdout x_sup.x_e12.node_e12                         1
+stdout x_sup.x_e12.edummy_e12_int1                  1
+stdout x_sup.n19268118                           1.65
+stdout x_sup.clk_bar                              3.3
+stdout x_sup.n18466066                            3.3
+stdout x_sup.n16860211                    5.45449e-05
+stdout x_sup.sense_internal                         0
+stdout x_sup.n18939697                              0
+stdout x_sup.x_e4.node_e4                           1
+stdout x_sup.x_e4.edummy_e4_int1                    1
+stdout x_sup.n18876900                        1.65159
+stdout x_sup.n17175683                     0.00280677
+stdout x_sup.n21579080                            3.3
+stdout x_sup.x_e2.node_e2                           1
+stdout x_sup.x_e2.edummy_e2_int1                    1
+stdout x_sup.n16853752                    0.000268902
+stdout x_sup.n21620757                    4.72347e-08
+stdout x_sup.x_e11.node_e11                         1
+stdout x_sup.x_e11.edummy_e11_int1                  1
+stdout x_sup.n18466243                       0.202643
+stdout x_sup.n17045660                        1.65003
+stdout x_sup.n18973880                              0
+stdout x_sup.x_e5.node_e5                           1
+stdout x_sup.x_e5.edummy_e5_int1                    1
+stdout x_sup.x_e10.node_e10                         1
+stdout x_sup.x_e10.edummy_e10_int1                  1
+stdout b.x_sup.x_e10.bedummy_e10#branch               0
+stdout b.x_sup.x_e5.bedummy_e5#branch               0
+stdout b.x_sup.x_e11.bedummy_e11#branch               0
+stdout b.x_sup.x_e2.bedummy_e2#branch               0
+stdout b.x_sup.x_e4.bedummy_e4#branch               0
+stdout b.x_sup.x_e12.bedummy_e12#branch               0
+stdout b.x_sup.x_e1.bedummy_e1#branch               0
+stdout b.x_sup.x_e3.bedummy_e3#branch               0
+stdout b.x_sup.x_e9.bedummy_e9#branch               0
+stdout e.x_sup.x_e10.edummy_e10#branch               0
+stdout e.x_sup.x_e10.e_e10#branch                   0
+stdout e.x_sup.x_e5.edummy_e5#branch                0
+stdout e.x_sup.x_e5.e_e5#branch                     0
+stdout e.x_sup.x_e11.edummy_e11#branch               0
+stdout e.x_sup.x_e11.e_e11#branch                   0
+stdout e.x_sup.x_e2.edummy_e2#branch                0
+stdout e.x_sup.x_e2.e_e2#branch                     0
+stdout e.x_sup.x_e4.edummy_e4#branch                0
+stdout e.x_sup.x_e4.e_e4#branch                     0
+stdout e.x_sup.x_e12.edummy_e12#branch               0
+stdout e.x_sup.x_e12.e_e12#branch                   0
+stdout e.x_sup.x_e1.edummy_e1#branch                0
+stdout e.x_sup.x_e1.e_e1#branch                     0
+stdout e.x_sup.x_e3.edummy_e3#branch                0
+stdout e.x_sup.x_e3.e_e3#branch                     0
+stdout e.x_sup.x_e9.edummy_e9#branch                0
+stdout e.x_sup.x_e9.e_e9#branch                     0
+stdout v.x_sup.v_v45#branch               -0.00572633
+stdout v.x_sup.v_v44#branch              -0.000573949
+stdout v.x_sup.v_v46#branch               -0.00027461
+stdout v.x_sup.v_v47#branch                         0
+stdout v.x_sup.v_v48#branch               1.56651e-05
+stdout v.x_sup.v_v41#branch              -1.58657e-05
+stdout v.x_sup.v_v10#branch              -3.31001e-12
+stdout v.x_sup.v_v49#branch              -1.50999e-12
+stdout v.x_sup.v_v34#branch                         0
+stdout vm#branch                                    0
+stdout vs#branch                                    0
+stdout vdd#branch                                   0
+ Reference value :  1.32738e-03
+ Reference value :  6.17538e-03
+ Reference value :  1.09494e-02
+ Reference value :  1.56934e-02
+ Reference value :  2.04554e-02
+ Reference value :  2.50015e-02
+ Reference value :  2.79814e-02
+ Reference value :  3.26774e-02
+ Reference value :  3.73874e-02
+ Reference value :  4.21054e-02
+ Reference value :  4.68054e-02
+ Reference value :  5.14674e-02
+stdout No. of Data Rows : 27572
+COMMAND wrdata /Users/aldnsnk/Documents/dev/hyottoko-player/simulation/reports/tps3808-g01-compatible.dat v(VDD) v(SENSE) v(MR) v(RESET) v(CT)

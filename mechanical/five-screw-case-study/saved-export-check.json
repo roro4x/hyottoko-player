@@ -1,0 +1,32 @@
+{
+  "status": "REOPENED_FIVE_SCREW_ASSEMBLY_PASS",
+  "print_ready": false,
+  "design_ready": false,
+  "repeated_intersection_checks": 1005,
+  "exports": [
+    {
+      "name": "LowerShell",
+      "step_volume_error_mm3": 5.594170033873525e-07,
+      "stl_bbox_error_mm": 7.629394502828291e-07
+    },
+    {
+      "name": "UpperShell",
+      "step_volume_error_mm3": 2.7284841053187847e-12,
+      "stl_bbox_error_mm": 7.629394502828291e-07
+    }
+  ],
+  "prior_manifests_checked": {
+    "hardware/layout-study/artifact-manifest.json": 129,
+    "mechanical/side-fastener-study/artifact-manifest.json": 23,
+    "mechanical/right-hook-study/artifact-manifest.json": 20,
+    "mechanical/retention-analysis/artifact-manifest.json": 25
+  },
+  "source_sha256": {
+    "mechanical/check_five_screw_study.py": "32ed5e5d595a555ffbfca1dec494df3d4891c9a2330fd1e2ae839d3f722e3645",
+    "mechanical/five-screw-case-study/five-screw-check.json": "4bd6ac5fed647022277ccb417e50b3c20b80cacc9a65b3a7fbb61b956b23f6c0",
+    "mechanical/five-screw-case-study/five-screw-study.FCStd": "0fa9a6b2096a6a908c1b2dd47853414d16517ea51640aee11fcac779dfea7f71"
+  },
+  "artifact_sha256": {
+    "mechanical/five-screw-case-study/saved-sections.json": "217245d4f47f9514f6d499f8020718ccd5f47f857552eceea5deada440fa8bd4"
+  }
+}

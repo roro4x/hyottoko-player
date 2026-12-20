@@ -1,0 +1,1 @@
+(fp_lib_table (lib (name "Hyottoko") (type "KiCad") (uri "${KIPRJMOD}/../rev-c/libraries/Hyottoko.pretty") (options "") (descr "Existing Rev C project footprints; placement study only")))

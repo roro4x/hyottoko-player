@@ -1,0 +1,190 @@
+{
+  "status": "LINKED_ARM_CODEC_MUTED_MODEL_PASS",
+  "cases": [
+    {
+      "case": "muted_start",
+      "result": "PASS",
+      "zero_words": 137826,
+      "DMA_state": [
+        2,
+        0,
+        135,
+        134
+      ],
+      "I2C_messages": 52
+    },
+    {
+      "case": "codec_stop_keeps_BCLK",
+      "result": "PASS"
+    },
+    {
+      "case": "busy",
+      "result": "PASS",
+      "codec_result": 3,
+      "DMA_state": [
+        3,
+        9,
+        2,
+        1
+      ]
+    },
+    {
+      "case": "nack",
+      "result": "PASS",
+      "codec_result": 3,
+      "DMA_state": [
+        3,
+        9,
+        1,
+        1
+      ]
+    },
+    {
+      "case": "bus_error",
+      "result": "PASS",
+      "codec_result": 3,
+      "DMA_state": [
+        3,
+        9,
+        1,
+        1
+      ]
+    },
+    {
+      "case": "arbitration",
+      "result": "PASS",
+      "codec_result": 3,
+      "DMA_state": [
+        3,
+        9,
+        1,
+        1
+      ]
+    },
+    {
+      "case": "overrun",
+      "result": "PASS",
+      "codec_result": 3,
+      "DMA_state": [
+        3,
+        9,
+        1,
+        1
+      ]
+    },
+    {
+      "case": "tx_stall",
+      "result": "PASS",
+      "codec_result": 3,
+      "DMA_state": [
+        3,
+        9,
+        2,
+        1
+      ]
+    },
+    {
+      "case": "rx_stall",
+      "result": "PASS",
+      "codec_result": 3,
+      "DMA_state": [
+        3,
+        9,
+        135,
+        134
+      ]
+    },
+    {
+      "case": "stop_stall",
+      "result": "PASS",
+      "codec_result": 3,
+      "DMA_state": [
+        3,
+        9,
+        2,
+        1
+      ]
+    },
+    {
+      "case": "counter_unavailable",
+      "result": "PASS",
+      "codec_result": 3,
+      "DMA_state": [
+        3,
+        9,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "counter_stalls",
+      "result": "PASS",
+      "codec_result": 3,
+      "DMA_state": [
+        3,
+        9,
+        9,
+        8
+      ]
+    },
+    {
+      "case": "stream_underrun",
+      "result": "PASS",
+      "codec_result": 3,
+      "DMA_state": [
+        3,
+        9,
+        9,
+        8
+      ]
+    },
+    {
+      "case": "dac_never_ready",
+      "result": "PASS",
+      "codec_result": 4,
+      "DMA_state": [
+        3,
+        9,
+        152,
+        151
+      ]
+    },
+    {
+      "case": "calibration_timeout",
+      "result": "PASS",
+      "codec_result": 4,
+      "DMA_state": [
+        3,
+        9,
+        221,
+        220
+      ]
+    },
+    {
+      "case": "DWT_wrap_and_SysTick_extension",
+      "result": "PASS"
+    },
+    {
+      "case": "NMI_Handler_after_codec_release",
+      "result": "PASS"
+    },
+    {
+      "case": "HardFault_Handler_after_codec_release",
+      "result": "PASS"
+    }
+  ],
+  "full_player": false,
+  "hardware_executed": false,
+  "limits": [
+    "Ideal I2C events/codec statuses, no electrical waveform or analog power/calibration model",
+    "DWT steps and SAI progress model nominal elapsed time; not CPU-cycle or NVIC latency proof",
+    "DMA IRQ bodies execute with saved CPU context, no exception entry/stacking",
+    "No PCM producer, card/FatFs/MP3/UI or physical sound"
+  ],
+  "sha256": {
+    "scripts/emulate_stm32_codec.py": "ac1af5be9ad900f2b1e4e590818c4002f7e09449773297ac90b9cc4170866998",
+    "scripts/emulate_stm32_stream.py": "908b8c3796eaa6a661738431454f60eb62705eb29bd74c8b88c4d44f28d89942",
+    "firmware/artifacts/stm32-wired-codec/hyottoko-stm32-codec.elf": "f684bf8fecf55a3eb163704411124fe77d1de0736ffe198f016c57a4f9bd0f85",
+    "firmware/artifacts/stm32-wired-codec/hyottoko-stm32-codec.bin": "ff838395aacfb3676968cf434d7572b0b1c64f064d0758ef78c942732d1f090e"
+  }
+}

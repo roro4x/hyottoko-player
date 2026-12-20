@@ -1,0 +1,65 @@
+reference,value,mpn,footprint,sheet,qualification
+J1,USB-C / MPN UNRELEASED,,,power,OPEN: mid-mount MPN/footprint required
+R1,5.1k 1%,,Resistor_SMD:R_0603_1608Metric,power,candidate
+R2,5.1k 1%,,Resistor_SMD:R_0603_1608Metric,power,candidate
+C1,1u 16V X7R,,Capacitor_SMD:C_0603_1608Metric,power,candidate
+U2,BQ24074RGTR,BQ24074RGTR,Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm,power,candidate
+R3,8.87k 1%,,Resistor_SMD:R_0603_1608Metric,power,candidate
+R4,1.18k 1%,,Resistor_SMD:R_0603_1608Metric,power,candidate
+R5,100k 1%,,Resistor_SMD:R_0603_1608Metric,power,candidate
+C2,4.7u 10V X5R,,Capacitor_SMD:C_0805_2012Metric,power,candidate
+C3,4.7u 10V X5R,,Capacitor_SMD:C_0805_2012Metric,power,candidate
+J2,PROTECTED LiPo + NTC,,,power,OPEN: protected pack and connection mechanism
+SW1,POWER / MPN UNRELEASED,,,power,OPEN: physical low-profile switch
+R6,100k 1%,,Resistor_SMD:R_0603_1608Metric,power,candidate
+U3,TPS63031DSKR,TPS63031DSKR,Package_SON:WSON-10-1EP_2.5x2.5mm_P0.5mm_EP1.2x2mm,power,candidate
+R7,0R,,Resistor_SMD:R_0603_1608Metric,power,candidate
+L1,1.5uH LPS3015-152MRC,LPS3015-152MRC,Hyottoko:L_Coilcraft_LPS3015,power,CANDIDATE: manufacturer land pattern; sourcing documented; layout/thermal review pending
+C4,10u 10V X5R,,Capacitor_SMD:C_0805_2012Metric,power,candidate
+C5,100n 16V X7R,,Capacitor_SMD:C_0603_1608Metric,power,candidate
+C6,10u 10V X5R,,Capacitor_SMD:C_0805_2012Metric,power,candidate
+C7,10u 10V X5R,,Capacitor_SMD:C_0805_2012Metric,power,candidate
+U1,ESP32-MINI-1-N4,ESP32-MINI-1-N4,Hyottoko:ESP32-MINI-1,controller,candidate
+C8,10u 10V X5R,,Capacitor_SMD:C_0805_2012Metric,controller,candidate
+C9,100n 16V X7R,,Capacitor_SMD:C_0603_1608Metric,controller,candidate
+R8,10k 1%,,Resistor_SMD:R_0603_1608Metric,controller,candidate
+C10,1u 10V X7R,,Capacitor_SMD:C_0603_1608Metric,controller,candidate
+R9,10k 1%,,Resistor_SMD:R_0603_1608Metric,controller,candidate
+J3,3.3V UART JIG / NO VBUS,,,controller,OPEN: pogo contact footprint; no fitted header
+R10,10k 1%,,Resistor_SMD:R_0603_1608Metric,controller,candidate
+R11,10k 1%,,Resistor_SMD:R_0603_1608Metric,controller,candidate
+Q1,"BSS84,215","BSS84,215",Package_TO_SOT_SMD:SOT-23,controller,candidate
+Q2,"2N7002,215","2N7002,215",Package_TO_SOT_SMD:SOT-23,controller,candidate
+R26,1M 1%,,Resistor_SMD:R_0603_1608Metric,controller,candidate
+R27,100k 1%,,Resistor_SMD:R_0603_1608Metric,controller,candidate
+R28,100k 1%,,Resistor_SMD:R_0603_1608Metric,controller,candidate
+R29,100k 1%,,Resistor_SMD:R_0603_1608Metric,controller,candidate
+C18,100n 16V X7R,,Capacitor_SMD:C_0603_1608Metric,controller,candidate
+J5,DM3D-SF,DM3D-SF,Connector_Card:microSD_HC_Hirose_DM3D-SF,storage_controls,pin map reviewed; procurement and geometry qualification pending
+R12,22R,,Resistor_SMD:R_0603_1608Metric,storage_controls,candidate
+R13,22R,,Resistor_SMD:R_0603_1608Metric,storage_controls,candidate
+C11,10u 10V X5R,,Capacitor_SMD:C_0805_2012Metric,storage_controls,candidate
+C12,100n 16V X7R,,Capacitor_SMD:C_0603_1608Metric,storage_controls,candidate
+R25,10k 1%,,Resistor_SMD:R_0603_1608Metric,storage_controls,candidate
+R14,10k 1%,,Resistor_SMD:R_0603_1608Metric,storage_controls,candidate
+R15,10k 1%,,Resistor_SMD:R_0603_1608Metric,storage_controls,candidate
+R16,10k 1%,,Resistor_SMD:R_0603_1608Metric,storage_controls,candidate
+R17,10k 1%,,Resistor_SMD:R_0603_1608Metric,storage_controls,candidate
+R18,10k 1%,,Resistor_SMD:R_0603_1608Metric,storage_controls,candidate
+SW3,PREV / MPN OPEN,,,storage_controls,OPEN: low-profile physical button
+R19,10k 1%,,Resistor_SMD:R_0603_1608Metric,storage_controls,candidate
+C13,10n 16V,,Capacitor_SMD:C_0603_1608Metric,storage_controls,candidate
+SW4,NEXT / MPN OPEN,,,storage_controls,OPEN: low-profile physical button
+R20,10k 1%,,Resistor_SMD:R_0603_1608Metric,storage_controls,candidate
+C14,10n 16V,,Capacitor_SMD:C_0603_1608Metric,storage_controls,candidate
+SW5,PLAY / PAIR / MPN OPEN,,,storage_controls,OPEN: low-profile physical button
+R21,10k 1%,,Resistor_SMD:R_0603_1608Metric,storage_controls,candidate
+C15,10n 16V,,Capacitor_SMD:C_0603_1608Metric,storage_controls,candidate
+SW6,VOL- / MPN OPEN,,,storage_controls,OPEN: low-profile physical button
+R22,10k 1%,,Resistor_SMD:R_0603_1608Metric,storage_controls,candidate
+C16,10n 16V,,Capacitor_SMD:C_0603_1608Metric,storage_controls,candidate
+SW7,VOL+ / MPN OPEN,,,storage_controls,OPEN: low-profile physical button
+R23,10k 1%,,Resistor_SMD:R_0603_1608Metric,storage_controls,candidate
+C17,10n 16V,,Capacitor_SMD:C_0603_1608Metric,storage_controls,candidate
+R24,2.2k 1%,,Resistor_SMD:R_0603_1608Metric,storage_controls,candidate
+D1,STATUS LED / low-current,,LED_SMD:LED_0603_1608Metric,storage_controls,OPEN: LED MPN and lightpipe

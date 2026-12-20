@@ -1,0 +1,9 @@
+{
+  "design_ready": false,
+  "method": "Native PCB coordinates and STEP contact-face bounds; engineering top view, not fabricated joint",
+  "source_sha256": {
+    "scripts/render_oem_edge_usb_study.py": "975ea80aa96bb50c7ece5f82192a59f4e108f7c630c39e6edff802d2381d8aed",
+    "hardware/oem-edge-usb-study/native-assembly-check.json": "704a0b2b280cec0f0d5dabfcb50276a0a1319026d73f01ebeb0541ff0f949e4d",
+    "hardware/oem-edge-usb-study/native-copper-check.json": "24bf2924469301f5b52d88482ced6cb5b3c3dcdc0fdbb263ddcb8823cf8ff0ba"
+  }
+}

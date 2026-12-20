@@ -1,0 +1,17 @@
+{
+  "status": "LINK_AND_MODEL_MEMORY_EVIDENCE_PASS",
+  "SRAM1_bytes": 262144,
+  "SRAM2_allocated": false,
+  "data_bytes": 1032,
+  "bss_bytes": 98400,
+  "stack_reserve_bytes": 32768,
+  "SRAM1_after_static_and_stack_reserve": 129944,
+  "physical_stack_qualification": false,
+  "largest_decoder_compiler_frame": 16640,
+  "max_observed_model_stack": 16936,
+  "PCM_queue_blocks": 64,
+  "PCM_frames_per_block": 256,
+  "PCM_nominal_duration_ms": 371.51927437641723,
+  "flash_BIN_bytes": 265348,
+  "FIR_coefficient_bytes": 226944
+}

@@ -1,0 +1,136 @@
+{
+  "status": "LOCAL_RETENTION_GEOMETRY_PASS_NOT_QUALIFIED",
+  "design_ready": false,
+  "case_xyz_mm": [
+    86,
+    54.7,
+    4.9
+  ],
+  "native_positive_volume_collisions": [],
+  "native_valid_shapes": 16,
+  "lower_solid_count": 1,
+  "upper_solid_count": 1,
+  "nominal_jack_mount_mm": 1.125,
+  "nominal_jack_to_cover_mm": 0.3999999999999986,
+  "geometry": {
+    "pcb_bottom_mm": 0.5,
+    "pcb_mm": 0.6,
+    "local_caps_mm": 0.25,
+    "ordinary_caps_mm": 0.4,
+    "local_patch_xy_mm": [
+      25,
+      14
+    ],
+    "clamp_bridge_thickness_mm": 1.7,
+    "post_xy_mm": 4.8,
+    "pcb_cutout_xy_mm": 5.0,
+    "post_top_mm": 1.7,
+    "screw_centres_xy_mm": [
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        24,
+        4
+      ],
+      [
+        24,
+        10
+      ]
+    ],
+    "screw": "DIN963 M1.2x3",
+    "nut": "DIN934 M1.2 AF3 h1",
+    "screw_head_envelope_mm": [
+      2.3,
+      0.72
+    ],
+    "nut_pocket_af_mm": 3.2
+  },
+  "vertical_corner_scenarios": [
+    {
+      "pcb_bottom_mm": 0.45,
+      "pcb_thickness_mm": 0.55,
+      "solder_mm": 0,
+      "mounting_plane_mm": 1.0,
+      "roof_gap_mm": 0.2999999999999998,
+      "floor_gap_after_peg_trim_mm": 0.10000000000000003
+    },
+    {
+      "pcb_bottom_mm": 0.45,
+      "pcb_thickness_mm": 0.55,
+      "solder_mm": 0.05,
+      "mounting_plane_mm": 1.05,
+      "roof_gap_mm": 0.25,
+      "floor_gap_after_peg_trim_mm": 0.10000000000000003
+    },
+    {
+      "pcb_bottom_mm": 0.45,
+      "pcb_thickness_mm": 0.65,
+      "solder_mm": 0,
+      "mounting_plane_mm": 1.1,
+      "roof_gap_mm": 0.19999999999999973,
+      "floor_gap_after_peg_trim_mm": 0.10000000000000003
+    },
+    {
+      "pcb_bottom_mm": 0.45,
+      "pcb_thickness_mm": 0.65,
+      "solder_mm": 0.05,
+      "mounting_plane_mm": 1.1500000000000001,
+      "roof_gap_mm": 0.14999999999999947,
+      "floor_gap_after_peg_trim_mm": 0.10000000000000003
+    },
+    {
+      "pcb_bottom_mm": 0.55,
+      "pcb_thickness_mm": 0.55,
+      "solder_mm": 0,
+      "mounting_plane_mm": 1.1,
+      "roof_gap_mm": 0.19999999999999973,
+      "floor_gap_after_peg_trim_mm": 0.2
+    },
+    {
+      "pcb_bottom_mm": 0.55,
+      "pcb_thickness_mm": 0.55,
+      "solder_mm": 0.05,
+      "mounting_plane_mm": 1.1500000000000001,
+      "roof_gap_mm": 0.14999999999999947,
+      "floor_gap_after_peg_trim_mm": 0.2
+    },
+    {
+      "pcb_bottom_mm": 0.55,
+      "pcb_thickness_mm": 0.65,
+      "solder_mm": 0,
+      "mounting_plane_mm": 1.2000000000000002,
+      "roof_gap_mm": 0.09999999999999964,
+      "floor_gap_after_peg_trim_mm": 0.2
+    },
+    {
+      "pcb_bottom_mm": 0.55,
+      "pcb_thickness_mm": 0.65,
+      "solder_mm": 0.05,
+      "mounting_plane_mm": 1.2500000000000002,
+      "roof_gap_mm": 0.04999999999999982,
+      "floor_gap_after_peg_trim_mm": 0.2
+    }
+  ],
+  "required_operation": "Trim plastic locating pegs only if they project >0.05mm below PCB; never trim terminals",
+  "load_path": "Jack solder joints -> PCB -> positive post cutout bearing; clamps prevent board lift; no jack contact on thin skins",
+  "limits": [
+    "PCB is an unpopulated envelope; cutouts/keepouts are not yet transferred to a full STM32 board",
+    "Local 0.25mm caps and +/-0.05mm printed support datum are not a qualified PETG/FDM process",
+    "Nut insertion, tool access and full tolerance assembly sweep are not yet qualified",
+    "Fasteners are simplified dimensional envelopes, not OEM STEP or thread strength models",
+    "No preload, solder joint, laminate, nut-ceiling, impact or jack load strength proof",
+    "Case halves have a diagnostic split; complete case fastening and seals remain open",
+    "Plastic peg trim is an unqualified future assembly operation; source jack geometry is preserved",
+    "Vertical worst-case interval assumes postprocessing achieves stated support/cap tolerances"
+  ],
+  "source_sha256": {
+    "docs/research/sources/jack25-screen-2026-10-22/sj1-2533.step": "37c49f375c9ed57bec44e811fe32cfccfcd86842b0047209c962141b22581221",
+    "mechanical/build_jack25_pcb_retention.py": "3724e4884c55e4bb88e36d7987046525be2d8dc7d4451832366dfd47a4681f22"
+  }
+}

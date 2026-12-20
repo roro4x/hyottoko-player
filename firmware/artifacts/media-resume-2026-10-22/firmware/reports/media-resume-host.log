@@ -1,0 +1,27 @@
+convert48000: Actual source + minimp3 + resampler with mount/scheduler shims: ring-full skip, offline/paused discard, PREV/NEXT wrap, converted PCM channels, corrupt-track recovery and EOF PASS
+convert32000: Actual source + minimp3 + resampler with mount/scheduler shims: ring-full skip, offline/paused discard, PREV/NEXT wrap, converted PCM channels, corrupt-track recovery and EOF PASS
+convert22050: Actual source + minimp3 + resampler with mount/scheduler shims: ring-full skip, offline/paused discard, PREV/NEXT wrap, converted PCM channels, corrupt-track recovery and EOF PASS
+fatal: Actual source with mount/scheduler shims: missing library retries while refusing commands PASS
+recovery: Media recovery: offline removal closes before unmount, failed mount cleanup/retry, new playlist, stale command rejection, read/open-error remount and repeat reinsertion PASS
+unmount_fault: Uncertain cleanup latches source fault without pointer reuse or new mount PASS
+bus_fault: Uncertain cleanup latches source fault without pointer reuse or new mount PASS
+resume_capture: Actual producer checkpoint after consumed PCM, serialized for a new process PASS
+resume_boot: Cold resume nonzero PCM within 128 output frames
+Cold producer selects saved B, seeks saved earlier MP3 frame, resets decoder and produces nonzero PCM PASS
+resume_restart: Explicit queued NEXT/PREV restarts resumed same file at zero before callback, without retaining boot offset PASS
+resume_mismatch: Changed sampled file identity or missing saved path falls back without stale seek PASS
+resume_missing: Changed sampled file identity or missing saved path falls back without stale seek PASS
+resume_invalid: Changed sampled file identity or missing saved path falls back without stale seek PASS
+resume_capture_rate48: Actual producer checkpoint after consumed PCM, serialized for a new process PASS
+resume_boot_rate48: Cold resume nonzero PCM within 128 output frames
+Cold producer selects saved B, seeks saved earlier MP3 frame, resets decoder and produces nonzero PCM PASS
+resume_capture_rate22: Actual producer checkpoint after consumed PCM, serialized for a new process PASS
+resume_boot_rate22: Cold resume nonzero PCM within 512 output frames
+Cold producer selects saved B, seeks saved earlier MP3 frame, resets decoder and produces nonzero PCM PASS
+selection_capture_offline: Explicit selection without callback, paused cursor freeze, same-file zero-offset persistence, corrupt-file preservation and removal while waiting for flush PASS
+selection_boot: Cold boot restores selected-but-unconsumed B and preserves caller pause until PLAY PASS
+selection_capture_paused: Explicit selection without callback, paused cursor freeze, same-file zero-offset persistence, corrupt-file preservation and removal while waiting for flush PASS
+selection_boot: Cold boot restores selected-but-unconsumed B and preserves caller pause until PLAY PASS
+media_resume: Live remount: consumed B checkpoint restored only for matching identity; replacement/missing file fallback and offline flush fence PASS
+media_mismatch: Live remount: consumed B checkpoint restored only for matching identity; replacement/missing file fallback and offline flush fence PASS
+media_missing: Live remount: consumed B checkpoint restored only for matching identity; replacement/missing file fallback and offline flush fence PASS

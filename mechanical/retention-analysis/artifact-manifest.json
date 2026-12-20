@@ -1,0 +1,43 @@
+{
+  "status": "LOCAL_NUMERICAL_AND_TOLERANCE_EVIDENCE_PASS_NOT_STRENGTH_APPROVAL",
+  "design_ready": false,
+  "strength_qualified": false,
+  "print_ready": false,
+  "main_pcb_modified": false,
+  "cad_modified": false,
+  "peak_stress_converged": false,
+  "current_fit_has_positive_margin_at_0p05_boundary_error": false,
+  "scope": "Validated local isotropic models and explicit fit scenarios; full mechanics and printed strength remain unqualified",
+  "prior_manifests_checked": {
+    "hardware/layout-study/artifact-manifest.json": 129,
+    "mechanical/side-fastener-study/artifact-manifest.json": 23,
+    "mechanical/right-hook-study/artifact-manifest.json": 20
+  },
+  "files": {
+    "docs/datasheets/akyga-aky0300.pdf": "a4ea4ced88f24120c04c08f9cf13edca63d6c414b4e2542abb969790ab0cc081",
+    "docs/datasheets/prusament-petg-v1p1.pdf": "040164092e1986ed6a7daea37367ddcdfedc55105f9b7a01a23a4dc7682f34e9",
+    "docs/research/narrow-battery-next-2026-10-22.md": "681de0f1a6f817e3085edcb6a389ee737bd55e672220a97867495e5caf7a2931",
+    "docs/research/sources/aky0300-screen-2026-10-22/catalog-entry.txt": "5212185c6b86b969698f0ea5556778a20e791f59429a82f7ea824c3cb968156e",
+    "docs/research/sources/aky0300-screen-2026-10-22/catalog.html": "6796ab4c53d804f376de4daadc5b1fffaeb7b19d4a3a51a479c59a61a79aa4d0",
+    "docs/research/sources/aky0300-screen-2026-10-22/screen.json": "f7950a9706ef05f7d0b4a11320e6c2226ee0869e789e1db0851d344855a5b9c3",
+    "mechanical/export_retention_fem_geometry.py": "d37a98add7d4a2bb97f5d1d1ccaadbb725eb52778d4083a325f441ba894b85c5",
+    "mechanical/reports/export_retention_fem_geometry.execution.json": "c4553accb1ce9d3d6d194df1d616d80da17691ca28824d4ea27b15048d347125",
+    "mechanical/retention-analysis/README.md": "0bea51ebde1d8f3cc71993d0d951633162e49c3a9a9746aa71f284988069912e",
+    "mechanical/retention-analysis/fem-report.json": "e4d4bd4f03c42c19c7cc1f180d2877ba393b152f98d306f71d5de9b820f0469b",
+    "mechanical/retention-analysis/fit-tolerance.png": "86d159e01f8a8fd363284b2742ff0ec25cf6342daa3b8069867652fe809f3b15",
+    "mechanical/retention-analysis/fit-tolerance.svg": "f5e90cc6a7ce321b64983330684d7ce6baf229d0e5e8f1de4b7f000390bb754a",
+    "mechanical/retention-analysis/hook_roof_clamp-field.npz": "37fca0beab71290a672fb7e13db51f4071e4683872cac0654191a66f653bd92d",
+    "mechanical/retention-analysis/hook_transition_clamp-field.npz": "29104ae152e4e68d898298a668a09f2d99ea658e0e61090750139f67842cb2c6",
+    "mechanical/retention-analysis/keeper_back_clamp-field.npz": "b77d0332a610e38c38bb5d08eb1df3f17d42c31e7b5a981c175ab02fe0fcf394",
+    "mechanical/retention-analysis/local-stress-fields.png": "150775f06f40aefefbc277d586874673ae2586ef5bc3f91e3fd337554d225e18",
+    "mechanical/retention-analysis/local-stress-fields.svg": "fa294564307cb1a269dae0aa4e1a80609e2466f3598610c7e0da681fdd1d9b25",
+    "mechanical/retention-analysis/mesh-convergence.png": "a080cc305ff580aa18144b8788965476809faf31ad312aaa95885d12d6741516",
+    "mechanical/retention-analysis/mesh-convergence.svg": "121c52d7657fa384f7bc7066bbf1652cc2f20e0d51ee69ff1063bad39b5a2d92",
+    "mechanical/retention-analysis/model-input.json": "c330dcea63a62e38916bda88700752b11f47450e6131fd99e6df9d88ae8bfe32",
+    "mechanical/retention-analysis/preview-render.json": "80524bf11d6de83ccc7958a63c3975192fe177c52ab4cdae8d761b3fdc0518be",
+    "scripts/analyze_retention_fem.py": "a529e18a43dd9957a15fcf5bf928acd13e45d49a10c106c6fc5539ffe550583b",
+    "scripts/collect_retention_analysis.py": "e0743ad8bc2ecfe15049861eddcfcb4e7869b8cfe11530db2cba57b5bd093b2a",
+    "scripts/render_retention_analysis.py": "ed7a4a39f4c96da245638bda46bf450a246679e09bd86e30e78d056537593bf0",
+    "simulation/requirements-mechanics.txt": "b329356cf5361aadb63d6247271f53b25025f193c87aff2192cf509add7b6fff"
+  }
+}

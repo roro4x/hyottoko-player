@@ -1,0 +1,84 @@
+{
+  "status": "EXPLICIT_NOMINAL_STACKUP_CANDIDATE",
+  "design_ready": false,
+  "fabricator_selected": false,
+  "source_url": "https://jlcpcb.com/impedance",
+  "source_profile": "JLC04081H-3313",
+  "retrieved_date": "2026-10-22",
+  "source_snapshot": "docs/research/sources/jlcpcb-0p8-stackup-ax.txt",
+  "source_snapshot_sha256": "60096d7eeda21cf3e8276e3a1b5f43a50f1ed066af671605584312814b9d9af1",
+  "factory_nominal_label_mm": 0.8,
+  "copper_and_dielectric_sum_mm": 0.7992,
+  "mask_above_trace_mm": 0.01524,
+  "mask_above_substrate_mm": 0.03048,
+  "cad_uniform_mask_proxy_mm": 0.01524,
+  "cad_stack_sum_mm": 0.82968,
+  "mask_max_tolerance_qualified": false,
+  "factory_thickness_tolerance_mm": 0.1,
+  "factory_thickness_tolerance_source": "https://jlcpcb.com/capabilities/Capab",
+  "factory_thickness_mask_inclusion_confirmed": false,
+  "layers": [
+    {
+      "name": "F.Mask",
+      "type": "Top Solder Mask",
+      "thickness_mm": 0.01524,
+      "material": "LPI",
+      "epsilon_r": 3.8
+    },
+    {
+      "name": "F.Cu",
+      "type": "copper",
+      "thickness_mm": 0.035
+    },
+    {
+      "name": "dielectric 1",
+      "type": "prepreg",
+      "thickness_mm": 0.0994,
+      "material": "FR4 3313",
+      "epsilon_r": 4.1
+    },
+    {
+      "name": "In1.Cu",
+      "type": "copper",
+      "thickness_mm": 0.0152
+    },
+    {
+      "name": "dielectric 2",
+      "type": "core",
+      "thickness_mm": 0.5,
+      "material": "FR4",
+      "epsilon_r": 4.6
+    },
+    {
+      "name": "In2.Cu",
+      "type": "copper",
+      "thickness_mm": 0.0152
+    },
+    {
+      "name": "dielectric 3",
+      "type": "prepreg",
+      "thickness_mm": 0.0994,
+      "material": "FR4 3313",
+      "epsilon_r": 4.1
+    },
+    {
+      "name": "B.Cu",
+      "type": "copper",
+      "thickness_mm": 0.035
+    },
+    {
+      "name": "B.Mask",
+      "type": "Bottom Solder Mask",
+      "thickness_mm": 0.01524,
+      "material": "LPI",
+      "epsilon_r": 3.8
+    }
+  ],
+  "limits": [
+    "Explicit nominal candidate only, not an approved fabrication stackup",
+    "Uniform mask proxy represents coating above copper, not varying surface topology or guaranteed maximum",
+    "FR4 loss tangent 0.02 and mask loss tangent 0 are KiCad placeholders, not vendor guarantees",
+    "0.8mm fabrication label differs from CAD all-layer sum; thickness definition and tolerances require qualification",
+    "No controlled impedance/radio/thermal qualification or RF delivery commitment"
+  ]
+}

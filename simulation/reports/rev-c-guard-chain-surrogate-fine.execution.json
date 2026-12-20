@@ -1,0 +1,27 @@
+{
+  "deck": "/Users/aldnsnk/Documents/dev/hyottoko-player/simulation/decks/rev-c-guard-chain-surrogate-fine.cir",
+  "deck_sha256": "958ef40a150b39571ae3da95bfc900002bd2e55f6ea90cd29cff93fafe1bd705",
+  "engine": "/Applications/KiCad/KiCad.app/Contents/Frameworks/libngspice.0.dylib",
+  "engine_sha256": "8f1f7fc039c97666d09fcaefe35500710f74238f1e01d2de1fe20a82e06f4b71",
+  "elapsed_s": 63.351714333000004,
+  "command_status": {
+    "load": 0,
+    "run": 0,
+    "write": 0
+  },
+  "controlled_exit_events": [],
+  "error_messages": [],
+  "output_exists": true,
+  "output_sha256": "230ac700cdad86652fca04ea51928c7dad327c8a57312b4fc4a8ce566ae8b9a5",
+  "vectors": [
+    "v(VBUS)",
+    "v(TEMP_REF)",
+    "v(TEMP_HOT)",
+    "v(TEMP_COLD)",
+    "v(TEMP_WINDOW_OK)",
+    "v(TEMP_READY)",
+    "v(TEMP_READY_FAST)",
+    "v(CHG_DISABLE)"
+  ],
+  "scope": "Execution evidence only; output acceptance and model applicability require separate review"
+}

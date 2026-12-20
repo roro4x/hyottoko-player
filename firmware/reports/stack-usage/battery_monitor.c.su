@@ -1,0 +1,3 @@
+firmware/bluetooth/main/battery_monitor.c:17:11:battery_monitor_init	112	static
+firmware/bluetooth/main/battery_monitor.c:49:6:battery_monitor_service	64	static
+firmware/bluetooth/main/battery_monitor.c:89:17:battery_monitor_get	64	static

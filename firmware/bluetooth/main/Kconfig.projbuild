@@ -1,0 +1,8 @@
+menu "Hyottoko Bluetooth bring-up"
+config HYOTTOKO_MUSIC_ROOT
+    string "MP3 library directory on microSD"
+    default "/sdcard"
+config HYOTTOKO_FLASH_FIXTURE
+    bool "Use embedded synthetic MP3 instead of microSD"
+    default n
+endmenu

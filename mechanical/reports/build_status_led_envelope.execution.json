@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "returncode": 0,
+  "output": "Recompute......\n\u001b[32;1m\n*******************************************************************\n******        Statistics on Transfer (Write)                 ******\u001b[0m\n\u001b[32;1m\n*******************************************************************\n******        Transfer Mode = 0  I.E.  As Is       ******\u001b[0m\n\u001b[32;1m******        Transferring Shape, ShapeType = 2                      ******\u001b[0m\n\u001b[32;1m** WorkSession : Sending all data\u001b[0m\n\u001b[32;1m Step File Name : /Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/components/status-led/KP1608SURC-max-body.step(170 ents)  Write  Done\u001b[0m\n{\"status\": \"MAXIMUM_BODY_ENVELOPE_RELOAD_PASS\", \"dimensions_mm\": [1.7, 0.9, 1.1], \"exact_manufacturer_shape\": false}",
+  "elapsed_s": 0.2290590000047814,
+  "source": "/Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/build_status_led_envelope.py",
+  "source_sha256": "cc71c3411cc91740cd9dff891ceb0f91a3a8335d642e44c3f6b7456218c5b4b7",
+  "engine": "/Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd",
+  "engine_sha256": "67a66f17b663637bcf022330b37559813e65417e2a96f9da1bb3ae34cad08b60"
+}

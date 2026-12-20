@@ -1,0 +1,525 @@
+{
+  "status": "ISOLATED_LOAD_STEP_SCENARIOS_REVIEW_REQUIRED",
+  "design_ready": false,
+  "battery_selected": false,
+  "cases": [
+    {
+      "name": "vin3p0-effective",
+      "status": "TRANSIENT_REVIEW_REQUIRED",
+      "samples": 1425200,
+      "initial_output_v": -0.1863700660411,
+      "load_has_low_voltage_rolloff": false,
+      "initial_constant_current_sink_has_unphysical_negative_rail": true,
+      "windows": {
+        "pre_step": {
+          "time_s": [
+            0.00045,
+            0.00049
+          ],
+          "sampled_time_s": [
+            0.0004500000638496,
+            0.0004899999679593
+          ],
+          "vout_min_v": 3.339882568208,
+          "vout_max_v": 3.36154551098,
+          "vout_mean_v": 3.3499219445706356,
+          "within_ESP32_3p0_3p6V_band": true,
+          "VSYS_min_v": 2.936350486996,
+          "inductor_min_a": 0.1794685225437,
+          "inductor_max_a": 0.3344232301078,
+          "inductor_rms_a": 0.24957582273106654,
+          "negative_inductor_time_fraction": 0.0,
+          "source_mean_current_a": 0.24615312010214854,
+          "source_peak_current_a": 0.2545980520153
+        },
+        "rise_transient": {
+          "time_s": [
+            0.0005,
+            0.00055
+          ],
+          "sampled_time_s": [
+            0.0005,
+            0.0005499976503312
+          ],
+          "vout_min_v": 3.250682383692,
+          "vout_max_v": 3.316588826223,
+          "vout_mean_v": 3.278300290191809,
+          "within_ESP32_3p0_3p6V_band": true,
+          "VSYS_min_v": 2.832511271305,
+          "inductor_min_a": -0.3386414083148,
+          "inductor_max_a": 0.7615247709766,
+          "inductor_rms_a": 0.6520593390219824,
+          "negative_inductor_time_fraction": 0.015305637592581797,
+          "source_mean_current_a": 0.6097522928603853,
+          "source_peak_current_a": 0.6699549147783
+        },
+        "high_load": {
+          "time_s": [
+            0.00055,
+            0.00069
+          ],
+          "sampled_time_s": [
+            0.0005500019319209,
+            0.0006899858476965
+          ],
+          "vout_min_v": 3.291405931728,
+          "vout_max_v": 3.299834243963,
+          "vout_mean_v": 3.297471533250477,
+          "within_ESP32_3p0_3p6V_band": true,
+          "VSYS_min_v": 2.835765233457,
+          "inductor_min_a": 0.5679849002483,
+          "inductor_max_a": 0.7380054113284,
+          "inductor_rms_a": 0.6527080889971094,
+          "negative_inductor_time_fraction": 0.0,
+          "source_mean_current_a": 0.6510981184547838,
+          "source_peak_current_a": 0.6569390661706
+        },
+        "fall_transient": {
+          "time_s": [
+            0.0007,
+            0.00075
+          ],
+          "sampled_time_s": [
+            0.0007,
+            0.0007499776071706
+          ],
+          "vout_min_v": 3.296134568551,
+          "vout_max_v": 3.366000949413,
+          "vout_mean_v": 3.350439317128169,
+          "within_ESP32_3p0_3p6V_band": true,
+          "VSYS_min_v": 2.83695716408,
+          "inductor_min_a": -0.2866966126936,
+          "inductor_max_a": 0.734761074165,
+          "inductor_rms_a": 0.27408127851661757,
+          "negative_inductor_time_fraction": 0.037625768126134655,
+          "source_mean_current_a": 0.27645329180445266,
+          "source_peak_current_a": 0.6521713436793
+        },
+        "recovered": {
+          "time_s": [
+            0.00085,
+            0.0009
+          ],
+          "sampled_time_s": [
+            0.0008500036823952,
+            0.0009
+          ],
+          "vout_min_v": 3.261255946433,
+          "vout_max_v": 3.366041586942,
+          "vout_mean_v": 3.344360836095204,
+          "within_ESP32_3p0_3p6V_band": true,
+          "VSYS_min_v": 2.911451814819,
+          "inductor_min_a": -0.9873214460721,
+          "inductor_max_a": 0.6080920252383,
+          "inductor_rms_a": 0.2918832925664362,
+          "negative_inductor_time_fraction": 0.06478266454946062,
+          "source_mean_current_a": 0.2460607484178709,
+          "source_peak_current_a": 0.3541927407232
+        }
+      },
+      "whole_trace_inductor_minmax_a": [
+        -1.064148548088,
+        1.104768962328
+      ],
+      "external_L_DCR_integral_KVL_residual_Vs": 2.1489553822538007e-07,
+      "external_L_DCR_rectified_flux_Vs": 0.0008577464118519932,
+      "KVL_residual_relative_rectified_flux": 0.00025053504772044557,
+      "external_KVL_numerical_convergence_qualified": false
+    },
+    {
+      "name": "vin4p2-effective",
+      "status": "TRANSIENT_REVIEW_REQUIRED",
+      "samples": 1357343,
+      "initial_output_v": -0.1863700368679,
+      "load_has_low_voltage_rolloff": false,
+      "initial_constant_current_sink_has_unphysical_negative_rail": true,
+      "windows": {
+        "pre_step": {
+          "time_s": [
+            0.00045,
+            0.00049
+          ],
+          "sampled_time_s": [
+            0.0004500046146994,
+            0.0004899999649538
+          ],
+          "vout_min_v": 3.272888896252,
+          "vout_max_v": 3.366682949678,
+          "vout_mean_v": 3.3339058093749085,
+          "within_ESP32_3p0_3p6V_band": true,
+          "VSYS_min_v": 4.124133350582,
+          "inductor_min_a": -0.7523506508558,
+          "inductor_max_a": 0.7722910036243,
+          "inductor_rms_a": 0.2939047667073352,
+          "negative_inductor_time_fraction": 0.3674428611419206,
+          "source_mean_current_a": 0.1660797887216542,
+          "source_peak_current_a": 0.3034665976732
+        },
+        "rise_transient": {
+          "time_s": [
+            0.0005,
+            0.00055
+          ],
+          "sampled_time_s": [
+            0.0005,
+            0.0005499995071493
+          ],
+          "vout_min_v": 3.271966423087,
+          "vout_max_v": 3.332902206877,
+          "vout_mean_v": 3.2886100793785507,
+          "within_ESP32_3p0_3p6V_band": true,
+          "VSYS_min_v": 4.088227132034,
+          "inductor_min_a": 0.2402387118211,
+          "inductor_max_a": 0.5859754627256,
+          "inductor_rms_a": 0.4923909373304281,
+          "negative_inductor_time_fraction": 0.0,
+          "source_mean_current_a": 0.413179704386853,
+          "source_peak_current_a": 0.4470914718633
+        },
+        "high_load": {
+          "time_s": [
+            0.00055,
+            0.00069
+          ],
+          "sampled_time_s": [
+            0.0005500005015997,
+            0.0006899860425724
+          ],
+          "vout_min_v": 3.29535471996,
+          "vout_max_v": 3.299449423769,
+          "vout_mean_v": 3.2982907062965467,
+          "within_ESP32_3p0_3p6V_band": true,
+          "VSYS_min_v": 4.089142804747,
+          "inductor_min_a": 0.4002104980787,
+          "inductor_max_a": 0.5786997729111,
+          "inductor_rms_a": 0.5017923453075549,
+          "negative_inductor_time_fraction": 0.0,
+          "source_mean_current_a": 0.43254523857283145,
+          "source_peak_current_a": 0.443428781013
+        },
+        "fall_transient": {
+          "time_s": [
+            0.0007,
+            0.00075
+          ],
+          "sampled_time_s": [
+            0.0007,
+            0.0007499599054109
+          ],
+          "vout_min_v": 3.282315716757,
+          "vout_max_v": 3.366596771365,
+          "vout_mean_v": 3.336223214203485,
+          "within_ESP32_3p0_3p6V_band": true,
+          "VSYS_min_v": 4.090092429706,
+          "inductor_min_a": -0.3948621324351,
+          "inductor_max_a": 0.5652502622498,
+          "inductor_rms_a": 0.25693222336335325,
+          "negative_inductor_time_fraction": 0.2480771436838231,
+          "source_mean_current_a": 0.19089700527087214,
+          "source_peak_current_a": 0.4396302811755
+        },
+        "recovered": {
+          "time_s": [
+            0.00085,
+            0.0009
+          ],
+          "sampled_time_s": [
+            0.0008500036201536,
+            0.0009
+          ],
+          "vout_min_v": 3.274173491225,
+          "vout_max_v": 3.366533800877,
+          "vout_mean_v": 3.3281171252500155,
+          "within_ESP32_3p0_3p6V_band": true,
+          "VSYS_min_v": 4.12863824025,
+          "inductor_min_a": -0.6432453347276,
+          "inductor_max_a": 0.6563585765305,
+          "inductor_rms_a": 0.2787153841396784,
+          "negative_inductor_time_fraction": 0.39038142400134906,
+          "source_mean_current_a": 0.16713943158125452,
+          "source_peak_current_a": 0.2854470389993
+        }
+      },
+      "whole_trace_inductor_minmax_a": [
+        -0.7523506508558,
+        1.027154181014
+      ],
+      "external_L_DCR_integral_KVL_residual_Vs": 1.399546296241737e-06,
+      "external_L_DCR_rectified_flux_Vs": 0.0009191801980799949,
+      "KVL_residual_relative_rectified_flux": 0.0015226027488028375,
+      "external_KVL_numerical_convergence_qualified": false
+    },
+    {
+      "name": "vin3p0-effective-bounded",
+      "status": "TRANSIENT_REVIEW_REQUIRED",
+      "samples": 1421688,
+      "initial_output_v": 7.078131043151e-06,
+      "load_has_low_voltage_rolloff": true,
+      "initial_constant_current_sink_has_unphysical_negative_rail": false,
+      "windows": {
+        "pre_step": {
+          "time_s": [
+            0.00045,
+            0.00049
+          ],
+          "sampled_time_s": [
+            0.0004500000522932,
+            0.000489999968077
+          ],
+          "vout_min_v": 3.340045132343,
+          "vout_max_v": 3.361232853861,
+          "vout_mean_v": 3.3501909705480806,
+          "within_ESP32_3p0_3p6V_band": true,
+          "VSYS_min_v": 2.93637579765,
+          "inductor_min_a": 0.1784277038821,
+          "inductor_max_a": 0.3357611012571,
+          "inductor_rms_a": 0.24928317424109864,
+          "negative_inductor_time_fraction": 0.0,
+          "source_mean_current_a": 0.24615722898225176,
+          "source_peak_current_a": 0.2544968094002
+        },
+        "rise_transient": {
+          "time_s": [
+            0.0005,
+            0.00055
+          ],
+          "sampled_time_s": [
+            0.0005,
+            0.0005499990099933
+          ],
+          "vout_min_v": 3.243506135185,
+          "vout_max_v": 3.331975537448,
+          "vout_mean_v": 3.278428736789776,
+          "within_ESP32_3p0_3p6V_band": true,
+          "VSYS_min_v": 2.832689472381,
+          "inductor_min_a": -0.4880357706969,
+          "inductor_max_a": 0.8304202701538,
+          "inductor_rms_a": 0.6541440607459712,
+          "negative_inductor_time_fraction": 0.024217986347374352,
+          "source_mean_current_a": 0.6082602083040605,
+          "source_peak_current_a": 0.669242110475
+        },
+        "high_load": {
+          "time_s": [
+            0.00055,
+            0.00069
+          ],
+          "sampled_time_s": [
+            0.0005500033264829,
+            0.0006899857031928
+          ],
+          "vout_min_v": 3.291320710443,
+          "vout_max_v": 3.299645330639,
+          "vout_mean_v": 3.297462332066397,
+          "within_ESP32_3p0_3p6V_band": true,
+          "VSYS_min_v": 2.835787926296,
+          "inductor_min_a": 0.5701852844799,
+          "inductor_max_a": 0.7393342775396,
+          "inductor_rms_a": 0.6527179382684191,
+          "negative_inductor_time_fraction": 0.0,
+          "source_mean_current_a": 0.6511052715058345,
+          "source_peak_current_a": 0.656848294818
+        },
+        "fall_transient": {
+          "time_s": [
+            0.0007,
+            0.00075
+          ],
+          "sampled_time_s": [
+            0.0007,
+            0.0007499776767851
+          ],
+          "vout_min_v": 3.296210693882,
+          "vout_max_v": 3.366039113728,
+          "vout_mean_v": 3.3504425449970197,
+          "within_ESP32_3p0_3p6V_band": true,
+          "VSYS_min_v": 2.836897665972,
+          "inductor_min_a": -0.2928041294846,
+          "inductor_max_a": 0.7338816931693,
+          "inductor_rms_a": 0.27410235523560783,
+          "negative_inductor_time_fraction": 0.03913006977213006,
+          "source_mean_current_a": 0.2760665027691247,
+          "source_peak_current_a": 0.6524093361127
+        },
+        "recovered": {
+          "time_s": [
+            0.00085,
+            0.0009
+          ],
+          "sampled_time_s": [
+            0.000850003692679,
+            0.0009
+          ],
+          "vout_min_v": 3.258439839496,
+          "vout_max_v": 3.366067314593,
+          "vout_mean_v": 3.345790097432001,
+          "within_ESP32_3p0_3p6V_band": true,
+          "VSYS_min_v": 2.910122328825,
+          "inductor_min_a": -1.03585172581,
+          "inductor_max_a": 0.6296952953954,
+          "inductor_rms_a": 0.29489585008619446,
+          "negative_inductor_time_fraction": 0.06544615001047593,
+          "source_mean_current_a": 0.2449913712278854,
+          "source_peak_current_a": 0.359510684698
+        }
+      },
+      "whole_trace_inductor_minmax_a": [
+        -1.03585172581,
+        1.098924848419
+      ],
+      "external_L_DCR_integral_KVL_residual_Vs": 2.1066040077262463e-07,
+      "external_L_DCR_rectified_flux_Vs": 0.000868609199779423,
+      "KVL_residual_relative_rectified_flux": 0.0002425260989937941,
+      "external_KVL_numerical_convergence_qualified": false
+    },
+    {
+      "name": "vin4p2-effective-bounded",
+      "status": "TRANSIENT_REVIEW_REQUIRED",
+      "samples": 1356654,
+      "initial_output_v": 1.007113687747e-05,
+      "load_has_low_voltage_rolloff": true,
+      "initial_constant_current_sink_has_unphysical_negative_rail": false,
+      "windows": {
+        "pre_step": {
+          "time_s": [
+            0.00045,
+            0.00049
+          ],
+          "sampled_time_s": [
+            0.0004500046155074,
+            0.0004899999647716
+          ],
+          "vout_min_v": 3.277336600275,
+          "vout_max_v": 3.366157948606,
+          "vout_mean_v": 3.3356498396836782,
+          "within_ESP32_3p0_3p6V_band": true,
+          "VSYS_min_v": 4.128067876225,
+          "inductor_min_a": -0.5828236124124,
+          "inductor_max_a": 0.7357656770138,
+          "inductor_rms_a": 0.2795995240810556,
+          "negative_inductor_time_fraction": 0.35721326799959113,
+          "source_mean_current_a": 0.1668938161256645,
+          "source_peak_current_a": 0.2877284951005
+        },
+        "rise_transient": {
+          "time_s": [
+            0.0005,
+            0.00055
+          ],
+          "sampled_time_s": [
+            0.0005,
+            0.0005499992513677
+          ],
+          "vout_min_v": 3.269155938629,
+          "vout_max_v": 3.33898006781,
+          "vout_mean_v": 3.288237171004289,
+          "within_ESP32_3p0_3p6V_band": true,
+          "VSYS_min_v": 4.087989328844,
+          "inductor_min_a": 0.2155446221707,
+          "inductor_max_a": 0.5895334634346,
+          "inductor_rms_a": 0.4913605224434082,
+          "negative_inductor_time_fraction": 0.0,
+          "source_mean_current_a": 0.41115837274580547,
+          "source_peak_current_a": 0.4480426846258
+        },
+        "high_load": {
+          "time_s": [
+            0.00055,
+            0.00069
+          ],
+          "sampled_time_s": [
+            0.0005500001515303,
+            0.0006899856907132
+          ],
+          "vout_min_v": 3.29524246233,
+          "vout_max_v": 3.299683069818,
+          "vout_mean_v": 3.2982686911630092,
+          "within_ESP32_3p0_3p6V_band": true,
+          "VSYS_min_v": 4.089023050723,
+          "inductor_min_a": 0.3951113397428,
+          "inductor_max_a": 0.5798248807031,
+          "inductor_rms_a": 0.5017843573812332,
+          "negative_inductor_time_fraction": 0.0,
+          "source_mean_current_a": 0.4325320892841165,
+          "source_peak_current_a": 0.443907797106
+        },
+        "fall_transient": {
+          "time_s": [
+            0.0007,
+            0.00075
+          ],
+          "sampled_time_s": [
+            0.0007,
+            0.00074995979587
+          ],
+          "vout_min_v": 3.282580353446,
+          "vout_max_v": 3.366455221042,
+          "vout_mean_v": 3.3359710426318627,
+          "within_ESP32_3p0_3p6V_band": true,
+          "VSYS_min_v": 4.090172998552,
+          "inductor_min_a": -0.3838476724043,
+          "inductor_max_a": 0.5647597347965,
+          "inductor_rms_a": 0.2620795005477293,
+          "negative_inductor_time_fraction": 0.2349381965679358,
+          "source_mean_current_a": 0.1929098862460122,
+          "source_peak_current_a": 0.4393080057926
+        },
+        "recovered": {
+          "time_s": [
+            0.00085,
+            0.0009
+          ],
+          "sampled_time_s": [
+            0.0008500036147237,
+            0.0009
+          ],
+          "vout_min_v": 3.270940525578,
+          "vout_max_v": 3.366836514332,
+          "vout_mean_v": 3.3290265729803616,
+          "within_ESP32_3p0_3p6V_band": true,
+          "VSYS_min_v": 4.122810838061,
+          "inductor_min_a": -0.773516118099,
+          "inductor_max_a": 0.7113188566529,
+          "inductor_rms_a": 0.2970148797501915,
+          "negative_inductor_time_fraction": 0.43261565371712957,
+          "source_mean_current_a": 0.17211415053793355,
+          "source_peak_current_a": 0.3087566477577
+        }
+      },
+      "whole_trace_inductor_minmax_a": [
+        -0.8043161285436,
+        0.9581534855059
+      ],
+      "external_L_DCR_integral_KVL_residual_Vs": 1.328943805681973e-06,
+      "external_L_DCR_rectified_flux_Vs": 0.0009204571149040127,
+      "KVL_residual_relative_rectified_flux": 0.0014437867709030184,
+      "external_KVL_numerical_convergence_qualified": false
+    }
+  ],
+  "limits": [
+    "Isolated TPS63031, ideal battery terminal and enable; no BQ24074, PCM, USB or battery chemistry",
+    "0.2 to0.5A output load is a source-capability scenario, not measured player demand or SD worst case",
+    "Remote and local capacitors lumped; ESR/ESL and trace dynamics omitted; effective factors inherited assumptions, not guaranteed bounds",
+    "Unmodified TI typical PSpice model; prior reverse-current applicability question remains open",
+    "Pre-enable ideal constant-current sink may drive rail negative; this study cannot qualify real startup",
+    "Energy/KVL check covers only external L/DCR, not the conservation or validity of all internal controlled sources",
+    "Sampled extrema and typical-model results do not establish continuous-time device worst cases or efficiency"
+  ],
+  "source_sha256": {
+    "scripts/analyze_power_load_step.py": "aad28b22f13aec1d98768aa32cb6ceda41a56b78156e3311db9b79d689aa767f",
+    "scripts/run_ngspice_shared.py": "576f0fd530641864335b7ee7c02c78b586bb9e680e98c22e5a436fd8ce229eac",
+    "simulation/power-load-step/native-input.json": "2f3b0a65d76db4d3327e72f5aad709ef686d69635352c9dbb0994ef7cb4bab20",
+    "simulation/power-load-step/vin3p0-effective.execution.json": "f4a9e890607582d68fb634776f3d41b96bb10c8889802445d4f4b6ecc7684486",
+    "simulation/power-load-step/vin3p0-effective.cir": "152c8e5193c7704d88a80c186e31c61099983af6ab078a3a5f57bea5dffe8d04",
+    "simulation/power-load-step/vin3p0-effective.dat.gz": "d65f8190373432fdfa9b5ca07b0b162d7d4c89d760f38f3cda740daf405b16f1",
+    "simulation/power-load-step/vin4p2-effective.execution.json": "a2d494499efaa44604d552e8d6cbd45831f493c4afb8c7fc0dca21721a3a1fdf",
+    "simulation/power-load-step/vin4p2-effective.cir": "52cb08888c16431d1ad1154b49da891139a03ebd3b0da5c2210bd2458740bf08",
+    "simulation/power-load-step/vin4p2-effective.dat.gz": "051da2e2fe251cee2a1a2b4759836fa765c5178e18cf55bf52be96eff393c106",
+    "simulation/power-load-step/vin3p0-effective-bounded.execution.json": "afa40896992856c658b0bfe26db23890f3eec216b4005193dcdb5ce763c1ab32",
+    "simulation/power-load-step/vin3p0-effective-bounded.cir": "e95ceeedfc151a362a62a2755a6e3aa2e937442af1f497093fc1e559055f58f2",
+    "simulation/power-load-step/vin3p0-effective-bounded.dat.gz": "a6d353ed07b10fbebc09d12088d444955c9e4adc3c7e1de22566da93abd5db41",
+    "simulation/power-load-step/vin4p2-effective-bounded.execution.json": "c7d03fb56ba4e2994827f551574d51804cd96959561fef5aa518822a410f6b87",
+    "simulation/power-load-step/vin4p2-effective-bounded.cir": "d49c8bb254799839e00d4b87897d7a9b05157fc8bfea80c48dac4d92114173ff",
+    "simulation/power-load-step/vin4p2-effective-bounded.dat.gz": "a53a71d2ab984be816b227ffdcb8143f4a4e9f78e5ae1781b6e4035c085815d8"
+  }
+}

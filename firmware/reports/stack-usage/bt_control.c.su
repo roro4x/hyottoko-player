@@ -1,0 +1,9 @@
+firmware/bluetooth/main/bt_control.c:23:13:choose	32	static
+firmware/bluetooth/main/bt_control.c:58:13:resolve	32	static
+firmware/bluetooth/main/bt_control.c:36:13:accept.constprop	32	static
+firmware/bluetooth/main/bt_control.c:8:6:bt_address_valid	32	static
+firmware/bluetooth/main/bt_control.c:68:6:bt_control_init	32	static
+firmware/bluetooth/main/bt_control.c:72:6:bt_control_pairing_allowed	32	static
+firmware/bluetooth/main/bt_control.c:75:6:bt_control_store_result	32	static
+firmware/bluetooth/main/bt_control.c:76:6:bt_control_step	48	static
+firmware/bluetooth/main/bt_control.c:185:6:bt_control_call_failed	32	static

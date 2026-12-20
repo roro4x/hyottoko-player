@@ -1,0 +1,121 @@
+{
+  "status": "pass",
+  "target": "host macOS, not MCU timing",
+  "sanitizers": [
+    "address",
+    "undefined"
+  ],
+  "cases": [
+    {
+      "fixture": "stereo44100_128",
+      "decoded": {
+        "name": "host",
+        "bytes": 6269,
+        "consumed": 6269,
+        "frames": 15,
+        "pcm_frames": 17280,
+        "hz": 44100,
+        "channels": 2,
+        "elapsed_us": 797,
+        "max_frame_us": 68,
+        "audio_duration_us": 391836
+      },
+      "tone_amplitudes": [
+        [
+          0.23760355673659814,
+          0.0005746499970543492
+        ],
+        [
+          0.00033982006283790074,
+          0.14250964637275348
+        ]
+      ]
+    },
+    {
+      "fixture": "stereo48000_320",
+      "decoded": {
+        "name": "host",
+        "bytes": 15360,
+        "consumed": 15360,
+        "frames": 16,
+        "pcm_frames": 18432,
+        "hz": 48000,
+        "channels": 2,
+        "elapsed_us": 652,
+        "max_frame_us": 50,
+        "audio_duration_us": 384000
+      },
+      "tone_amplitudes": [
+        [
+          0.24978809929380058,
+          0.0008045325421000244
+        ],
+        [
+          0.00048184608306014396,
+          0.1499894894639194
+        ]
+      ]
+    },
+    {
+      "fixture": "stereo32000_192",
+      "decoded": {
+        "name": "host",
+        "bytes": 9504,
+        "consumed": 9504,
+        "frames": 11,
+        "pcm_frames": 12672,
+        "hz": 32000,
+        "channels": 2,
+        "elapsed_us": 397,
+        "max_frame_us": 45,
+        "audio_duration_us": 396000
+      },
+      "tone_amplitudes": [
+        [
+          0.24236942525793181,
+          0.0006012142575301981
+        ],
+        [
+          0.00036039128005791875,
+          0.1455697732946958
+        ]
+      ]
+    },
+    {
+      "fixture": "mono22050_64",
+      "decoded": {
+        "name": "host",
+        "bytes": 3343,
+        "consumed": 3343,
+        "frames": 16,
+        "pcm_frames": 9216,
+        "hz": 22050,
+        "channels": 1,
+        "elapsed_us": 202,
+        "max_frame_us": 18,
+        "audio_duration_us": 417959
+      },
+      "tone_amplitudes": [
+        [
+          0.22410199280739998,
+          2.404022660798177e-05
+        ]
+      ]
+    }
+  ],
+  "invalid_inputs": [
+    {
+      "case": "empty",
+      "return_code": 67
+    },
+    {
+      "case": "zeroes",
+      "return_code": 5
+    },
+    {
+      "case": "incomplete_header",
+      "return_code": 5
+    }
+  ],
+  "scope": "Four synthetic fixed-bitrate MP3 fixtures; not exhaustive MP3 compatibility, streaming, SD, DAC or real-time proof."
+}

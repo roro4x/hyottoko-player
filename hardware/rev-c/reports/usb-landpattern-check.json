@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "scope": "Native pcbnew pad geometry and charge-only J1 net mapping versus GCT A1 drawing; NOT production approval",
+  "native_pad_objects": 20,
+  "logical_contact_numbers": 16,
+  "physical_contact_lands": 12,
+  "paste_apertures": 12,
+  "plated_shell_slots": 4,
+  "all_shared_lands_same_net": true,
+  "pcb_thickness_mm": 0.8,
+  "cutout_defined": false,
+  "design_ready": false,
+  "source_drawing": "docs/datasheets/gct-usb4500-drawing.pdf A1 2023-05-31",
+  "footprint_sha256": "14f33c23c57ff047f26e1eb167d2bdccc013943a8fb9c9e131e383b1c2e869db",
+  "gates": [
+    "Exact rear cutout contour and radii",
+    "PCB fabricator slot and copper-to-edge rules",
+    "Stencil/assembly and 3D fit",
+    "Current drawing update and supplier revision correlation"
+  ],
+  "revision": "rev-c",
+  "source_sha256": {
+    "scripts/check_usb_footprint.py": "12aa38eb547b725cb971ca3eee5b732487f5a9472d5af90620baeceb508a55ec",
+    "hardware/rev-c/reports/hyottoko-bt-rev-c.net": "18940ae68ee3da1d081dafd990441aa8aa6c616d27faac0807d68cfbfa202769",
+    "hardware/rev-c/libraries/Hyottoko.pretty/USB_C_GCT_USB4500_16P_MidMount_DRAFT.kicad_mod": "14f33c23c57ff047f26e1eb167d2bdccc013943a8fb9c9e131e383b1c2e869db",
+    "docs/datasheets/gct-usb4500-drawing.pdf": "5bb1cce99b10718bb005201edfdf6c8a480ccbbbddf9bec69d4a5a3ed18143e9"
+  }
+}

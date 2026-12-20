@@ -1,0 +1,269 @@
+{
+  "date": "2026-10-21",
+  "status": "PASS",
+  "verification": "MPNs, values and footprints read from native exported netlist and compared to current purchasing BOM; no hardware tests",
+  "missing_resistor_capacitor_mpns": [],
+  "populated_references": 65,
+  "unique_mpns": 19,
+  "rows": [
+    {
+      "mpn": "RC0603FR-0710KL",
+      "sku": "9000103483",
+      "references": [
+        "R8",
+        "R9",
+        "R10",
+        "R11",
+        "R25",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R19",
+        "R20",
+        "R21",
+        "R22",
+        "R23",
+        "R30",
+        "R31",
+        "R902"
+      ],
+      "fitted_quantity": 18,
+      "purchase_quantity": 20,
+      "unit_price_rub": 4,
+      "purchase_cost_rub": 80
+    },
+    {
+      "mpn": "RC0603FR-073K3L",
+      "sku": "9000235308",
+      "references": [
+        "R901"
+      ],
+      "fitted_quantity": 1,
+      "purchase_quantity": 10,
+      "unit_price_rub": 4,
+      "purchase_cost_rub": 40
+    },
+    {
+      "mpn": "RC0603FR-07130KL",
+      "sku": "9000176514",
+      "references": [
+        "R903"
+      ],
+      "fitted_quantity": 1,
+      "purchase_quantity": 10,
+      "unit_price_rub": 4,
+      "purchase_cost_rub": 40
+    },
+    {
+      "mpn": "RC0603FR-07294KL",
+      "sku": "8007699324",
+      "references": [
+        "R905"
+      ],
+      "fitted_quantity": 1,
+      "purchase_quantity": 1,
+      "unit_price_rub": 2,
+      "purchase_cost_rub": 2
+    },
+    {
+      "mpn": "RC0603FR-07100KL",
+      "sku": "9000632023",
+      "references": [
+        "R5",
+        "R6",
+        "R27",
+        "R28",
+        "R29",
+        "R904",
+        "R906",
+        "R907"
+      ],
+      "fitted_quantity": 8,
+      "purchase_quantity": 10,
+      "unit_price_rub": 6,
+      "purchase_cost_rub": 60
+    },
+    {
+      "mpn": "RC0603FR-0747KL",
+      "sku": "9002235999",
+      "references": [
+        "R908"
+      ],
+      "fitted_quantity": 1,
+      "purchase_quantity": 1,
+      "unit_price_rub": 1,
+      "purchase_cost_rub": 1
+    },
+    {
+      "mpn": "RC0603FR-0768KL",
+      "sku": "9000350305",
+      "references": [
+        "R909"
+      ],
+      "fitted_quantity": 1,
+      "purchase_quantity": 10,
+      "unit_price_rub": 4,
+      "purchase_cost_rub": 40
+    },
+    {
+      "mpn": "RC0603FR-078K66L",
+      "sku": "8001904964",
+      "references": [
+        "R3"
+      ],
+      "fitted_quantity": 1,
+      "purchase_quantity": 1,
+      "unit_price_rub": 2,
+      "purchase_cost_rub": 2
+    },
+    {
+      "mpn": "RC0603FR-071K18L",
+      "sku": "8004162073",
+      "references": [
+        "R4"
+      ],
+      "fitted_quantity": 1,
+      "purchase_quantity": 1,
+      "unit_price_rub": 2,
+      "purchase_cost_rub": 2
+    },
+    {
+      "mpn": "RC0603FR-075K1L",
+      "sku": "9002075741",
+      "references": [
+        "R1",
+        "R2"
+      ],
+      "fitted_quantity": 2,
+      "purchase_quantity": 2,
+      "unit_price_rub": 1,
+      "purchase_cost_rub": 2
+    },
+    {
+      "mpn": "RC0603JR-070RL",
+      "sku": "9000152357",
+      "references": [
+        "R7"
+      ],
+      "fitted_quantity": 1,
+      "purchase_quantity": 10,
+      "unit_price_rub": 4,
+      "purchase_cost_rub": 40
+    },
+    {
+      "mpn": "RC0603FR-071ML",
+      "sku": "9000348749",
+      "references": [
+        "R26"
+      ],
+      "fitted_quantity": 1,
+      "purchase_quantity": 10,
+      "unit_price_rub": 6,
+      "purchase_cost_rub": 60
+    },
+    {
+      "mpn": "RC0603FR-0722RL",
+      "sku": "9000365451",
+      "references": [
+        "R12",
+        "R13"
+      ],
+      "fitted_quantity": 2,
+      "purchase_quantity": 2,
+      "unit_price_rub": 6,
+      "purchase_cost_rub": 12
+    },
+    {
+      "mpn": "RC0603FR-072K2L",
+      "sku": "9000432404",
+      "references": [
+        "R24"
+      ],
+      "fitted_quantity": 1,
+      "purchase_quantity": 1,
+      "unit_price_rub": 6,
+      "purchase_cost_rub": 6
+    },
+    {
+      "mpn": "GRM188R71C104KA01D",
+      "sku": "9000121487",
+      "references": [
+        "C5",
+        "C9",
+        "C18",
+        "C12",
+        "C901",
+        "C902",
+        "C903",
+        "C904",
+        "C905"
+      ],
+      "fitted_quantity": 9,
+      "purchase_quantity": 10,
+      "unit_price_rub": 9,
+      "purchase_cost_rub": 90
+    },
+    {
+      "mpn": "GRM21BR61A106KE19L",
+      "sku": "579851680",
+      "references": [
+        "C2",
+        "C3",
+        "C4",
+        "C6",
+        "C7",
+        "C8",
+        "C11",
+        "C19",
+        "C20"
+      ],
+      "fitted_quantity": 9,
+      "purchase_quantity": 10,
+      "unit_price_rub": 9,
+      "purchase_cost_rub": 90
+    },
+    {
+      "mpn": "GRM21BR71E475KA73L",
+      "sku": "8048835643",
+      "references": [
+        "C1"
+      ],
+      "fitted_quantity": 1,
+      "purchase_quantity": 1,
+      "unit_price_rub": 13,
+      "purchase_cost_rub": 13
+    },
+    {
+      "mpn": "GRM188R71C105KA12D",
+      "sku": "9000122510",
+      "references": [
+        "C10"
+      ],
+      "fitted_quantity": 1,
+      "purchase_quantity": 5,
+      "unit_price_rub": 9,
+      "purchase_cost_rub": 45
+    },
+    {
+      "mpn": "GRM188R71H103KA01D",
+      "sku": "238964796",
+      "references": [
+        "C13",
+        "C14",
+        "C15",
+        "C16",
+        "C17"
+      ],
+      "fitted_quantity": 5,
+      "purchase_quantity": 5,
+      "unit_price_rub": 6,
+      "purchase_cost_rub": 30
+    }
+  ],
+  "selected_items_purchase_cost_rub": 655,
+  "delivery_excluded": true,
+  "whole_player_cost": false,
+  "design_ready": false
+}

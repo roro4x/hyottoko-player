@@ -1,0 +1,33 @@
+{
+  "status": "REOPENED_RETENTION_CAD_AND_EXPORTS_PASS",
+  "design_ready": false,
+  "print_ready": false,
+  "object_count": 126,
+  "exports": [
+    {
+      "object": "LowerShell",
+      "STEP_volume_error_mm3": 6.433197086153086e-07,
+      "STL_bbox_error_mm": 7.629394502828291e-07
+    },
+    {
+      "object": "UpperShell",
+      "STEP_volume_error_mm3": 1.2869350030086935e-10,
+      "STL_bbox_error_mm": 6.210803985573499e-05
+    }
+  ],
+  "new_body_checks": 875,
+  "continuous_new_spring_removal_checks": 575,
+  "source_sha256": {
+    "mechanical/check_pcb_spring_retention.py": "d86c63d149f47651c90bd5991c68e7b9b833762a9adfca325a3b8dbf50bfec70",
+    "mechanical/pcb-spring-retention/assembly-check.json": "b6f6137f56df044361f4d138af5c671783acac1208f584ca595bd0d387d82e1f"
+  },
+  "artifact_sha256": {
+    "mechanical/pcb-spring-retention/pcb-spring-retention.FCStd": "f17ac2045edf74daacffdea948cbce02401a8b9c203601f7b36cf70a4ba11fe4",
+    "mechanical/pcb-spring-retention/saved-sections.json": "3975c6ceda0a7646ab7f6cb4681219a643e0409aacef95661a404dc9b352670d",
+    "mechanical/pcb-spring-retention/module-bounds.json": "de2c0a8e051d596bd2991088f5fc73dd6dd911bf4a175ed2bc6584d240b9aba1",
+    "mechanical/pcb-spring-retention/lower-locators-pockets-DRAFT.step": "81d2fb85d9f997ce831f72870375d55e98abcfd3dc9bca16eda8f1db62c8b063",
+    "mechanical/pcb-spring-retention/upper-spring-retention-DRAFT.step": "3f7cc6d8bdb7523e757529c4d0b9ad709d1fac0ad27fd3b890c2a4edc4077704",
+    "mechanical/pcb-spring-retention/upper-spring-retention-DRAFT.stl": "90fa57853fe0bd0e41b03874d91d6ebd5b6846a4416532fc624d93e0a7fd17a3",
+    "mechanical/pcb-spring-retention/lower-locators-pockets-DRAFT.stl": "de50f2536010b61ffe2b25c50720d4caca9125fe5d509e38f4b44358e92b7dba"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "status": "LED_LANDS_NETS_AND_CURRENT_LIMIT_PASS",
+  "design_ready": false,
+  "scope": "Native library and partial-PCB pads plus exported schematic nets; current limit assumes 0..3.6V GPIO rail and resistor tolerance/TCR scenario, not whole-system simulation or optical proof",
+  "mpn": "KP-1608SURC",
+  "functional_pad_map": {
+    "1": "K / GND",
+    "2": "A / LED_ANODE"
+  },
+  "manufacturer_endpoint_number_revision_difference": {
+    "kicad_pad_1": "K",
+    "kicad_pad_2": "A",
+    "v19a_drawing_end_numbers": {
+      "1": "K",
+      "2": "A"
+    },
+    "v1_drawing_end_numbers": {
+      "1": "A",
+      "2": "K"
+    },
+    "assembly_rule": "Functional K at KiCad pad1/GND. Both drawings show bottom polarity arrow pointing to cathode. Do not blindly import older endpoint numbers as KiCad pad numbers. Verify received lot orientation and tape rotation before assembly."
+  },
+  "native_lands": {
+    "size_xy_mm": [
+      0.8,
+      0.8
+    ],
+    "centers_x_mm": [
+      -0.825,
+      0.825
+    ],
+    "gap_mm": 0.85
+  },
+  "maximum_body_mm_L_W_H": [
+    1.7,
+    0.9,
+    1.1
+  ],
+  "current_scenario": {
+    "rail_max_v": 3.6,
+    "series_ohm": 2200,
+    "initial_tolerance": 0.01,
+    "assumed_tcr_per_c": 0.0001,
+    "max_temperature_delta_from_25_c": 65,
+    "resistance_min_ohm": 2163.8430000000003,
+    "led_short_upper_ma": 1.6637066552425475,
+    "resistor_short_upper_mw": 5.989343958873171,
+    "led_power_upper_mw_for_any_nonnegative_drop": 1.4973359897182927,
+    "reference_current_ma_if_gpio_3p3_and_led_1p9": 0.6363636363636362,
+    "reference_current_is_measured_or_guaranteed": false
+  },
+  "brightness_at_actual_current_qualified": false,
+  "optical_path_and_printed_case_qualified": false,
+  "source_sha256": {
+    "scripts/check_status_led.py": "ca3e8722eb20a3319a993312ec256982a5f2736528a46a392c495977a96eaeb4",
+    "scripts/status_led.py": "40f1c7e1b57b8a4524d3fc8dc89908ff950932be1455e61d9836a07e6067b2bf",
+    "docs/research/sources/status-led.json": "3ce2fa9b516cade7e1c620b1cc6cc89fa45b49f104754e51157d235cb12325f2",
+    "hardware/rev-c/libraries/Hyottoko.pretty/LED_Kingbright_KP1608SURC.kicad_mod": "03ae795ea350b9bfa42342267a292af6f3c377f3e13347c8b2a886ebfa625e2e",
+    "hardware/rev-c/reports/hyottoko-bt-rev-c.net": "18940ae68ee3da1d081dafd990441aa8aa6c616d27faac0807d68cfbfa202769",
+    "hardware/layout-study/hyottoko-xy-study.kicad_pcb": "277fd68799208ec378c56fd86d4c2a773f453c12963cfb8b0031d06b7ef94100",
+    "docs/datasheets/kingbright-kp-1608surc-v19a.pdf": "2226c0b2c9db24728243472078e363495c88864cb4cc6604ee7dedba5481c9fe",
+    "docs/datasheets/kingbright-kp-1608surc-offer.pdf": "1a3324391d93bda89247a2cabc122fdb5a202127cd605f6d0ca43c6b00c3fd4c"
+  }
+}

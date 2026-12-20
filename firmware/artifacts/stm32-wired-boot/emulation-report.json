@@ -1,0 +1,1485 @@
+{
+  "status": "LINKED_ARM_BOOT_EMULATION_PASS",
+  "cpu": "Cortex-M4/Unicorn2.1.4",
+  "cases": [
+    {
+      "fault": 0,
+      "delayed_ready": false,
+      "direct_handler": null,
+      "result": "PASS",
+      "stop": "hy_boot_idle",
+      "register_reads": 21,
+      "events": [
+        {
+          "address": "0x48000418",
+          "value": "0x12000"
+        },
+        {
+          "address": "0x48000018",
+          "value": "0x10"
+        },
+        {
+          "address": "0x48000818",
+          "value": "0x8000000"
+        },
+        {
+          "address": "0x48000404",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000408",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800040c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000400",
+          "value": "0xf4fffebd"
+        },
+        {
+          "address": "0x48000004",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800000c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000008",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000000",
+          "value": "0xabfffdff"
+        },
+        {
+          "address": "0x48000804",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800080c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000808",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000800",
+          "value": "0xff7fffff"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x6b"
+        },
+        {
+          "address": "0x40021008",
+          "value": "0x0"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x6b"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x6b"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x4006b"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x5006b"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0xf006b"
+        },
+        {
+          "address": "0x4002100c",
+          "value": "0x1011c33"
+        },
+        {
+          "address": "0x40021008",
+          "value": "0x0"
+        },
+        {
+          "address": "0x40021088",
+          "value": "0xa0800000"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x10f006b"
+        },
+        {
+          "address": "0x40021008",
+          "value": "0x3"
+        }
+      ]
+    },
+    {
+      "fault": 1,
+      "delayed_ready": false,
+      "direct_handler": null,
+      "result": "PASS",
+      "stop": "hy_boot_halt",
+      "register_reads": 0,
+      "events": [
+        {
+          "address": "0x48000418",
+          "value": "0x12000"
+        },
+        {
+          "address": "0x48000018",
+          "value": "0x10"
+        },
+        {
+          "address": "0x48000818",
+          "value": "0x8000000"
+        },
+        {
+          "address": "0x48000404",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000408",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800040c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000400",
+          "value": "0xf4fffebd"
+        },
+        {
+          "address": "0x48000004",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800000c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000008",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000000",
+          "value": "0xabfffdff"
+        },
+        {
+          "address": "0x48000804",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800080c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000808",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000800",
+          "value": "0xff7fffff"
+        }
+      ]
+    },
+    {
+      "fault": 2,
+      "delayed_ready": false,
+      "direct_handler": null,
+      "result": "PASS",
+      "stop": "hy_boot_halt",
+      "register_reads": 100001,
+      "events": [
+        {
+          "address": "0x48000418",
+          "value": "0x12000"
+        },
+        {
+          "address": "0x48000018",
+          "value": "0x10"
+        },
+        {
+          "address": "0x48000818",
+          "value": "0x8000000"
+        },
+        {
+          "address": "0x48000404",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000408",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800040c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000400",
+          "value": "0xf4fffebd"
+        },
+        {
+          "address": "0x48000004",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800000c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000008",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000000",
+          "value": "0xabfffdff"
+        },
+        {
+          "address": "0x48000804",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800080c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000808",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000800",
+          "value": "0xff7fffff"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x69"
+        }
+      ]
+    },
+    {
+      "fault": 3,
+      "delayed_ready": false,
+      "direct_handler": null,
+      "result": "PASS",
+      "stop": "hy_boot_halt",
+      "register_reads": 100003,
+      "events": [
+        {
+          "address": "0x48000418",
+          "value": "0x12000"
+        },
+        {
+          "address": "0x48000018",
+          "value": "0x10"
+        },
+        {
+          "address": "0x48000818",
+          "value": "0x8000000"
+        },
+        {
+          "address": "0x48000404",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000408",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800040c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000400",
+          "value": "0xf4fffebd"
+        },
+        {
+          "address": "0x48000004",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800000c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000008",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000000",
+          "value": "0xabfffdff"
+        },
+        {
+          "address": "0x48000804",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800080c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000808",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000800",
+          "value": "0xff7fffff"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x6b"
+        },
+        {
+          "address": "0x40021008",
+          "value": "0x4"
+        }
+      ]
+    },
+    {
+      "fault": 4,
+      "delayed_ready": false,
+      "direct_handler": null,
+      "result": "PASS",
+      "stop": "hy_boot_halt",
+      "register_reads": 100004,
+      "events": [
+        {
+          "address": "0x48000418",
+          "value": "0x12000"
+        },
+        {
+          "address": "0x48000018",
+          "value": "0x10"
+        },
+        {
+          "address": "0x48000818",
+          "value": "0x8000000"
+        },
+        {
+          "address": "0x48000404",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000408",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800040c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000400",
+          "value": "0xf4fffebd"
+        },
+        {
+          "address": "0x48000004",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800000c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000008",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000000",
+          "value": "0xabfffdff"
+        },
+        {
+          "address": "0x48000804",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800080c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000808",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000800",
+          "value": "0xff7fffff"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x6b"
+        },
+        {
+          "address": "0x40021008",
+          "value": "0x0"
+        }
+      ]
+    },
+    {
+      "fault": 5,
+      "delayed_ready": false,
+      "direct_handler": null,
+      "result": "PASS",
+      "stop": "hy_boot_halt",
+      "register_reads": 100006,
+      "events": [
+        {
+          "address": "0x48000418",
+          "value": "0x12000"
+        },
+        {
+          "address": "0x48000018",
+          "value": "0x10"
+        },
+        {
+          "address": "0x48000818",
+          "value": "0x8000000"
+        },
+        {
+          "address": "0x48000404",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000408",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800040c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000400",
+          "value": "0xf4fffebd"
+        },
+        {
+          "address": "0x48000004",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800000c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000008",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000000",
+          "value": "0xabfffdff"
+        },
+        {
+          "address": "0x48000804",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800080c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000808",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000800",
+          "value": "0xff7fffff"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x6b"
+        },
+        {
+          "address": "0x40021008",
+          "value": "0x0"
+        }
+      ]
+    },
+    {
+      "fault": 6,
+      "delayed_ready": false,
+      "direct_handler": null,
+      "result": "PASS",
+      "stop": "hy_boot_halt",
+      "register_reads": 100008,
+      "events": [
+        {
+          "address": "0x48000418",
+          "value": "0x12000"
+        },
+        {
+          "address": "0x48000018",
+          "value": "0x10"
+        },
+        {
+          "address": "0x48000818",
+          "value": "0x8000000"
+        },
+        {
+          "address": "0x48000404",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000408",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800040c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000400",
+          "value": "0xf4fffebd"
+        },
+        {
+          "address": "0x48000004",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800000c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000008",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000000",
+          "value": "0xabfffdff"
+        },
+        {
+          "address": "0x48000804",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800080c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000808",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000800",
+          "value": "0xff7fffff"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x200006b"
+        },
+        {
+          "address": "0x40021008",
+          "value": "0x0"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x200006b"
+        }
+      ]
+    },
+    {
+      "fault": 7,
+      "delayed_ready": false,
+      "direct_handler": null,
+      "result": "PASS",
+      "stop": "hy_boot_halt",
+      "register_reads": 100010,
+      "events": [
+        {
+          "address": "0x48000418",
+          "value": "0x12000"
+        },
+        {
+          "address": "0x48000018",
+          "value": "0x10"
+        },
+        {
+          "address": "0x48000818",
+          "value": "0x8000000"
+        },
+        {
+          "address": "0x48000404",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000408",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800040c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000400",
+          "value": "0xf4fffebd"
+        },
+        {
+          "address": "0x48000004",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800000c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000008",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000000",
+          "value": "0xabfffdff"
+        },
+        {
+          "address": "0x48000804",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800080c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000808",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000800",
+          "value": "0xff7fffff"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x2006b"
+        },
+        {
+          "address": "0x40021008",
+          "value": "0x0"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x2006b"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x2006b"
+        }
+      ]
+    },
+    {
+      "fault": 8,
+      "delayed_ready": false,
+      "direct_handler": null,
+      "result": "PASS",
+      "stop": "hy_boot_halt",
+      "register_reads": 100013,
+      "events": [
+        {
+          "address": "0x48000418",
+          "value": "0x12000"
+        },
+        {
+          "address": "0x48000018",
+          "value": "0x10"
+        },
+        {
+          "address": "0x48000818",
+          "value": "0x8000000"
+        },
+        {
+          "address": "0x48000404",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000408",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800040c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000400",
+          "value": "0xf4fffebd"
+        },
+        {
+          "address": "0x48000004",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800000c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000008",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000000",
+          "value": "0xabfffdff"
+        },
+        {
+          "address": "0x48000804",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800080c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000808",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000800",
+          "value": "0xff7fffff"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x6b"
+        },
+        {
+          "address": "0x40021008",
+          "value": "0x0"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x6b"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x6b"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x4006b"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x5006b"
+        }
+      ]
+    },
+    {
+      "fault": 9,
+      "delayed_ready": false,
+      "direct_handler": null,
+      "result": "PASS",
+      "stop": "hy_boot_halt",
+      "register_reads": 100018,
+      "events": [
+        {
+          "address": "0x48000418",
+          "value": "0x12000"
+        },
+        {
+          "address": "0x48000018",
+          "value": "0x10"
+        },
+        {
+          "address": "0x48000818",
+          "value": "0x8000000"
+        },
+        {
+          "address": "0x48000404",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000408",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800040c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000400",
+          "value": "0xf4fffebd"
+        },
+        {
+          "address": "0x48000004",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800000c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000008",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000000",
+          "value": "0xabfffdff"
+        },
+        {
+          "address": "0x48000804",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800080c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000808",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000800",
+          "value": "0xff7fffff"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x6b"
+        },
+        {
+          "address": "0x40021008",
+          "value": "0x0"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x6b"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x6b"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x4006b"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x5006b"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0xf006b"
+        },
+        {
+          "address": "0x4002100c",
+          "value": "0x1011c33"
+        },
+        {
+          "address": "0x40021008",
+          "value": "0x0"
+        },
+        {
+          "address": "0x40021088",
+          "value": "0xa0800000"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x10f006b"
+        }
+      ]
+    },
+    {
+      "fault": 10,
+      "delayed_ready": false,
+      "direct_handler": null,
+      "result": "PASS",
+      "stop": "hy_boot_halt",
+      "register_reads": 100020,
+      "events": [
+        {
+          "address": "0x48000418",
+          "value": "0x12000"
+        },
+        {
+          "address": "0x48000018",
+          "value": "0x10"
+        },
+        {
+          "address": "0x48000818",
+          "value": "0x8000000"
+        },
+        {
+          "address": "0x48000404",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000408",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800040c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000400",
+          "value": "0xf4fffebd"
+        },
+        {
+          "address": "0x48000004",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800000c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000008",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000000",
+          "value": "0xabfffdff"
+        },
+        {
+          "address": "0x48000804",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800080c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000808",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000800",
+          "value": "0xff7fffff"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x6b"
+        },
+        {
+          "address": "0x40021008",
+          "value": "0x0"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x6b"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x6b"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x4006b"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x5006b"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0xf006b"
+        },
+        {
+          "address": "0x4002100c",
+          "value": "0x1011c33"
+        },
+        {
+          "address": "0x40021008",
+          "value": "0x0"
+        },
+        {
+          "address": "0x40021088",
+          "value": "0xa0800000"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x10f006b"
+        },
+        {
+          "address": "0x40021008",
+          "value": "0x3"
+        }
+      ]
+    },
+    {
+      "fault": 0,
+      "delayed_ready": true,
+      "direct_handler": null,
+      "result": "PASS",
+      "stop": "hy_boot_idle",
+      "register_reads": 51,
+      "events": [
+        {
+          "address": "0x48000418",
+          "value": "0x12000"
+        },
+        {
+          "address": "0x48000018",
+          "value": "0x10"
+        },
+        {
+          "address": "0x48000818",
+          "value": "0x8000000"
+        },
+        {
+          "address": "0x48000404",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000408",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800040c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000400",
+          "value": "0xf4fffebd"
+        },
+        {
+          "address": "0x48000004",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800000c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000008",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000000",
+          "value": "0xabfffdff"
+        },
+        {
+          "address": "0x48000804",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800080c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000808",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000800",
+          "value": "0xff7fffff"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x6b"
+        },
+        {
+          "address": "0x40021008",
+          "value": "0x0"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x6b"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x6b"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x4006b"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x5006b"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0xf006b"
+        },
+        {
+          "address": "0x4002100c",
+          "value": "0x1011c33"
+        },
+        {
+          "address": "0x40021008",
+          "value": "0x0"
+        },
+        {
+          "address": "0x40021088",
+          "value": "0xa0800000"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x10f006b"
+        },
+        {
+          "address": "0x40021008",
+          "value": "0x3"
+        }
+      ]
+    },
+    {
+      "fault": 0,
+      "delayed_ready": false,
+      "direct_handler": "NMI_Handler",
+      "result": "PASS",
+      "stop": "hy_boot_halt",
+      "register_reads": 21,
+      "events": [
+        {
+          "address": "0x48000418",
+          "value": "0x12000"
+        },
+        {
+          "address": "0x48000018",
+          "value": "0x10"
+        },
+        {
+          "address": "0x48000818",
+          "value": "0x8000000"
+        },
+        {
+          "address": "0x48000404",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000408",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800040c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000400",
+          "value": "0xf4fffebd"
+        },
+        {
+          "address": "0x48000004",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800000c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000008",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000000",
+          "value": "0xabfffdff"
+        },
+        {
+          "address": "0x48000804",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800080c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000808",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000800",
+          "value": "0xff7fffff"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x6b"
+        },
+        {
+          "address": "0x40021008",
+          "value": "0x0"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x6b"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x6b"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x4006b"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x5006b"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0xf006b"
+        },
+        {
+          "address": "0x4002100c",
+          "value": "0x1011c33"
+        },
+        {
+          "address": "0x40021008",
+          "value": "0x0"
+        },
+        {
+          "address": "0x40021088",
+          "value": "0xa0800000"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x10f006b"
+        },
+        {
+          "address": "0x40021008",
+          "value": "0x3"
+        },
+        {
+          "address": "0x48000418",
+          "value": "0x12000"
+        },
+        {
+          "address": "0x48000018",
+          "value": "0x10"
+        },
+        {
+          "address": "0x48000818",
+          "value": "0x8000000"
+        },
+        {
+          "address": "0x48000404",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000408",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800040c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000400",
+          "value": "0xf4fffebd"
+        },
+        {
+          "address": "0x48000004",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800000c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000008",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000000",
+          "value": "0xabfffdff"
+        },
+        {
+          "address": "0x48000804",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800080c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000808",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000800",
+          "value": "0xff7fffff"
+        }
+      ]
+    },
+    {
+      "fault": 0,
+      "delayed_ready": false,
+      "direct_handler": "HardFault_Handler",
+      "result": "PASS",
+      "stop": "hy_boot_halt",
+      "register_reads": 21,
+      "events": [
+        {
+          "address": "0x48000418",
+          "value": "0x12000"
+        },
+        {
+          "address": "0x48000018",
+          "value": "0x10"
+        },
+        {
+          "address": "0x48000818",
+          "value": "0x8000000"
+        },
+        {
+          "address": "0x48000404",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000408",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800040c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000400",
+          "value": "0xf4fffebd"
+        },
+        {
+          "address": "0x48000004",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800000c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000008",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000000",
+          "value": "0xabfffdff"
+        },
+        {
+          "address": "0x48000804",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800080c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000808",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000800",
+          "value": "0xff7fffff"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x6b"
+        },
+        {
+          "address": "0x40021008",
+          "value": "0x0"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x6b"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x6b"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x4006b"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x5006b"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0xf006b"
+        },
+        {
+          "address": "0x4002100c",
+          "value": "0x1011c33"
+        },
+        {
+          "address": "0x40021008",
+          "value": "0x0"
+        },
+        {
+          "address": "0x40021088",
+          "value": "0xa0800000"
+        },
+        {
+          "address": "0x40021000",
+          "value": "0x10f006b"
+        },
+        {
+          "address": "0x40021008",
+          "value": "0x3"
+        },
+        {
+          "address": "0x48000418",
+          "value": "0x12000"
+        },
+        {
+          "address": "0x48000018",
+          "value": "0x10"
+        },
+        {
+          "address": "0x48000818",
+          "value": "0x8000000"
+        },
+        {
+          "address": "0x48000404",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000408",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800040c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000400",
+          "value": "0xf4fffebd"
+        },
+        {
+          "address": "0x48000004",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800000c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000008",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000000",
+          "value": "0xabfffdff"
+        },
+        {
+          "address": "0x48000804",
+          "value": "0x0"
+        },
+        {
+          "address": "0x4800080c",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000808",
+          "value": "0x0"
+        },
+        {
+          "address": "0x48000800",
+          "value": "0xff7fffff"
+        }
+      ]
+    }
+  ],
+  "image_sha256": "66f9d738540aa34649b0e05d584f628327e5741ec3e49a778a10f8c4bdd42716",
+  "hardware_executed": false,
+  "full_player": false,
+  "limits": [
+    "RCC/PWR/FLASH/GPIO are ideal MMIO models; analog clocks, timing and power are not simulated",
+    "SysTick configuration checked; interrupt timing and WFI scheduling not exercised",
+    "Exception handler bodies called directly; no NVIC entry/stacking/CSS-failure emulation",
+    "GPIO write-failure case detects inability to assert inhibit; cannot repair a failed physical output",
+    "No SAI/DMA, codec, card, MP3, filesystem or audio real-time proof"
+  ],
+  "sha256": {
+    "scripts/emulate_stm32_boot.py": "96048e28eece2bba1cea024d1e62ebbab38c15364e300e12bcd7b02e353b1a3f",
+    "firmware/artifacts/stm32-wired-boot/hyottoko-stm32-boot.elf": "751738f16d9b09de4904b1af6059d285298360a6132b4c55364241ab7450c02b",
+    "firmware/artifacts/stm32-wired-boot/hyottoko-stm32-boot.bin": "66f9d738540aa34649b0e05d584f628327e5741ec3e49a778a10f8c4bdd42716"
+  }
+}

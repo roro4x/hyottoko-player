@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "hardware_tested": false,
+  "scope": "Actual C record/tracker/store policy and real ring/renderer under host ASan/UBSan; no ESP32 NVS power-cut, SD, radio or heard-position proof",
+  "checks": [
+    "All 280 single-byte blob corruptions rejected; CRC known vector and invalid fields including resealed invalid blobs",
+    "Exact path, length and sampled head/tail identity matching",
+    "Predecoded PCM does not advance checkpoint; two seconds of consumed PCM required for anchor maturity",
+    "32-bit cursor wrap",
+    "Flush jump and odd flush phase cannot mature old anchors",
+    "Paused and offline renderer calls cannot advance checkpoint",
+    "Ten position writes over five minutes including millisecond wrap",
+    "New-file, same-file rewind and user-pause debounce; delayed same-file restart after an earlier hint still gets its own deadline",
+    "Failed commit preserves dirty/error and retries latest point after 30s without pause shortening the retry"
+  ],
+  "source_sha256": {
+    "firmware/bluetooth/main/playback_resume.c": "f58091ff2103abaa2f3dcac1dd6d5c5250520733d77fdf50dfdb92091756370d",
+    "firmware/bluetooth/main/playback_resume.h": "0d11a1bdd050552f934547fe6211cf89f0afe0869b45fab8ea7daa2cba61155c",
+    "firmware/bluetooth/main/bt_pcm.c": "e2805c8f4a0cc9b474a80dbd10030e5e8e5e0f8730c3372bb86a0486e78485e3",
+    "firmware/bluetooth/main/bt_pcm.h": "4426c28a78e8488cb33e181109c6efbc0261b68db598c2767731a0f56ede8774",
+    "firmware/bluetooth/main/audio_output.c": "cfe106630373958d8e83990549a9f340edf7dbed471460c9715db7a83fef305b",
+    "firmware/bluetooth/main/audio_output.h": "5daa0b65839f0b8b043c62f85c512d6addc50c13a501319c5f0c077e06c23ff7",
+    "firmware/bluetooth/main/playlist.h": "0c5e5f15f1dab248f99eac57206cc5a049edcab1ab7e90fc3e609ba220208500",
+    "firmware/bluetooth/main/pairing_tone.c": "efa78aaf91e01bc9fa6e8b5ed467ef2ba0e3437794957cd7b0f25a6eb15d019e",
+    "firmware/bluetooth/main/pairing_tone.h": "c0568f4f951d1b05fc45a9d73f8be5012f93578bb5992d395c111577f2019896",
+    "firmware/tests/playback_resume_test.c": "76c88638e3e021d8a8f807dfbe0ed2e409bed10fb25a74bbe2edc0ee1f9e9458",
+    "scripts/verify_playback_resume.py": "3b99bd29c9113cea37edac372fc09dddf667f5247c41dc015751fb18bf30558d"
+  }
+}

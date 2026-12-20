@@ -1,0 +1,38 @@
+{
+  "battery_selected": false,
+  "design_ready": false,
+  "status": "REJECTED_RETAIL_UPPER_ENVELOPE_FOR_CURRENT_4P9MM_CASE",
+  "battery_xyz_mm_scenario": [
+    35,
+    51,
+    4.3
+  ],
+  "case_height_mm": 4.9,
+  "printed_panel_each_mm_nominal": 0.4,
+  "available_internal_height_mm_nominal": 4.1,
+  "minimum_outer_height_without_any_gap_mm": 5.1,
+  "minimum_outer_height_with0p15mm_each_gap_mm": 5.4,
+  "conflicts": [
+    {
+      "object": "LowerShell",
+      "intersection_mm3": 186.65999999999872
+    },
+    {
+      "object": "UpperShell",
+      "intersection_mm3": 195.464999999995
+    }
+  ],
+  "limits": [
+    "Retailer upper envelope is not reconciled with OEM3.8mm max claim; no contact with manufacturer authorized",
+    "No claim all LP383450 units are4.3mm; worst-case fit cannot be accepted from the3.8mm-only candidate",
+    "Wires, PCM, isolation and expansion may require more room; no physical assembly proposed"
+  ],
+  "source_sha256": {
+    "mechanical/check_robiton_tolerance_rejection.py": "2983fa6c299e589dbf08279ec1154bcb245f3193322f2d49e8044a5a3404e501",
+    "mechanical/robiton-hook-candidate/artifact-manifest.json": "a310aea99b1ced658eaa123a7cf035c2b5016ec5639ac0546728ee16f274e902",
+    "mechanical/robiton-hook-candidate/robiton-hook-candidate.FCStd": "d7730048c314d2dc0d617df941648885fba56e69f140f3722e91be2336a8df8c"
+  },
+  "artifact_sha256": {
+    "mechanical/robiton-tolerance-rejection/rejected-lp383450-envelope.FCStd": "775bca128ca389545487dc61e1b06e5f1853e82174cc55d4c13fee718a6159d6"
+  }
+}

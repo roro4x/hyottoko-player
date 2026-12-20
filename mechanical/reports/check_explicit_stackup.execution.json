@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "returncode": 0,
+  "output": "NATIVE_LAYER_STACK {\"bbox\": [-12.0, -6.75, -0.05, 12.0, 7.85, 0.7792], \"core_bbox\": [-12.0, -6.75, 0.0, 12.0, 7.85, 0.7292], \"expected_core_mm\": 0.7292000000000001, \"expected_top_copper_z_mm\": 0.7642000000000001, \"z_groups\": \"Counter({(0.7292, 0.7642): 20, (-0.035, 0.0): 4, (-0.035, 0.7642): 4, (0.0, 0.7292): 1})\"}\n\u001b[32;1m\n*******************************************************************\n******        Statistics on Transfer (Write)                 ******\u001b[0m\n\u001b[32;1m\n*******************************************************************\n******        Transfer Mode = 0  I.E.  As Is       ******\u001b[0m\n\u001b[32;1m******        Transferring Shape, ShapeType = 0                      ******\u001b[0m\n\u001b[32;1m** WorkSession : Sending all data\u001b[0m\n\u001b[32;1m Step File Name : /Users/aldnsnk/Documents/dev/hyottoko-player/hardware/stackup-study/connector-layered-assembly.step(33764 ents)  Write  Done\u001b[0m\n{\"status\": \"NOMINAL_COPPER_DATUM_PASS_MASK_EXPORT_LIMIT\", \"top_copper_z_native_mm\": 0.7642000000000001, \"assembly_vertical_envelope_mm\": 3.17853629385642, \"nominal_total_gap_before_mounting_and_tolerances_mm\": 0.9212237061435804}",
+  "elapsed_s": 0.9254303749767132,
+  "source": "/Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/check_explicit_stackup.py",
+  "source_sha256": "4c29404c01fdd7124a54be2fdc89db365d875f1692010e3a5ac802e3f44d4f2d",
+  "engine": "/Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd",
+  "engine_sha256": "67a66f17b663637bcf022330b37559813e65417e2a96f9da1bb3ae34cad08b60"
+}

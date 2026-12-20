@@ -1,0 +1,38 @@
+{
+  "method": "orthographic triangle depth buffer; saved FreeCAD tessellation",
+  "design_ready": false,
+  "views": [
+    {
+      "open_view": true,
+      "rasterized_triangles": 12575,
+      "visible_pixels": {
+        "shell": 71591,
+        "pusher": 0,
+        "pcb": 50064,
+        "usb": 5929,
+        "battery": 103872,
+        "reserve": 119362,
+        "wire": 10244,
+        "screw": 0
+      }
+    },
+    {
+      "open_view": false,
+      "rasterized_triangles": 6074,
+      "visible_pixels": {
+        "shell": 364928,
+        "pusher": 5135,
+        "pcb": 54,
+        "usb": 280,
+        "battery": 0,
+        "reserve": 0,
+        "wire": 0,
+        "screw": 285
+      }
+    }
+  ],
+  "source_sha256": {
+    "scripts/render_five_screw_study.py": "6d153dac430c9e21531dbbd389f52522464edb13fdf7a532973757d93a479d6c",
+    "mechanical/five-screw-case-study/scene-mesh.json": "3fa813e1484690bf404f28d9a5db4812b6fc88e9ea2dbc5f89c325fb161fc75f"
+  }
+}

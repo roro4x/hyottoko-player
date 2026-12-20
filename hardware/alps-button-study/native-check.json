@@ -1,0 +1,315 @@
+{
+  "design_ready": false,
+  "replacement_adopted_in_main": false,
+  "status": "OEM_TOP_BUTTON_PAD_VARIANT_NATIVE_GRAPH_PASS",
+  "changed_footprints": [
+    "SW3",
+    "SW4",
+    "SW5",
+    "SW6",
+    "SW7"
+  ],
+  "removed_NPTH_holes": 10,
+  "drc_errors": 0,
+  "drc_warnings": 2,
+  "unconnected": 0,
+  "complete_nets": 50,
+  "active_physical_pads": 300,
+  "tracks_vias": 1194,
+  "original_tracks_vias_unchanged": true,
+  "added_tail_segments": 20,
+  "other_footprint_pad_geometry_unchanged": true,
+  "board_outline_unchanged": true,
+  "antenna_fill_intersection_mm2": 0.0,
+  "graph": [
+    {
+      "net": "+3V3",
+      "physical_pads": 26,
+      "tracks_vias": 105
+    },
+    {
+      "net": "BAT_ADC",
+      "physical_pads": 4,
+      "tracks_vias": 13
+    },
+    {
+      "net": "BAT_SENSE_EN",
+      "physical_pads": 3,
+      "tracks_vias": 30
+    },
+    {
+      "net": "CC1",
+      "physical_pads": 2,
+      "tracks_vias": 10
+    },
+    {
+      "net": "CC2",
+      "physical_pads": 2,
+      "tracks_vias": 32
+    },
+    {
+      "net": "CHARGE_N",
+      "physical_pads": 3,
+      "tracks_vias": 38
+    },
+    {
+      "net": "CHG_DISABLE",
+      "physical_pads": 4,
+      "tracks_vias": 17
+    },
+    {
+      "net": "CHG_ILIM",
+      "physical_pads": 2,
+      "tracks_vias": 10
+    },
+    {
+      "net": "CHG_ISET",
+      "physical_pads": 2,
+      "tracks_vias": 3
+    },
+    {
+      "net": "CHG_TS_BIAS",
+      "physical_pads": 2,
+      "tracks_vias": 7
+    },
+    {
+      "net": "ESP_BOOT_N",
+      "physical_pads": 3,
+      "tracks_vias": 7
+    },
+    {
+      "net": "ESP_EN",
+      "physical_pads": 4,
+      "tracks_vias": 13
+    },
+    {
+      "net": "GND",
+      "physical_pads": 108,
+      "tracks_vias": 209
+    },
+    {
+      "net": "GUARD_NTC",
+      "physical_pads": 4,
+      "tracks_vias": 16
+    },
+    {
+      "net": "KEY_NEXT_N",
+      "physical_pads": 5,
+      "tracks_vias": 39
+    },
+    {
+      "net": "KEY_PLAY_N",
+      "physical_pads": 5,
+      "tracks_vias": 51
+    },
+    {
+      "net": "KEY_PREV_N",
+      "physical_pads": 5,
+      "tracks_vias": 31
+    },
+    {
+      "net": "KEY_VOL_DOWN_N",
+      "physical_pads": 5,
+      "tracks_vias": 40
+    },
+    {
+      "net": "KEY_VOL_UP_N",
+      "physical_pads": 5,
+      "tracks_vias": 45
+    },
+    {
+      "net": "LED_ANODE",
+      "physical_pads": 2,
+      "tracks_vias": 3
+    },
+    {
+      "net": "LED_STATUS",
+      "physical_pads": 2,
+      "tracks_vias": 18
+    },
+    {
+      "net": "REG_EN",
+      "physical_pads": 3,
+      "tracks_vias": 19
+    },
+    {
+      "net": "REG_EN_ON",
+      "physical_pads": 2,
+      "tracks_vias": 8
+    },
+    {
+      "net": "REG_VINA",
+      "physical_pads": 3,
+      "tracks_vias": 4
+    },
+    {
+      "net": "SD_CS",
+      "physical_pads": 3,
+      "tracks_vias": 24
+    },
+    {
+      "net": "SD_DAT1",
+      "physical_pads": 2,
+      "tracks_vias": 9
+    },
+    {
+      "net": "SD_DAT2",
+      "physical_pads": 2,
+      "tracks_vias": 8
+    },
+    {
+      "net": "SD_DETECT_N",
+      "physical_pads": 3,
+      "tracks_vias": 19
+    },
+    {
+      "net": "SD_MISO",
+      "physical_pads": 3,
+      "tracks_vias": 24
+    },
+    {
+      "net": "SD_MOSI",
+      "physical_pads": 3,
+      "tracks_vias": 21
+    },
+    {
+      "net": "SD_MOSI_MCU",
+      "physical_pads": 2,
+      "tracks_vias": 3
+    },
+    {
+      "net": "SD_SCK",
+      "physical_pads": 2,
+      "tracks_vias": 9
+    },
+    {
+      "net": "SD_SCK_MCU",
+      "physical_pads": 2,
+      "tracks_vias": 1
+    },
+    {
+      "net": "SENSE_GATE",
+      "physical_pads": 3,
+      "tracks_vias": 12
+    },
+    {
+      "net": "SW_L1",
+      "physical_pads": 2,
+      "tracks_vias": 3
+    },
+    {
+      "net": "SW_L2",
+      "physical_pads": 2,
+      "tracks_vias": 3
+    },
+    {
+      "net": "TEMP_COLD",
+      "physical_pads": 3,
+      "tracks_vias": 8
+    },
+    {
+      "net": "TEMP_HOT",
+      "physical_pads": 3,
+      "tracks_vias": 12
+    },
+    {
+      "net": "TEMP_READY",
+      "physical_pads": 3,
+      "tracks_vias": 14
+    },
+    {
+      "net": "TEMP_READY_FAST",
+      "physical_pads": 2,
+      "tracks_vias": 6
+    },
+    {
+      "net": "TEMP_REF",
+      "physical_pads": 10,
+      "tracks_vias": 34
+    },
+    {
+      "net": "TEMP_WINDOW_OK",
+      "physical_pads": 4,
+      "tracks_vias": 17
+    },
+    {
+      "net": "UART_RX",
+      "physical_pads": 2,
+      "tracks_vias": 9
+    },
+    {
+      "net": "UART_TX",
+      "physical_pads": 2,
+      "tracks_vias": 9
+    },
+    {
+      "net": "USB_ILIM_MODE",
+      "physical_pads": 2,
+      "tracks_vias": 13
+    },
+    {
+      "net": "USB_PGOOD_N",
+      "physical_pads": 3,
+      "tracks_vias": 43
+    },
+    {
+      "net": "VBAT_PROTECTED",
+      "physical_pads": 7,
+      "tracks_vias": 32
+    },
+    {
+      "net": "VBAT_SENSE_SW",
+      "physical_pads": 2,
+      "tracks_vias": 23
+    },
+    {
+      "net": "VBUS",
+      "physical_pads": 14,
+      "tracks_vias": 46
+    },
+    {
+      "net": "VSYS",
+      "physical_pads": 8,
+      "tracks_vias": 24
+    }
+  ],
+  "electrical_screen": {
+    "supply_scenario_V": [
+      3.0,
+      3.6
+    ],
+    "resistor_scenario_fraction": 0.0201,
+    "steady_10k_contact_current_mA": [
+      0.29407440082340836,
+      0.36738442698234514
+    ],
+    "OEM_min_current_uA": 10,
+    "dc_minimum_current_met_in_scenario": true,
+    "existing_capacitance_nF": 10,
+    "maximum_capacitor_energy_nJ_at_3p6V": 64.80000000000001,
+    "present_unlimited_peak_qualified": false,
+    "series_resistor_options": [
+      {
+        "series_ohm": 100,
+        "initial_capacitor_discharge_bound_mA": 36.738442698234515,
+        "steady_input_low_max_V": 0.037270678916650084,
+        "nominal_press_RC_us": 0.9900990099009902,
+        "added_in_candidate_board": false
+      },
+      {
+        "series_ohm": 330,
+        "initial_capacitor_discharge_bound_mA": 11.132861423707428,
+        "steady_input_low_max_V": 0.11973785268997555,
+        "nominal_press_RC_us": 3.194578896418199,
+        "added_in_candidate_board": false
+      }
+    ],
+    "limits": "Passive RC screen only; current maximum is not a qualified capacitive switching rating. No contact arc, bounce or EMC model."
+  },
+  "source_sha256": {
+    "scripts/check_alps_button_study.py": "6c720d88b4efabc3a1f1ee5295fb5e4e1c463431f271dfbf4a7e7982c24a78ac",
+    "hardware/alps-button-study/hyottoko-alps.kicad_pcb": "561b87e41931c3a5673259778c4a612805405a7c380fd09732a0a311c7876109",
+    "hardware/alps-button-study/drc.json": "07d004e7bcc06b571e1c85838c6ea2450f67d87a068be9fd7000ff05a570c182",
+    "hardware/alps-button-study/variant-input.json": "c5afbf86ab17d0ce02fe51c606cff58f91f388aea4e8df455bc05e7835c5fe25"
+  }
+}

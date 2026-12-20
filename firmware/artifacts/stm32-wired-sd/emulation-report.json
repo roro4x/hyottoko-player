@@ -1,0 +1,340 @@
+{
+  "status": "LINKED_ARM_SD_SPI_MODEL_PASS",
+  "cases": [
+    {
+      "case": "SDSC_v1",
+      "result": "PASS",
+      "SPI_bytes": 1212,
+      "rates": [
+        308700,
+        308700,
+        9878400
+      ],
+      "commands": [
+        [
+          0,
+          0
+        ],
+        [
+          8,
+          426
+        ],
+        [
+          58,
+          0
+        ],
+        [
+          55,
+          0
+        ],
+        [
+          41,
+          0
+        ],
+        [
+          55,
+          0
+        ],
+        [
+          41,
+          0
+        ],
+        [
+          55,
+          0
+        ],
+        [
+          41,
+          0
+        ],
+        [
+          58,
+          0
+        ],
+        [
+          16,
+          512
+        ],
+        [
+          59,
+          1
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          17,
+          0
+        ],
+        [
+          17,
+          3584
+        ]
+      ]
+    },
+    {
+      "case": "SDSC_v2",
+      "result": "PASS",
+      "SPI_bytes": 1216,
+      "rates": [
+        308700,
+        308700,
+        9878400
+      ],
+      "commands": [
+        [
+          0,
+          0
+        ],
+        [
+          8,
+          426
+        ],
+        [
+          58,
+          0
+        ],
+        [
+          55,
+          0
+        ],
+        [
+          41,
+          1073741824
+        ],
+        [
+          55,
+          0
+        ],
+        [
+          41,
+          1073741824
+        ],
+        [
+          55,
+          0
+        ],
+        [
+          41,
+          1073741824
+        ],
+        [
+          58,
+          0
+        ],
+        [
+          16,
+          512
+        ],
+        [
+          59,
+          1
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          17,
+          0
+        ],
+        [
+          17,
+          3584
+        ]
+      ]
+    },
+    {
+      "case": "SDHC",
+      "result": "PASS",
+      "SPI_bytes": 1207,
+      "rates": [
+        308700,
+        308700,
+        9878400
+      ],
+      "commands": [
+        [
+          0,
+          0
+        ],
+        [
+          8,
+          426
+        ],
+        [
+          58,
+          0
+        ],
+        [
+          55,
+          0
+        ],
+        [
+          41,
+          1073741824
+        ],
+        [
+          55,
+          0
+        ],
+        [
+          41,
+          1073741824
+        ],
+        [
+          55,
+          0
+        ],
+        [
+          41,
+          1073741824
+        ],
+        [
+          58,
+          0
+        ],
+        [
+          59,
+          1
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          17,
+          0
+        ],
+        [
+          17,
+          7
+        ],
+        [
+          17,
+          7
+        ]
+      ]
+    },
+    {
+      "case": "range_error_preserves_initialized_card",
+      "result": "PASS"
+    },
+    {
+      "case": "absent",
+      "result": "PASS",
+      "SD_result": 2,
+      "SPI_error": 0
+    },
+    {
+      "case": "no_response",
+      "result": "PASS",
+      "SD_result": 4,
+      "SPI_error": 0
+    },
+    {
+      "case": "csd_crc",
+      "result": "PASS",
+      "SD_result": 6,
+      "SPI_error": 0
+    },
+    {
+      "case": "data_crc",
+      "result": "PASS",
+      "SD_result": 6,
+      "SPI_error": 0
+    },
+    {
+      "case": "read_fault_invalidates_card",
+      "result": "PASS"
+    },
+    {
+      "case": "data_token",
+      "result": "PASS",
+      "SD_result": 5,
+      "SPI_error": 0
+    },
+    {
+      "case": "missing_token",
+      "result": "PASS",
+      "SD_result": 4,
+      "SPI_error": 0
+    },
+    {
+      "case": "remove_payload",
+      "result": "PASS",
+      "SD_result": 2,
+      "SPI_error": 2
+    },
+    {
+      "case": "tx_stall",
+      "result": "PASS",
+      "SD_result": 3,
+      "SPI_error": 3
+    },
+    {
+      "case": "rx_stall",
+      "result": "PASS",
+      "SD_result": 3,
+      "SPI_error": 3
+    },
+    {
+      "case": "busy_stall",
+      "result": "PASS",
+      "SD_result": 3,
+      "SPI_error": 3
+    },
+    {
+      "case": "tx_fifo_stall",
+      "result": "PASS",
+      "SD_result": 3,
+      "SPI_error": 3
+    },
+    {
+      "case": "overrun",
+      "result": "PASS",
+      "SD_result": 3,
+      "SPI_error": 4
+    },
+    {
+      "case": "mode_fault",
+      "result": "PASS",
+      "SD_result": 3,
+      "SPI_error": 4
+    },
+    {
+      "case": "frame_error",
+      "result": "PASS",
+      "SD_result": 3,
+      "SPI_error": 4
+    },
+    {
+      "case": "counter_stall_no_token",
+      "result": "PASS",
+      "SD_result": 3,
+      "SPI_error": 3
+    },
+    {
+      "case": "32_sectors_with_PCM_refill",
+      "result": "PASS",
+      "copied_halves": 13,
+      "inactive_DMA_stores": 6656
+    }
+  ],
+  "full_player": false,
+  "hardware_executed": false,
+  "limits": [
+    "Ideal SPI/SD byte events and generated CSD/payload; not a real card model or timing guarantee",
+    "DWT/SAI use nominal progress steps, no bus arbitration, electrical fronts or CPU WCET proof",
+    "No FatFs/file/MP3/UI/resume; after sector diagnostic only muted PCM ramp",
+    "SD maximum wait may exceed PCM queue duration; full playback buffering remains unqualified"
+  ],
+  "sha256": {
+    "scripts/emulate_stm32_sd.py": "3443651ada62b749583126ff28078698bede52d95da4bc57f22184e0283a17db",
+    "scripts/emulate_stm32_codec.py": "ac1af5be9ad900f2b1e4e590818c4002f7e09449773297ac90b9cc4170866998",
+    "scripts/emulate_stm32_stream.py": "908b8c3796eaa6a661738431454f60eb62705eb29bd74c8b88c4d44f28d89942",
+    "firmware/artifacts/stm32-wired-sd/hyottoko-stm32-sd.elf": "87e7fa292bf3c927e0972eec116b20427bfff575d55e9a9f16bb01041a2a90c0",
+    "firmware/artifacts/stm32-wired-sd/hyottoko-stm32-sd.bin": "abd0f77f2875363392320b1e61b58afca2f19bca0975750bcfc71b61e3db2ca9"
+  }
+}

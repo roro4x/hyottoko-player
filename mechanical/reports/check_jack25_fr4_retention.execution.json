@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "returncode": 0,
+  "output": "{\n  \"native_reopen\": \"PASS\",\n  \"valid_shapes\": 20,\n  \"nominal_contacts_mm\": {\n    \"pcb_to_foot_1\": 0.0,\n    \"pcb_to_foot_2\": 0.0,\n    \"pcb_to_foot_3\": 0.0,\n    \"pcb_to_foot_4\": 0.0,\n    \"foot_to_FR4_1\": 0.0,\n    \"FR4_to_post_1\": 0.0,\n    \"foot_to_FR4_2\": 0.0,\n    \"FR4_to_post_2\": 0.0,\n    \"foot_to_FR4_3\": 0.0,\n    \"FR4_to_post_3\": 0.0,\n    \"foot_to_FR4_4\": 0.0,\n    \"FR4_to_post_4\": 0.0,\n    \"pcb_to_lower\": 0.0\n  },\n  \"nominal_gaps_mm\": {\n    \"jack_to_foot_1\": 0.75,\n    \"jack_to_foot_2\": 0.4549994490190006,\n    \"jack_to_foot_3\": 0.45500000000000185,\n    \"jack_to_foot_4\": 1.1999999999999993,\n    \"jack_to_lower\": 0.3549999999527951,\n    \"jack_to_upper\": 0.3999999999999986\n  },\n  \"native_vertical_corner_checks\": [\n    {\n      \"mount_mm\": 1.005,\n      \"roof_gap_mm\": 0.29499999999999993\n    },\n    {\n      \"mount_mm\": 1.205,\n      \"roof_gap_mm\": 0.09499999999999975\n    }\n  ],\n  \"scope\": \"Local nominal geometry and two vertical endpoints; no full assembly tolerance or load proof\",\n  \"sha256\": {\n    \"mechanical/check_jack25_fr4_retention.py\": \"04838fb476a169736cc25a08804ecc4de76d953e216e3486f268580fb35e28bb\",\n    \"mechanical/jack25-fr4-retention/jack25-fr4-retention.FCStd\": \"1d78f2183e588a423eaee14401c57908874f5468c4d44a0a27da321d87ba974f\",\n    \"mechanical/jack25-fr4-retention/jack25-fr4-retention.step\": \"585296259ddc82b18f2d050788cc2cd87d0adbc83cb4ce27824bfa23410178ed\"\n  }\n}",
+  "elapsed_s": 2.2525986659748014,
+  "source": "/Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/check_jack25_fr4_retention.py",
+  "source_sha256": "04838fb476a169736cc25a08804ecc4de76d953e216e3486f268580fb35e28bb",
+  "engine": "/Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd",
+  "engine_sha256": "67a66f17b663637bcf022330b37559813e65417e2a96f9da1bb3ae34cad08b60"
+}

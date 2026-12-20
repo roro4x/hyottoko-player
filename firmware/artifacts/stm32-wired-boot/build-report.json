@@ -1,0 +1,48 @@
+{
+  "status": "LINKED_STM32_BOOT_DIAGNOSTIC_BUILD_PASS",
+  "full_player": false,
+  "hardware_executed": false,
+  "cpu_emulation_performed_by_build_script": false,
+  "host_sanitizer_result": "actual boot sequence: 11 success/fault paths and argument checks PASS",
+  "compiler": "arm-none-eabi-gcc (xPack GNU Arm Embedded GCC arm64) 15.2.1 20251203",
+  "image": "firmware/artifacts/stm32-wired-boot/hyottoko-stm32-boot.bin",
+  "image_bytes": 1940,
+  "initial_SP": "0x20040000",
+  "reset_vector": "0x8000709",
+  "image_sha256": "66f9d738540aa34649b0e05d584f628327e5741ec3e49a778a10f8c4bdd42716",
+  "undefined_symbols": 0,
+  "memory": {
+    "flash_bytes": 524288,
+    "SRAM1_bytes": 262144,
+    "SRAM2_declared_but_unused_bytes": 65536,
+    "stack_reserved_bytes": 8192
+  },
+  "limits": [
+    "Boot/clock/GPIO diagnostic only: audio kept reset, no SAI/DMA, I2C, SPI, MP3 or filesystem",
+    "Poll iteration bounds are not calibrated time durations",
+    "No peripheral/electrical behavior or real-time audio inferred from compilation",
+    "SRAM2 is unused; full application bank placement remains future work"
+  ],
+  "sha256": {
+    "scripts/build_stm32_boot.py": "0d7925adf804a78aa8ea113d57fb30aa2b7fc730e74d02d3cb37c4949dc0e5b5",
+    "firmware/tests/test_stm32_boot.c": "67b60ef1d2d32646b56f49762159cab766b532892aab770fcb7b5ddf8c18aefd",
+    "hardware/stm32-jack25/system-guard/connected-pinmap.json": "a20d0e0eec757d2645ce359aa54e0f3069666d2aeaefbd1ee0f0fd70cd61d754",
+    "firmware/stm32-wired/clock_contract.h": "620c490b0ea6418d1e2351de54d1f462bd8edaff93927a4672df41303e6b1f05",
+    "firmware/stm32-wired/boot/stm32l496re.ld": "e607ab0a499b3d292bc10a7982752eb45dedb0e6acea2deafb3ce9eb3879ceb8",
+    "firmware/stm32-wired/boot/target.c": "1b0bc15125cb7eb41441fe54247fec7341dfe52ceaf245e0e4013ef6e860f75a",
+    "firmware/stm32-wired/boot/boot_sequence.c": "535a7dfb6b414f05c36312d972c9d84412a650f232f494c65a817fede4b0275f",
+    "firmware/stm32-wired/boot/requirements-emulation.txt": "f6685caa936d6e7aa27873796c5f8f83d6fa6da825d031c3358c22e2fee1a64f",
+    "firmware/stm32-wired/boot/README.md": "d75c16d8356af6634eed46baf30b1969c17f814189987542c990530f6fc1cbb8",
+    "firmware/stm32-wired/boot/boot_sequence.h": "4edd862c2fa7515748118f32aba8b14d6de9e2d006ebaa88d2daa29866218f83",
+    "firmware/stm32-wired/boot/vendor/cmsis/cmsis_compiler.h": "b51963d271c1571ca3463654c76aa7ea50c4eac5d0a2710df10414ac64d9e0f8",
+    "firmware/stm32-wired/boot/vendor/cmsis/mpu_armv7.h": "29206b52ee02290ed6f5a5415ebd4187de802cf176d9b3cb844390d8e5571372",
+    "firmware/stm32-wired/boot/vendor/cmsis/core_cm4.h": "f5b63d52dd1557b15ca414cb59c264f595a7b5669db2a5878dffe22f4caedc8c",
+    "firmware/stm32-wired/boot/vendor/cmsis/cmsis_gcc.h": "43bfd1fe69fbbc2ca70aaf7d43cc3e20f16e0c7f66e1bdef9b51af6dc14b2617",
+    "firmware/stm32-wired/boot/vendor/cmsis/cmsis_version.h": "184c19fd3ee73632edf35a0b4d49cd48be75fbf49e6ccb19d9db05fa83bea4b3",
+    "firmware/stm32-wired/boot/vendor/cmsis/LICENSE.txt": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+    "firmware/stm32-wired/boot/vendor/st/LICENSE.md": "dadb755f51d36614173b28c5790cb4a991e8f4cc822e5b634fd66a4f4145824d",
+    "firmware/stm32-wired/boot/vendor/st/system_stm32l4xx.h": "fc1941bae911280d3050e33f675324d6d51df68880280464f865a8ec50bacfbd",
+    "firmware/stm32-wired/boot/vendor/st/startup_stm32l496xx.s": "14074203e22aa947c47a43f9a43a483975bcefc29c8954f24dc30a6d549e5861",
+    "firmware/stm32-wired/boot/vendor/st/stm32l496xx.h": "5ee0680415d5f219d9aadae212cd951b4c223366196d5018fcba6d392ffc44bf"
+  }
+}

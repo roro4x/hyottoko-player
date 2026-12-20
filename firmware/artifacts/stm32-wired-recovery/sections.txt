@@ -1,0 +1,22 @@
+/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/artifacts/stm32-wired-recovery/hyottoko-stm32-recovery.elf  :
+section              size        addr
+.isr_vector           428   134217728
+.text              269508   134218160
+.ARM.exidx              8   134487668
+.data                  16   536870912
+.playlist_sram2     65536   268435456
+.bss               168496   536870928
+.ARM.attributes        50           0
+.debug_info         86578           0
+.debug_abbrev       15406           0
+.debug_loclists     50613           0
+.debug_aranges       1720           0
+.debug_rnglists      5806           0
+.debug_macro       134598           0
+.debug_line         71590           0
+.debug_str         739202           0
+.debug_frame         5256           0
+.debug_line_str       148           0
+Total             1614959
+
+

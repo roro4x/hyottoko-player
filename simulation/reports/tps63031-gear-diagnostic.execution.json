@@ -1,0 +1,25 @@
+{
+  "deck": "/Users/aldnsnk/Documents/dev/hyottoko-player/simulation/decks/tps63031-gear-diagnostic.cir",
+  "deck_sha256": "ef6b39d36bc4e632ce063a9069866a06e282f1523fb20a34866a31170376a9b9",
+  "engine": "/Applications/KiCad/KiCad.app/Contents/Frameworks/libngspice.0.dylib",
+  "engine_sha256": "8f1f7fc039c97666d09fcaefe35500710f74238f1e01d2de1fe20a82e06f4b71",
+  "elapsed_s": 125.487199625,
+  "command_status": {
+    "load": 0,
+    "run": 0,
+    "write": 0
+  },
+  "controlled_exit_events": [],
+  "error_messages": [],
+  "output_exists": true,
+  "output_sha256": "0122f1991e87f535d3966f0f72e7e14c9a0fc2f55d2039217e5e84020dfc8a46",
+  "vectors": [
+    "v(VSYS)",
+    "v(EN)",
+    "v(OUT)",
+    "i(L_POWER)",
+    "v(L1)",
+    "v(L2)"
+  ],
+  "scope": "Execution evidence only; output acceptance and model applicability require separate review"
+}

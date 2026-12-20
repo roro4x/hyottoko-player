@@ -1,0 +1,41 @@
+{
+  "status": "ALPS_TOP_PUSH_NATIVE_PCB_CANDIDATE_PASS_ACTUATOR_AND_RC_OPEN",
+  "design_ready": false,
+  "fabrication_ready": false,
+  "main_revision_changed": false,
+  "retail_offer_documented": true,
+  "actual_order_placed": false,
+  "actuator_qualified": false,
+  "capacitive_contact_switching_qualified": false,
+  "prior_manifests_unchanged": {
+    "hardware/layout-study/artifact-manifest.json": 129,
+    "hardware/oem-edge-usb-study/artifact-manifest.json": 22,
+    "mechanical/five-screw-case-study/artifact-manifest.json": 30,
+    "docs/research/sources/top-button-study-2026-10-22/artifact-manifest.json": 15
+  },
+  "files": {
+    "docs/datasheets/alps-skrpace010-spec.pdf": "be16b0abcc8bf11f9f7d9971083a45c3027ad7dde2e9c4bd1cbb76edc1b5430e",
+    "docs/research/sources/alps-button-study-2026-10-22/alps-product.html": "b99c3150975419c16f81d5aaf8a4c085438ee3513df41cc60109c9835eaf5df7",
+    "docs/research/sources/alps-button-study-2026-10-22/circuit.gif": "5b042ca48a96ed712b7a2209340da8e33b29a8a712e5f96cbe140233e833bf18",
+    "docs/research/sources/alps-button-study-2026-10-22/dimensions.gif": "b1660298f100375157e113dbdd4697387fdbee683f52f42bba927c74bff0e97b",
+    "docs/research/sources/alps-button-study-2026-10-22/eicom-delivery.txt": "c2362e9cbe35a3610e744e939a1a746c738630b9b98702c5907d544838b562a8",
+    "docs/research/sources/alps-button-study-2026-10-22/eicom-payment.txt": "5f9e1a65ec44f2c8c7b3c841c0d48b65b29d9e1fafc553893a462c3ff5d4851f",
+    "docs/research/sources/alps-button-study-2026-10-22/eicom-skrp.txt": "2c716400becea041bca833637a6120542f1aa8fec6b5480036d5925ac641a51f",
+    "docs/research/sources/alps-button-study-2026-10-22/land.gif": "0e10f5aa7cce2adfa36bfaf64b88d72fde52db9efd7df796e41e5c35cf8ff4c9",
+    "hardware/alps-button-study/HyottokoAlps.pretty/SW_ALPS_SKRPACE010_CANDIDATE.kicad_mod": "3e70f20eda39b161b8e68010cef179e69c381694b533f75cc030ac9b2d464dfc",
+    "hardware/alps-button-study/README.md": "edfd7a5be451bd50455db9386e389a9b717dcf1a2aa064ff82db9f8cae720bd8",
+    "hardware/alps-button-study/button-preview.png": "a2347a761bc77337ddfdcf1b5499d11b82ad4129427e1e8334895e5cbd3275da",
+    "hardware/alps-button-study/button-preview.svg": "37862a73a3fea69414336eb1ba0106501c6de0dc0180b08b2c64f7bbbe290561",
+    "hardware/alps-button-study/drc.json": "07d004e7bcc06b571e1c85838c6ea2450f67d87a068be9fd7000ff05a570c182",
+    "hardware/alps-button-study/fp-lib-table": "e07593822afe4c5ef9fed00c4fe73dc6dece91f48872ba6b5aede5e0393cb0f4",
+    "hardware/alps-button-study/hyottoko-alps.kicad_dru": "236547204501b37312751c37a9229d0f589e557e6ff89e3efc8b983c48f341d1",
+    "hardware/alps-button-study/hyottoko-alps.kicad_pcb": "561b87e41931c3a5673259778c4a612805405a7c380fd09732a0a311c7876109",
+    "hardware/alps-button-study/hyottoko-alps.kicad_pro": "c15f2442f3ecfe246b193196c113890ed24e4cfa92206b23ec633490adc90796",
+    "hardware/alps-button-study/native-check.json": "a18d4942affdbe4f8a0b87bc007d0be0271de5562ba66ccdd71cf6fc48defea4",
+    "hardware/alps-button-study/variant-input.json": "c5afbf86ab17d0ce02fe51c606cff58f91f388aea4e8df455bc05e7835c5fe25",
+    "scripts/build_alps_button_study.py": "d7ae1e380787a0d2657a1bcdba450bbf6f142b313bb8184a3d1fa82fcb4090b6",
+    "scripts/check_alps_button_study.py": "6c720d88b4efabc3a1f1ee5295fb5e4e1c463431f271dfbf4a7e7982c24a78ac",
+    "scripts/collect_alps_button_study.py": "8b6bdc3b51eb2f3642ad4065773c5be4f63fa107f5fc0520dfa4d979e0899c65",
+    "scripts/render_alps_button_study.py": "3c6faf02592bcb23f229f7d3610b4f02f9716bdfed81d430a9a220b8c2f25fa1"
+  }
+}

@@ -1,0 +1,81 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-21T16:50:18",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.7",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/88fba515-7184-5de8-9307-7b522a165e7c",
+            "violations": [
+                {
+                    "description": "Назначенное посад. место () не соответствует фильтрам посад. мест (USB*C*Receptacle*)",
+                    "items": [
+                        {
+                            "description": "Символ J1 [USB_C_Receptacle_USB2.0_16P]",
+                            "pos": {
+                                "x": 35.56,
+                                "y": 52.07
+                            },
+                            "uuid": "91315a3a-c667-5f8a-b05f-d81d1cd2bd2a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Назначенное посад. место () не соответствует фильтрам посад. мест (Connector*:*_1x??_*)",
+                    "items": [
+                        {
+                            "description": "Символ J2 [Conn_01x03]",
+                            "pos": {
+                                "x": 279.4,
+                                "y": 62.23
+                            },
+                            "uuid": "65d6e63a-49c3-5cf9-8e46-9715e450094d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Назначенное посад. место () не соответствует фильтрам посад. мест (Connector*:*_1x??_*)",
+                    "items": [
+                        {
+                            "description": "Символ J3 [Conn_01x06]",
+                            "pos": {
+                                "x": 266.7,
+                                "y": 58.42
+                            },
+                            "uuid": "1d568878-3671-5ad4-a127-4997602da7f7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                }
+            ]
+        },
+        {
+            "path": "/Power path/",
+            "uuid_path": "/88fba515-7184-5de8-9307-7b522a165e7c/6303272d-b1e1-5680-b43f-197e5a846196",
+            "violations": []
+        },
+        {
+            "path": "/ESP32 controller/",
+            "uuid_path": "/88fba515-7184-5de8-9307-7b522a165e7c/1f313033-003f-5cc0-abd7-976e46dee459",
+            "violations": []
+        },
+        {
+            "path": "/Storage and controls/",
+            "uuid_path": "/88fba515-7184-5de8-9307-7b522a165e7c/4f4141eb-cd07-578f-a6f3-b8480cdb4cbf",
+            "violations": []
+        }
+    ],
+    "source": "hyottoko-rev-a.kicad_sch"
+}

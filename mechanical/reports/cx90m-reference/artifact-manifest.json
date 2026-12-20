@@ -1,0 +1,28 @@
+{
+  "status": "REFERENCE_MODEL_AND_INTERVAL_EVIDENCE_PASS",
+  "design_ready": false,
+  "main_pcb_modified": false,
+  "scope": "Third-party surface measurements and scenario intervals, not controlled Hirose fit or fabrication qualification",
+  "main_files_checked": 129,
+  "coupon_files_checked": 48,
+  "files": {
+    "docs/research/cx90m-common-plane-2026-10-22.md": "4f4519f981f2e805ec9a2bb19cb4cb81f9a940dc81f90e13d4e7de8666b8c65c",
+    "hardware/blocks/usb/hirose-study/artifact-manifest.json": "010ae221df0af1e6482a8da4a5bd08ce0e7e8728cd10d2cd012c7ee098b47f1e",
+    "hardware/layout-study/artifact-manifest.json": "dab078c09c02e1bfd0aba683112dcbc43602bd3da4c6149feb767e6783023dcc",
+    "mechanical/components/cx90m-vst-reference/CX90M-16P.kicad_mod": "bb4221f85cf4bd8a596734a7b81bd4a4c507810196cf581b05670c407117059e",
+    "mechanical/components/cx90m-vst-reference/CX90M-16P.step": "c5d16164481a6bc263c7c0e9e21b845b3c53b71bd8e1cc8e7104370af1d80299",
+    "mechanical/components/cx90m-vst-reference/LICENSE": "d6475a84171f0cf7ff52667dea714df268fc65cea42f0bf328b0b70d4cd0ebab",
+    "mechanical/components/cx90m-vst-reference/README.md": "9d525250602ed404b2089911a3afa5aa7a7dbf413fac1a609a38c78ffee9605d",
+    "mechanical/components/cx90m-vst-reference/source.json": "91680fb009dca9aa25ca764a8bc9e77887a26f7013a9812e79e513d75fbd1282",
+    "mechanical/inspect_cx90m_reference.py": "3f03e72a628c0e0825273b8c42cb072c04f66fc15df8f0a93e5780b98b67abf4",
+    "mechanical/reports/cx90m-reference/inspection.json": "8d27bbcd7832133591f5320b5dfa74f01ca6a8175cbb29df4dcab5737626b5d1",
+    "mechanical/reports/cx90m-reference/tail-datum-surface.FCStd": "057bfb6c0eb6abc928d350abe8210769f67e56c7aafa5a1e76adcdc87715a768",
+    "mechanical/reports/cx90m-reference/z-budget.json": "7c289bd0f3aa24f894b3ffc98f0f6c66c56a343017b8b1768f58cdab29e94b43",
+    "mechanical/reports/cx90m-reference/z-budget.png": "4b4388626de70a355ba0c1a09bb32b7e1685cf41ba4ae5d0777063af9676424d",
+    "mechanical/reports/cx90m-reference/z-budget.svg": "262db8cd956833c127ba5b5a9b51c5cd19ffedb6034c79fc94851c2f5efb2dae",
+    "mechanical/reports/inspect_cx90m_reference.execution.json": "074022e157bd554fa6cd9e24f53e55aed8bad39f72b41fedf9d8c7d031f4929e",
+    "scripts/check_cx90m_z_budget.py": "87eb46bfc9d627909198eb0730271221a1ea330a90881b80b2ee62bafd02142a",
+    "scripts/collect_cx90m_reference.py": "cf82c652b3cc9914f296daf1384963077411049d4a1b9fb5cce61bcf9cd151a2",
+    "scripts/render_cx90m_z_budget.py": "1c9586736e65977e7448fb2707c527ee3d11b593a1d1196d05e45491d9bd75fd"
+  }
+}

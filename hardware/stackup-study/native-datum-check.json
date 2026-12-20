@@ -1,0 +1,99 @@
+{
+  "status": "NOMINAL_COPPER_DATUM_PASS_MASK_EXPORT_LIMIT",
+  "design_ready": false,
+  "source_profile": "JLC04081H-3313",
+  "core_bbox_native_mm": [
+    -12.0,
+    -6.75,
+    0.0,
+    12.0,
+    7.85,
+    0.7292
+  ],
+  "board_full_bbox_native_mm": [
+    -12.0,
+    -6.75,
+    -0.05,
+    12.0,
+    7.85,
+    0.7792
+  ],
+  "top_copper_z_native_mm": 0.7642000000000001,
+  "uniform_mask_proxy_mm": 0.01524,
+  "export_mask_offset_mm": 0.015,
+  "declared_mask_parity_proven": false,
+  "export_mask_behavior_source": "https://gitlab.com/kicad/code/kicad/-/blob/10.0.7/pcbnew/exporters/step/step_pcb_model.cpp#L1472",
+  "native_z_groups": [
+    {
+      "z_min_mm": -0.035,
+      "z_max_mm": 0.0,
+      "solids": 4
+    },
+    {
+      "z_min_mm": -0.035,
+      "z_max_mm": 0.7642,
+      "solids": 4
+    },
+    {
+      "z_min_mm": 0.0,
+      "z_max_mm": 0.7292,
+      "solids": 1
+    },
+    {
+      "z_min_mm": 0.7292,
+      "z_max_mm": 0.7642,
+      "solids": 20
+    }
+  ],
+  "connector_core_intersection_mm3": 0.0,
+  "connector_to_top_copper_solder_allowance_mm": 0,
+  "connector_rotation": [
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      -1
+    ],
+    [
+      0,
+      1,
+      0
+    ]
+  ],
+  "connector_translation_mm": [
+    -0.5,
+    -7.25,
+    0.7642000000000001
+  ],
+  "assembly_bbox_native_mm": [
+    -12.0,
+    -7.250000000151407,
+    -0.05,
+    12.0,
+    7.85,
+    3.12853629385642
+  ],
+  "assembly_vertical_envelope_mm": 3.17853629385642,
+  "assembly_envelope_with_source_mask_proxy_mm": 3.17877629385642,
+  "case_height_mm": 4.9,
+  "assumed_printed_panels_mm_each": 0.4,
+  "nominal_total_gap_before_mounting_and_tolerances_mm": 0.9212237061435804,
+  "limits": [
+    "Nominal coupon stackup and nominal connector only, not complete player PCB",
+    "Mask is uniform proxy and source gives typical values, no maximum qualified; native mask export is fixed 0.015mm surface offset",
+    "No solder stand-off or board/component/enclosure placement tolerances in this assembly",
+    "Native coordinates retained; original previous diagnostic used another local coordinate system",
+    "Mechanical attachment only, no STEP pin identity mapping or PCB electrical completion"
+  ],
+  "source_sha256": {
+    "mechanical/check_explicit_stackup.py": "4c29404c01fdd7124a54be2fdc89db365d875f1692010e3a5ac802e3f44d4f2d",
+    "hardware/stackup-study/stackup.json": "3793961c75cf5c565013a543aca23664a2111fab9b7325cad9cf78890abf245d",
+    "hardware/stackup-study/native-layered.step": "0c54cc2b575974f9aef892d7f09467859dff7e723cd398b93f8fd2112a4fb009",
+    "mechanical/components/usb4500-reference/USB4500-03-0-A_REVA.step": "0b31bb16ecb77c09baa2f7e07a1f27610197645a3a6a61bfd3f64729c42b5d72"
+  },
+  "assembly_step_sha256": "6712561edf16d341ebdc135e1f46cfc73a0b14c13404db58eeef879ec7502d37"
+}

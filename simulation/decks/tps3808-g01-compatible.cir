@@ -1,0 +1,11 @@
+TI TPS3808G01 CT open timing reference: tps3808-g01-compatible
+.include "/Users/aldnsnk/Documents/dev/hyottoko-player/simulation/models/TPS3808G01_ngspice.lib"
+VDD VDD 0 PWL(0 0 100u 5)
+VS SENSE 0 PWL(0 0 100u .45)
+VM MR 0 PWL(0 0 1m 0 1.001m 5 25m 5 25.001m 0 27m 0 27.001m 5)
+RPU VDD RESET 100k
+CLOAD RESET 0 50p
+X_SUP RESET MR VDD SENSE CT TPS3808G01
+.options reltol=.002 abstol=1n vntol=1u
+.tran 2u 55m 0 2u
+.end

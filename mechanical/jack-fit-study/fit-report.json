@@ -1,0 +1,57 @@
+{
+  "scope": "Nominal STEP coupon and conditional tolerance budget; not final enclosure",
+  "total_target_mm": [
+    26,
+    22,
+    4.9
+  ],
+  "frame_z_mm": [
+    0.1,
+    4.8
+  ],
+  "jack_axis_z_nominal_mm": 2.35,
+  "pcb_top_datum_mm": 1.75,
+  "jack_frame_intersection_mm3": 0.0,
+  "jack_film_intersection_mm3": [
+    0.0,
+    0.0
+  ],
+  "nominal_jack_z_mm": [
+    0.1002,
+    4.5998
+  ],
+  "conditional_limits": {
+    "requires_axis_z_mm": [
+      2.3,
+      2.4
+    ],
+    "front_diameter_max_mm": 4.6,
+    "body_above_axis_max_mm": 2.35,
+    "body_below_axis_max_mm": 2.1,
+    "worst_front_z_mm": [
+      0.0,
+      4.7
+    ],
+    "worst_body_z_mm": [
+      0.2,
+      4.75
+    ],
+    "top_film_inner_z_mm": 4.8,
+    "bottom_film_inner_z_mm": 0.1,
+    "minimum_body_to_films_mm": [
+      0.1,
+      0.05
+    ]
+  },
+  "gates": [
+    "User rejected this construction; do not treat it as the project enclosure",
+    "Select actual film/adhesive MPN and total thickness tolerance",
+    "Confirm axial location against physical jack and soldered 0.8 mm PCB",
+    "Measure/calibrate coupon; use measured shims if required",
+    "Check exact PCB cutout, plated slots and contact tails separately",
+    "Verify stiffness, connector pull loads and assembled 4.9 mm gauge"
+  ],
+  "design_ready": false,
+  "status": "rejected_by_user",
+  "rejection_reason": "Requires fully enclosed FDM-printed case; film faces and open windows are not allowed."
+}

@@ -1,0 +1,337 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-22T18:15:59",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.7",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/5727751c-02cd-5de4-bd71-9772ee1ea918",
+            "violations": [
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'BATTERY_ADC'",
+                            "pos": {
+                                "x": 72.39,
+                                "y": 114.3
+                            },
+                            "uuid": "219bd0f9-a932-5f5e-ae81-372a87f14379"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'BATTERY_SENSE_ENABLE'",
+                            "pos": {
+                                "x": 72.39,
+                                "y": 116.84
+                            },
+                            "uuid": "3d4569a5-6f44-5fa3-b6bf-0ac1518f3f14"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'CHARGE_N'",
+                            "pos": {
+                                "x": 72.39,
+                                "y": 119.38
+                            },
+                            "uuid": "9df264c6-8269-5852-a278-b69210c7749e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'USB_PGOOD_N'",
+                            "pos": {
+                                "x": 72.39,
+                                "y": 121.92
+                            },
+                            "uuid": "4afb5824-0dd0-517f-b5e6-50478ca5849d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'SD_DETECT_N'",
+                            "pos": {
+                                "x": 72.39,
+                                "y": 124.46
+                            },
+                            "uuid": "0c6ddcd1-9f16-5fde-a900-a8a784de958c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'BTN_PLAY_N'",
+                            "pos": {
+                                "x": 72.39,
+                                "y": 129.54
+                            },
+                            "uuid": "50666e80-bd79-5a35-8a03-172d03eb09df"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'BTN_PREV_N'",
+                            "pos": {
+                                "x": 72.39,
+                                "y": 132.08
+                            },
+                            "uuid": "439f5c26-4f33-517c-935c-a3a70b6e51cb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'BTN_NEXT_N'",
+                            "pos": {
+                                "x": 72.39,
+                                "y": 134.62
+                            },
+                            "uuid": "b55cafcf-1018-5c22-b3dd-8f1cb15fa111"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'BTN_VOL_UP_N'",
+                            "pos": {
+                                "x": 72.39,
+                                "y": 137.16
+                            },
+                            "uuid": "92e41f9a-a9b9-5d64-8ad0-3136cc4eb290"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'BTN_VOL_DOWN_N'",
+                            "pos": {
+                                "x": 72.39,
+                                "y": 139.7
+                            },
+                            "uuid": "a1542424-e617-5ad4-933d-98154222783a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'STATUS_LED_CONTROL'",
+                            "pos": {
+                                "x": 72.39,
+                                "y": 142.24
+                            },
+                            "uuid": "d27efabc-1082-5e2f-8e1e-d51573073286"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'SD_CS_N'",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 104.14
+                            },
+                            "uuid": "bfc8c738-8c22-58ac-b5c0-a9acf7940434"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'SD_SCK'",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 106.68
+                            },
+                            "uuid": "1e5ea361-28af-57bf-a010-ff81dbafed64"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'SD_MISO'",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 109.22
+                            },
+                            "uuid": "3d63fcfd-e709-5b79-9528-7c6e39d5b418"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'SD_MOSI'",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 111.76
+                            },
+                            "uuid": "0af67749-8a63-51ff-ac28-6598b46dae80"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'TEMPERATURE_OK'",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 167.64
+                            },
+                            "uuid": "faf0f918-9e3a-5eef-a9f5-47055daa90c6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'CHARGE_INHIBIT'",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 170.18
+                            },
+                            "uuid": "8afce4e6-d25c-5dba-94a9-310a71836825"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'I2S_BCLK'",
+                            "pos": {
+                                "x": 190.5,
+                                "y": 278.13
+                            },
+                            "uuid": "e76dfbbc-c321-5938-a77a-f64ecbe9e0fb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'I2S_LRCLK'",
+                            "pos": {
+                                "x": 251.46,
+                                "y": 278.13
+                            },
+                            "uuid": "274d4e41-f953-544f-9344-ba07f741f3b2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'I2S_DOUT'",
+                            "pos": {
+                                "x": 370.84,
+                                "y": 242.57
+                            },
+                            "uuid": "cd2df236-4f1c-5b89-850a-37cf374797b9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                }
+            ]
+        }
+    ],
+    "source": "hyottoko-stm32-core.kicad_sch"
+}

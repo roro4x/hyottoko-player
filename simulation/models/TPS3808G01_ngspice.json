@@ -1,0 +1,30 @@
+{
+  "scope": "Compatibility derivative of TI G01 model, NOT a G25 vendor model",
+  "removed_diagnostics": [
+    "+ERROR={ERROR(1==0,\"ZERO VALUED COMPONENT\")}\n",
+    "+ERROR={ERROR(1==0,\"ZERO VALUED COMPONENT\")}\n",
+    "+ERROR={ERROR(1==0,\"ZERO VALUED COMPONENT\")}\n",
+    "+ERROR={ERROR(1==0,\"ZERO VALUED COMPONENT\")}\n",
+    "+ERROR={ERROR(0.7==0,\"ZERO VALUED COMPONENT\")}\n",
+    "+ERROR={ERROR(1==0,\"ZERO VALUED COMPONENT\")}\n",
+    "+ERROR={ERROR(1==0,\"ZERO VALUED COMPONENT\")}\n",
+    "+ERROR={ERROR(0.3==0,\"ZERO VALUED COMPONENT\")}\n",
+    "+ERROR={ERROR(1==0,\"ZERO VALUED COMPONENT\")}\n"
+  ],
+  "capacitor_instance_changes": [
+    "C_C18         0 N19699488 Cbreak 15p \n",
+    "C_C11         0 N17414385 Cbreak 0.5u \n",
+    "C_C16         0 N19049316 Cbreak 3.0n \n",
+    "C_C12         0 N17426080 Cbreak 0.2u \n",
+    "C_C5         0 LP8CAP Cbreak 1n \n",
+    "C_C4         N16879715 0 Cbreak 4n \n",
+    "C_C13         0 N17447515 Cbreak 10n \n",
+    "C_C15         0 N18466066 Cbreak 0.14p \n",
+    "C_C14         0 N17175144 Cbreak 10p \n",
+    "C_C8         0 N16853518 Cbreak 500p \n"
+  ],
+  "reason": "Remove nine unused EDUMMY ERROR() diagnostics with constant false tests. Replace ten unity Cbreak CAP model references with identical nominal capacitors; omit unity CAP declaration. No nominal electrical values changed.",
+  "original_sha256": "f9d87b389c93bfc4c87c7b7d79c31df2a51045bc69b382fdb123c1dad456b651",
+  "derived_sha256": "e82b350cef94481748f5d3f3a6f9f84ad43295097dd06296c59e91f732539a2b",
+  "generator_sha256": "49310f76c4ac1892a472af026169ff0921d05906629f543a1d058fdf10301f5f"
+}

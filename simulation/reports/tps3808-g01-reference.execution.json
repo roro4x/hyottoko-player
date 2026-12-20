@@ -1,0 +1,41 @@
+{
+  "deck": "/Users/aldnsnk/Documents/dev/hyottoko-player/simulation/decks/tps3808-g01-reference.cir",
+  "deck_sha256": "82ee86ed8b12a26776d70a60da550ad599fd7cf3703b5132a91e1f5f39249fc1",
+  "engine": "/Applications/KiCad/KiCad.app/Contents/Frameworks/libngspice.0.dylib",
+  "engine_sha256": "8f1f7fc039c97666d09fcaefe35500710f74238f1e01d2de1fe20a82e06f4b71",
+  "elapsed_s": 0.015981166000000005,
+  "command_status": {
+    "load": 1,
+    "run": -1,
+    "write": -1
+  },
+  "controlled_exit_events": [
+    {
+      "status": 1,
+      "immediate": false,
+      "quit": false
+    }
+  ],
+  "error_messages": [
+    "stderr Undefined parameter [error]",
+    "stderr Undefined parameter [error]",
+    "stderr Undefined parameter [error]",
+    "stderr Undefined parameter [error]",
+    "stderr Undefined parameter [error]",
+    "stderr Undefined parameter [error]",
+    "stderr Undefined parameter [error]",
+    "stderr Undefined parameter [error]",
+    "stderr Undefined parameter [error]",
+    "stderr Error: ngspice.dll cannot recover and awaits to be reset or detached"
+  ],
+  "output_exists": false,
+  "output_sha256": null,
+  "vectors": [
+    "v(VDD)",
+    "v(SENSE)",
+    "v(MR)",
+    "v(RESET)",
+    "v(CT)"
+  ],
+  "scope": "Execution evidence only; output acceptance and model applicability require separate review"
+}

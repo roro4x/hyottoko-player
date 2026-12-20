@@ -1,0 +1,33 @@
+{
+  "retrieved_date": "2026-10-22",
+  "repository": "visionspacetec/VST104-Libraries",
+  "commit": "e0171e122d144ac4402ffeeb0d1d7528b3462e80",
+  "license": "CERN-OHL-S-2.0",
+  "manufacturer_model_proven": false,
+  "sources": [
+    {
+      "local": "mechanical/components/cx90m-vst-reference/CX90M-16P.step",
+      "url": "https://raw.githubusercontent.com/visionspacetec/VST104-Libraries/e0171e122d144ac4402ffeeb0d1d7528b3462e80/VST104_footprints.pretty/3D_models/CX90M-16P.step",
+      "git_blob_sha1": "a41965121bea347bf574c725de8c2267b5f9fda0",
+      "sha256": "c5d16164481a6bc263c7c0e9e21b845b3c53b71bd8e1cc8e7104370af1d80299",
+      "size_bytes": 7749645,
+      "unchanged": true
+    },
+    {
+      "local": "mechanical/components/cx90m-vst-reference/CX90M-16P.kicad_mod",
+      "url": "https://raw.githubusercontent.com/visionspacetec/VST104-Libraries/e0171e122d144ac4402ffeeb0d1d7528b3462e80/VST104_footprints.pretty/CX90M-16P.kicad_mod",
+      "git_blob_sha1": "8f03b6d79eaf67fb15ef1444dc17e7ee33a421c6",
+      "sha256": "bb4221f85cf4bd8a596734a7b81bd4a4c507810196cf581b05670c407117059e",
+      "size_bytes": 3467,
+      "unchanged": true
+    },
+    {
+      "local": "mechanical/components/cx90m-vst-reference/LICENSE",
+      "url": "https://raw.githubusercontent.com/visionspacetec/VST104-Libraries/e0171e122d144ac4402ffeeb0d1d7528b3462e80/LICENSE",
+      "git_blob_sha1": "114486fd9446c39da1b69101597e25e33877fca6",
+      "sha256": "d6475a84171f0cf7ff52667dea714df268fc65cea42f0bf328b0b70d4cd0ebab",
+      "size_bytes": 13419,
+      "unchanged": true
+    }
+  ]
+}

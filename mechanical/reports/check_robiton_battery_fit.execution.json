@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "returncode": 0,
+  "output": "{\n  \"cases\": [\n    {\n      \"length\": 50.0,\n      \"conflicts\": [\n        {\n          \"fixed\": \"UpperShell\",\n          \"intersection_mm3\": 33.0998943857886,\n          \"distance_mm\": 0.0\n        },\n        {\n          \"fixed\": \"RightFrontHorizontalScrew\",\n          \"intersection_mm3\": 2.9970793915246507,\n          \"distance_mm\": 0.0\n        },\n        {\n          \"fixed\": \"RightRearHorizontalScrew\",\n          \"intersection_mm3\": 2.997079391524649,\n          \"distance_mm\": 0.0\n        }\n      ]\n    },\n    {\n      \"length\": 51.0,\n      \"conflicts\": [\n        {\n          \"fixed\": \"UpperShell\",\n          \"intersection_mm3\": 33.0998943857886,\n          \"distance_mm\": 0.0\n        },\n        {\n          \"fixed\": \"RightFrontHorizontalScrew\",\n          \"intersection_mm3\": 2.9970793915246507,\n          \"distance_mm\": 0.0\n        },\n        {\n          \"fixed\": \"RightRearHorizontalScrew\",\n          \"intersection_mm3\": 2.997079391524649,\n          \"distance_mm\": 0.0\n        }\n      ]\n    }\n  ]\n}\nRecompute......",
+  "elapsed_s": 1.3835051250061952,
+  "source": "/Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/check_robiton_battery_fit.py",
+  "source_sha256": "24493956b3ebdbafeafac057d222f4501cedfbeabb8d48dfe8b1d8f0bf6730c4",
+  "engine": "/Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd",
+  "engine_sha256": "67a66f17b663637bcf022330b37559813e65417e2a96f9da1bb3ae34cad08b60"
+}

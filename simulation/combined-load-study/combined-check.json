@@ -1,0 +1,252 @@
+{
+  "design_ready": false,
+  "cases": [
+    {
+      "name": "vin3p0",
+      "vin_v_scenario": 3.0,
+      "source_R_ohm_scenario": 0.25,
+      "load_low_a_scenario": 0.2,
+      "load_high_a_scenario": 0.63,
+      "tight_settings": false,
+      "deck": "simulation/combined-load-study/vin3p0.cir",
+      "samples": 1475511,
+      "windows": {
+        "pre": {
+          "interval_us": [
+            450,
+            490
+          ],
+          "VOUT_min_v": 3.303354233599,
+          "VOUT_max_v": 3.332915804845,
+          "VOUT_mean_v": 3.314134980313771,
+          "VSYS_min_v": 2.942122799094,
+          "IL_min_a": 0.1527806315768,
+          "IL_max_a": 0.2923021080795,
+          "IL_rms_a": 0.22591392849795308,
+          "negative_IL_below_minus10mA_time_fraction": 0.0,
+          "source_mean_current_a": 0.22274820172983031,
+          "source_peak_current_a": 0.2315088036239
+        },
+        "rise": {
+          "interval_us": [
+            500,
+            550
+          ],
+          "VOUT_min_v": 3.238510261717,
+          "VOUT_max_v": 3.3020881138,
+          "VOUT_mean_v": 3.276264654875214,
+          "VSYS_min_v": 2.775457709369,
+          "IL_min_a": 0.1762878576813,
+          "IL_max_a": 1.001695434903,
+          "IL_rms_a": 0.8652037350610431,
+          "negative_IL_below_minus10mA_time_fraction": 0.0,
+          "source_mean_current_a": 0.8287939581523088,
+          "source_peak_current_a": 0.8981691625229
+        },
+        "high": {
+          "interval_us": [
+            550,
+            690
+          ],
+          "VOUT_min_v": 3.290247173035,
+          "VOUT_max_v": 3.29996661271,
+          "VOUT_mean_v": 3.2965381618858762,
+          "VSYS_min_v": 2.780221751807,
+          "IL_min_a": 0.7714965232624,
+          "IL_max_a": 0.9663345767957,
+          "IL_rms_a": 0.8692165002474088,
+          "negative_IL_below_minus10mA_time_fraction": 0.0,
+          "source_mean_current_a": 0.8678131673808023,
+          "source_peak_current_a": 0.8791129927731
+        },
+        "fall": {
+          "interval_us": [
+            700,
+            750
+          ],
+          "VOUT_min_v": 3.29438753064,
+          "VOUT_max_v": 3.358584064982,
+          "VOUT_mean_v": 3.3209696183942468,
+          "VSYS_min_v": 2.782723679695,
+          "IL_min_a": 0.0960271804429,
+          "IL_max_a": 0.9572221759255,
+          "IL_rms_a": 0.27133320087653695,
+          "negative_IL_below_minus10mA_time_fraction": 0.0,
+          "source_mean_current_a": 0.27030143615178903,
+          "source_peak_current_a": 0.8691052812204
+        },
+        "post": {
+          "interval_us": [
+            850,
+            900
+          ],
+          "VOUT_min_v": 3.298844698758,
+          "VOUT_max_v": 3.300858197824,
+          "VOUT_mean_v": 3.299982698003947,
+          "VSYS_min_v": 2.940453888705,
+          "IL_min_a": 0.1699712801013,
+          "IL_max_a": 0.3055397434975,
+          "IL_rms_a": 0.23689136244209305,
+          "negative_IL_below_minus10mA_time_fraction": 0.0,
+          "source_mean_current_a": 0.23447852105285116,
+          "source_peak_current_a": 0.2381844451804
+        }
+      },
+      "all_checked_window_VOUT_within3p0_3p6": true,
+      "whole_IL_minmax_a": [
+        -5.232398744685e-07,
+        1.102532923814
+      ],
+      "whole_source_current_max_a": 0.9055721755189,
+      "high_window_source_peak_below0p8A_reference": false
+    },
+    {
+      "name": "vin3p5",
+      "vin_v_scenario": 3.5,
+      "source_R_ohm_scenario": 0.25,
+      "load_low_a_scenario": 0.2,
+      "load_high_a_scenario": 0.63,
+      "tight_settings": false,
+      "deck": "simulation/combined-load-study/vin3p5.cir",
+      "samples": 1430968,
+      "windows": {
+        "pre": {
+          "interval_us": [
+            450,
+            490
+          ],
+          "VOUT_min_v": 3.302333575477,
+          "VOUT_max_v": 3.32954267823,
+          "VOUT_mean_v": 3.312313966796392,
+          "VSYS_min_v": 3.448265096819,
+          "IL_min_a": 0.09800331444147,
+          "IL_max_a": 0.2799881331562,
+          "IL_rms_a": 0.21289984554773853,
+          "negative_IL_below_minus10mA_time_fraction": 0.0,
+          "source_mean_current_a": 0.1901686781473551,
+          "source_peak_current_a": 0.2069396127241
+        },
+        "rise": {
+          "interval_us": [
+            500,
+            550
+          ],
+          "VOUT_min_v": 3.260245971079,
+          "VOUT_max_v": 3.302700828424,
+          "VOUT_mean_v": 3.2825188695846736,
+          "VSYS_min_v": 3.318851867674,
+          "IL_min_a": 0.156403454413,
+          "IL_max_a": 0.8068056056588,
+          "IL_rms_a": 0.698161496819495,
+          "negative_IL_below_minus10mA_time_fraction": 0.0,
+          "source_mean_current_a": 0.6607293575813343,
+          "source_peak_current_a": 0.7245925293056
+        },
+        "high": {
+          "interval_us": [
+            550,
+            690
+          ],
+          "VOUT_min_v": 3.290347280401,
+          "VOUT_max_v": 3.300845372881,
+          "VOUT_mean_v": 3.29756996979589,
+          "VSYS_min_v": 3.321069191681,
+          "IL_min_a": 0.5376768416188,
+          "IL_max_a": 0.78910210734,
+          "IL_rms_a": 0.6898269340287246,
+          "negative_IL_below_minus10mA_time_fraction": 0.0,
+          "source_mean_current_a": 0.6890088543874278,
+          "source_peak_current_a": 0.7157232332743
+        },
+        "fall": {
+          "interval_us": [
+            700,
+            750
+          ],
+          "VOUT_min_v": 3.297302607669,
+          "VOUT_max_v": 3.333889393381,
+          "VOUT_mean_v": 3.3154285634183296,
+          "VSYS_min_v": 3.327781862809,
+          "IL_min_a": 0.09902183721347,
+          "IL_max_a": 0.7224643624783,
+          "IL_rms_a": 0.23672381362766465,
+          "negative_IL_below_minus10mA_time_fraction": 0.0,
+          "source_mean_current_a": 0.2256844808460804,
+          "source_peak_current_a": 0.6888725487624
+        },
+        "post": {
+          "interval_us": [
+            850,
+            900
+          ],
+          "VOUT_min_v": 3.297113255,
+          "VOUT_max_v": 3.301879480526,
+          "VOUT_mean_v": 3.3000716043518925,
+          "VSYS_min_v": 3.446593701666,
+          "IL_min_a": 0.1074935576128,
+          "IL_max_a": 0.2876284738518,
+          "IL_rms_a": 0.21999007337029922,
+          "negative_IL_below_minus10mA_time_fraction": 0.0,
+          "source_mean_current_a": 0.19865398807214252,
+          "source_peak_current_a": 0.2136251933357
+        }
+      },
+      "all_checked_window_VOUT_within3p0_3p6": true,
+      "whole_IL_minmax_a": [
+        -6.163407312674e-07,
+        1.048165163204
+      ],
+      "whole_source_current_max_a": 0.8936438692944,
+      "high_window_source_peak_below0p8A_reference": true
+    }
+  ],
+  "limits": [
+    "0.63A is a rail capacity scenario, not predicted actual continuous ESP32 playback consumption",
+    "SD0.36W/3.0V=0.12A is a conservative SPI scenario; card-specific transients and compliance unqualified",
+    "15 pullups and LED static bounds are included; GPIO dynamic loading and unknown external loads unqualified",
+    "0.2A startup load inherited as abstract total sink; not EN-aware ESP32/SD startup model",
+    "Isolated unchanged typical TI macro-model; no full BQ24074, PCM, battery discharge, efficiency or thermal/RF qualification",
+    "No battery cutoff or firmware thresholds changed; 3.5V source does not establish a selected operating limit"
+  ],
+  "load_budget": {
+    "ESP32_source_capacity_reserve_a": 0.5,
+    "SD_power_envelope_w_scenario": 0.36,
+    "SD_min_rail_v": 3.0,
+    "SD_current_envelope_a_scenario": 0.12,
+    "other_3V3_reserve_a_scenario": 0.01,
+    "native_direct_pullup_refs": [
+      "R10",
+      "R11",
+      "R14",
+      "R15",
+      "R16",
+      "R17",
+      "R18",
+      "R19",
+      "R20",
+      "R21",
+      "R22",
+      "R23",
+      "R25",
+      "R8",
+      "R9"
+    ],
+    "passive_upper_bound_at3p6V_1percent_minR_a": 0.0071074380165289264,
+    "LED_assumption": "Zero LED forward voltage and GPIO output 3.6V; conservative R24 steady-current bound",
+    "total_high_load_a_scenario": 0.63
+  },
+  "comparison_scope": "No coupled battery/PCM/charger or EN-aware ESP32/SD model; 0.8A is a reference rating, not a simulated protection trip.",
+  "source_sha256": {
+    "scripts/analyze_combined_load_study.py": "a7defacaae770f6b356dc22b43a345d72de0f8cc0a369b8b75aaf6f026606af3",
+    "simulation/combined-load-study/native-input.json": "f615f4ba5fbd1d3ccc63184bab9ab900429ea3cf04a11221f0b86c528b25aaec",
+    "scripts/run_ngspice_shared.py": "576f0fd530641864335b7ee7c02c78b586bb9e680e98c22e5a436fd8ce229eac",
+    "docs/research/sources/sd-load-budget-2026-10-22/transcend-microsd-class10.pdf": "e99b0204e82644af428f1ce0bb4c23f2d949ea1cbd722b6ce7f88162c9ba9127",
+    "docs/research/sources/sd-load-budget-2026-10-22/sda-physical-layer-v3p01.pdf": "91c67d3f7807548a786a12bec610e906ae3b2f6ca3cc953b1a29008ae2415cc6",
+    "simulation/combined-load-study/vin3p0.execution.json": "6effdee9244c43d97a38ea33af3d6209bb59e10e8b407fe438493985b951dcaa",
+    "simulation/combined-load-study/vin3p0.dat.gz": "eeb411e0e3687d6527cac3d197a2f375ffaed7a9b471c9da4eff1a1b8098d7c1",
+    "simulation/combined-load-study/vin3p0.log": "7c1876d7fe4a6afa0b24dd147b974f180793c96c3cb4a902b5c4b9ed92170138",
+    "simulation/combined-load-study/vin3p5.execution.json": "de36e6ad86cd90deac7c22a7326f9ec7d141089d0d579cb1652a2c310b243a5c",
+    "simulation/combined-load-study/vin3p5.dat.gz": "24a9498f5fe1e3fe705d1b55c80f44f3e3b89ee06b787289676fa636810475a9",
+    "simulation/combined-load-study/vin3p5.log": "a7481860d1cf6fbf39c0d237525596e13695fd3a06615caf39a89f5082f7b086"
+  }
+}

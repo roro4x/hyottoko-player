@@ -1,0 +1,26 @@
+{
+  "design_ready": false,
+  "parent_manifest_sha256": {
+    "hardware/pwm-draft/artifact-manifest.json": "e668a9791be02dd476f5a222cadbc67a7fa8a4ca0fca5b95593cca1120e5cd9b",
+    "mechanical/robiton-hook-candidate/artifact-manifest.json": "a310aea99b1ced658eaa123a7cf035c2b5016ec5639ac0546728ee16f274e902",
+    "simulation/pwm-operating-study/artifact-manifest.json": "f0d8a3d7c68a51bc752b3c6508e13e09ef743a04af0a0136d74f1a217eb3ee7d"
+  },
+  "files": {
+    "scripts/analyze_combined_load_study.py": "a7defacaae770f6b356dc22b43a345d72de0f8cc0a369b8b75aaf6f026606af3",
+    "scripts/build_combined_load_study.py": "3fb2d2a7f39117ce1ffdb08dfa4d9471fbda123cb773f023bddee36c1ed290f1",
+    "scripts/collect_combined_load_and_rejection.py": "5cb7f7dd52a3ddd4752d4acd2639d5add7a1c55114a87a08a2acad2dc80df707",
+    "simulation/combined-load-study/README.md": "035bbec955ccaf91ab77cbf56cdf2335456cdf9391440bdc85410778d1b09b58",
+    "simulation/combined-load-study/combined-check.json": "232f89a2649c2e266e40678941a1f94c209aab49cebf5a38465f4c91baa4de19",
+    "simulation/combined-load-study/combined-comparison.png": "733207cad3218cda7b19f91d25d4923372fc3ad1cf16073cab0344ca23727f45",
+    "simulation/combined-load-study/combined-comparison.svg": "70adcee1f833181c77f06ec57e06309b6b1f6d1bb368d6b67176fa4aaeed6337",
+    "simulation/combined-load-study/native-input.json": "f615f4ba5fbd1d3ccc63184bab9ab900429ea3cf04a11221f0b86c528b25aaec",
+    "simulation/combined-load-study/vin3p0.cir": "d1b95fd817baf25d527e589f72968319e92f6eea7d8f9bd7599e5b058203762d",
+    "simulation/combined-load-study/vin3p0.dat.gz": "eeb411e0e3687d6527cac3d197a2f375ffaed7a9b471c9da4eff1a1b8098d7c1",
+    "simulation/combined-load-study/vin3p0.execution.json": "6effdee9244c43d97a38ea33af3d6209bb59e10e8b407fe438493985b951dcaa",
+    "simulation/combined-load-study/vin3p0.log": "7c1876d7fe4a6afa0b24dd147b974f180793c96c3cb4a902b5c4b9ed92170138",
+    "simulation/combined-load-study/vin3p5.cir": "011624aa2e4a386c01d2f9ac33152c267dcbeeb8a7d4dda948e7e190f8ed8f40",
+    "simulation/combined-load-study/vin3p5.dat.gz": "24a9498f5fe1e3fe705d1b55c80f44f3e3b89ee06b787289676fa636810475a9",
+    "simulation/combined-load-study/vin3p5.execution.json": "de36e6ad86cd90deac7c22a7326f9ec7d141089d0d579cb1652a2c310b243a5c",
+    "simulation/combined-load-study/vin3p5.log": "a7481860d1cf6fbf39c0d237525596e13695fd3a06615caf39a89f5082f7b086"
+  }
+}

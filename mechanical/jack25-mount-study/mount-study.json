@@ -1,0 +1,163 @@
+{
+  "status": "MOUNTING_STUDY_DONE_NOT_QUALIFIED",
+  "connector_selected": false,
+  "design_ready": false,
+  "case_xyz_mm": [
+    86,
+    54.7,
+    4.9
+  ],
+  "broad_panel_nominal_mm": 0.4,
+  "mounting_face_vendor_y_mm": -1.35,
+  "vendor_height_above_mount_mm": 3.0000001000000074,
+  "vendor_peg_depth_below_mount_mm": 0.5000000000472049,
+  "nominal_models": [
+    {
+      "pcb_nominal_mm": 0.8,
+      "pcb_bottom_z": 0.5,
+      "pcb_top_z": 1.3,
+      "mounting_z": 1.35,
+      "assumed_solder_standoff_mm": 0.05,
+      "jack_world_z_min": 0.8499999999527937,
+      "jack_world_z_max": 4.350000100000008,
+      "roof_clearance_mm": 0.14999989999999208,
+      "conflicts_mm3": {
+        "floor": 0.0,
+        "roof": 0.0,
+        "walls": 0.0,
+        "pcb": 0.0
+      },
+      "diagnostic": {
+        "jack_volume": 148.34099027816754,
+        "raw_volume": 148.3409902781677,
+        "closed": true,
+        "orientation": "Forward",
+        "distance_to_roof": 0.14999999999999947,
+        "roof_common_shape": "Compound",
+        "roof_common_faces": 0,
+        "world_xyz_min": [
+          10.354999449019001,
+          -1.000000004440892e-07,
+          0.8499999999527937
+        ],
+        "world_xyz_max": [
+          19.845,
+          11.600000099999997,
+          4.350000100000008
+        ]
+      },
+      "no_nominal_intersections": true,
+      "reaches_0p1mm_roof_gap": true
+    },
+    {
+      "pcb_nominal_mm": 0.6,
+      "pcb_bottom_z": 0.5,
+      "pcb_top_z": 1.1,
+      "mounting_z": 1.1500000000000001,
+      "assumed_solder_standoff_mm": 0.05,
+      "jack_world_z_min": 0.6499999999527936,
+      "jack_world_z_max": 4.150000100000008,
+      "roof_clearance_mm": 0.34999989999999226,
+      "conflicts_mm3": {
+        "floor": 0.0,
+        "roof": 0.0,
+        "walls": 0.0,
+        "pcb": 0.0
+      },
+      "diagnostic": {
+        "jack_volume": 148.34099027816734,
+        "raw_volume": 148.3409902781677,
+        "closed": true,
+        "orientation": "Forward",
+        "distance_to_roof": 0.34999999999999964,
+        "roof_common_shape": "Compound",
+        "roof_common_faces": 0,
+        "world_xyz_min": [
+          10.354999449019001,
+          -1.000000004440892e-07,
+          0.6499999999527936
+        ],
+        "world_xyz_max": [
+          19.845,
+          11.600000099999997,
+          4.150000100000008
+        ]
+      },
+      "no_nominal_intersections": true,
+      "reaches_0p1mm_roof_gap": true
+    }
+  ],
+  "scalar_drawing_scenarios": [
+    {
+      "pcb_nominal_mm": 0.8,
+      "nominal_drawing_required_height_mm": 4.85,
+      "scenario_required_height_mm": 5.38,
+      "scenario_limits": "10% PCB, +0.05mm skins,0.10mm standoff are assumptions; jack dimensions use OEM general tolerances"
+    },
+    {
+      "pcb_nominal_mm": 0.6,
+      "nominal_drawing_required_height_mm": 4.65,
+      "scenario_required_height_mm": 5.159999999999999,
+      "scenario_limits": "10% PCB, +0.05mm skins,0.10mm standoff are assumptions; jack dimensions use OEM general tolerances"
+    }
+  ],
+  "drawing_upper_extent_above_mount_mm": 3.3,
+  "conditional_local_pocket": {
+    "selected": false,
+    "local_caps_nominal_mm": 0.25,
+    "max_inward_caps_mm": 0.3,
+    "rest_panels_mm": 0.4,
+    "patch_xy_mm": [
+      13,
+      14
+    ],
+    "mount_datum_target_mm": 1.2,
+    "mount_datum_tolerance_mm": 0.05,
+    "peg_depth_scenario_max_mm": 0.8,
+    "pcb_requirement_mm": [
+      0.55,
+      0.65
+    ],
+    "solder_standoff_requirement_mm": [
+      0,
+      0.05
+    ],
+    "native_panel_checks": [
+      {
+        "mount_datum_mm": 1.15,
+        "lower_clearance_mm": 0.04999999999999988,
+        "upper_clearance_mm": 0.1499999999999999,
+        "intersection_mm3": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "mount_datum_mm": 1.25,
+        "lower_clearance_mm": 0.14999999999999997,
+        "upper_clearance_mm": 0.04999999999999982,
+        "intersection_mm3": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "minimum_pcb_bottom_at_corners_mm": 0.4499999999999999,
+    "limits": [
+      "A physical datum/clamp and retention system is not yet designed",
+      "0.25mm caps and +/-0.05mm mounting datum require print/strength/process assessment",
+      "This is a feasible vertical interval under specified assumptions, not full tolerance or assembly proof"
+    ]
+  },
+  "limits": [
+    "Local port is a side-only rectangular diagnostic clearance, not final plug guidance or retention",
+    "PCB is an unpopulated envelope, not routed copper or complete prototype",
+    "Nominal STEP contains old peg diameters; current drawing dominates footprint/tolerance qualification",
+    "Nominal PCB clearance is not adequate manufacturing or print tolerance proof",
+    "No claim that all 2.5mm jacks or other closed printed panel thicknesses are impossible"
+  ],
+  "source_sha256": {
+    "docs/research/sources/jack25-screen-2026-10-22/sj1-2533.step": "37c49f375c9ed57bec44e811fe32cfccfcd86842b0047209c962141b22581221",
+    "mechanical/build_jack25_mount_study.py": "072a4fa5fb31bab916d23abb109ca5a8b82059c81fae046fb8c9ed915217f60e"
+  }
+}

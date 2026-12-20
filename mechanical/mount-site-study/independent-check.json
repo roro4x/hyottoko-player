@@ -1,0 +1,40 @@
+{
+  "status": "INDEPENDENT_NATIVE_COLLISION_CHECK_PASS",
+  "design_ready": false,
+  "main_pcb_modified": false,
+  "blocked_through_hole_sites": 32,
+  "holeless_supports": [
+    {
+      "xy_mm": [
+        9.5,
+        11.5
+      ],
+      "native_bottom_copper_collisions_at_0p2_gap": 0
+    },
+    {
+      "xy_mm": [
+        43.0,
+        33.5
+      ],
+      "native_bottom_copper_collisions_at_0p2_gap": 0
+    },
+    {
+      "xy_mm": [
+        6.5,
+        39.5
+      ],
+      "native_bottom_copper_collisions_at_0p2_gap": 0
+    }
+  ],
+  "prior_manifests_checked": {
+    "hardware/layout-study/artifact-manifest.json": 129,
+    "mechanical/closed-case-study/artifact-manifest.json": 30
+  },
+  "limits": "Verifies nominal geometry and source integrity; not retention, PCB deflection, FDM capability, mask datum or fabrication release",
+  "source_sha256": {
+    "scripts/check_mount_site_study.py": "bd7842e6832a20ffd510ed7b77fc9325d640818b032f4c0b30432a3c631779b5",
+    "mechanical/mount-site-study/mount-sites.json": "6b8198ccf732b8586f89e862776636e964e148a347298217ba45b77d3d6de376",
+    "mechanical/mount-site-study/bottom-support-check.json": "d5ea8aa7c770796e430edf1a23d70f3dc4395f1e701f231f0ab34371a8fc9175",
+    "mechanical/reports/build_bottom_support_study.execution.json": "6d484efe6b7306f32681d627565f91a4740b4bf52040060ad8e9b6bdf8a8f3a5"
+  }
+}

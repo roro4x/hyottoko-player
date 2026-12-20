@@ -1,0 +1,3 @@
+fat16-sfd: FAT/LFN/files/seek/EOF/disk-fault/removal/remount PASS; reads=91
+fat32-sfd: FAT/LFN/files/seek/EOF/disk-fault/removal/remount PASS; reads=98
+fat32-mbr: FAT/LFN/files/seek/EOF/disk-fault/removal/remount PASS; reads=102

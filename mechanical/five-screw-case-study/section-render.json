@@ -1,0 +1,9 @@
+{
+  "method": "Saved FreeCAD section edges; actual outlines, not an exact screw model",
+  "design_ready": false,
+  "source_sha256": {
+    "scripts/render_five_screw_sections.py": "bf5a624bdf1f1009bbe741bf2eecd5e4333cbd1df55af39b86ab25c9ad989be7",
+    "mechanical/five-screw-case-study/saved-sections.json": "217245d4f47f9514f6d499f8020718ccd5f47f857552eceea5deada440fa8bd4",
+    "mechanical/five-screw-case-study/saved-export-check.json": "724e23339e87e1d9fda7bd1280766910a5dfe5ecee29bef8a1e4b55374a41baf"
+  }
+}

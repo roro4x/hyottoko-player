@@ -1,0 +1,33 @@
+{
+  "status": "NOMINAL_G01_TIMING_PASS",
+  "design_ready": false,
+  "hardware_tested": false,
+  "scope": "Adapted TI G01 model, fixed healthy SENSE, CT open; not fixed-G25 qualification",
+  "release_delays_s": [
+    0.01996638272973,
+    0.02141238272975
+  ],
+  "reset_edges_at_half_supply": [
+    {
+      "time_s": 0.02096738272973,
+      "high": true
+    },
+    {
+      "time_s": 0.0250007,
+      "high": false
+    },
+    {
+      "time_s": 0.04841338272975,
+      "high": true
+    }
+  ],
+  "points": 27572,
+  "source_sha256": {
+    "scripts/analyze_spice_guard_chain.py": "275858547b7cef36cbe0253b914ea083fb11a146db9c1da12dccce109a739dc0",
+    "simulation/models/TPS3808G01_ngspice.json": "36b2f4984f2bb045f1983ab75b3bbd9d3fb743b72d4b6d436a8ce504dd60bfbd",
+    "simulation/models/TPS3808G01_ngspice.lib": "e82b350cef94481748f5d3f3a6f9f84ad43295097dd06296c59e91f732539a2b",
+    "simulation/reports/tps3808-g01-compatible.dat": "32992a654a5076e24baccc99add29d0dedcc6291b81c0ac886734da9ccc1edda",
+    "simulation/reports/tps3808-g01-compatible.execution.json": "dd601c2e1aa637344331c3499283f29724ef41109a91fd2c0e6603a78b9ec58e",
+    "simulation/decks/tps3808-g01-compatible.cir": "9f6cd6921778f26242aba900a6537a97952d19d336c710bfd596073bf5b020d4"
+  }
+}

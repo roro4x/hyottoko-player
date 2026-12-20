@@ -1,0 +1,171 @@
+{
+  "status": "NOMINAL_SURROGATE_PASS",
+  "design_ready": false,
+  "hardware_tested": false,
+  "scope": "Actual Rev C R901..909/C901..905, unmodified TI TLV6710 and LVC models; adapted G01 surrogate for G25; ideal rails and CE load proxy",
+  "limitations": [
+    "Ideal TEMP_REF ignores LM4040 dynamics, reference collapse and current headroom",
+    "G01 hysteresis 1.5% typical/3% max differs from fixed version 1%/2.5%; no equivalence claim",
+    "No guaranteed startup, supply dropout, part tolerances, PCB, NTC thermal lag or BQ24074 charge-current simulation",
+    "CE input proxy uses assumed 10pF and 1uA sink; no vendor BQ24074 model"
+  ],
+  "points": 48272,
+  "last_time_s": 0.09,
+  "settled_cases": [
+    {
+      "name": "room",
+      "interval_s": [
+        0.025,
+        0.034
+      ],
+      "charge_disabled": false,
+      "ce_range_v": [
+        0.002460232433553,
+        0.002460234028583
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "cold",
+      "interval_s": [
+        0.0351,
+        0.0399
+      ],
+      "charge_disabled": true,
+      "ce_range_v": [
+        4.588760413905,
+        4.588760413905
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "hot",
+      "interval_s": [
+        0.0401,
+        0.0449
+      ],
+      "charge_disabled": true,
+      "ce_range_v": [
+        4.588760413905,
+        4.588760413905
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "short",
+      "interval_s": [
+        0.0451,
+        0.0499
+      ],
+      "charge_disabled": true,
+      "ce_range_v": [
+        4.588760413905,
+        4.588760413905
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "open",
+      "interval_s": [
+        0.0501,
+        0.0549
+      ],
+      "charge_disabled": true,
+      "ce_range_v": [
+        4.588760413905,
+        4.588760413905
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "room_recovery",
+      "interval_s": [
+        0.084,
+        0.089
+      ],
+      "charge_disabled": false,
+      "ce_range_v": [
+        0.002460233099921,
+        0.002460233361585
+      ],
+      "status": "PASS"
+    }
+  ],
+  "ce_edges_at_1p4v": [
+    {
+      "time_s": 3.35471162578e-05,
+      "high": true
+    },
+    {
+      "time_s": 0.02006269226706,
+      "high": false
+    },
+    {
+      "time_s": 0.03502851576703,
+      "high": true
+    },
+    {
+      "time_s": 0.07496805734867,
+      "high": false
+    }
+  ],
+  "recovery_to_ce_permission_s": 0.01996805734867,
+  "fault_interval_s": [
+    0.0351,
+    0.0549
+  ],
+  "ce_fault_min_v": 4.588760404076,
+  "permissive_mr_above_1p5v_runs": [
+    {
+      "interval_s": [
+        0.04000889442457,
+        0.04001002518979
+      ],
+      "sample_envelope_duration_s": 1.1307652200004403e-06,
+      "peak_v": 3.064765686903
+    },
+    {
+      "interval_s": [
+        0.05002741872612,
+        0.05002818808229
+      ],
+      "sample_envelope_duration_s": 7.693561700009011e-07,
+      "peak_v": 2.636225191606
+    }
+  ],
+  "longest_sample_envelope_s": 1.1307652200004403e-06,
+  "minimum_ct_open_delay_s": 0.012,
+  "release_time_bound_scope": "Sampled-waveform test under healthy 5V, reset already asserted and timer reset by resolved low intervals. Treats all MR undefined region as high. Not proof of G25 startup, glitches between samples or all analog corner behaviour.",
+  "source_sha256": {
+    "scripts/analyze_spice_guard_chain.py": "275858547b7cef36cbe0253b914ea083fb11a146db9c1da12dccce109a739dc0",
+    "simulation/decks/rev-c-guard-chain-surrogate.json": "b1225975812a6a29e4677c509776a19642309dcdd004d4f628eead0048c6e5bc",
+    "simulation/models/TPS3808G01_ngspice.json": "36b2f4984f2bb045f1983ab75b3bbd9d3fb743b72d4b6d436a8ce504dd60bfbd",
+    "simulation/reports/rev-c-guard-chain-surrogate.dat": "d2cf25af45180fe963cdfe7875c0312fbac089e1bdf54e4c45d4c58d75527a98",
+    "simulation/reports/rev-c-guard-chain-surrogate.execution.json": "aee6a8b7d56729b1736448001189a3cfe8c809ff48739e0821d0831873767f91",
+    "simulation/decks/rev-c-guard-chain-surrogate.cir": "049461184ef0642e4579066eb0ac5f2fbf59f5a2e77bf0a5c9bf9b4e86f2cc7f",
+    "simulation/decks/rev-c-guard-chain-surrogate-fine.json": "19f6cbd68beb82008e4ccefb6b5bbfe3434ed41c1d30993dd87ed24fe7624535",
+    "simulation/reports/rev-c-guard-chain-surrogate-fine.dat": "230ac700cdad86652fca04ea51928c7dad327c8a57312b4fc4a8ce566ae8b9a5",
+    "simulation/reports/rev-c-guard-chain-surrogate-fine.execution.json": "e5a09c5a4bd69c30e0465d18d9bac0ee5766ecaf2114274069ca153424399ef0",
+    "simulation/decks/rev-c-guard-chain-surrogate-fine.cir": "958ef40a150b39571ae3da95bfc900002bd2e55f6ea90cd29cff93fafe1bd705"
+  },
+  "step_size_comparison": {
+    "status": "CE_BEHAVIOUR_AGREES",
+    "max_steps_s": [
+      2e-06,
+      5e-07
+    ],
+    "fine_points": 184191,
+    "ce_transition_time_differences_s": [
+      7.560238200025882e-07,
+      1.70641019994755e-07,
+      2.689268499972419e-07
+    ],
+    "fine_fault_ce_min_v": 4.588760402777,
+    "fine_longest_permissive_mr_envelope_s": 8.568296699998368e-07,
+    "mr_fault_peak_v_coarse_fine": [
+      3.064765686903,
+      2.747883282592
+    ],
+    "scope": "Six settled cases and continuous fault CE permission agree. MR pulse peaks differ; no claim of fully converged pulse shape or startup equivalence."
+  }
+}

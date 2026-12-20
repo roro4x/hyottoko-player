@@ -1,0 +1,76 @@
+# Local Python environments and downloaded toolchains (retain dependency locks).
+/.venv*/
+/venv/
+/tools/freecad-mcp/
+/tools/espressif-kicad/
+/tools/esp-idf/
+/tools/esp-idf-tools/
+/tools/pico-sdk/
+/tools/minimp3/
+/tools/firmware-python/
+/tools/xpack-arm-none-eabi-gcc-*/
+/tools/downloads/
+/tools/rp2350-reference/
+
+# Python and test caches.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Regenerable build trees and ESP-IDF machine configuration.
+/firmware/bringup/build/
+/firmware/bringup/build-host/
+/firmware/bluetooth/build/
+/firmware/bluetooth/sdkconfig
+/firmware/bluetooth/sdkconfig.old
+/firmware/reports/host-decoder
+/firmware/reports/*.pcm
+*.dSYM/
+
+# CAD backups, local UI settings and editor locks.
+*.FCStd1
+*.FCStd[0-9]
+*.FCBak
+*.kicad_prl
+*-backups/
+~$*.kicad_*
+*.swp
+*.swo
+*~
+
+# OS metadata and private local environment settings.
+.DS_Store
+._*
+Thumbs.db
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Keep the public repository focused on project sources and design evidence.
+# Downloaded reference documents and packages can be obtained from cited sources.
+/docs/datasheets/
+/docs/research/sources/
+
+# Generated firmware outputs, disk images and raw simulation traces.
+/firmware/artifacts/**/*.o
+/firmware/artifacts/**/*.elf
+/firmware/artifacts/**/*.map
+/firmware/artifacts/**/*.su
+/firmware/artifacts/**/*.img
+/firmware/artifacts/**/*.pcm
+/firmware/artifacts/**/*.bin
+/firmware/artifacts/**/*.hex
+/firmware/artifacts/**/*.HEX
+/firmware/artifacts/**/*.uf2
+/simulation/**/*.dat
+/simulation/**/*.dat.gz
+
+# Nested local Git history.
+/hardware/rev-c/.history/
+/firmware/artifacts/**/*-host
+/firmware/artifacts/**/*.vcd

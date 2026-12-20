@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "returncode": 0,
+  "output": "Recompute......\n\u001b[32;1m\n*******************************************************************\n******        Statistics on Transfer (Write)                 ******\u001b[0m\n\u001b[32;1m\n*******************************************************************\n******        Transfer Mode = 0  I.E.  As Is       ******\u001b[0m\n\u001b[32;1m******        Transferring Shape, ShapeType = 0                      ******\u001b[0m\n\u001b[32;1m** WorkSession : Sending all data\u001b[0m\n\u001b[32;1m Step File Name : /Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/right-hook-study/lower-right-hooks-DRAFT.step(2900 ents)  Write  Done\u001b[0m\nsaving......\n\u001b[32;1m\n*******************************************************************\n******        Statistics on Transfer (Write)                 ******\u001b[0m\n\u001b[32;1m\n*******************************************************************\n******        Transfer Mode = 0  I.E.  As Is       ******\u001b[0m\n\u001b[32;1m******        Transferring Shape, ShapeType = 0                      ******\u001b[0m\n\u001b[32;1m** WorkSession : Sending all data\u001b[0m\n\u001b[32;1m Step File Name : /Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/right-hook-study/upper-right-hooks-DRAFT.step(4087 ents)  Write  Done\u001b[0m\n{\n  \"status\": \"RIGID_HOOK_PATH_SCREEN_PASS\",\n  \"poses\": 97,\n  \"path_conflicts\": [],\n  \"closed_conflicts\": []\n}\nsaving......",
+  "elapsed_s": 48.3428271250159,
+  "source": "/Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/build_right_hook_study.py",
+  "source_sha256": "eeef8e6c28580260f75a36bc8e6728feaeaf83abea9486d6424d2ef159c6e7bf",
+  "engine": "/Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd",
+  "engine_sha256": "67a66f17b663637bcf022330b37559813e65417e2a96f9da1bb3ae34cad08b60"
+}

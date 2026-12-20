@@ -1,0 +1,137 @@
+{
+  "status": "PASS",
+  "scope": "C register sequence model and nominal clock equations; NOT analog/hardware verification",
+  "sanitizers": [
+    "AddressSanitizer",
+    "UndefinedBehaviorSanitizer"
+  ],
+  "cases": [
+    {
+      "kind": "clock",
+      "fs": 8000,
+      "bclk": 1024000,
+      "pll": 98304000,
+      "p": 1,
+      "r": 2,
+      "j": 48,
+      "ndac": 8,
+      "mdac": 4,
+      "dosr": 384
+    },
+    {
+      "kind": "clock",
+      "fs": 11025,
+      "bclk": 1411200,
+      "pll": 90316800,
+      "p": 1,
+      "r": 2,
+      "j": 32,
+      "ndac": 8,
+      "mdac": 4,
+      "dosr": 256
+    },
+    {
+      "kind": "clock",
+      "fs": 12000,
+      "bclk": 1536000,
+      "pll": 98304000,
+      "p": 1,
+      "r": 2,
+      "j": 32,
+      "ndac": 8,
+      "mdac": 4,
+      "dosr": 256
+    },
+    {
+      "kind": "clock",
+      "fs": 16000,
+      "bclk": 2048000,
+      "pll": 98304000,
+      "p": 1,
+      "r": 1,
+      "j": 48,
+      "ndac": 8,
+      "mdac": 4,
+      "dosr": 192
+    },
+    {
+      "kind": "clock",
+      "fs": 22050,
+      "bclk": 2822400,
+      "pll": 90316800,
+      "p": 1,
+      "r": 1,
+      "j": 32,
+      "ndac": 8,
+      "mdac": 4,
+      "dosr": 128
+    },
+    {
+      "kind": "clock",
+      "fs": 24000,
+      "bclk": 3072000,
+      "pll": 98304000,
+      "p": 1,
+      "r": 1,
+      "j": 32,
+      "ndac": 8,
+      "mdac": 4,
+      "dosr": 128
+    },
+    {
+      "kind": "clock",
+      "fs": 32000,
+      "bclk": 4096000,
+      "pll": 98304000,
+      "p": 1,
+      "r": 1,
+      "j": 24,
+      "ndac": 8,
+      "mdac": 4,
+      "dosr": 96
+    },
+    {
+      "kind": "clock",
+      "fs": 44100,
+      "bclk": 5644800,
+      "pll": 90316800,
+      "p": 1,
+      "r": 1,
+      "j": 16,
+      "ndac": 8,
+      "mdac": 4,
+      "dosr": 64
+    },
+    {
+      "kind": "clock",
+      "fs": 48000,
+      "bclk": 6144000,
+      "pll": 98304000,
+      "p": 1,
+      "r": 1,
+      "j": 16,
+      "ndac": 8,
+      "mdac": 4,
+      "dosr": 64
+    },
+    {
+      "kind": "summary",
+      "status": "PASS",
+      "rates": 9,
+      "injected_io_failures": 75,
+      "independent_calibration_timeouts": 2,
+      "slow_io_deadline": true,
+      "dac_shutdown_timeout": true
+    }
+  ],
+  "source_sha256": {
+    "firmware/src/aic3206.c": "27a112007b59f4e5fc860fcc047176c2febd397b5ef719af754d98d1ab1eaddb",
+    "firmware/tests/aic3206_model.c": "f8770cf65d6199a7c24ca55a2db2281de5d1dedfa58df9f8b76e6f21abbe3971"
+  },
+  "limitations": [
+    "No real codec or GPIO/I2C/PIO/DMA execution",
+    "No PLL lock, jitter, REF settling or audio measurements",
+    "I2S source must match the 128fs/64-bit-slot transport contract",
+    "Exact board pin map and full player still pending"
+  ]
+}

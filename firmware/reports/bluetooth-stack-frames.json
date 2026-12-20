@@ -1,0 +1,339 @@
+{
+  "status": "XTENSA_STATIC_FRAMES_COLLECTED",
+  "stack_sufficiency_proven": false,
+  "hardware_tested": false,
+  "scope": "Actual project compilation flags plus -fstack-usage; per-function frames only. Does not add caller/callee/SDK/interrupt stacks or measure high-water marks.",
+  "source_sha256": {
+    "firmware/bluetooth/main/main.c": "b437317b5691e60d71f52a305f727b601322414823a7ad6a05932946bec85dc9",
+    "firmware/bluetooth/main/audio_source.c": "fc9f491232181a1fd352f8e9bcfa80696d78996ea6b2b8499beda34f877591b8",
+    "firmware/bluetooth/main/playback_resume.c": "f58091ff2103abaa2f3dcac1dd6d5c5250520733d77fdf50dfdb92091756370d",
+    "firmware/bluetooth/main/battery_monitor.c": "f0a7b555dd42f437351709b01f3bca88c6625555106a79c1e92d1eb9fee2da1b",
+    "firmware/bluetooth/main/bt_control.c": "4adb5284fdd0fe240a8a6caf63cbe4f2915709fce2746617b48889bd606d13ed",
+    "firmware/bluetooth/main/audio_output.c": "cfe106630373958d8e83990549a9f340edf7dbed471460c9715db7a83fef305b",
+    "firmware/bluetooth/main/pairing_tone.c": "efa78aaf91e01bc9fa6e8b5ed467ef2ba0e3437794957cd7b0f25a6eb15d019e",
+    "scripts/check_bluetooth_stack_frames.py": "8191aab15f90bbb7870bbb7654d22db6c6bf9be5c0079c5045958a44042ac801",
+    "firmware/bluetooth/sdkconfig": "d1d8d662d5f3eed13b317fb3200580f59cea3c14bdda34c5c48d202c572cc849",
+    "firmware/bluetooth/main/battery_monitor.h": "02eb43dfc2b5af6406924f138e0eced3deba236a437d90128188cc80b7070eb9",
+    "firmware/bluetooth/main/audio_source.h": "32ab3de433343bc1a04aa247f8cffc1bbfd898c14088b667f4efd15f5dab1e7e",
+    "firmware/bluetooth/main/sample_rate_coeffs.h": "16cc25297fc9ddc8ff847a0cb5eae3e537670366735a4560300f335025ec6d1e",
+    "firmware/bluetooth/main/pairing_tone.h": "c0568f4f951d1b05fc45a9d73f8be5012f93578bb5992d395c111577f2019896",
+    "firmware/bluetooth/main/audio_output.h": "5daa0b65839f0b8b043c62f85c512d6addc50c13a501319c5f0c077e06c23ff7",
+    "firmware/bluetooth/main/bt_control.h": "2bb5614242a05c9c5d195e20673500b790b4cf09dbfc1501ba2a9487c7cf4155",
+    "firmware/bluetooth/main/sample_rate.h": "74e1e15c8598cebf4150cb61ed352ed3f79d4816ac500c36a07d742b653b2faa",
+    "firmware/bluetooth/main/bt_pcm.h": "4426c28a78e8488cb33e181109c6efbc0261b68db598c2767731a0f56ede8774",
+    "firmware/bluetooth/main/button.h": "fbb10e97f73be888443bbc3f0aaba8764a3ec19effb606b469f189d69c419a55",
+    "firmware/bluetooth/main/board_pins.h": "ae334bed5ead2e360f4cf2802f2bf1773f33d0cbab4a140fed1800d0a46489bc",
+    "firmware/bluetooth/main/playlist.h": "0c5e5f15f1dab248f99eac57206cc5a049edcab1ab7e90fc3e609ba220208500",
+    "firmware/bluetooth/main/playback_resume.h": "0d11a1bdd050552f934547fe6211cf89f0afe0869b45fab8ea7daa2cba61155c",
+    "firmware/third_party/minimp3/minimp3.h": "57e437c5c1f0e8b243885d3929c8973b5e6c778451e0100ab4251d19915cb3ad",
+    "firmware/bluetooth/build/config/sdkconfig.h": "b9ac8814d7a44f7ab7dbed8e6fc934e666fd7e5429d6bd74885cfde5bd2ec197",
+    "firmware/bluetooth/build/compile_commands.json": "5befe9ea829908bcf46c44392fc48d7442d787e513765ddeb545d855f192391e"
+  },
+  "frames": [
+    {
+      "function_location": "firmware/third_party/minimp3/minimp3.h:1713:5:mp3dec_decode_frame",
+      "frame_bytes": 16624,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/main.c:195:6:app_main",
+      "frame_bytes": 976,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/audio_source.c:200:13:decode_task",
+      "frame_bytes": 736,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/audio_source.c:377:6:audio_source_start",
+      "frame_bytes": 336,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/playback_resume.c:25:6:playback_resume_decode",
+      "frame_bytes": 336,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/playback_resume.c:76:6:playback_resume_store_offer",
+      "frame_bytes": 320,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/audio_source.c:44:13:checkpoint_poll$part$0",
+      "frame_bytes": 304,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/playback_resume.c:71:6:playback_resume_store_init",
+      "frame_bytes": 304,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/main.c:79:13:gap_event",
+      "frame_bytes": 160,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/main.c:51:13:a2dp_event",
+      "frame_bytes": 144,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/third_party/minimp3/minimp3.h:1087:13:L3_imdct36",
+      "frame_bytes": 128,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/main.c:150:13:step",
+      "frame_bytes": 128,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/battery_monitor.c:17:11:battery_monitor_init",
+      "frame_bytes": 112,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/audio_source.c:170:13:convert_and_queue",
+      "frame_bytes": 80,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/third_party/minimp3/minimp3.h:1153:13:L3_imdct12",
+      "frame_bytes": 64,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/battery_monitor.c:49:6:battery_monitor_service",
+      "frame_bytes": 64,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/battery_monitor.c:89:17:battery_monitor_get",
+      "frame_bytes": 64,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/audio_output.c:19:8:audio_output_render",
+      "frame_bytes": 48,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/third_party/minimp3/minimp3.h:1047:13:L3_dct3_9",
+      "frame_bytes": 48,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/audio_source.c:152:13:take_commands",
+      "frame_bytes": 48,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/audio_source.c:393:6:audio_source_skip",
+      "frame_bytes": 48,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/bt_control.c:76:6:bt_control_step",
+      "frame_bytes": 48,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/audio_output.c:5:6:audio_output_init",
+      "frame_bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/audio_output.c:10:6:audio_output_volume",
+      "frame_bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/audio_output.c:14:6:audio_output_pause",
+      "frame_bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/audio_output.c:15:6:audio_output_online",
+      "frame_bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/audio_output.c:16:6:audio_output_probe",
+      "frame_bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/audio_output.c:17:6:audio_output_probe_ready",
+      "frame_bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/audio_output.c:18:6:audio_output_flush",
+      "frame_bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/third_party/minimp3/minimp3.h:248:17:get_bits",
+      "frame_bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/third_party/minimp3/minimp3.h:1451:13:mp3d_synth_pair",
+      "frame_bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/audio_source.c:75:13:unmount_card",
+      "frame_bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/third_party/minimp3/minimp3.h:301:12:hdr_frame_bytes",
+      "frame_bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/third_party/minimp3/minimp3.h:273:12:hdr_compare",
+      "frame_bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/third_party/minimp3/minimp3.h:1708:6:mp3dec_init",
+      "frame_bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/audio_source.c:392:6:audio_source_resume_point",
+      "frame_bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/audio_source.c:399:20:audio_source_get_state",
+      "frame_bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/bt_control.c:23:13:choose",
+      "frame_bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/bt_control.c:58:13:resolve",
+      "frame_bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/bt_control.c:36:13:accept.constprop",
+      "frame_bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/bt_control.c:8:6:bt_address_valid",
+      "frame_bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/bt_control.c:68:6:bt_control_init",
+      "frame_bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/bt_control.c:72:6:bt_control_pairing_allowed",
+      "frame_bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/bt_control.c:75:6:bt_control_store_result",
+      "frame_bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/bt_control.c:185:6:bt_control_call_failed",
+      "frame_bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/main.c:66:16:audio_data",
+      "frame_bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/pairing_tone.c:7:6:pairing_tone_init",
+      "frame_bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/pairing_tone.c:8:6:pairing_tone_set_active",
+      "frame_bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/pairing_tone.c:12:6:pairing_tone_flush",
+      "frame_bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/pairing_tone.c:13:6:pairing_tone_ready",
+      "frame_bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/pairing_tone.c:17:6:pairing_tone_render",
+      "frame_bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/playback_resume.c:15:13:valid",
+      "frame_bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/playback_resume.c:6:10:playback_resume_crc",
+      "frame_bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/playback_resume.c:18:6:playback_resume_encode",
+      "frame_bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/playback_resume.c:35:6:playback_resume_same_file",
+      "frame_bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/playback_resume.c:38:6:playback_resume_begin",
+      "frame_bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/playback_resume.c:43:6:playback_resume_anchor",
+      "frame_bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/playback_resume.c:49:6:playback_resume_poll",
+      "frame_bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/playback_resume.c:88:6:playback_resume_store_due",
+      "frame_bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/playback_resume.c:89:6:playback_resume_store_soon",
+      "frame_bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/playback_resume.c:93:6:playback_resume_store_result",
+      "frame_bytes": 32,
+      "kind": "static"
+    }
+  ]
+}

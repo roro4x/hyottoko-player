@@ -1,0 +1,171 @@
+{
+  "status": "FIXED_FREQUENCY_HARDWARE_CANDIDATE_CREATED",
+  "design_ready": false,
+  "print_ready": false,
+  "changed_pin": {
+    "reference": "U3",
+    "number": "7",
+    "function": "PS/SYNC",
+    "old_net": "GND",
+    "new_net": "VSYS"
+  },
+  "removed_tracks": [
+    "7a2db5e3-c5d8-4ff2-bc2e-37cffd2a4f4b",
+    "5c73d107-fa37-4fa9-88ce-9d36bbb2a762",
+    "731f1a48-5bb8-420c-bbba-de54bcbefbda",
+    "832f6cd5-4f6d-4e3b-b954-fa04f50c2c24",
+    "7ecbad78-c637-4fe7-a79f-864dbd2979c9",
+    "9492abee-72bc-40a1-b10c-cf7858d607cc"
+  ],
+  "removed_orphan_ground_vias": [
+    "4d626056-3187-4a6b-a75c-7678e74183d1"
+  ],
+  "new_tracks": [
+    {
+      "uuid": "2a0b04dc-f323-4102-9cdf-24fb1bd2acc6",
+      "net": "VSYS",
+      "layer": "F.Cu",
+      "start_mm": [
+        25.5,
+        29.2125
+      ],
+      "end_mm": [
+        25.5,
+        30.05
+      ],
+      "width_mm": 0.2
+    },
+    {
+      "uuid": "4fed28c5-1417-44f5-894e-092eba5c617d",
+      "net": "VSYS",
+      "layer": "In2.Cu",
+      "start_mm": [
+        25.5,
+        30.05
+      ],
+      "end_mm": [
+        25.5,
+        24.5
+      ],
+      "width_mm": 0.2
+    },
+    {
+      "uuid": "c84908b2-c670-4624-8ea8-1c4b2db4e549",
+      "net": "REG_VINA",
+      "layer": "F.Cu",
+      "start_mm": [
+        26.0,
+        29.2125
+      ],
+      "end_mm": [
+        26.0,
+        29.65
+      ],
+      "width_mm": 0.2
+    },
+    {
+      "uuid": "c274c5a6-36e6-407f-a997-95d9614a0d0e",
+      "net": "REG_VINA",
+      "layer": "F.Cu",
+      "start_mm": [
+        26.0,
+        29.65
+      ],
+      "end_mm": [
+        26.2,
+        29.85
+      ],
+      "width_mm": 0.2
+    },
+    {
+      "uuid": "94e14445-f10f-4bf5-9a52-d209a5e6fbc1",
+      "net": "REG_VINA",
+      "layer": "F.Cu",
+      "start_mm": [
+        26.2,
+        29.85
+      ],
+      "end_mm": [
+        26.2,
+        31.025
+      ],
+      "width_mm": 0.2
+    },
+    {
+      "uuid": "bdac2fc4-b40d-4669-b269-f2fadc6f7549",
+      "net": "REG_VINA",
+      "layer": "F.Cu",
+      "start_mm": [
+        24.6,
+        31.025
+      ],
+      "end_mm": [
+        26.5,
+        31.025
+      ],
+      "width_mm": 0.2
+    },
+    {
+      "uuid": "f5802214-558e-4e0b-814e-64a826eb1bca",
+      "net": "GND",
+      "layer": "F.Cu",
+      "start_mm": [
+        26.5,
+        32.575
+      ],
+      "end_mm": [
+        26.0,
+        33.5
+      ],
+      "width_mm": 0.2
+    }
+  ],
+  "new_via": {
+    "uuid": "cd36b9b0-fce2-41aa-bf1e-ac5e42b70604",
+    "xy_mm": [
+      25.5,
+      30.05
+    ],
+    "pad_mm": 0.6,
+    "drill_mm": 0.3
+  },
+  "moved_VBUS_via": {
+    "uuid": "15c67b21-7f65-4409-ac58-8232c6770bd6",
+    "old_xy_mm": [
+      40.75,
+      10.4
+    ],
+    "new_xy_mm": [
+      40.75,
+      10.35
+    ],
+    "attached_track_endpoints_moved": 2,
+    "reason": "Restore0.1mm nominal engineering via-to-paste reserve at C1"
+  },
+  "moved_footprints": {
+    "C5": {
+      "old_xy_mm": [
+        26.0,
+        31.8
+      ],
+      "new_xy_mm": [
+        26.5,
+        31.8
+      ]
+    }
+  },
+  "ground_return": "U3.9 retains original direct ground connection to EP; redundant south branch and its orphan plane via removed",
+  "new_components": 0,
+  "qualification": "PS/SYNC tied to VSYS (VIN), forced fixed frequency; isolated typical-model load-step verified; full supply, light-load and RF qualification open",
+  "source_sha256": {
+    "scripts/build_pwm_hardware_draft.py": "956f0cc30d5c9f9aa59b24aca123469d6aa8b756ef73065bc0751e806aef18f7",
+    "hardware/integrated-draft/artifact-manifest.json": "80471ed0129e5d029ae28f0100115718e4de4970da58b5f4d6eb86aed0b1bb62",
+    "simulation/power-mode-diagnostic/artifact-manifest.json": "f6e626bb5cd7e24d3443601bb0c317417acda4164fcf5db1f054a795208d6379"
+  },
+  "artifact_sha256": {
+    "hardware/pwm-draft/hyottoko-player-draft.kicad_pcb": "6402c6bce34fc3ab98f042875eddae2a6dea318d98a01485e708d98a74271ae9",
+    "hardware/pwm-draft/power.kicad_sch": "4d294fd5e4a363d2309aa8b74e6222c38e90ba9f4adafd1908fefbc4617710d4",
+    "hardware/pwm-draft/bom-draft.csv": "49ed8c2855c6cd9d4edb9116871f9e9b6cca0be39ac1856b0ab68b4908ce5235",
+    "hardware/pwm-draft/connectivity.json": "851ae4730c743bd1a7d1c527acbba82ac028d6a013439e57488c1838bd341aa4"
+  }
+}

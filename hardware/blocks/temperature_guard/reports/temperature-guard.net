@@ -1,0 +1,2433 @@
+(export
+	(version "E")
+	(design
+		(source "/Users/aldnsnk/Documents/dev/hyottoko-player/hardware/blocks/temperature_guard/hyottoko-temperature-guard.kicad_sch")
+		(date "2026-10-21T22:46:00")
+		(tool "Eeschema 10.0.7")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "Independent charge temperature guard / REVIEW")
+				(company "Hyottoko / REVIEW DRAFT")
+				(rev "TG-draft-01")
+				(date "2026-10-21")
+				(source "hyottoko-temperature-guard.kicad_sch")
+				(comment
+					(number "1")
+					(value "Not released for fabrication: parts, power and mechanical qualification open")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "C901")
+			(value "100n 16V X7R")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(datasheet "https://static.chipdip.ru/lib/893/DOC031893303.pdf")
+			(fields
+				(field
+					(name "MPN") "GRM188R71C104KA01D")
+				(field
+					(name "Qualification") "Murata X7R 10%; lifecycle/effective capacitance qualification open; ChipDip 9000121487 checked 2026-10-21; MOQ 5; physical qualification open")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://static.chipdip.ru/lib/893/DOC031893303.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "MPN")
+				(value "GRM188R71C104KA01D")
+			)
+			(property
+				(name "Qualification")
+				(value "Murata X7R 10%; lifecycle/effective capacitance qualification open; ChipDip 9000121487 checked 2026-10-21; MOQ 5; physical qualification open")
+			)
+			(property
+				(name "Sheetname")
+				(value "hyottoko-temperature-guard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "hyottoko-temperature-guard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3c573e42-2cee-55e4-b8bf-ff3c5d5df589")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C902")
+			(value "100n 16V X7R")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(datasheet "https://static.chipdip.ru/lib/893/DOC031893303.pdf")
+			(fields
+				(field
+					(name "MPN") "GRM188R71C104KA01D")
+				(field
+					(name "Qualification") "Murata X7R 10%; lifecycle/effective capacitance qualification open; ChipDip 9000121487 checked 2026-10-21; MOQ 5; physical qualification open")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://static.chipdip.ru/lib/893/DOC031893303.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "MPN")
+				(value "GRM188R71C104KA01D")
+			)
+			(property
+				(name "Qualification")
+				(value "Murata X7R 10%; lifecycle/effective capacitance qualification open; ChipDip 9000121487 checked 2026-10-21; MOQ 5; physical qualification open")
+			)
+			(property
+				(name "Sheetname")
+				(value "hyottoko-temperature-guard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "hyottoko-temperature-guard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "839d7148-d070-578a-84e0-ec9fd66e35c7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C903")
+			(value "100n 16V X7R")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(datasheet "https://static.chipdip.ru/lib/893/DOC031893303.pdf")
+			(fields
+				(field
+					(name "MPN") "GRM188R71C104KA01D")
+				(field
+					(name "Qualification") "Murata X7R 10%; lifecycle/effective capacitance qualification open; ChipDip 9000121487 checked 2026-10-21; MOQ 5; physical qualification open")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://static.chipdip.ru/lib/893/DOC031893303.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "MPN")
+				(value "GRM188R71C104KA01D")
+			)
+			(property
+				(name "Qualification")
+				(value "Murata X7R 10%; lifecycle/effective capacitance qualification open; ChipDip 9000121487 checked 2026-10-21; MOQ 5; physical qualification open")
+			)
+			(property
+				(name "Sheetname")
+				(value "hyottoko-temperature-guard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "hyottoko-temperature-guard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5467576e-d4d4-544b-aa72-3f12ba522205")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C904")
+			(value "100n 16V X7R")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(datasheet "https://static.chipdip.ru/lib/893/DOC031893303.pdf")
+			(fields
+				(field
+					(name "MPN") "GRM188R71C104KA01D")
+				(field
+					(name "Qualification") "Murata X7R 10%; lifecycle/effective capacitance qualification open; ChipDip 9000121487 checked 2026-10-21; MOQ 5; physical qualification open")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://static.chipdip.ru/lib/893/DOC031893303.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "MPN")
+				(value "GRM188R71C104KA01D")
+			)
+			(property
+				(name "Qualification")
+				(value "Murata X7R 10%; lifecycle/effective capacitance qualification open; ChipDip 9000121487 checked 2026-10-21; MOQ 5; physical qualification open")
+			)
+			(property
+				(name "Sheetname")
+				(value "hyottoko-temperature-guard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "hyottoko-temperature-guard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1d356315-063a-550b-adaa-2717edd20c63")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C905")
+			(value "100n 16V X7R")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(datasheet "https://static.chipdip.ru/lib/893/DOC031893303.pdf")
+			(fields
+				(field
+					(name "MPN") "GRM188R71C104KA01D")
+				(field
+					(name "Qualification") "Murata X7R 10%; lifecycle/effective capacitance qualification open; ChipDip 9000121487 checked 2026-10-21; MOQ 5; physical qualification open")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://static.chipdip.ru/lib/893/DOC031893303.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "MPN")
+				(value "GRM188R71C104KA01D")
+			)
+			(property
+				(name "Qualification")
+				(value "Murata X7R 10%; lifecycle/effective capacitance qualification open; ChipDip 9000121487 checked 2026-10-21; MOQ 5; physical qualification open")
+			)
+			(property
+				(name "Sheetname")
+				(value "hyottoko-temperature-guard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "hyottoko-temperature-guard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e90a4b33-bd62-5dbc-8ad8-7a0a96a1e916")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D901")
+			(value "LM4040AIM3-2.5/NOPB")
+			(footprint "Hyottoko:TI_DBZ0003A")
+			(datasheet "https://www.ti.com/lit/ds/symlink/lm4040-n.pdf")
+			(fields
+				(field
+					(name "MPN") "LM4040AIM3-2.5/NOPB")
+				(field
+					(name "Qualification") "ChipDip qty1 offer 9000038819 verified 2026-10-21; manufacturer land example reviewed; physical assembly/operation untested")
+				(field
+					(name "Footprint") "Hyottoko:TI_DBZ0003A")
+				(field
+					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/lm4040-n.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Hyottoko")
+				(part "LM4040_M3")
+				(description "2.500V Precision Micropower Shunt Voltage Reference, SOT-23")
+			)
+			(property
+				(name "MPN")
+				(value "LM4040AIM3-2.5/NOPB")
+			)
+			(property
+				(name "Qualification")
+				(value "ChipDip qty1 offer 9000038819 verified 2026-10-21; manufacturer land example reviewed; physical assembly/operation untested")
+			)
+			(property
+				(name "Sheetname")
+				(value "hyottoko-temperature-guard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "hyottoko-temperature-guard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode device voltage reference shunt")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TI_DBZ0003A")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "193b21c8-9751-505f-b0c8-19695377d903")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J902")
+			(value "NTC harness / wire lands")
+			(footprint "Hyottoko:WirePads_1x02_P2mm_DRAFT")
+			(fields
+				(field
+					(name "MPN")
+				)
+				(field
+					(name "Qualification") "Non-fitted wire lands; assembly envelope and strain relief open")
+				(field
+					(name "Footprint") "Hyottoko:WirePads_1x02_P2mm_DRAFT")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Hyottoko")
+				(part "NTC_WireLands")
+				(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "MPN")
+				(value "")
+			)
+			(property
+				(name "Qualification")
+				(value "Non-fitted wire lands; assembly envelope and strain relief open")
+			)
+			(property
+				(name "Sheetname")
+				(value "hyottoko-temperature-guard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "hyottoko-temperature-guard.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "WirePads_1x02_P2mm_DRAFT")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d7932f74-4d30-5d38-99c3-fac50a310f71")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R901")
+			(value "3.3k 1%")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://static.chipdip.ru/lib/663/DOC012663139.pdf")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-073K3L")
+				(field
+					(name "Qualification") "Yageo RC_L 1%, 100ppm/C; ChipDip 9000235308 checked 2026-10-21; MOQ 10; physical qualification open")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://static.chipdip.ru/lib/663/DOC012663139.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-073K3L")
+			)
+			(property
+				(name "Qualification")
+				(value "Yageo RC_L 1%, 100ppm/C; ChipDip 9000235308 checked 2026-10-21; MOQ 10; physical qualification open")
+			)
+			(property
+				(name "Sheetname")
+				(value "hyottoko-temperature-guard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "hyottoko-temperature-guard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d9ecc853-2336-5458-9893-96e48f805188")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R902")
+			(value "10k 1%")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://static.chipdip.ru/lib/663/DOC012663139.pdf")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-0710KL")
+				(field
+					(name "Qualification") "Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://static.chipdip.ru/lib/663/DOC012663139.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-0710KL")
+			)
+			(property
+				(name "Qualification")
+				(value "Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open")
+			)
+			(property
+				(name "Sheetname")
+				(value "hyottoko-temperature-guard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "hyottoko-temperature-guard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1e10c0a0-e5c6-5681-8093-af8aa9270848")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R903")
+			(value "130k 1%")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://static.chipdip.ru/lib/663/DOC012663139.pdf")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-07130KL")
+				(field
+					(name "Qualification") "Yageo RC_L 1%, 100ppm/C; ChipDip 9000176514 checked 2026-10-21; MOQ 10; physical qualification open")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://static.chipdip.ru/lib/663/DOC012663139.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-07130KL")
+			)
+			(property
+				(name "Qualification")
+				(value "Yageo RC_L 1%, 100ppm/C; ChipDip 9000176514 checked 2026-10-21; MOQ 10; physical qualification open")
+			)
+			(property
+				(name "Sheetname")
+				(value "hyottoko-temperature-guard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "hyottoko-temperature-guard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "89459038-aa4a-5c56-93c0-777eabe31c0a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R904")
+			(value "100k 1%")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://static.chipdip.ru/lib/663/DOC012663139.pdf")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-07100KL")
+				(field
+					(name "Qualification") "Yageo RC_L 1%, 100ppm/C; ChipDip 9000632023 checked 2026-10-21; MOQ 10; physical qualification open")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://static.chipdip.ru/lib/663/DOC012663139.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-07100KL")
+			)
+			(property
+				(name "Qualification")
+				(value "Yageo RC_L 1%, 100ppm/C; ChipDip 9000632023 checked 2026-10-21; MOQ 10; physical qualification open")
+			)
+			(property
+				(name "Sheetname")
+				(value "hyottoko-temperature-guard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "hyottoko-temperature-guard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c761f0cf-7151-5d66-869f-e3117240e814")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R905")
+			(value "294k 1%")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://static.chipdip.ru/lib/663/DOC012663139.pdf")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-07294KL")
+				(field
+					(name "Qualification") "Yageo RC_L 1%, 100ppm/C; ChipDip 8007699324 checked 2026-10-21; MOQ 1; physical qualification open")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://static.chipdip.ru/lib/663/DOC012663139.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-07294KL")
+			)
+			(property
+				(name "Qualification")
+				(value "Yageo RC_L 1%, 100ppm/C; ChipDip 8007699324 checked 2026-10-21; MOQ 1; physical qualification open")
+			)
+			(property
+				(name "Sheetname")
+				(value "hyottoko-temperature-guard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "hyottoko-temperature-guard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1ad66ceb-662f-559a-850f-f8292a74f278")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R906")
+			(value "100k 1%")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://static.chipdip.ru/lib/663/DOC012663139.pdf")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-07100KL")
+				(field
+					(name "Qualification") "Yageo RC_L 1%, 100ppm/C; ChipDip 9000632023 checked 2026-10-21; MOQ 10; physical qualification open")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://static.chipdip.ru/lib/663/DOC012663139.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-07100KL")
+			)
+			(property
+				(name "Qualification")
+				(value "Yageo RC_L 1%, 100ppm/C; ChipDip 9000632023 checked 2026-10-21; MOQ 10; physical qualification open")
+			)
+			(property
+				(name "Sheetname")
+				(value "hyottoko-temperature-guard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "hyottoko-temperature-guard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ad220b3d-6d89-5915-8869-94862ceea88f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R907")
+			(value "100k 1%")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://static.chipdip.ru/lib/663/DOC012663139.pdf")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-07100KL")
+				(field
+					(name "Qualification") "Yageo RC_L 1%, 100ppm/C; ChipDip 9000632023 checked 2026-10-21; MOQ 10; physical qualification open")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://static.chipdip.ru/lib/663/DOC012663139.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-07100KL")
+			)
+			(property
+				(name "Qualification")
+				(value "Yageo RC_L 1%, 100ppm/C; ChipDip 9000632023 checked 2026-10-21; MOQ 10; physical qualification open")
+			)
+			(property
+				(name "Sheetname")
+				(value "hyottoko-temperature-guard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "hyottoko-temperature-guard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c0b3b25b-49ce-5e5a-8499-b939a49eeee8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R908")
+			(value "47k 1%")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://static.chipdip.ru/lib/663/DOC012663139.pdf")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-0747KL")
+				(field
+					(name "Qualification") "Yageo RC_L 1%, 100ppm/C; ChipDip 9002235999 checked 2026-10-21; MOQ 1; physical qualification open")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://static.chipdip.ru/lib/663/DOC012663139.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-0747KL")
+			)
+			(property
+				(name "Qualification")
+				(value "Yageo RC_L 1%, 100ppm/C; ChipDip 9002235999 checked 2026-10-21; MOQ 1; physical qualification open")
+			)
+			(property
+				(name "Sheetname")
+				(value "hyottoko-temperature-guard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "hyottoko-temperature-guard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "13e9d036-7481-57c3-8851-8bb1d1631c8d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R909")
+			(value "68k 1%")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://static.chipdip.ru/lib/663/DOC012663139.pdf")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-0768KL")
+				(field
+					(name "Qualification") "Yageo RC_L 1%, 100ppm/C; ChipDip 9000350305 checked 2026-10-21; MOQ 10; physical qualification open")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://static.chipdip.ru/lib/663/DOC012663139.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-0768KL")
+			)
+			(property
+				(name "Qualification")
+				(value "Yageo RC_L 1%, 100ppm/C; ChipDip 9000350305 checked 2026-10-21; MOQ 10; physical qualification open")
+			)
+			(property
+				(name "Sheetname")
+				(value "hyottoko-temperature-guard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "hyottoko-temperature-guard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "97f9f50b-895c-5cba-86c3-8fdf82c30830")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP901")
+			(value "VBUS")
+			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(fields
+				(field
+					(name "MPN")
+				)
+				(field
+					(name "Qualification") "Exact MPN and procurement pending")
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector")
+				(part "TestPoint")
+				(description "test point")
+			)
+			(property
+				(name "MPN")
+				(value "")
+			)
+			(property
+				(name "Qualification")
+				(value "Exact MPN and procurement pending")
+			)
+			(property
+				(name "Sheetname")
+				(value "hyottoko-temperature-guard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "hyottoko-temperature-guard.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "test point tp")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Pin* Test*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6c34cbf4-f8d4-5875-98f0-cf7ad593e162")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP902")
+			(value "GND")
+			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(fields
+				(field
+					(name "MPN")
+				)
+				(field
+					(name "Qualification") "Exact MPN and procurement pending")
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector")
+				(part "TestPoint")
+				(description "test point")
+			)
+			(property
+				(name "MPN")
+				(value "")
+			)
+			(property
+				(name "Qualification")
+				(value "Exact MPN and procurement pending")
+			)
+			(property
+				(name "Sheetname")
+				(value "hyottoko-temperature-guard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "hyottoko-temperature-guard.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "test point tp")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Pin* Test*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6f64c0db-3cef-5907-9b44-be1c938cbf94")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP903")
+			(value "CHG_DISABLE")
+			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(fields
+				(field
+					(name "MPN")
+				)
+				(field
+					(name "Qualification") "Exact MPN and procurement pending")
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector")
+				(part "TestPoint")
+				(description "test point")
+			)
+			(property
+				(name "MPN")
+				(value "")
+			)
+			(property
+				(name "Qualification")
+				(value "Exact MPN and procurement pending")
+			)
+			(property
+				(name "Sheetname")
+				(value "hyottoko-temperature-guard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "hyottoko-temperature-guard.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "test point tp")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Pin* Test*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "656fd503-8b53-59f0-b653-292722fe36b8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U901")
+			(value "TLV6710DDCR")
+			(footprint "Hyottoko:TI_DDC0006A")
+			(datasheet "https://www.ti.com/lit/ds/symlink/tlv6710.pdf")
+			(fields
+				(field
+					(name "MPN") "TLV6710DDCR")
+				(field
+					(name "Qualification") "ChipDip qty1 offer 8020505313 verified 2026-10-21; manufacturer land example reviewed; physical assembly/operation untested")
+				(field
+					(name "Footprint") "Hyottoko:TI_DDC0006A")
+				(field
+					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/tlv6710.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Hyottoko")
+				(part "TLV6710_DDC")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "TLV6710DDCR")
+			)
+			(property
+				(name "Qualification")
+				(value "ChipDip qty1 offer 8020505313 verified 2026-10-21; manufacturer land example reviewed; physical assembly/operation untested")
+			)
+			(property
+				(name "Sheetname")
+				(value "hyottoko-temperature-guard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "hyottoko-temperature-guard.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TI_DDC0006A")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8fd62f5a-a725-554c-9bdd-a466053ca62e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "6")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U902")
+			(value "TPS3808G25DBVR")
+			(footprint "Hyottoko:TI_DBV0006A")
+			(datasheet "https://www.ti.com/lit/ds/symlink/tps3808.pdf")
+			(fields
+				(field
+					(name "MPN") "TPS3808G25DBVR")
+				(field
+					(name "Qualification") "ChipDip qty1 offer 8060016283 verified 2026-10-21; manufacturer land example reviewed; physical assembly/operation untested")
+				(field
+					(name "Footprint") "Hyottoko:TI_DBV0006A")
+				(field
+					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/tps3808.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Hyottoko")
+				(part "TPS3808G25_DBV")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "TPS3808G25DBVR")
+			)
+			(property
+				(name "Qualification")
+				(value "ChipDip qty1 offer 8060016283 verified 2026-10-21; manufacturer land example reviewed; physical assembly/operation untested")
+			)
+			(property
+				(name "Sheetname")
+				(value "hyottoko-temperature-guard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "hyottoko-temperature-guard.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TI_DBV0006A")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3061c137-1930-52a4-b20e-324682fe5968")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U903")
+			(value "SN74LVC1G06DBVR")
+			(footprint "Hyottoko:TI_DBV0005A")
+			(datasheet "https://www.ti.com/lit/ds/symlink/sn74lvc1g06.pdf")
+			(fields
+				(field
+					(name "MPN") "SN74LVC1G06DBVR")
+				(field
+					(name "Qualification") "ChipDip qty1 offer 9001599898 verified 2026-10-21; manufacturer land example reviewed; physical assembly/operation untested")
+				(field
+					(name "Footprint") "Hyottoko:TI_DBV0005A")
+				(field
+					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/sn74lvc1g06.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Hyottoko")
+				(part "SN74LVC1G06_DBV")
+				(description "Single NOT Gate, Open Drain, Low-Voltage CMOS")
+			)
+			(property
+				(name "MPN")
+				(value "SN74LVC1G06DBVR")
+			)
+			(property
+				(name "Qualification")
+				(value "ChipDip qty1 offer 9001599898 verified 2026-10-21; manufacturer land example reviewed; physical assembly/operation untested")
+			)
+			(property
+				(name "Sheetname")
+				(value "hyottoko-temperature-guard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "hyottoko-temperature-guard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Single Gate NOT LVC CMOS Open Drain")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TI_DBV0005A")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4a19144a-3b5d-5399-b4bc-953c798dee44")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U904")
+			(value "SN74LVC1G17DBVR")
+			(footprint "Hyottoko:TI_DBV0005A")
+			(datasheet "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf")
+			(fields
+				(field
+					(name "MPN") "SN74LVC1G17DBVR")
+				(field
+					(name "Qualification") "ChipDip qty1 offer 9000022735 verified 2026-10-21; manufacturer land example reviewed; physical assembly/operation untested")
+				(field
+					(name "Footprint") "Hyottoko:TI_DBV0005A")
+				(field
+					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Hyottoko")
+				(part "SN74LVC1G17_DBV")
+				(description "Single Schmitt Buffer Gate, Low-Voltage CMOS")
+			)
+			(property
+				(name "MPN")
+				(value "SN74LVC1G17DBVR")
+			)
+			(property
+				(name "Qualification")
+				(value "ChipDip qty1 offer 9000022735 verified 2026-10-21; manufacturer land example reviewed; physical assembly/operation untested")
+			)
+			(property
+				(name "Sheetname")
+				(value "hyottoko-temperature-guard")
+			)
+			(property
+				(name "Sheetfile")
+				(value "hyottoko-temperature-guard.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Single Gate Buff Schmitt LVC CMOS")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TI_DBV0005A")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "433158a4-d21d-5eaa-82c7-2c18f5005393")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "Connector")
+			(part "TestPoint")
+			(description "test point")
+			(footprints
+				(fp "Pin*")
+				(fp "Test*")
+			)
+			(fields
+				(field
+					(name "Reference") "TP")
+				(field
+					(name "Value") "TestPoint")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "test point")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "C")
+			(description "Unpolarized capacitor")
+			(footprints
+				(fp "C_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "R")
+			(description "Resistor")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Hyottoko")
+			(part "LM4040_M3")
+			(description "2.500V Precision Micropower Shunt Voltage Reference, SOT-23")
+			(docs "http://www.ti.com/lit/ds/symlink/lm4040-n.pdf")
+			(footprints
+				(fp "TI_DBZ0003A")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "LM4040DBZ-2.5")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
+				(field
+					(name "Datasheet") "http://www.ti.com/lit/ds/symlink/lm4040-n.pdf")
+				(field
+					(name "Description") "2.500V Precision Micropower Shunt Voltage Reference, SOT-23")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "NC")
+					(type "no_connect")
+				)
+			)
+		)
+		(libpart
+			(lib "Hyottoko")
+			(part "NTC_WireLands")
+			(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "WirePads_1x02_P2mm_DRAFT")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x02")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Hyottoko")
+			(part "Remote_103JT")
+			(description "Temperature dependent resistor, negative temperature coefficient")
+			(fields
+				(field
+					(name "Reference") "TH")
+				(field
+					(name "Value") "Thermistor_NTC")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Temperature dependent resistor, negative temperature coefficient")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Hyottoko")
+			(part "SN74LVC1G06_DBV")
+			(description "Single NOT Gate, Open Drain, Low-Voltage CMOS")
+			(docs "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf")
+			(footprints
+				(fp "TI_DBV0005A")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "74LVC1G06")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf")
+				(field
+					(name "Description") "Single NOT Gate, Open Drain, Low-Voltage CMOS")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "NC")
+					(type "no_connect")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "4")
+					(name "")
+					(type "open_collector")
+				)
+				(pin
+					(num "5")
+					(name "VCC")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "Hyottoko")
+			(part "SN74LVC1G17_DBV")
+			(description "Single Schmitt Buffer Gate, Low-Voltage CMOS")
+			(docs "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf")
+			(footprints
+				(fp "TI_DBV0005A")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "74LVC1G17")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf")
+				(field
+					(name "Description") "Single Schmitt Buffer Gate, Low-Voltage CMOS")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "NC")
+					(type "no_connect")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "4")
+					(name "")
+					(type "output")
+				)
+				(pin
+					(num "5")
+					(name "VCC")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "Hyottoko")
+			(part "TLV6710_DDC")
+			(footprints
+				(fp "TI_DDC0006A")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "TLV6710_DDC")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "OUTA")
+					(type "open_collector")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "INA")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "INB")
+					(type "input")
+				)
+				(pin
+					(num "5")
+					(name "VDD")
+					(type "power_in")
+				)
+				(pin
+					(num "6")
+					(name "OUTB")
+					(type "open_collector")
+				)
+			)
+		)
+		(libpart
+			(lib "Hyottoko")
+			(part "TPS3808G25_DBV")
+			(footprints
+				(fp "TI_DBV0006A")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "TPS3808G25_DBV")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "~{RESET}")
+					(type "open_collector")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "~{MR}")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "CT")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "SENSE")
+					(type "input")
+				)
+				(pin
+					(num "6")
+					(name "VDD")
+					(type "power_in")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "Connector")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector.kicad_sym")
+		)
+		(library
+			(logical "Device")
+			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
+		)
+		(library
+			(logical "Hyottoko")
+			(uri "${KIPRJMOD}/libraries/Hyottoko.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "CHG_DISABLE")
+			(class "Default")
+			(node
+				(ref "R909")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP903")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U903")
+				(pin "4")
+				(pintype "open_collector")
+			)
+		)
+		(net
+			(code "2")
+			(name "GND")
+			(class "Default")
+			(node
+				(ref "C901")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C902")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C903")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C904")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C905")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D901")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J902")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R904")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R906")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP902")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U901")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U902")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U903")
+				(pin "3")
+				(pinfunction "GND_3")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U904")
+				(pin "3")
+				(pinfunction "GND_3")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "3")
+			(name "GUARD_NTC")
+			(class "Default")
+			(node
+				(ref "J902")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R902")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R903")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R905")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "4")
+			(name "TEMP_COLD")
+			(class "Default")
+			(node
+				(ref "R905")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R906")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U901")
+				(pin "4")
+				(pinfunction "INB_4")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "5")
+			(name "TEMP_HOT")
+			(class "Default")
+			(node
+				(ref "R903")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R904")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U901")
+				(pin "3")
+				(pinfunction "INA_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "6")
+			(name "TEMP_READY")
+			(class "Default")
+			(node
+				(ref "R908")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U902")
+				(pin "1")
+				(pinfunction "~{RESET}_1")
+				(pintype "open_collector")
+			)
+			(node
+				(ref "U904")
+				(pin "2")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "7")
+			(name "TEMP_READY_FAST")
+			(class "Default")
+			(node
+				(ref "U903")
+				(pin "2")
+				(pintype "input")
+			)
+			(node
+				(ref "U904")
+				(pin "4")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "8")
+			(name "TEMP_REF")
+			(class "Default")
+			(node
+				(ref "C901")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C904")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C905")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D901")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R901")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R902")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R908")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U902")
+				(pin "5")
+				(pinfunction "SENSE_5")
+				(pintype "input")
+			)
+			(node
+				(ref "U903")
+				(pin "5")
+				(pinfunction "VCC_5")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U904")
+				(pin "5")
+				(pinfunction "VCC_5")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "9")
+			(name "TEMP_WINDOW_OK")
+			(class "Default")
+			(node
+				(ref "R907")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U901")
+				(pin "1")
+				(pinfunction "OUTA_1")
+				(pintype "open_collector")
+			)
+			(node
+				(ref "U901")
+				(pin "6")
+				(pinfunction "OUTB_6")
+				(pintype "open_collector")
+			)
+			(node
+				(ref "U902")
+				(pin "3")
+				(pinfunction "~{MR}_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "10")
+			(name "VBUS")
+			(class "Default")
+			(node
+				(ref "C902")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C903")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R901")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R907")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R909")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP901")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U901")
+				(pin "5")
+				(pinfunction "VDD_5")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U902")
+				(pin "6")
+				(pinfunction "VDD_6")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "11")
+			(name "unconnected-(D901-NC-Pad3)")
+			(class "Default")
+			(node
+				(ref "D901")
+				(pin "3")
+				(pinfunction "NC_3")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "12")
+			(name "unconnected-(U902-CT-Pad4)")
+			(class "Default")
+			(node
+				(ref "U902")
+				(pin "4")
+				(pinfunction "CT_4")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "13")
+			(name "unconnected-(U903-NC-Pad1)")
+			(class "Default")
+			(node
+				(ref "U903")
+				(pin "1")
+				(pinfunction "NC_1")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "14")
+			(name "unconnected-(U904-NC-Pad1)")
+			(class "Default")
+			(node
+				(ref "U904")
+				(pin "1")
+				(pinfunction "NC_1")
+				(pintype "no_connect")
+			)
+		)
+	)
+)

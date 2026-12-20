@@ -1,0 +1,1 @@
+actual boot sequence: 11 success/fault paths and argument checks PASS

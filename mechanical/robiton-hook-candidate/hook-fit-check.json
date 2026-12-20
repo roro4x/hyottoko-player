@@ -1,0 +1,2509 @@
+{
+  "design_ready": false,
+  "battery_selected": false,
+  "case_xyz_mm": [
+    86,
+    54.7,
+    4.9
+  ],
+  "checks": [
+    {
+      "a": "LowerShell",
+      "b": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "NominalUSB4500",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "U1Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "J5Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "SW1Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "J2Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "U2Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C1Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C2Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C20Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C3Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R3Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R4Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R31Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R5Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R6Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R30Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C8Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C9Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C10Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R8Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R9Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R25Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R12Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R13Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C12Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C11Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R14Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R15Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R16Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R17Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R18Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "Q1Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C18Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R28Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R29Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R26Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R27Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R1Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R2Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R10Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R11Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "Q2Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R19Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R20Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R21Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R22Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R23Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C13Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C14Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C15Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C17Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "D1Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R24Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C16Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "U3Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "L1Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C4Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C19Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C6Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C7Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C5Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R7Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "U901Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "U902Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "U903Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "U904Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "D901Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "J902Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C901Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C902Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C903Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C904Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "C905Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R901Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R902Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R903Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R904Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R905Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R906Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R907Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R908Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R909Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "LocalBareMaskPatch1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "LocalBareMaskPatch2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "LocalBareMaskPatch3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "NativeALPSRC_PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "ButtonBareMaskPatch1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "ButtonBareMaskPatch2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "ButtonBareMaskPatch3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "ButtonBareMaskPatch4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "ButtonBareMaskPatch5",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R32Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R33Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R34Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R35Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "R36Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "SW3ALPSBodyEnvelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "SW3NominalActuator",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "SW3PrintedPusher",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "SW4ALPSBodyEnvelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "SW4NominalActuator",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "SW4PrintedPusher",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "SW5ALPSBodyEnvelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "SW5NominalActuator",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "SW5PrintedPusher",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "SW6ALPSBodyEnvelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "SW6NominalActuator",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "SW6PrintedPusher",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "SW7ALPSBodyEnvelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "SW7NominalActuator",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "SW7PrintedPusher",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "UpperContactBareMaskPatch1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "UpperContactBareMaskPatch2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "UpperContactBareMaskPatch3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "UpperContactBareMaskPatch4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "LowerShell",
+      "b": "FrontContactBareMaskPatch",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "NominalUSB4500",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "U1Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "J5Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "SW1Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "J2Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "U2Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C1Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C2Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C20Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C3Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R3Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R4Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R31Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R5Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R6Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R30Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C8Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C9Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C10Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R8Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R9Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R25Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R12Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R13Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C12Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C11Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R14Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R15Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R16Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R17Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R18Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "Q1Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C18Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R28Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R29Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R26Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R27Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R1Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R2Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R10Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R11Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "Q2Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R19Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R20Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R21Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R22Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R23Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C13Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C14Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C15Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C17Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "D1Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R24Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C16Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "U3Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "L1Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C4Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C19Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C6Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C7Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C5Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R7Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "U901Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "U902Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "U903Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "U904Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "D901Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "J902Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C901Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C902Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C903Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C904Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "C905Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R901Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R902Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R903Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R904Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R905Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R906Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R907Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R908Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R909Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "LocalBareMaskPatch1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "LocalBareMaskPatch2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "LocalBareMaskPatch3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "NativeALPSRC_PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "ButtonBareMaskPatch1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "ButtonBareMaskPatch2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "ButtonBareMaskPatch3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "ButtonBareMaskPatch4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "ButtonBareMaskPatch5",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R32Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R33Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R34Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R35Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "R36Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "SW3ALPSBodyEnvelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "SW3NominalActuator",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "SW3PrintedPusher",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "SW4ALPSBodyEnvelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "SW4NominalActuator",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "SW4PrintedPusher",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "SW5ALPSBodyEnvelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "SW5NominalActuator",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "SW5PrintedPusher",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "SW6ALPSBodyEnvelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "SW6NominalActuator",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "SW6PrintedPusher",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "SW7ALPSBodyEnvelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "SW7NominalActuator",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "SW7PrintedPusher",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "UpperContactBareMaskPatch1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "UpperContactBareMaskPatch2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "UpperContactBareMaskPatch3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "UpperContactBareMaskPatch4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UpperShell",
+      "b": "FrontContactBareMaskPatch",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "NominalUSB4500",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U1Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "J5Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "SW1Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "J2Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U2Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C1Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C2Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C20Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C3Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R3Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R4Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R31Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R5Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R6Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R30Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C8Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C9Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C10Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R8Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R9Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R25Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R12Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R13Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C12Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C11Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R14Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R15Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R16Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R17Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R18Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "Q1Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C18Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R28Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R29Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R26Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R27Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R1Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R2Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R10Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R11Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "Q2Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R19Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R20Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R21Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R22Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R23Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C13Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C14Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C15Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C17Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "D1Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R24Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C16Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U3Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "L1Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C4Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C19Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C6Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C7Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C5Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R7Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U901Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U902Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U903Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "U904Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "D901Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "J902Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C901Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C902Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C903Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C904Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "C905Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R901Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R902Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R903Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R904Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R905Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R906Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R907Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R908Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "R909Envelope",
+      "b": "UnselectedBatteryVolume",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "LocalBareMaskPatch1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "LocalBareMaskPatch2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "LocalBareMaskPatch3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "LeftHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "FrontHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "RearHorizontalScrew",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "NativeALPSRC_PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "ButtonBareMaskPatch1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "ButtonBareMaskPatch2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "ButtonBareMaskPatch3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "ButtonBareMaskPatch4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "ButtonBareMaskPatch5",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "R32Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "R33Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "R34Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "R35Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "R36Envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "SW3ALPSBodyEnvelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "SW3NominalActuator",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "SW3PrintedPusher",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "SW4ALPSBodyEnvelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "SW4NominalActuator",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "SW4PrintedPusher",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "SW5ALPSBodyEnvelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "SW5NominalActuator",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "SW5PrintedPusher",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "SW6ALPSBodyEnvelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "SW6NominalActuator",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "SW6PrintedPusher",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "SW7ALPSBodyEnvelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "SW7NominalActuator",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "SW7PrintedPusher",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "UpperContactBareMaskPatch1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "UpperContactBareMaskPatch2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "UpperContactBareMaskPatch3",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "UpperContactBareMaskPatch4",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "UnselectedBatteryVolume",
+      "b": "FrontContactBareMaskPatch",
+      "intersection_mm3": 0.0
+    }
+  ],
+  "nominal_conflicts": [],
+  "sampled_assembly_path": [
+    {
+      "phase": "enter",
+      "angle_deg": 65.0,
+      "dx_mm": 0.0,
+      "dz_mm": 3.0,
+      "conflicts": []
+    },
+    {
+      "phase": "enter",
+      "angle_deg": 65.0,
+      "dx_mm": 0.0,
+      "dz_mm": 2.800614331456308,
+      "conflicts": []
+    },
+    {
+      "phase": "enter",
+      "angle_deg": 65.0,
+      "dx_mm": 0.0,
+      "dz_mm": 2.601228662912616,
+      "conflicts": []
+    },
+    {
+      "phase": "enter",
+      "angle_deg": 65.0,
+      "dx_mm": 0.0,
+      "dz_mm": 2.4018429943689235,
+      "conflicts": []
+    },
+    {
+      "phase": "enter",
+      "angle_deg": 65.0,
+      "dx_mm": 0.0,
+      "dz_mm": 2.2024573258252316,
+      "conflicts": []
+    },
+    {
+      "phase": "enter",
+      "angle_deg": 65.0,
+      "dx_mm": 0.0,
+      "dz_mm": 2.0030716572815392,
+      "conflicts": []
+    },
+    {
+      "phase": "enter",
+      "angle_deg": 65.0,
+      "dx_mm": 0.0,
+      "dz_mm": 1.8036859887378474,
+      "conflicts": []
+    },
+    {
+      "phase": "enter",
+      "angle_deg": 65.0,
+      "dx_mm": 0.0,
+      "dz_mm": 1.6043003201941552,
+      "conflicts": []
+    },
+    {
+      "phase": "enter",
+      "angle_deg": 65.0,
+      "dx_mm": 0.0,
+      "dz_mm": 1.4049146516504631,
+      "conflicts": []
+    },
+    {
+      "phase": "enter",
+      "angle_deg": 65.0,
+      "dx_mm": 0.0,
+      "dz_mm": 1.205528983106771,
+      "conflicts": []
+    },
+    {
+      "phase": "enter",
+      "angle_deg": 65.0,
+      "dx_mm": 0.0,
+      "dz_mm": 1.0061433145630787,
+      "conflicts": []
+    },
+    {
+      "phase": "enter",
+      "angle_deg": 65.0,
+      "dx_mm": 0.0,
+      "dz_mm": 0.806757646019387,
+      "conflicts": []
+    },
+    {
+      "phase": "enter",
+      "angle_deg": 65.0,
+      "dx_mm": 0.0,
+      "dz_mm": 0.6073719774756947,
+      "conflicts": []
+    },
+    {
+      "phase": "engage",
+      "angle_deg": 65.0,
+      "dx_mm": 0.0022222222222222222,
+      "dz_mm": 0.6073719774756949,
+      "conflicts": []
+    },
+    {
+      "phase": "engage",
+      "angle_deg": 65.0,
+      "dx_mm": 0.0044444444444444444,
+      "dz_mm": 0.6073719774756949,
+      "conflicts": []
+    },
+    {
+      "phase": "engage",
+      "angle_deg": 65.0,
+      "dx_mm": 0.006666666666666666,
+      "dz_mm": 0.6073719774756949,
+      "conflicts": []
+    },
+    {
+      "phase": "engage",
+      "angle_deg": 65.0,
+      "dx_mm": 0.008888888888888889,
+      "dz_mm": 0.6073719774756949,
+      "conflicts": []
+    },
+    {
+      "phase": "engage",
+      "angle_deg": 65.0,
+      "dx_mm": 0.011111111111111112,
+      "dz_mm": 0.6073719774756949,
+      "conflicts": []
+    },
+    {
+      "phase": "engage",
+      "angle_deg": 65.0,
+      "dx_mm": 0.013333333333333332,
+      "dz_mm": 0.6073719774756949,
+      "conflicts": []
+    },
+    {
+      "phase": "engage",
+      "angle_deg": 65.0,
+      "dx_mm": 0.015555555555555557,
+      "dz_mm": 0.6073719774756949,
+      "conflicts": []
+    },
+    {
+      "phase": "engage",
+      "angle_deg": 65.0,
+      "dx_mm": 0.017777777777777778,
+      "dz_mm": 0.6073719774756949,
+      "conflicts": []
+    },
+    {
+      "phase": "engage",
+      "angle_deg": 65.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.6073719774756949,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 64.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.5865918807289654,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 63.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.5668624530662781,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 62.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.5480775057503854,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 61.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.5301447694071866,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 60.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.512983609317063,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 59.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.49652317916405114,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 58.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.48070091763937023,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 57.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.4654613154354224,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 56.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.45075489718493433,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 55.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.436537375545754,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 54.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.42276894411908594,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 53.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.4094136830709114,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 52.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.3964390568093401,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 51.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.3838154872899976,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 50.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.371515989792952,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 49.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.3595158605691181,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 48.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.3477924077620775,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 47.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.3363247185997409,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 46.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.3250934571144548,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 45.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.3164213562373095,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 44.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.311222697542328,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 43.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.30613860115437874,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 42.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.3011549341393835,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 41.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.29625803255868977,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 40.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.29143457047655064,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 39.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.28667143165571496,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 38.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.28195558127980347,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 37.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.2772739349549179,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 36.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.2726132220513464,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 35.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.2679598401348494,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 34.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.263299696783578,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 33.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.25861803445891185,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 32.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.2538992332509407,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 31.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.24912658518861472,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 30.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.24428203230275508,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 29.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.2393458586345858,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 28.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.23429632372150977,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 27.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.22910922152300722,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 26.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.2237573439269815,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 25.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.2182098214020668,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 24.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.21243130430677745,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 23.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.20638093575596367,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 22.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.2000110491645128,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 21.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.19326549817736746,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 20.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.1860774898400544,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 19.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.17836673754322074,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 18.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.17003566878613283,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 17.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.16679840290706122,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 16.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.16549975901651254,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 15.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.1642455857382532,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 14.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.16303448304871704,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 13.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.16186513842436168,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 12.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.1607363219533038,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 11.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.15964688186103015,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 10.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.1585957404169131,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 9.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.15758189019178176,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 8.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.15660439063995746,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 7.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.15566236498200103,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 6.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.1547549973669787,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 5.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.15388153029537172,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 4.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.15304126228585763,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 3.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.15223354577111375,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 2.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.1514577852095521,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 1.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.1507134354015195,
+      "conflicts": []
+    },
+    {
+      "phase": "rotate",
+      "angle_deg": 0.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.15,
+      "conflicts": []
+    },
+    {
+      "phase": "lower",
+      "angle_deg": 0.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.125,
+      "conflicts": []
+    },
+    {
+      "phase": "lower",
+      "angle_deg": 0.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.1,
+      "conflicts": []
+    },
+    {
+      "phase": "lower",
+      "angle_deg": 0.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.075,
+      "conflicts": []
+    },
+    {
+      "phase": "lower",
+      "angle_deg": 0.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.05,
+      "conflicts": []
+    },
+    {
+      "phase": "lower",
+      "angle_deg": 0.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.024999999999999994,
+      "conflicts": []
+    },
+    {
+      "phase": "lower",
+      "angle_deg": 0.0,
+      "dx_mm": 0.02,
+      "dz_mm": 0.0,
+      "conflicts": []
+    },
+    {
+      "phase": "seat",
+      "angle_deg": 0.0,
+      "dx_mm": 0.015,
+      "dz_mm": 0.0,
+      "conflicts": []
+    },
+    {
+      "phase": "seat",
+      "angle_deg": 0.0,
+      "dx_mm": 0.01,
+      "dz_mm": 0.0,
+      "conflicts": []
+    },
+    {
+      "phase": "seat",
+      "angle_deg": 0.0,
+      "dx_mm": 0.005000000000000001,
+      "dz_mm": 0.0,
+      "conflicts": []
+    },
+    {
+      "phase": "seat",
+      "angle_deg": 0.0,
+      "dx_mm": 0.0,
+      "dz_mm": 0.0,
+      "conflicts": []
+    }
+  ],
+  "path_conflict_pose_count": 0,
+  "limits": [
+    "Sampled path only, not continuous swept-volume proof; alternative paths not excluded by failure",
+    "Battery is an envelope with unresolved exact delivery, wiring, expansion and power/protection qualification",
+    "No FDM tolerance/strength or RF qualification; current canonical CAD remains unchanged"
+  ],
+  "source_sha256": {
+    "mechanical/build_robiton_hook_candidate.py": "258b198315315f496f4c4e73908204ab1cc69db890b2d02525c3edf09c99dc52",
+    "mechanical/pwm-draft/artifact-manifest.json": "ea9402769b56ef5b58a3b93658554f970c08ad4e45b4a1bb555c7e9e3723c139",
+    "mechanical/side-fastener-study/artifact-manifest.json": "d2496ce92b9d32ed427164fc387d4437e0a5418461dd692c5d76795eecd873fd",
+    "mechanical/five-screw-case-study/artifact-manifest.json": "5773ee25e4896186664e29e41976d1767212334608d5e192ed6a8948292ec454",
+    "mechanical/right-hook-study/artifact-manifest.json": "b01870808f63ea7a4e25d1ab5d24230ec92b052e4d760e2fdb4021d60ccc5a9c"
+  },
+  "artifact_sha256": {
+    "mechanical/robiton-hook-candidate/robiton-hook-candidate.FCStd": "d7730048c314d2dc0d617df941648885fba56e69f140f3722e91be2336a8df8c"
+  }
+}

@@ -1,0 +1,291 @@
+{
+  "date": "2026-10-21",
+  "kicad_cli": "10.0.7",
+  "standalone_reference_project": true,
+  "integrated_in_rev_c": true,
+  "hardware_tested": false,
+  "design_ready": false,
+  "files": {
+    "docs/datasheets/bq24074.pdf": {
+      "bytes": 3739103,
+      "sha256": "4fe4e4f9855501f83b400c6932e3098439e51c50539e40dc45b44a8d509e8db1"
+    },
+    "docs/datasheets/ck-pcm12smtr.pdf": {
+      "bytes": 324372,
+      "sha256": "1c2ca483dd7a2399181d55c75a0352ecf0e76f002516d1d6ecd5e5bdaa26ed69"
+    },
+    "docs/datasheets/gct-usb4500-drawing.pdf": {
+      "bytes": 155793,
+      "sha256": "5bb1cce99b10718bb005201edfdf6c8a480ccbbbddf9bec69d4a5a3ed18143e9"
+    },
+    "docs/datasheets/lm4040-n.pdf": {
+      "bytes": 1980953,
+      "sha256": "c06c6337438bd950ee514ddd863070ab505f5d90e2dabf9ffc4c4a0843058ff6"
+    },
+    "docs/datasheets/murata-grm188r71c104ka01.pdf": {
+      "bytes": 554919,
+      "sha256": "7d29426aa6fc1a42a774799703f6862f65b37c18ca7bd7420a03ae923c448d7b"
+    },
+    "docs/datasheets/murata-grm188r71c105ka12.pdf": {
+      "bytes": 547518,
+      "sha256": "1996f0056211c611e5b55c6349836863c4cbd42a475de4243bdf141f744896d5"
+    },
+    "docs/datasheets/murata-grm188r71h103ka01.pdf": {
+      "bytes": 870448,
+      "sha256": "f164fbe0a83fd244a413bda28141ba1f5b1bb5234b750e24b2268534cb634878"
+    },
+    "docs/datasheets/murata-grm21br61a106ke19.pdf": {
+      "bytes": 809118,
+      "sha256": "68b0c14fc7f366501a9ea328df9aa6b23fdff5c8cbb8b525fe07663bd6f82c6b"
+    },
+    "docs/datasheets/murata-grm21br61e106ka73-approval.pdf": {
+      "bytes": 1990251,
+      "sha256": "230139e352266243a7075d09e68fc2cc4eab110c66618349a327ee7401f4e3ea"
+    },
+    "docs/datasheets/murata-grm21br61e106ka73-curves.pdf": {
+      "bytes": 615854,
+      "sha256": "de13538cd83285ed28942abef146c81d5c274a56eb6f838146d866444a827ee7"
+    },
+    "docs/datasheets/murata-grm21br61e106ka73.pdf": {
+      "bytes": 824593,
+      "sha256": "ba0a001439a00745a2faef53cc83edc7676de18ed25b2e085690766dda4301fa"
+    },
+    "docs/datasheets/murata-grm21br71e475ka73.pdf": {
+      "bytes": 560198,
+      "sha256": "e28a2fc41e180c3105b7bf7a48386ff218ed20d02a03367d8c80a2fb34e3e435"
+    },
+    "docs/datasheets/semitec-jt.pdf": {
+      "bytes": 93650,
+      "sha256": "2dd2defe65c18d243da9f46a572148b1791eaddc7c181dd3528dbcd2e3258bc1"
+    },
+    "docs/datasheets/sn74lvc1g06.pdf": {
+      "bytes": 2771450,
+      "sha256": "44dbca33c92d677ed71f99c2d1a2eb28f12d6fdb512e13fdf485444a3a42b4a4"
+    },
+    "docs/datasheets/sn74lvc1g17.pdf": {
+      "bytes": 3015318,
+      "sha256": "c76fa723fac4502423967a1aa087dd669106b52b8de620c024b26e56f5d59309"
+    },
+    "docs/datasheets/tlv6710.pdf": {
+      "bytes": 733441,
+      "sha256": "f068d52942be7b00e5fb0f891f0cb022fdfe37c7971601334f7195ebe08e3600"
+    },
+    "docs/datasheets/tps3808.pdf": {
+      "bytes": 2046179,
+      "sha256": "74d889c0f68af88032f1633c26381817cc03e10d9fd3b4c177a044ad3ed86eed"
+    },
+    "docs/datasheets/tps63031.pdf": {
+      "bytes": 2101881,
+      "sha256": "7332b6b39605281419571ff4564e6bda5217dbaa2458b77b130bb81956d20a54"
+    },
+    "docs/datasheets/yageo-rc-series.pdf": {
+      "bytes": 1022976,
+      "sha256": "099eba204158f0f86e81ff723f4d0f1bf82eaf73548943fb9dea9a21ef9ddff1"
+    },
+    "docs/research/sources/chipdip-bluetooth-controls.json": {
+      "bytes": 1924,
+      "sha256": "22928824766844e7e619d31dfd28eaaabf45881d1e3a8be27590771510fd44f1"
+    },
+    "docs/research/sources/chipdip-capacitors.json": {
+      "bytes": 8093,
+      "sha256": "fefe04105826a857af00ef6975a0e0c3031b3bd120cce0756a33200fff044e81"
+    },
+    "docs/research/sources/chipdip-resistors.json": {
+      "bytes": 7891,
+      "sha256": "9d50f33b0b137f636c0e687573882bf001b398c04dffd3543d96704280f376d8"
+    },
+    "docs/research/sources/chipdip-temperature-guard.json": {
+      "bytes": 2568,
+      "sha256": "efbd088ef7e16e4e762f8fe3af028df0da65f1eb89de45d041b87d82f2f2ccd3"
+    },
+    "docs/research/sources/mechanical-controls-offers.json": {
+      "bytes": 1667,
+      "sha256": "da4a498e187769b04a3488d61af6e593df151d19a6849c54fb05782503a74a28"
+    },
+    "hardware/blocks/temperature_guard/connectivity.json": {
+      "bytes": 9259,
+      "sha256": "c54d10169d448e75a818a3630d08658f6a554649be476ed1152bb042e240d7f2"
+    },
+    "hardware/blocks/temperature_guard/hyottoko-temperature-guard.kicad_sch": {
+      "bytes": 71129,
+      "sha256": "9da46adc781e3720dfca1548c1cfe84c1d0e8926c0ae06de0a44ee1f49b29f41"
+    },
+    "hardware/blocks/temperature_guard/libraries/Hyottoko.pretty/TI_DBV0005A.kicad_mod": {
+      "bytes": 1295,
+      "sha256": "ae164deca18d5d3eacd0a40a0e4681746746df3d7497262c009aa961479f01fa"
+    },
+    "hardware/blocks/temperature_guard/libraries/Hyottoko.pretty/TI_DBV0006A.kicad_mod": {
+      "bytes": 1412,
+      "sha256": "bd05df691b6fea8806a879b166f430166a53b84552e2f252ccfbd0fff2a14056"
+    },
+    "hardware/blocks/temperature_guard/libraries/Hyottoko.pretty/TI_DBZ0003A.kicad_mod": {
+      "bytes": 1058,
+      "sha256": "0a3ad2d95c755d395fbfe0fc3e55e09c9cf1d46a35725483702cdccae847146c"
+    },
+    "hardware/blocks/temperature_guard/libraries/Hyottoko.pretty/TI_DDC0006A.kicad_mod": {
+      "bytes": 1417,
+      "sha256": "66e8405be1e0a769ec7ad78761cdb74c760e26defb85fa4b4bc517e464b5b3c3"
+    },
+    "hardware/blocks/temperature_guard/libraries/Hyottoko.pretty/WirePads_1x02_P2mm_DRAFT.kicad_mod": {
+      "bytes": 397,
+      "sha256": "ee8247cde6ca03963e224a2d7d2ccdb7bd972557edaf78ac3cb2e290d6502f7d"
+    },
+    "hardware/blocks/temperature_guard/reports/guard-check.json": {
+      "bytes": 3936,
+      "sha256": "ab2ee1afee9054ae8f8715f3509c85181cf41c737793b4bc3a34ccc4ee48cc93"
+    },
+    "hardware/blocks/temperature_guard/reports/native-footprints.json": {
+      "bytes": 1920,
+      "sha256": "2a3cafd889bf92cb367b62377b4dc6d1058971d134a59434a485b2de3a940139"
+    },
+    "hardware/blocks/temperature_guard/reports/package-review.json": {
+      "bytes": 2561,
+      "sha256": "f46f4d8450bb51cb1dceb9c5ce5a5925bbc050e4907ab6ec6ec0ea2bff1b1ea5"
+    },
+    "hardware/blocks/temperature_guard/reports/temperature-guard.net": {
+      "bytes": 47573,
+      "sha256": "b559786f7fb2e71b6e1b66c1822c515867e30510b59d504a71ebdba10f613244"
+    },
+    "hardware/blocks/temperature_guard/reports/temperature-guard.pdf": {
+      "bytes": 165458,
+      "sha256": "fd22f6aacfeb8b1cb0c32221848499f17b08c62b14ea274ae0bef3b9bf3bfa81"
+    },
+    "hardware/reports/charging-temperature-budget.json": {
+      "bytes": 3747,
+      "sha256": "ab7ed0ba14e68a0a31e70d3524da492286cfa730b5ebb8ea461940c769aa2474"
+    },
+    "hardware/rev-c/bom-draft.csv": {
+      "bytes": 16588,
+      "sha256": "7448690b1b84b9a30b2151fe4ad5d19e6488aa9f440868b8b63b570d898fb210"
+    },
+    "hardware/rev-c/connectivity.json": {
+      "bytes": 41353,
+      "sha256": "1e41e2152401aa853205dbb489fb034a92bdc193359ad7e11487d03b4aa2d02a"
+    },
+    "hardware/rev-c/controller.kicad_sch": {
+      "bytes": 65308,
+      "sha256": "69f6be5d9bb61efa79e7d55176f1173c1be5efdcf7ee23d9f474f15352a2090f"
+    },
+    "hardware/rev-c/hyottoko-bt-rev-c.kicad_sch": {
+      "bytes": 3372,
+      "sha256": "49611d5bd2b3b6e203c683f58f0718bcad2a9f0e249f7927c8f1e4e30252654a"
+    },
+    "hardware/rev-c/libraries/Hyottoko.pretty/SW_CK_PCM12SMTR_DRAFT.kicad_mod": {
+      "bytes": 6415,
+      "sha256": "71fffc1e20f6855b6d1eaa3d4ba604b528965a6b0d48351e3f700d053c0d458f"
+    },
+    "hardware/rev-c/power.kicad_sch": {
+      "bytes": 88398,
+      "sha256": "54b0eaf08f975ddfdbc56ad4e486b612f5182ce66b66b5add370c89244dec087"
+    },
+    "hardware/rev-c/reports/charger-current-budget.json": {
+      "bytes": 2558,
+      "sha256": "ec854519ba63e4b966179b92db1ce9052c699d6792e6229814484e74c88b4fc3"
+    },
+    "hardware/rev-c/reports/connectivity-check.json": {
+      "bytes": 961,
+      "sha256": "ef3f6b37aebcb955fe3601397a8bfef61d348f9e684dbc10a9f81669cceed974"
+    },
+    "hardware/rev-c/reports/hyottoko-bt-rev-c.net": {
+      "bytes": 204416,
+      "sha256": "5f5cc0734eafadf3ae4ca6eb13c63ed9a13ee4aad5a170f3ed40eb9ecbc647d3"
+    },
+    "hardware/rev-c/reports/hyottoko-bt-rev-c.pdf": {
+      "bytes": 495261,
+      "sha256": "d5869e0cb44f95b581e6d7c20bd0b45e176d981a251a5290218f6e60caa3ed7a"
+    },
+    "hardware/rev-c/reports/power-capacitance-budget.json": {
+      "bytes": 3706,
+      "sha256": "81730152860103d2ee989f9ee8c950cc6348c0bb048ac117bef756cf8d90fd3c"
+    },
+    "hardware/rev-c/reports/power-switch-check.json": {
+      "bytes": 1703,
+      "sha256": "5eeeac68f623a604a0b6ef1893b19c9c1efd52d667434f3b69226b2edb033e10"
+    },
+    "hardware/rev-c/reports/selected-passives.json": {
+      "bytes": 5538,
+      "sha256": "6f4de1c7b58112d18907e68c04a7193ee6bf579f7e0bedfa78fc972b7511d9e3"
+    },
+    "hardware/rev-c/reports/usb-landpattern-check.json": {
+      "bytes": 1333,
+      "sha256": "5609e9e52f880a6eacd5bb1f06442db06053d7441fdfc4b712430d8e1133ce03"
+    },
+    "hardware/rev-c/storage_controls.kicad_sch": {
+      "bytes": 65889,
+      "sha256": "9dd531868a5c7d80706afdb341b6523f8f6bcb085c77b135bf7091818d36afe3"
+    },
+    "hardware/rev-c/temperature_guard.kicad_sch": {
+      "bytes": 69196,
+      "sha256": "b156707a96556a05b5b78b66b976c8060080ad8252a0080b64a61c24029cbd48"
+    },
+    "scripts/build_bluetooth_revision.py": {
+      "bytes": 19789,
+      "sha256": "49a6634da33fd883ef60a067883f53248b86029d10e2a8fb9bc3bf295b227935"
+    },
+    "scripts/build_temperature_guard.py": {
+      "bytes": 10852,
+      "sha256": "cdcbecaedee1476ea47c1b5084871e13d9697d78d9ebf023f9f6303bd085db05"
+    },
+    "scripts/build_ti_guard_footprints.py": {
+      "bytes": 2675,
+      "sha256": "252764b25bc6af038004b50bf9bb5cdf7ca90fea4a46c75f9c2a9c04f3893437"
+    },
+    "scripts/charger_current_budget.py": {
+      "bytes": 3757,
+      "sha256": "2354938f5e75d5c1e35f5dc7f0c47ed9a5a9d09cba2fac2b3c86516f8b2b0361"
+    },
+    "scripts/charging_temperature_budget.py": {
+      "bytes": 6141,
+      "sha256": "d65c6022f81fe82cff57213ab2f278afceb086d0d02eb0db35bd8104198d8fbf"
+    },
+    "scripts/check_guard_footprints.py": {
+      "bytes": 1812,
+      "sha256": "7b4a15116480b1662373c6f2bcf75129a3d0f5b2d2e53a4b77a04b70e688466d"
+    },
+    "scripts/check_power_switch.py": {
+      "bytes": 3451,
+      "sha256": "213b91df712eab1ce178edb1ee9286712ca9881d4f41bbc2d94bd21359ee8292"
+    },
+    "scripts/check_temperature_guard.py": {
+      "bytes": 9938,
+      "sha256": "0a8d09fceb23f2d1d0df6c5f5089a1c4ed7836d08885332474861f02133f941e"
+    },
+    "scripts/check_usb_footprint.py": {
+      "bytes": 4252,
+      "sha256": "12aa38eb547b725cb971ca3eee5b732487f5a9472d5af90620baeceb508a55ec"
+    },
+    "scripts/collect_guard_artifacts.py": {
+      "bytes": 3798,
+      "sha256": "c910ea2ccbcc45bc9680187f4a22fad2c5512bff156cb9018e4306c13f6cac04"
+    },
+    "scripts/native_schematic.py": {
+      "bytes": 4817,
+      "sha256": "fa1266df937de1f1a6c15a6f0b97c896416050a23c19e8a85b66b023045f8488"
+    },
+    "scripts/power_capacitance_budget.py": {
+      "bytes": 4573,
+      "sha256": "97991a9f2a975be9bac87d1b53278f9a016854b2c969b5d2e9a8cf68834b4d8e"
+    },
+    "scripts/review_selected_passives.py": {
+      "bytes": 2153,
+      "sha256": "58c8a94c3a4d1a0bd89a034d9fe62afc2ee1aceb0776f1c9ef6a70e084e276d7"
+    },
+    "scripts/schematic_connections.py": {
+      "bytes": 1423,
+      "sha256": "2c4aba06fa0ba6b24a45d3579e974dae6fbc08d4244aba9f7ed7e261c0f54564"
+    },
+    "scripts/selected_passives.py": {
+      "bytes": 1709,
+      "sha256": "926d9cb4d10f340264a901a4da9e1e714fc91b980ce5088286ea9b0d98a7beac"
+    },
+    "scripts/sexp.py": {
+      "bytes": 775,
+      "sha256": "65af3ba6be55c0935e78d74599aa0a1030a693c6cbd7e7c8c9192f04fffb6681"
+    },
+    "scripts/verify_connectivity.py": {
+      "bytes": 6064,
+      "sha256": "e37705acc7f66679bc3b68f58e6ef2d21b19cd3f0d228b0abd4ee56ced25d131"
+    }
+  },
+  "scope": "Exact MPN offers, manufacturer lands, native KiCad sources/netlists and static checks only; no assembly/startup or temperature tests"
+}

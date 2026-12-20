@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "reader": "KiCad 10.0.7 pcbnew",
+  "manufacturer_patterns_checked": 4,
+  "library_copies_checked": 2,
+  "footprints": [
+    {
+      "path": "hardware/blocks/temperature_guard/libraries/Hyottoko.pretty/TI_DDC0006A.kicad_mod",
+      "pads": 6,
+      "sha256": "66e8405be1e0a769ec7ad78761cdb74c760e26defb85fa4b4bc517e464b5b3c3"
+    },
+    {
+      "path": "hardware/rev-c/libraries/Hyottoko.pretty/TI_DDC0006A.kicad_mod",
+      "pads": 6,
+      "sha256": "66e8405be1e0a769ec7ad78761cdb74c760e26defb85fa4b4bc517e464b5b3c3"
+    },
+    {
+      "path": "hardware/blocks/temperature_guard/libraries/Hyottoko.pretty/TI_DBV0006A.kicad_mod",
+      "pads": 6,
+      "sha256": "bd05df691b6fea8806a879b166f430166a53b84552e2f252ccfbd0fff2a14056"
+    },
+    {
+      "path": "hardware/rev-c/libraries/Hyottoko.pretty/TI_DBV0006A.kicad_mod",
+      "pads": 6,
+      "sha256": "bd05df691b6fea8806a879b166f430166a53b84552e2f252ccfbd0fff2a14056"
+    },
+    {
+      "path": "hardware/blocks/temperature_guard/libraries/Hyottoko.pretty/TI_DBV0005A.kicad_mod",
+      "pads": 5,
+      "sha256": "ae164deca18d5d3eacd0a40a0e4681746746df3d7497262c009aa961479f01fa"
+    },
+    {
+      "path": "hardware/rev-c/libraries/Hyottoko.pretty/TI_DBV0005A.kicad_mod",
+      "pads": 5,
+      "sha256": "ae164deca18d5d3eacd0a40a0e4681746746df3d7497262c009aa961479f01fa"
+    },
+    {
+      "path": "hardware/blocks/temperature_guard/libraries/Hyottoko.pretty/TI_DBZ0003A.kicad_mod",
+      "pads": 3,
+      "sha256": "0a3ad2d95c755d395fbfe0fc3e55e09c9cf1d46a35725483702cdccae847146c"
+    },
+    {
+      "path": "hardware/rev-c/libraries/Hyottoko.pretty/TI_DBZ0003A.kicad_mod",
+      "pads": 3,
+      "sha256": "0a3ad2d95c755d395fbfe0fc3e55e09c9cf1d46a35725483702cdccae847146c"
+    }
+  ],
+  "scope": "Copper dimensions, pad numbering and native parser; no solder, stencil, 3D or complete mechanical qualification",
+  "design_ready": false
+}

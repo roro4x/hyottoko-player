@@ -1,0 +1,54 @@
+{
+  "retrieved_date": "2026-10-22",
+  "selected_fabricator": null,
+  "factory_exception_approved": false,
+  "rf_order_and_delivery_qualified": false,
+  "messages_or_orders_sent": false,
+  "gct": {
+    "url": "https://gct.co/connector/usb4500",
+    "page_status": "Active",
+    "drawing_current_download": "Failed403 for direct product request and web download link inaccessible; latest drawing not newly obtained",
+    "design_drawing_used": "docs/datasheets/gct-usb4500-drawing.pdf",
+    "used_drawing_revision": "A1 2023-05-31",
+    "drawing_sha256": "5bb1cce99b10718bb005201edfdf6c8a480ccbbbddf9bec69d4a5a3ed18143e9",
+    "smd_land_change_from_original": false
+  },
+  "aisler_public_response": {
+    "url": "https://community.aisler.net/t/mid-mount-usb-c-connector-requires-zero-copper-to-edge-clearance-manufacturable-despite-design-rule-violation/3889",
+    "date": "2024-04-09",
+    "author": "Thea",
+    "connector_discussed": "USB4505",
+    "supports_intentional_copper_at_edge_as_process_option": true,
+    "warns_about_copper_burrs": true,
+    "endorses_this_exact_usb4500_board": false,
+    "is_binding_order_approval": false
+  },
+  "aisler_current_rules": {
+    "url": "https://community.aisler.net/t/4-layer-35-m-enig-design-rules/3733",
+    "last_updated": "2025-07-07",
+    "applicable_board_thickness_mm": [
+      0.8,
+      1.6
+    ],
+    "ordinary_copper_to_edge_mm": 0.3,
+    "min_pth_slot_width_mm": 0.7,
+    "min_pth_slot_annular_ring_mm": 0.3,
+    "tented_vias_supported": false,
+    "our_slot_width_mm": 0.6,
+    "our_slot_nominal_ring_mm": 0.2,
+    "full_current_board_meets_these_rules": false,
+    "their_stackup_applied_to_our_board": false,
+    "other_review_required": [
+      "Current35um copper on all layers differs from ourJLC reference stack",
+      "Solder mask/via process, layer thickness tolerances, shipping and order feasibility not qualified"
+    ]
+  },
+  "kicad_rule_semantics": {
+    "url": "https://docs.kicad.org/10.0/de/pcbnew/pcbnew.html",
+    "negative_edge_clearance_explicitly_allows_overlap": true,
+    "nominal_physical_edge_gap_mm": 0,
+    "native_engine_touch_allowance_mm": -1e-06,
+    "allowance_is_physical_manufacturing_tolerance": false,
+    "independent_nominal_pad_geometry_and_outside_area_audited": true
+  }
+}

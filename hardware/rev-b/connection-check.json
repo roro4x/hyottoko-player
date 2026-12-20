@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "scope": "Hierarchical native netlist and all source-block pin contracts, NOT fabrication readiness",
+  "pin_contracts_checked": 378,
+  "connected_pins": 351,
+  "intended_nc_pins": 27,
+  "gpio_assignments_checked": 23,
+  "mcu_pin_identities": 61,
+  "erc_errors": 0,
+  "erc_warnings": 0,
+  "warnings": "Jack still absent; ERC silence after TVS connection does not prove headphone interface complete",
+  "missing_footprints": [
+    "J2",
+    "SW1",
+    "SW3",
+    "SW4",
+    "SW5",
+    "SW6",
+    "SW7"
+  ],
+  "netlist_sha256": "54c54e3138c30c6a2e63c4d9efc88930d72556417a1353a121c6f489b59e95f4",
+  "design_ready": false,
+  "release_gates": [
+    "Exact MPNs and RF procurement",
+    "Jack/ESD/power protection and battery qualification",
+    "Footprint completion and PCB routing",
+    "Firmware integration and board tests",
+    "Fully enclosed 4.9mm FDM case"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "status": "FIXED_PWM_NATIVE_GRAPH_AND_SCHEMATIC_PARITY_PASS",
+  "design_ready": false,
+  "print_ready": false,
+  "footprints": 96,
+  "complete_nets": 55,
+  "active_physical_pads": 310,
+  "numbered_pad_net_matches": 336,
+  "unnetted_mechanical_pads": 2,
+  "tracks_vias": 1209,
+  "linked_instance_paths": 96,
+  "native_schematic_parity_issues": 0,
+  "drc_errors": 0,
+  "drc_warnings": 2,
+  "erc_violations": 0,
+  "GUI_update_roundtrip_qualified": false,
+  "limits": [
+    "No manufacture release: USB edge-copper process, battery, power, RF and mechanics remain open",
+    "Native CLI parity plus UUID/netlist comparisons do not demonstrate all GUI update workflows"
+  ],
+  "source_sha256": {
+    "scripts/check_pwm_hardware_draft.py": "e07e958cff0525bf0f1e0b7d96137cc2aa759996bb0bb11d33aad003d35493c0",
+    "hardware/pwm-draft/variant-input.json": "99997dea92b1af8fcc97ae6ab314f451374a4a63d6ef69d1a70e8975211dc680",
+    "hardware/pwm-draft/hyottoko-player-draft.net": "fe32a6828c2b8a4f98464db60840877af70f9fcab9af06862d121173d71ee795",
+    "hardware/pwm-draft/hyottoko-player-draft.kicad_pcb": "6402c6bce34fc3ab98f042875eddae2a6dea318d98a01485e708d98a74271ae9",
+    "hardware/pwm-draft/drc-schematic-parity.json": "13160c78d56c854d6c58983771fee975a8975a4b412185cbddff6e3c139388e7",
+    "hardware/pwm-draft/erc.json": "a1d2ca4dc3494a2943204daa0e1ffc605bace6039ed2699d85a06f6db748acf3",
+    "scripts/check_integrated_kicad_draft.py": "dc0f4bd9cbc576afaeab9dae21446b8653f358b5c0e4b3a2575fcd284497f739"
+  },
+  "only_electrical_net_change": {
+    "('U3', '7')": [
+      "GND",
+      "VSYS"
+    ]
+  },
+  "C5_xy_mm": [
+    26.5,
+    31.8
+  ],
+  "forced_PWM_native_connection": true
+}

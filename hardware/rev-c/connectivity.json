@@ -1,0 +1,1426 @@
+[
+  {
+    "reference": "J1",
+    "value": "USB-C / USB4500-03-0-A",
+    "library_id": "Hyottoko:USB_C_GCT_USB4500",
+    "mpn": "USB4500-03-0-A",
+    "footprint": "Hyottoko:USB_C_GCT_USB4500_16P_MidMount_DRAFT",
+    "sheet": "power",
+    "qualification": "Zener qty1 1409RUB 4-6weeks checked 2026-10-21; DRAFT footprint; cutout, current drawing correlation and assembly open",
+    "pins": {
+      "A1": "GND",
+      "A4": "VBUS",
+      "A5": "CC1",
+      "A6": null,
+      "A7": null,
+      "A8": null,
+      "A9": "VBUS",
+      "A12": "GND",
+      "B1": "GND",
+      "B4": "VBUS",
+      "B5": "CC2",
+      "B6": null,
+      "B7": null,
+      "B8": null,
+      "B9": "VBUS",
+      "B12": "GND",
+      "SH": "GND"
+    }
+  },
+  {
+    "reference": "R1",
+    "value": "5.1k 1%",
+    "library_id": "Device:R",
+    "mpn": "RC0603FR-075K1L",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "power",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9002075741 checked 2026-10-21; MOQ 1; physical qualification open",
+    "pins": {
+      "1": "CC1",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "R2",
+    "value": "5.1k 1%",
+    "library_id": "Device:R",
+    "mpn": "RC0603FR-075K1L",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "power",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9002075741 checked 2026-10-21; MOQ 1; physical qualification open",
+    "pins": {
+      "1": "CC2",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "C1",
+    "value": "4.7u 25V X7R",
+    "library_id": "Device:C",
+    "mpn": "GRM21BR71E475KA73L",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "sheet": "power",
+    "qualification": "Murata X7R 10%; manufacturer dimensions reviewed; startup/effective capacitance untested; ChipDip 8048835643 checked 2026-10-21; MOQ 1; physical qualification open",
+    "pins": {
+      "1": "VBUS",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "U2",
+    "value": "BQ24074RGTR",
+    "library_id": "Battery_Management:BQ24074RGT",
+    "mpn": "BQ24074RGTR",
+    "footprint": "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm",
+    "sheet": "power",
+    "qualification": "Independent temperature guard controls CE; TS bias R31 is not a sensor. Startup, timing and thermal coupling untested",
+    "pins": {
+      "1": "CHG_TS_BIAS",
+      "2": "VBAT_PROTECTED",
+      "3": "VBAT_PROTECTED",
+      "4": "CHG_DISABLE",
+      "5": "GND",
+      "6": "USB_ILIM_MODE",
+      "7": "USB_PGOOD_N",
+      "8": "GND",
+      "9": "CHARGE_N",
+      "10": "VSYS",
+      "11": "VSYS",
+      "12": "CHG_ILIM",
+      "13": "VBUS",
+      "14": null,
+      "15": null,
+      "16": "CHG_ISET",
+      "17": "GND"
+    }
+  },
+  {
+    "reference": "R3",
+    "value": "8.66k 1%",
+    "library_id": "Device:R",
+    "mpn": "RC0603FR-078K66L",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "power",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 8001904964 checked 2026-10-21; MOQ 1; physical qualification open",
+    "pins": {
+      "1": "CHG_ISET",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "R4",
+    "value": "1.18k 1%",
+    "library_id": "Device:R",
+    "mpn": "RC0603FR-071K18L",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "power",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 8004162073 checked 2026-10-21; MOQ 1; physical qualification open",
+    "pins": {
+      "1": "CHG_ILIM",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "R5",
+    "value": "100k 1%",
+    "library_id": "Device:R",
+    "mpn": "RC0603FR-07100KL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "power",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000632023 checked 2026-10-21; MOQ 10; physical qualification open",
+    "pins": {
+      "1": "USB_ILIM_MODE",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "C2",
+    "value": "10u 10V X5R",
+    "library_id": "Device:C",
+    "mpn": "GRM21BR61A106KE19L",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "sheet": "power",
+    "qualification": "Murata X5R 10%; DC-bias reviewed, local parallel bulk required; startup/layout untested; ChipDip 579851680 checked 2026-10-21; MOQ 5; physical qualification open",
+    "pins": {
+      "1": "VBAT_PROTECTED",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "C3",
+    "value": "10u 10V X5R",
+    "library_id": "Device:C",
+    "mpn": "GRM21BR61A106KE19L",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "sheet": "power",
+    "qualification": "Murata X5R 10%; DC-bias reviewed, local parallel bulk required; startup/layout untested; ChipDip 579851680 checked 2026-10-21; MOQ 5; physical qualification open",
+    "pins": {
+      "1": "VSYS",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "J2",
+    "value": "BATT INPUT / JST ACH",
+    "library_id": "Hyottoko:Battery_JST_ACH_2Pin",
+    "mpn": "BM02B-ACHSS-GAN-ETF(LF)(SN)",
+    "footprint": "Connector_JST:JST_ACH_BM02B-ACHSS-GAN-ETF_1x02-1MP_P1.20mm_Vertical",
+    "sheet": "power",
+    "qualification": "ChipDip 8075654448 qty1 240RUB checked 2026-10-22; JST ACH 1.4mm nominal mated; protected pack BT1 and harness geometry/OD/crimp unqualified",
+    "pins": {
+      "1": "VBAT_PROTECTED",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "SW1",
+    "value": "POWER / PCM12SMTR",
+    "library_id": "Switch:SW_SPDT",
+    "mpn": "PCM12SMTR",
+    "footprint": "Hyottoko:SW_CK_PCM12SMTR_DRAFT",
+    "sheet": "power",
+    "qualification": "Zener qty1 232RUB 4-6weeks checked 2026-10-21; native footprint versus C&K 2022 drawing reviewed; low-current/actuator/assembly untested",
+    "pins": {
+      "1": "REG_EN_ON",
+      "2": "REG_EN",
+      "3": "GND"
+    }
+  },
+  {
+    "reference": "R6",
+    "value": "100k 1%",
+    "library_id": "Device:R",
+    "mpn": "RC0603FR-07100KL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "power",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000632023 checked 2026-10-21; MOQ 10; physical qualification open",
+    "pins": {
+      "1": "REG_EN",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "U3",
+    "value": "TPS63031DSKR",
+    "library_id": "Regulator_Switching:TPS63031DSK",
+    "mpn": "TPS63031DSKR",
+    "footprint": "Package_SON:WSON-10-1EP_2.5x2.5mm_P0.5mm_EP1.2x2mm",
+    "sheet": "power",
+    "qualification": "candidate",
+    "pins": {
+      "1": "+3V3",
+      "2": "SW_L2",
+      "3": "GND",
+      "4": "SW_L1",
+      "5": "VSYS",
+      "6": "REG_EN",
+      "7": "GND",
+      "8": "REG_VINA",
+      "9": "GND",
+      "10": "+3V3",
+      "11": "GND"
+    }
+  },
+  {
+    "reference": "R7",
+    "value": "0R",
+    "library_id": "Device:R",
+    "mpn": "RC0603JR-070RL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "power",
+    "qualification": "Yageo RC0603 jumper <50mOhm, rated 1A; no percent tolerance claim; ChipDip 9000152357 checked 2026-10-21; MOQ 10; physical qualification open",
+    "pins": {
+      "1": "VSYS",
+      "2": "REG_VINA"
+    }
+  },
+  {
+    "reference": "L1",
+    "value": "1.5uH LPS3015-152MRC",
+    "library_id": "Device:L",
+    "mpn": "LPS3015-152MRC",
+    "footprint": "Hyottoko:L_Coilcraft_LPS3015",
+    "sheet": "power",
+    "qualification": "CANDIDATE: manufacturer land pattern; sourcing documented; layout/thermal review pending",
+    "pins": {
+      "1": "SW_L1",
+      "2": "SW_L2"
+    }
+  },
+  {
+    "reference": "C4",
+    "value": "10u 10V X5R",
+    "library_id": "Device:C",
+    "mpn": "GRM21BR61A106KE19L",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "sheet": "power",
+    "qualification": "Murata X5R 10%; DC-bias reviewed, local parallel bulk required; startup/layout untested; ChipDip 579851680 checked 2026-10-21; MOQ 5; physical qualification open",
+    "pins": {
+      "1": "VSYS",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "C5",
+    "value": "100n 16V X7R",
+    "library_id": "Device:C",
+    "mpn": "GRM188R71C104KA01D",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "sheet": "power",
+    "qualification": "Murata X7R 10%; lifecycle/effective capacitance qualification open; ChipDip 9000121487 checked 2026-10-21; MOQ 5; physical qualification open",
+    "pins": {
+      "1": "REG_VINA",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "C6",
+    "value": "10u 10V X5R",
+    "library_id": "Device:C",
+    "mpn": "GRM21BR61A106KE19L",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "sheet": "power",
+    "qualification": "Murata X5R 10%; DC-bias reviewed, local parallel bulk required; startup/layout untested; ChipDip 579851680 checked 2026-10-21; MOQ 5; physical qualification open",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "C7",
+    "value": "10u 10V X5R",
+    "library_id": "Device:C",
+    "mpn": "GRM21BR61A106KE19L",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "sheet": "power",
+    "qualification": "Murata X5R 10%; DC-bias reviewed, local parallel bulk required; startup/layout untested; ChipDip 579851680 checked 2026-10-21; MOQ 5; physical qualification open",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "#FLG01",
+    "value": "PWR_FLAG",
+    "library_id": "power:PWR_FLAG",
+    "mpn": "",
+    "footprint": "",
+    "sheet": "power",
+    "qualification": "candidate",
+    "pins": {
+      "1": "VBUS"
+    }
+  },
+  {
+    "reference": "#FLG02",
+    "value": "PWR_FLAG",
+    "library_id": "power:PWR_FLAG",
+    "mpn": "",
+    "footprint": "",
+    "sheet": "power",
+    "qualification": "candidate",
+    "pins": {
+      "1": "GND"
+    }
+  },
+  {
+    "reference": "#FLG03",
+    "value": "PWR_FLAG",
+    "library_id": "power:PWR_FLAG",
+    "mpn": "",
+    "footprint": "",
+    "sheet": "power",
+    "qualification": "candidate",
+    "pins": {
+      "1": "REG_VINA"
+    }
+  },
+  {
+    "reference": "U1",
+    "value": "ESP32-MINI-1-N4",
+    "library_id": "Espressif:ESP32-MINI-1",
+    "mpn": "ESP32-MINI-1-N4",
+    "footprint": "Hyottoko:ESP32-MINI-1",
+    "sheet": "controller",
+    "qualification": "candidate",
+    "pins": {
+      "1": "GND",
+      "30": "SD_SCK_MCU",
+      "31": "SD_MOSI_MCU",
+      "42": "GND",
+      "47": "GND",
+      "38": "GND",
+      "39": "GND",
+      "40": "GND",
+      "41": "GND",
+      "43": "GND",
+      "44": "GND",
+      "45": "GND",
+      "46": "GND",
+      "48": "GND",
+      "49": "GND",
+      "50": "GND",
+      "51": "GND",
+      "52": "GND",
+      "53": "GND",
+      "54": "GND",
+      "55": "GND",
+      "2": "GND",
+      "3": "+3V3",
+      "4": "USB_PGOOD_N",
+      "5": null,
+      "6": null,
+      "7": "BAT_ADC",
+      "8": "ESP_EN",
+      "9": "SD_DETECT_N",
+      "10": "CHARGE_N",
+      "11": "KEY_VOL_DOWN_N",
+      "12": "KEY_VOL_UP_N",
+      "13": "KEY_PREV_N",
+      "14": "KEY_NEXT_N",
+      "15": "KEY_PLAY_N",
+      "16": null,
+      "17": null,
+      "18": null,
+      "19": null,
+      "20": null,
+      "21": "ESP_BOOT_N",
+      "22": "BAT_SENSE_EN",
+      "23": null,
+      "24": null,
+      "25": null,
+      "26": null,
+      "27": "GND",
+      "28": null,
+      "29": null,
+      "32": "SD_MISO",
+      "33": "LED_STATUS",
+      "34": "SD_CS",
+      "35": "UART_RX",
+      "36": "UART_TX",
+      "37": null
+    }
+  },
+  {
+    "reference": "C8",
+    "value": "10u 10V X5R",
+    "library_id": "Device:C",
+    "mpn": "GRM21BR61A106KE19L",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "sheet": "controller",
+    "qualification": "Murata X5R 10%; DC-bias reviewed, local parallel bulk required; startup/layout untested; ChipDip 579851680 checked 2026-10-21; MOQ 5; physical qualification open",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "C9",
+    "value": "100n 16V X7R",
+    "library_id": "Device:C",
+    "mpn": "GRM188R71C104KA01D",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "sheet": "controller",
+    "qualification": "Murata X7R 10%; lifecycle/effective capacitance qualification open; ChipDip 9000121487 checked 2026-10-21; MOQ 5; physical qualification open",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "R8",
+    "value": "10k 1%",
+    "library_id": "Device:R",
+    "mpn": "RC0603FR-0710KL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "controller",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open",
+    "pins": {
+      "1": "+3V3",
+      "2": "ESP_EN"
+    }
+  },
+  {
+    "reference": "C10",
+    "value": "1u 16V X7R",
+    "library_id": "Device:C",
+    "mpn": "GRM188R71C105KA12D",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "sheet": "controller",
+    "qualification": "Murata X7R 10%; manufacturer dimensions reviewed; startup/effective capacitance untested; ChipDip 9000122510 checked 2026-10-21; MOQ 5; physical qualification open",
+    "pins": {
+      "1": "ESP_EN",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "R9",
+    "value": "10k 1%",
+    "library_id": "Device:R",
+    "mpn": "RC0603FR-0710KL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "controller",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open",
+    "pins": {
+      "1": "+3V3",
+      "2": "ESP_BOOT_N"
+    }
+  },
+  {
+    "reference": "J3",
+    "value": "3.3V UART JIG / NO VBUS",
+    "library_id": "Hyottoko:UART_Pogo_6",
+    "mpn": "",
+    "footprint": "Hyottoko:UART_Pogo_1x06_P2mm",
+    "sheet": "controller",
+    "qualification": "Non-fitted 3.3V UART test lands; jig and placement open",
+    "pins": {
+      "1": "GND",
+      "2": "+3V3",
+      "3": "UART_RX",
+      "4": "UART_TX",
+      "5": "ESP_EN",
+      "6": "ESP_BOOT_N"
+    }
+  },
+  {
+    "reference": "R10",
+    "value": "10k 1%",
+    "library_id": "Device:R",
+    "mpn": "RC0603FR-0710KL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "controller",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open",
+    "pins": {
+      "1": "+3V3",
+      "2": "CHARGE_N"
+    }
+  },
+  {
+    "reference": "R11",
+    "value": "10k 1%",
+    "library_id": "Device:R",
+    "mpn": "RC0603FR-0710KL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "controller",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open",
+    "pins": {
+      "1": "+3V3",
+      "2": "USB_PGOOD_N"
+    }
+  },
+  {
+    "reference": "Q1",
+    "value": "BSS84,215",
+    "library_id": "Transistor_FET:BSS84",
+    "mpn": "BSS84,215",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "sheet": "controller",
+    "qualification": "candidate",
+    "pins": {
+      "1": "SENSE_GATE",
+      "2": "VBAT_PROTECTED",
+      "3": "VBAT_SENSE_SW"
+    }
+  },
+  {
+    "reference": "Q2",
+    "value": "2N7002,215",
+    "library_id": "Transistor_FET:2N7002",
+    "mpn": "2N7002,215",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "sheet": "controller",
+    "qualification": "candidate",
+    "pins": {
+      "1": "BAT_SENSE_EN",
+      "2": "GND",
+      "3": "SENSE_GATE"
+    }
+  },
+  {
+    "reference": "R26",
+    "value": "1M 1%",
+    "library_id": "Device:R",
+    "mpn": "RC0603FR-071ML",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "controller",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000348749 checked 2026-10-21; MOQ 10; physical qualification open",
+    "pins": {
+      "1": "VBAT_PROTECTED",
+      "2": "SENSE_GATE"
+    }
+  },
+  {
+    "reference": "R27",
+    "value": "100k 1%",
+    "library_id": "Device:R",
+    "mpn": "RC0603FR-07100KL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "controller",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000632023 checked 2026-10-21; MOQ 10; physical qualification open",
+    "pins": {
+      "1": "BAT_SENSE_EN",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "R28",
+    "value": "100k 1%",
+    "library_id": "Device:R",
+    "mpn": "RC0603FR-07100KL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "controller",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000632023 checked 2026-10-21; MOQ 10; physical qualification open",
+    "pins": {
+      "1": "VBAT_SENSE_SW",
+      "2": "BAT_ADC"
+    }
+  },
+  {
+    "reference": "R29",
+    "value": "100k 1%",
+    "library_id": "Device:R",
+    "mpn": "RC0603FR-07100KL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "controller",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000632023 checked 2026-10-21; MOQ 10; physical qualification open",
+    "pins": {
+      "1": "BAT_ADC",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "C18",
+    "value": "100n 16V X7R",
+    "library_id": "Device:C",
+    "mpn": "GRM188R71C104KA01D",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "sheet": "controller",
+    "qualification": "Murata X7R 10%; lifecycle/effective capacitance qualification open; ChipDip 9000121487 checked 2026-10-21; MOQ 5; physical qualification open",
+    "pins": {
+      "1": "BAT_ADC",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "J5",
+    "value": "DM3D-SF",
+    "library_id": "Hyottoko:DM3D_SF",
+    "mpn": "DM3D-SF",
+    "footprint": "Connector_Card:microSD_HC_Hirose_DM3D-SF",
+    "sheet": "storage_controls",
+    "qualification": "pin map reviewed; procurement and geometry qualification pending",
+    "pins": {
+      "1": "SD_DAT2",
+      "2": "SD_CS",
+      "3": "SD_MOSI",
+      "4": "+3V3",
+      "5": "SD_SCK",
+      "6": "GND",
+      "7": "SD_MISO",
+      "8": "SD_DAT1",
+      "SH": "GND",
+      "9": "SD_DETECT_N",
+      "10": "GND"
+    }
+  },
+  {
+    "reference": "R12",
+    "value": "22R",
+    "library_id": "Device:R",
+    "mpn": "RC0603FR-0722RL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000365451 checked 2026-10-21; MOQ 1; physical qualification open",
+    "pins": {
+      "1": "SD_SCK_MCU",
+      "2": "SD_SCK"
+    }
+  },
+  {
+    "reference": "R13",
+    "value": "22R",
+    "library_id": "Device:R",
+    "mpn": "RC0603FR-0722RL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000365451 checked 2026-10-21; MOQ 1; physical qualification open",
+    "pins": {
+      "1": "SD_MOSI_MCU",
+      "2": "SD_MOSI"
+    }
+  },
+  {
+    "reference": "C11",
+    "value": "10u 10V X5R",
+    "library_id": "Device:C",
+    "mpn": "GRM21BR61A106KE19L",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "sheet": "storage_controls",
+    "qualification": "Murata X5R 10%; DC-bias reviewed, local parallel bulk required; startup/layout untested; ChipDip 579851680 checked 2026-10-21; MOQ 5; physical qualification open",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "C12",
+    "value": "100n 16V X7R",
+    "library_id": "Device:C",
+    "mpn": "GRM188R71C104KA01D",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "Murata X7R 10%; lifecycle/effective capacitance qualification open; ChipDip 9000121487 checked 2026-10-21; MOQ 5; physical qualification open",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "R25",
+    "value": "10k 1%",
+    "library_id": "Device:R",
+    "mpn": "RC0603FR-0710KL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open",
+    "pins": {
+      "1": "+3V3",
+      "2": "SD_MOSI"
+    }
+  },
+  {
+    "reference": "R14",
+    "value": "10k 1%",
+    "library_id": "Device:R",
+    "mpn": "RC0603FR-0710KL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open",
+    "pins": {
+      "1": "+3V3",
+      "2": "SD_CS"
+    }
+  },
+  {
+    "reference": "R15",
+    "value": "10k 1%",
+    "library_id": "Device:R",
+    "mpn": "RC0603FR-0710KL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open",
+    "pins": {
+      "1": "+3V3",
+      "2": "SD_MISO"
+    }
+  },
+  {
+    "reference": "R16",
+    "value": "10k 1%",
+    "library_id": "Device:R",
+    "mpn": "RC0603FR-0710KL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open",
+    "pins": {
+      "1": "+3V3",
+      "2": "SD_DAT1"
+    }
+  },
+  {
+    "reference": "R17",
+    "value": "10k 1%",
+    "library_id": "Device:R",
+    "mpn": "RC0603FR-0710KL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open",
+    "pins": {
+      "1": "+3V3",
+      "2": "SD_DAT2"
+    }
+  },
+  {
+    "reference": "R18",
+    "value": "10k 1%",
+    "library_id": "Device:R",
+    "mpn": "RC0603FR-0710KL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open",
+    "pins": {
+      "1": "+3V3",
+      "2": "SD_DETECT_N"
+    }
+  },
+  {
+    "reference": "SW3",
+    "value": "PREV / PTS841 GKP",
+    "library_id": "Hyottoko:PTS841_GKP",
+    "mpn": "PTS841 GKP SMTR LFS",
+    "footprint": "Hyottoko:SW_CK_PTS841_GKP_DRAFT",
+    "sheet": "storage_controls",
+    "qualification": "CANDIDATE: ChipDip qty1 supplier order; land/pairs reviewed; actuator, low-current operation and mechanics open",
+    "pins": {
+      "1": "KEY_PREV_N",
+      "2": "KEY_PREV_N",
+      "3": "GND",
+      "4": "GND"
+    }
+  },
+  {
+    "reference": "R19",
+    "value": "10k 1%",
+    "library_id": "Device:R",
+    "mpn": "RC0603FR-0710KL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open",
+    "pins": {
+      "1": "+3V3",
+      "2": "KEY_PREV_N"
+    }
+  },
+  {
+    "reference": "C13",
+    "value": "10n 50V X7R",
+    "library_id": "Device:C",
+    "mpn": "GRM188R71H103KA01D",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "Murata X7R 10%; phase-out noted, prototype stock offer documented; physical qualification open; ChipDip 238964796 checked 2026-10-21; MOQ 5; physical qualification open",
+    "pins": {
+      "1": "KEY_PREV_N",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "SW4",
+    "value": "NEXT / PTS841 GKP",
+    "library_id": "Hyottoko:PTS841_GKP",
+    "mpn": "PTS841 GKP SMTR LFS",
+    "footprint": "Hyottoko:SW_CK_PTS841_GKP_DRAFT",
+    "sheet": "storage_controls",
+    "qualification": "CANDIDATE: ChipDip qty1 supplier order; land/pairs reviewed; actuator, low-current operation and mechanics open",
+    "pins": {
+      "1": "KEY_NEXT_N",
+      "2": "KEY_NEXT_N",
+      "3": "GND",
+      "4": "GND"
+    }
+  },
+  {
+    "reference": "R20",
+    "value": "10k 1%",
+    "library_id": "Device:R",
+    "mpn": "RC0603FR-0710KL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open",
+    "pins": {
+      "1": "+3V3",
+      "2": "KEY_NEXT_N"
+    }
+  },
+  {
+    "reference": "C14",
+    "value": "10n 50V X7R",
+    "library_id": "Device:C",
+    "mpn": "GRM188R71H103KA01D",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "Murata X7R 10%; phase-out noted, prototype stock offer documented; physical qualification open; ChipDip 238964796 checked 2026-10-21; MOQ 5; physical qualification open",
+    "pins": {
+      "1": "KEY_NEXT_N",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "SW5",
+    "value": "PLAY / PAIR / PTS841 GKP",
+    "library_id": "Hyottoko:PTS841_GKP",
+    "mpn": "PTS841 GKP SMTR LFS",
+    "footprint": "Hyottoko:SW_CK_PTS841_GKP_DRAFT",
+    "sheet": "storage_controls",
+    "qualification": "CANDIDATE: ChipDip qty1 supplier order; land/pairs reviewed; actuator, low-current operation and mechanics open",
+    "pins": {
+      "1": "KEY_PLAY_N",
+      "2": "KEY_PLAY_N",
+      "3": "GND",
+      "4": "GND"
+    }
+  },
+  {
+    "reference": "R21",
+    "value": "10k 1%",
+    "library_id": "Device:R",
+    "mpn": "RC0603FR-0710KL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open",
+    "pins": {
+      "1": "+3V3",
+      "2": "KEY_PLAY_N"
+    }
+  },
+  {
+    "reference": "C15",
+    "value": "10n 50V X7R",
+    "library_id": "Device:C",
+    "mpn": "GRM188R71H103KA01D",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "Murata X7R 10%; phase-out noted, prototype stock offer documented; physical qualification open; ChipDip 238964796 checked 2026-10-21; MOQ 5; physical qualification open",
+    "pins": {
+      "1": "KEY_PLAY_N",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "SW6",
+    "value": "VOL- / PTS841 GKP",
+    "library_id": "Hyottoko:PTS841_GKP",
+    "mpn": "PTS841 GKP SMTR LFS",
+    "footprint": "Hyottoko:SW_CK_PTS841_GKP_DRAFT",
+    "sheet": "storage_controls",
+    "qualification": "CANDIDATE: ChipDip qty1 supplier order; land/pairs reviewed; actuator, low-current operation and mechanics open",
+    "pins": {
+      "1": "KEY_VOL_DOWN_N",
+      "2": "KEY_VOL_DOWN_N",
+      "3": "GND",
+      "4": "GND"
+    }
+  },
+  {
+    "reference": "R22",
+    "value": "10k 1%",
+    "library_id": "Device:R",
+    "mpn": "RC0603FR-0710KL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open",
+    "pins": {
+      "1": "+3V3",
+      "2": "KEY_VOL_DOWN_N"
+    }
+  },
+  {
+    "reference": "C16",
+    "value": "10n 50V X7R",
+    "library_id": "Device:C",
+    "mpn": "GRM188R71H103KA01D",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "Murata X7R 10%; phase-out noted, prototype stock offer documented; physical qualification open; ChipDip 238964796 checked 2026-10-21; MOQ 5; physical qualification open",
+    "pins": {
+      "1": "KEY_VOL_DOWN_N",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "SW7",
+    "value": "VOL+ / PTS841 GKP",
+    "library_id": "Hyottoko:PTS841_GKP",
+    "mpn": "PTS841 GKP SMTR LFS",
+    "footprint": "Hyottoko:SW_CK_PTS841_GKP_DRAFT",
+    "sheet": "storage_controls",
+    "qualification": "CANDIDATE: ChipDip qty1 supplier order; land/pairs reviewed; actuator, low-current operation and mechanics open",
+    "pins": {
+      "1": "KEY_VOL_UP_N",
+      "2": "KEY_VOL_UP_N",
+      "3": "GND",
+      "4": "GND"
+    }
+  },
+  {
+    "reference": "R23",
+    "value": "10k 1%",
+    "library_id": "Device:R",
+    "mpn": "RC0603FR-0710KL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open",
+    "pins": {
+      "1": "+3V3",
+      "2": "KEY_VOL_UP_N"
+    }
+  },
+  {
+    "reference": "C17",
+    "value": "10n 50V X7R",
+    "library_id": "Device:C",
+    "mpn": "GRM188R71H103KA01D",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "Murata X7R 10%; phase-out noted, prototype stock offer documented; physical qualification open; ChipDip 238964796 checked 2026-10-21; MOQ 5; physical qualification open",
+    "pins": {
+      "1": "KEY_VOL_UP_N",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "R24",
+    "value": "2.2k 1%",
+    "library_id": "Device:R",
+    "mpn": "RC0603FR-072K2L",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "storage_controls",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000432404 checked 2026-10-21; MOQ 1; physical qualification open",
+    "pins": {
+      "1": "LED_STATUS",
+      "2": "LED_ANODE"
+    }
+  },
+  {
+    "reference": "D1",
+    "value": "KP-1608SURC / RED",
+    "library_id": "Device:LED",
+    "mpn": "KP-1608SURC",
+    "footprint": "Hyottoko:LED_Kingbright_KP1608SURC",
+    "sheet": "storage_controls",
+    "qualification": "ChipDip 952352225 qty1 30RUB Moscow stock checked 2026-10-22; Kingbright functional K=pad1; low-current visibility/optics/lot polarity and assembly unqualified",
+    "pins": {
+      "1": "GND",
+      "2": "LED_ANODE"
+    }
+  },
+  {
+    "reference": "R30",
+    "value": "10k 1%",
+    "library_id": "Device:R",
+    "mpn": "RC0603FR-0710KL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "power",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open",
+    "pins": {
+      "1": "VSYS",
+      "2": "REG_EN_ON"
+    }
+  },
+  {
+    "reference": "R31",
+    "value": "10k 1%",
+    "library_id": "Device:R",
+    "mpn": "RC0603FR-0710KL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "sheet": "power",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open",
+    "pins": {
+      "1": "CHG_TS_BIAS",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "C19",
+    "value": "10u 10V X5R",
+    "library_id": "Device:C",
+    "mpn": "GRM21BR61A106KE19L",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "sheet": "power",
+    "qualification": "Murata X5R 10%; DC-bias reviewed, local parallel bulk required; startup/layout untested; ChipDip 579851680 checked 2026-10-21; MOQ 5; physical qualification open",
+    "pins": {
+      "1": "VSYS",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "C20",
+    "value": "10u 10V X5R",
+    "library_id": "Device:C",
+    "mpn": "GRM21BR61A106KE19L",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "sheet": "power",
+    "qualification": "Murata X5R 10%; DC-bias reviewed, local parallel bulk required; startup/layout untested; ChipDip 579851680 checked 2026-10-21; MOQ 5; physical qualification open",
+    "pins": {
+      "1": "VBAT_PROTECTED",
+      "2": "GND"
+    }
+  },
+  {
+    "reference": "R901",
+    "value": "3.3k 1%",
+    "mpn": "RC0603FR-073K3L",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000235308 checked 2026-10-21; MOQ 10; physical qualification open",
+    "pins": {
+      "1": "VBUS",
+      "2": "TEMP_REF"
+    },
+    "in_bom": true,
+    "sheet": "temperature_guard",
+    "library_id": "Device:R",
+    "on_board": true
+  },
+  {
+    "reference": "D901",
+    "value": "LM4040AIM3-2.5/NOPB",
+    "mpn": "LM4040AIM3-2.5/NOPB",
+    "footprint": "Hyottoko:TI_DBZ0003A",
+    "qualification": "ChipDip qty1 offer 9000038819 verified 2026-10-21; package/assembly and physical operation untested",
+    "pins": {
+      "1": "TEMP_REF",
+      "2": "GND",
+      "3": null
+    },
+    "in_bom": true,
+    "sheet": "temperature_guard",
+    "library_id": "Hyottoko:LM4040_M3",
+    "on_board": true
+  },
+  {
+    "reference": "R902",
+    "value": "10k 1%",
+    "mpn": "RC0603FR-0710KL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open",
+    "pins": {
+      "1": "TEMP_REF",
+      "2": "GUARD_NTC"
+    },
+    "in_bom": true,
+    "sheet": "temperature_guard",
+    "library_id": "Device:R",
+    "on_board": true
+  },
+  {
+    "reference": "TH901",
+    "value": "103JT-025 / remote sensor",
+    "mpn": "103JT-025",
+    "footprint": "",
+    "qualification": "Off-board sensor; ChipDip qty1 offer verified; thermal attachment pending",
+    "pins": {
+      "1": "GUARD_NTC",
+      "2": "GND"
+    },
+    "in_bom": true,
+    "sheet": "temperature_guard",
+    "library_id": "Hyottoko:Remote_103JT",
+    "on_board": false
+  },
+  {
+    "reference": "J902",
+    "value": "NTC harness / wire lands",
+    "mpn": "",
+    "footprint": "Hyottoko:WirePads_1x02_P2mm_DRAFT",
+    "qualification": "Non-fitted wire lands; assembly envelope and strain relief open",
+    "pins": {
+      "1": "GUARD_NTC",
+      "2": "GND"
+    },
+    "in_bom": false,
+    "sheet": "temperature_guard",
+    "library_id": "Hyottoko:NTC_WireLands",
+    "on_board": true
+  },
+  {
+    "reference": "R903",
+    "value": "130k 1%",
+    "mpn": "RC0603FR-07130KL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000176514 checked 2026-10-21; MOQ 10; physical qualification open",
+    "pins": {
+      "1": "GUARD_NTC",
+      "2": "TEMP_HOT"
+    },
+    "in_bom": true,
+    "sheet": "temperature_guard",
+    "library_id": "Device:R",
+    "on_board": true
+  },
+  {
+    "reference": "R904",
+    "value": "100k 1%",
+    "mpn": "RC0603FR-07100KL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000632023 checked 2026-10-21; MOQ 10; physical qualification open",
+    "pins": {
+      "1": "TEMP_HOT",
+      "2": "GND"
+    },
+    "in_bom": true,
+    "sheet": "temperature_guard",
+    "library_id": "Device:R",
+    "on_board": true
+  },
+  {
+    "reference": "R905",
+    "value": "294k 1%",
+    "mpn": "RC0603FR-07294KL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 8007699324 checked 2026-10-21; MOQ 1; physical qualification open",
+    "pins": {
+      "1": "GUARD_NTC",
+      "2": "TEMP_COLD"
+    },
+    "in_bom": true,
+    "sheet": "temperature_guard",
+    "library_id": "Device:R",
+    "on_board": true
+  },
+  {
+    "reference": "R906",
+    "value": "100k 1%",
+    "mpn": "RC0603FR-07100KL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000632023 checked 2026-10-21; MOQ 10; physical qualification open",
+    "pins": {
+      "1": "TEMP_COLD",
+      "2": "GND"
+    },
+    "in_bom": true,
+    "sheet": "temperature_guard",
+    "library_id": "Device:R",
+    "on_board": true
+  },
+  {
+    "reference": "U901",
+    "value": "TLV6710DDCR",
+    "mpn": "TLV6710DDCR",
+    "footprint": "Hyottoko:TI_DDC0006A",
+    "qualification": "ChipDip qty1 offer 8020505313 verified 2026-10-21; package/assembly and physical operation untested",
+    "pins": {
+      "1": "TEMP_WINDOW_OK",
+      "2": "GND",
+      "3": "TEMP_HOT",
+      "4": "TEMP_COLD",
+      "5": "VBUS",
+      "6": "TEMP_WINDOW_OK"
+    },
+    "in_bom": true,
+    "sheet": "temperature_guard",
+    "library_id": "Hyottoko:TLV6710_DDC",
+    "on_board": true
+  },
+  {
+    "reference": "R907",
+    "value": "100k 1%",
+    "mpn": "RC0603FR-07100KL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000632023 checked 2026-10-21; MOQ 10; physical qualification open",
+    "pins": {
+      "1": "VBUS",
+      "2": "TEMP_WINDOW_OK"
+    },
+    "in_bom": true,
+    "sheet": "temperature_guard",
+    "library_id": "Device:R",
+    "on_board": true
+  },
+  {
+    "reference": "U902",
+    "value": "TPS3808G25DBVR",
+    "mpn": "TPS3808G25DBVR",
+    "footprint": "Hyottoko:TI_DBV0006A",
+    "qualification": "ChipDip qty1 offer 8060016283 verified 2026-10-21; package/assembly and physical operation untested",
+    "pins": {
+      "1": "TEMP_READY",
+      "2": "GND",
+      "3": "TEMP_WINDOW_OK",
+      "4": null,
+      "5": "TEMP_REF",
+      "6": "VBUS"
+    },
+    "in_bom": true,
+    "sheet": "temperature_guard",
+    "library_id": "Hyottoko:TPS3808G25_DBV",
+    "on_board": true
+  },
+  {
+    "reference": "R908",
+    "value": "47k 1%",
+    "mpn": "RC0603FR-0747KL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9002235999 checked 2026-10-21; MOQ 1; physical qualification open",
+    "pins": {
+      "1": "TEMP_REF",
+      "2": "TEMP_READY"
+    },
+    "in_bom": true,
+    "sheet": "temperature_guard",
+    "library_id": "Device:R",
+    "on_board": true
+  },
+  {
+    "reference": "U904",
+    "value": "SN74LVC1G17DBVR",
+    "mpn": "SN74LVC1G17DBVR",
+    "footprint": "Hyottoko:TI_DBV0005A",
+    "qualification": "ChipDip qty1 offer 9000022735 verified 2026-10-21; package/assembly and physical operation untested",
+    "pins": {
+      "1": null,
+      "2": "TEMP_READY",
+      "3": "GND",
+      "4": "TEMP_READY_FAST",
+      "5": "TEMP_REF"
+    },
+    "in_bom": true,
+    "sheet": "temperature_guard",
+    "library_id": "Hyottoko:SN74LVC1G17_DBV",
+    "on_board": true
+  },
+  {
+    "reference": "U903",
+    "value": "SN74LVC1G06DBVR",
+    "mpn": "SN74LVC1G06DBVR",
+    "footprint": "Hyottoko:TI_DBV0005A",
+    "qualification": "ChipDip qty1 offer 9001599898 verified 2026-10-21; package/assembly and physical operation untested",
+    "pins": {
+      "2": "TEMP_READY_FAST",
+      "3": "GND",
+      "4": "CHG_DISABLE",
+      "5": "TEMP_REF",
+      "1": null
+    },
+    "in_bom": true,
+    "sheet": "temperature_guard",
+    "library_id": "Hyottoko:SN74LVC1G06_DBV",
+    "on_board": true
+  },
+  {
+    "reference": "R909",
+    "value": "68k 1%",
+    "mpn": "RC0603FR-0768KL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000350305 checked 2026-10-21; MOQ 10; physical qualification open",
+    "pins": {
+      "1": "VBUS",
+      "2": "CHG_DISABLE"
+    },
+    "in_bom": true,
+    "sheet": "temperature_guard",
+    "library_id": "Device:R",
+    "on_board": true
+  },
+  {
+    "reference": "C901",
+    "value": "100n 16V X7R",
+    "mpn": "GRM188R71C104KA01D",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "qualification": "Murata X7R 10%; lifecycle/effective capacitance qualification open; ChipDip 9000121487 checked 2026-10-21; MOQ 5; physical qualification open",
+    "pins": {
+      "1": "TEMP_REF",
+      "2": "GND"
+    },
+    "in_bom": true,
+    "sheet": "temperature_guard",
+    "library_id": "Device:C",
+    "on_board": true
+  },
+  {
+    "reference": "C902",
+    "value": "100n 16V X7R",
+    "mpn": "GRM188R71C104KA01D",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "qualification": "Murata X7R 10%; lifecycle/effective capacitance qualification open; ChipDip 9000121487 checked 2026-10-21; MOQ 5; physical qualification open",
+    "pins": {
+      "1": "VBUS",
+      "2": "GND"
+    },
+    "in_bom": true,
+    "sheet": "temperature_guard",
+    "library_id": "Device:C",
+    "on_board": true
+  },
+  {
+    "reference": "C903",
+    "value": "100n 16V X7R",
+    "mpn": "GRM188R71C104KA01D",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "qualification": "Murata X7R 10%; lifecycle/effective capacitance qualification open; ChipDip 9000121487 checked 2026-10-21; MOQ 5; physical qualification open",
+    "pins": {
+      "1": "VBUS",
+      "2": "GND"
+    },
+    "in_bom": true,
+    "sheet": "temperature_guard",
+    "library_id": "Device:C",
+    "on_board": true
+  },
+  {
+    "reference": "C904",
+    "value": "100n 16V X7R",
+    "mpn": "GRM188R71C104KA01D",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "qualification": "Murata X7R 10%; lifecycle/effective capacitance qualification open; ChipDip 9000121487 checked 2026-10-21; MOQ 5; physical qualification open",
+    "pins": {
+      "1": "TEMP_REF",
+      "2": "GND"
+    },
+    "in_bom": true,
+    "sheet": "temperature_guard",
+    "library_id": "Device:C",
+    "on_board": true
+  },
+  {
+    "reference": "C905",
+    "value": "100n 16V X7R",
+    "mpn": "GRM188R71C104KA01D",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "qualification": "Murata X7R 10%; lifecycle/effective capacitance qualification open; ChipDip 9000121487 checked 2026-10-21; MOQ 5; physical qualification open",
+    "pins": {
+      "1": "TEMP_REF",
+      "2": "GND"
+    },
+    "in_bom": true,
+    "sheet": "temperature_guard",
+    "library_id": "Device:C",
+    "on_board": true
+  },
+  {
+    "reference": "TP901",
+    "value": "VBUS",
+    "mpn": "",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "VBUS"
+    },
+    "in_bom": false,
+    "sheet": "temperature_guard",
+    "library_id": "Connector:TestPoint",
+    "on_board": true
+  },
+  {
+    "reference": "TP902",
+    "value": "GND",
+    "mpn": "",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "GND"
+    },
+    "in_bom": false,
+    "sheet": "temperature_guard",
+    "library_id": "Connector:TestPoint",
+    "on_board": true
+  },
+  {
+    "reference": "TP903",
+    "value": "CHG_DISABLE",
+    "mpn": "",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "CHG_DISABLE"
+    },
+    "in_bom": false,
+    "sheet": "temperature_guard",
+    "library_id": "Connector:TestPoint",
+    "on_board": true
+  },
+  {
+    "reference": "#FLG902",
+    "value": "PWR_FLAG",
+    "mpn": "",
+    "footprint": "",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "TEMP_REF"
+    },
+    "in_bom": false,
+    "sheet": "temperature_guard",
+    "library_id": "power:PWR_FLAG",
+    "on_board": true
+  }
+]

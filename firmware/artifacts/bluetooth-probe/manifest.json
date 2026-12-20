@@ -1,0 +1,108 @@
+{
+  "status": "build_PASS",
+  "target": "esp32 / ESP32-MINI-1-N4",
+  "hardware_tested": false,
+  "idf_commit": "ea1c174c1cbb7348bd8ba0ff1eb306246938dd80",
+  "sdkconfig_sha256": "d1d8d662d5f3eed13b317fb3200580f59cea3c14bdda34c5c48d202c572cc849",
+  "source_sha256": {
+    "config/bluetooth-pinmap.json": "fd78010801e988894d1b7fafe4589eb6253fdc87424a3878e3e3a7c5d9b48c60",
+    "firmware/bluetooth/CMakeLists.txt": "dcddc6b3af4c859306498613e5f7f04d14a96f222beb752835d18f54ede6f8f9",
+    "firmware/bluetooth/main/CMakeLists.txt": "67bd0cada42f1367d40c6255f29f1a5e969c42c32933ab1d8f4caa961cbba929",
+    "firmware/bluetooth/main/Kconfig.projbuild": "e2e266a3869cd9a0aad8ade00075b70ba5561560221dcb3212f4bd7232009bc1",
+    "firmware/bluetooth/main/audio_output.c": "cfe106630373958d8e83990549a9f340edf7dbed471460c9715db7a83fef305b",
+    "firmware/bluetooth/main/audio_output.h": "5daa0b65839f0b8b043c62f85c512d6addc50c13a501319c5f0c077e06c23ff7",
+    "firmware/bluetooth/main/audio_source.c": "fc9f491232181a1fd352f8e9bcfa80696d78996ea6b2b8499beda34f877591b8",
+    "firmware/bluetooth/main/audio_source.h": "32ab3de433343bc1a04aa247f8cffc1bbfd898c14088b667f4efd15f5dab1e7e",
+    "firmware/bluetooth/main/battery_monitor.c": "f0a7b555dd42f437351709b01f3bca88c6625555106a79c1e92d1eb9fee2da1b",
+    "firmware/bluetooth/main/battery_monitor.h": "02eb43dfc2b5af6406924f138e0eced3deba236a437d90128188cc80b7070eb9",
+    "firmware/bluetooth/main/board_pins.h": "ae334bed5ead2e360f4cf2802f2bf1773f33d0cbab4a140fed1800d0a46489bc",
+    "firmware/bluetooth/main/bt_control.c": "4adb5284fdd0fe240a8a6caf63cbe4f2915709fce2746617b48889bd606d13ed",
+    "firmware/bluetooth/main/bt_control.h": "2bb5614242a05c9c5d195e20673500b790b4cf09dbfc1501ba2a9487c7cf4155",
+    "firmware/bluetooth/main/bt_pcm.c": "e2805c8f4a0cc9b474a80dbd10030e5e8e5e0f8730c3372bb86a0486e78485e3",
+    "firmware/bluetooth/main/bt_pcm.h": "4426c28a78e8488cb33e181109c6efbc0261b68db598c2767731a0f56ede8774",
+    "firmware/bluetooth/main/button.c": "f8f248070029259e11b3e0af024e0a1285507ffed234747e162948cc6d0e88a7",
+    "firmware/bluetooth/main/button.h": "fbb10e97f73be888443bbc3f0aaba8764a3ec19effb606b469f189d69c419a55",
+    "firmware/bluetooth/main/main.c": "b437317b5691e60d71f52a305f727b601322414823a7ad6a05932946bec85dc9",
+    "firmware/bluetooth/main/pairing_tone.c": "efa78aaf91e01bc9fa6e8b5ed467ef2ba0e3437794957cd7b0f25a6eb15d019e",
+    "firmware/bluetooth/main/pairing_tone.h": "c0568f4f951d1b05fc45a9d73f8be5012f93578bb5992d395c111577f2019896",
+    "firmware/bluetooth/main/playback_resume.c": "f58091ff2103abaa2f3dcac1dd6d5c5250520733d77fdf50dfdb92091756370d",
+    "firmware/bluetooth/main/playback_resume.h": "0d11a1bdd050552f934547fe6211cf89f0afe0869b45fab8ea7daa2cba61155c",
+    "firmware/bluetooth/main/playlist.c": "f8ec6f19c989e5a859fa0fd94cccec4be138cec3312d544d473cea88036bf836",
+    "firmware/bluetooth/main/playlist.h": "0c5e5f15f1dab248f99eac57206cc5a049edcab1ab7e90fc3e609ba220208500",
+    "firmware/bluetooth/main/sample_rate.c": "a36df41ea3e673d4bf5e89786086348b98b7842af16bbd7ce492b0a1749028d4",
+    "firmware/bluetooth/main/sample_rate.h": "74e1e15c8598cebf4150cb61ed352ed3f79d4816ac500c36a07d742b653b2faa",
+    "firmware/bluetooth/main/sample_rate_coeffs.h": "16cc25297fc9ddc8ff847a0cb5eae3e537670366735a4560300f335025ec6d1e",
+    "firmware/bluetooth/sdkconfig.defaults": "989419c96d0c1a6b3fc5560d3a844ee87caa5a8ebe8d14bfcb4fc7406dfd9b86",
+    "firmware/third_party/minimp3/minimp3.h": "57e437c5c1f0e8b243885d3929c8973b5e6c778451e0100ab4251d19915cb3ad",
+    "scripts/build_bluetooth_probe.sh": "ef622ffa1df9526799daea3b48ba6134b4b258375be417d27c10c22949dda58b",
+    "scripts/check_idf_esp32_dependencies.py": "541f7600b92ac9471e8a99d53f5de4b99f5f0289f3cc7e91f59d4eaf8af378e4",
+    "scripts/collect_bluetooth_artifacts.py": "3b3b37440337d3cf823033d23e96468f0739e85e8da0a6c8f3706a71efa37499",
+    "scripts/generate_sample_rate_coeffs.py": "3cc2b0384c275a3aa658d278331a78ee8c1d592369d3f6897c218956d61d6247"
+  },
+  "artifacts": {
+    "hyottoko_bt_probe.elf": {
+      "bytes": 9665240,
+      "sha256": "d93deb66c1fced37995b29a2b727eb5ed5edb5c60a506d507adb388647200f96"
+    },
+    "hyottoko_bt_probe.bin": {
+      "bytes": 880608,
+      "sha256": "bec77678389bb528c84272d29f4f17827d0719dd8820f1f7746ac75d079313a1"
+    },
+    "hyottoko_bt_probe.map": {
+      "bytes": 10162048,
+      "sha256": "3951125c3d16dca9a90bfcd561e9e1e67e98b254d051bc5ad2873a06f01275e5"
+    },
+    "bootloader/bootloader.bin": {
+      "bytes": 25968,
+      "sha256": "86e0452467eb8608c2658abacb827a3e823f48af0c87090f9192e7d0c17fcbec"
+    },
+    "partition_table/partition-table.bin": {
+      "bytes": 3072,
+      "sha256": "5295e8c42d6fb5f95e4e8a185932c6191d27cfc5078322475347e40e71af815a"
+    },
+    "flasher_args.json": {
+      "bytes": 929,
+      "sha256": "27e3e9283935d3507d260d22201788987714a93af59cace7fdbd1b65c408b004"
+    }
+  },
+  "flash_files": {
+    "0x1000": "bootloader/bootloader.bin",
+    "0x10000": "hyottoko_bt_probe.bin",
+    "0x8000": "partition_table/partition-table.bin"
+  },
+  "elf_sections": "/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/bluetooth/build/hyottoko_bt_probe.elf  :\nsection                 size         addr\n.rtc.text                  0   1074528256\n.rtc.dummy                 0   1073217536\n.rtc.force_fast            0   1073217536\n.rtc_noinit                0   1342177280\n.rtc.force_slow           28   1342177280\n.rtc_fast_reserved         0   1073225728\n.rtc_slow_reserved        24   1342185448\n.iram0.vectors          1027   1074266112\n.iram0.text            96087   1074267140\n.dram0.data            18624   1073470304\n.ext_ram_noinit            0   1065353216\n.noinit                    0   1073488928\n.ext_ram.bss               0   1065353216\n.dram0.bss             97672   1073488928\n.flash.appdesc           256   1061158944\n.flash.rodata         196280   1061159200\n.flash.text           568184   1074593824\n.iram0.text_end            1   1074363227\n.iram0.data                0   1074363228\n.iram0.bss                 0   1074363228\n.dram0.heap_start          0   1073586600\n.debug_aranges         52416            0\n.debug_info          3414256            0\n.debug_abbrev         400986            0\n.debug_line          2663075            0\n.debug_frame          129464            0\n.debug_str            457563            0\n.debug_loc           1149389            0\n.debug_ranges         157656            0\n.debug_line_str         9933            0\n.debug_loclists        77670            0\n.debug_rnglists         3843            0\n.comment                 207            0\n.xtensa.info              56            0\n.xt.prop                 240            0\n.xt.lit                    0            0\nTotal                9494937\n\n\n",
+  "features": [
+    "PLAY hold: discovery + SDP Audio Sink qualification",
+    "Explicit confirmation for unique sink; up to eight SDP-qualified sinks selectable with PREV/NEXT",
+    "Multiple-sink tone-only audition: generation-fenced callback completion, second PLAY before peer STORE/music; cancellation and 30s timeout disconnect first",
+    "Overflow/incomplete search refused; unknown or unselected peers disconnected",
+    "NVS selected peer after connection; bounded reconnect and timeout fences",
+    "Switched ADC1 GPIO39 battery estimate: factory calibration only, 80ms settle, 32 calibrated samples, unknown on errors; provisional low-voltage LED warning",
+    "PLAY debounce and state LED",
+    "Software pause/resume and nine volume levels with gain ramp",
+    "Versioned NVS volume/pause record; deferred writes",
+    "Recursive sorted read-only SD MP3 snapshot: 128 tracks, 255-byte paths, depth 8",
+    "PREV/NEXT bounded commands and automatic repeat-all; consumer-acknowledged track discard",
+    "9 MP3 source rates 8..48kHz -> 44100Hz stereo: 96-tap streaming FIR with const phase tables; 44100 bit-exact bypass",
+    "Card detect external GPIO34; hot removal/read-open I/O errors close/unmount/remount and rescan without formatting",
+    "Media-generation commands reject stale old-card selection; uncertain cleanup latches source fault",
+    "Live media remount reuses latest RAM checkpoint with sampled file identity validation; changed file restarts, missing path selects first track",
+    "Versioned CRC earlier-frame checkpoint: sampled file identity, consumed-PCM anchors, cold track/offset restore and bounded NVS store/retry",
+    "Explicit decodable PREV/NEXT selection checkpoints offset zero while paused/offline before PCM publication; cold restore and same-file restart policy"
+  ],
+  "limits": [
+    "No execution on ESP32 or headphones",
+    "Headless sink identification requires hearing a trial tone and explicit second PLAY; callback completion is not proof of hearing or headphone compatibility",
+    "Trial can establish a Bluetooth bond before app peer confirmation; rejecting a trial preserves the app peer but does not automatically erase stack bonds",
+    "Mono/stereo source rates 8000/11025/12000/16000/22050/24000/32000/44100/48000; format changes inside one track refused",
+    "Directory snapshot fixed until remount; no gapless playback",
+    "Versioned CRC checkpoint saves exact path, sampled file identity and earlier MP3 frame offset; periodic NVS writes and cold resume implemented, no hardware execution",
+    "Checkpoint uses consumed PCM with two-second replay margin, not exact heard position; headphone/BT latency and uninterrupted reconnect continuity unverified",
+    "Sampled head/tail identity cannot detect every middle-only file edit; resume identity limited to nonempty files at most INT32_MAX bytes",
+    "Corrupt/missing tracks require explicit PREV/NEXT; uncertain cleanup/initial GPIO failure requires reset",
+    "Hot removal/I/O recovery tested only through host shims; no IDF/SD electrical fault emulation or physical proof",
+    "Resampler synthetic-tone/host checks do not establish Xtensa realtime or all MP3 compatibility; filter overshoot clips near full scale",
+    "No measured CPU/heap/stack/runtime/RF or power"
+  ],
+  "design_ready": false
+}

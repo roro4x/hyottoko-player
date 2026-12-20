@@ -1,0 +1,94 @@
+{
+  "design_ready": false,
+  "status": "PASSIVE_RC_CORNERS_AND_NGSPICE_REFERENCE_PASS",
+  "analytical_corners": 64,
+  "ngspice_cases": 9,
+  "results": [
+    {
+      "case": 0,
+      "measured_peak_mA": 9.244817246990355,
+      "measured_low_V": 0.09552718978723998,
+      "press_to_VIL_us": 3.263493827199997,
+      "release_to_VIH_us": 93.61582999309998
+    },
+    {
+      "case": 1,
+      "measured_peak_mA": 9.292219238292262,
+      "measured_low_V": 0.09629431787782998,
+      "press_to_VIL_us": 5.963493827199995,
+      "release_to_VIH_us": 166.61582999310002
+    },
+    {
+      "case": 2,
+      "measured_peak_mA": 8.880584091562872,
+      "measured_low_V": 0.09931587322511003,
+      "press_to_VIL_us": 3.463493827200002,
+      "release_to_VIH_us": 93.51582999310004
+    },
+    {
+      "case": 3,
+      "measured_peak_mA": 8.926616994159577,
+      "measured_low_V": 0.10010746369120004,
+      "press_to_VIL_us": 6.263493827200002,
+      "release_to_VIH_us": 166.51582999309997
+    },
+    {
+      "case": 4,
+      "measured_peak_mA": 11.0998398184472,
+      "measured_low_V": 0.11469523697620002,
+      "press_to_VIL_us": 3.263493827199997,
+      "release_to_VIH_us": 93.51582999310004
+    },
+    {
+      "case": 5,
+      "measured_peak_mA": 11.144612551927178,
+      "measured_low_V": 0.1154904803879,
+      "press_to_VIL_us": 5.963493827199995,
+      "release_to_VIH_us": 166.81582999310004
+    },
+    {
+      "case": 6,
+      "measured_peak_mA": 10.661327407978186,
+      "measured_low_V": 0.11468225909310002,
+      "press_to_VIL_us": 3.463493827200002,
+      "release_to_VIH_us": 97.31582999310002
+    },
+    {
+      "case": 7,
+      "measured_peak_mA": 10.707320184971513,
+      "measured_low_V": 0.11549653944709998,
+      "press_to_VIL_us": 6.263493827200002,
+      "release_to_VIH_us": 173.61582999309996
+    },
+    {
+      "case": 8,
+      "measured_peak_mA": 9.983408163419064,
+      "measured_low_V": 0.10557572237550004,
+      "press_to_VIL_us": 4.863493827199996,
+      "release_to_VIH_us": 135.41582999310003
+    }
+  ],
+  "envelope": {
+    "maximum_contact_peak_mA": 11.164062379204458,
+    "maximum_resistor_peak_mW": 40.30326280257824,
+    "maximum_low_V": 0.12006377247289475,
+    "minimum_steady_contact_uA": 283.71239953035325,
+    "maximum_press_to_VIL_us": 6.180185753360785,
+    "maximum_release_to_VIH_us": 176.19154135410403
+  },
+  "limitations": [
+    "Supply3.0..3.6V and resistor+/-2.01% sensitivity scenario",
+    "C7..12.65nF is an effective capacitance scenario, not a qualified Murata minimum",
+    "GPIO current+/-1uA is a stress scenario, versus50nA at3.3V25C in module datasheet",
+    "0.25/0.75 supply thresholds specified at3.3V25C; application to other corners is a scenario",
+    "Contact Ron0.01..0.5ohm is ideal resistance, not a dynamic switch characterization",
+    "No capacitance/ESL trace parasitics, debounce, arc, contact-force dependence or EMC proof"
+  ],
+  "source_sha256": {
+    "scripts/analyze_button_rc_simulation.py": "42f7aa525580fabdad6672c3952564a032d62efe12ecd993d7dc49f8a49f50cc",
+    "simulation/button-rc/model-input.json": "ad6bb87e07fc1736d98db707aa8765979b257b5a592a4c045d5dffccc7dab444",
+    "simulation/button-rc/button-rc.cir": "f53df92bf166ac9d4f3eb98a0b3c60bc45f03e9a150d69bf73de2db6aa45280f",
+    "simulation/button-rc/button-rc.dat": "42f8aa9df62937c2e52dc5eda7a656adf0736e243016d6b47dab847b79f458fb",
+    "simulation/button-rc/button-rc.execution.json": "8348a6ba22a3addd715397f43b76454b39e2a54b673f4aa74a32cd8c4cf8305f"
+  }
+}

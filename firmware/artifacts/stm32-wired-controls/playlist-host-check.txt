@@ -1,0 +1,3 @@
+fat16-sfd: Static playlist PASS:recursive MP3,bytewise sort,LFN255,wrap,read-only removal failure
+fat32-sfd: Static playlist PASS:recursive MP3,bytewise sort,LFN255,wrap,read-only removal failure
+fat32-mbr: Static playlist PASS:recursive MP3,bytewise sort,LFN255,wrap,read-only removal failure

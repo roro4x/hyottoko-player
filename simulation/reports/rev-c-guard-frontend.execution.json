@@ -1,0 +1,23 @@
+{
+  "deck": "/Users/aldnsnk/Documents/dev/hyottoko-player/simulation/decks/rev-c-guard-frontend.cir",
+  "deck_sha256": "d40eb762b2e61e92b3ee06c0184c8c8dbc492aed56baeaa2120523be58314b2f",
+  "engine": "/Applications/KiCad/KiCad.app/Contents/Frameworks/libngspice.0.dylib",
+  "engine_sha256": "8f1f7fc039c97666d09fcaefe35500710f74238f1e01d2de1fe20a82e06f4b71",
+  "elapsed_s": 1.208045917,
+  "command_status": {
+    "load": 0,
+    "run": 0,
+    "write": 0
+  },
+  "controlled_exit_events": [],
+  "error_messages": [],
+  "output_exists": true,
+  "output_sha256": "87dc0f16254d75e8056f6157495faa6b7db1b2aa1d8e858fc116f4241012ca6a",
+  "vectors": [
+    "v(GUARD_NTC)",
+    "v(TEMP_HOT)",
+    "v(TEMP_COLD)",
+    "v(TEMP_WINDOW_OK)"
+  ],
+  "scope": "Execution evidence only; output acceptance and model applicability require separate review"
+}

@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "returncode": 0,
+  "output": "Recompute......\n\u001b[32;1m\n*******************************************************************\n******        Statistics on Transfer (Write)                 ******\u001b[0m\n\u001b[32;1m\n*******************************************************************\n******        Transfer Mode = 0  I.E.  As Is       ******\u001b[0m\n\u001b[32;1m******        Transferring Shape, ShapeType = 0                      ******\u001b[0m\n\u001b[32;1m** WorkSession : Sending all data\u001b[0m\n\u001b[32;1m Step File Name : /Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/sd-card-access-study/sd-card-access.step(906 ents)  Write  Done\u001b[0m\n{\"status\": \"CONDITIONAL_CARD_ACCESS_REFERENCE_COUPON_PASS\", \"step_solids\": 5, \"complete_enclosure\": false}",
+  "elapsed_s": 0.24148712499300018,
+  "source": "/Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/study_sd_card_access.py",
+  "source_sha256": "b049c0fbca894b966b283278da51c7c474ba680abdebce744ab1b98b48f9688a",
+  "engine": "/Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd",
+  "engine_sha256": "67a66f17b663637bcf022330b37559813e65417e2a96f9da1bb3ae34cad08b60"
+}

@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "returncode": 0,
+  "output": "Recompute......\n\u001b[32;1m\n*******************************************************************\n******        Statistics on Transfer (Write)                 ******\u001b[0m\n\u001b[32;1m\n*******************************************************************\n******        Transfer Mode = 0  I.E.  As Is       ******\u001b[0m\n\u001b[32;1m******        Transferring Shape, ShapeType = 0                      ******\u001b[0m\n\u001b[32;1m** WorkSession : Sending all data\u001b[0m\n\u001b[32;1m Step File Name : /Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/closed-case-study/whole-card-case-study.step(43870 ents)  Write  Done\u001b[0m\n{\"status\": \"WHOLE_CARD_CONDITIONAL_SHELL_STUDY\", \"usb_intersection_native_as_is_mm3\": 18.24755989600865, \"usb_intersection_diagnostic_notch_mm3\": 0.0, \"component_courtyard_height_envelopes\": 86, \"case_intersection_conflicts\": [], \"step_roundtrip_solids\": 97}\nsaving......\nsaving......\nRecompute......",
+  "elapsed_s": 2.3068015000026207,
+  "source": "/Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/build_closed_case_study.py",
+  "source_sha256": "a0579bfa901333143a5a40a519197ee8a6369a0b99f2cbc6d34f3805965226bf",
+  "engine": "/Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd",
+  "engine_sha256": "67a66f17b663637bcf022330b37559813e65417e2a96f9da1bb3ae34cad08b60"
+}

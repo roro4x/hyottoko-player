@@ -1,0 +1,53 @@
+{
+  "status": "LINKED_STM32_CODEC_MUTED_IMAGE_BUILD_PASS",
+  "full_player": false,
+  "hardware_executed": false,
+  "image_bytes": 7372,
+  "image_sha256": "ff838395aacfb3676968cf434d7572b0b1c64f064d0758ef78c942732d1f090e",
+  "DMA": {
+    "controller": 2,
+    "channel": 1,
+    "request": 1,
+    "word_bits": 16,
+    "words": 1024,
+    "stereo_frames": 512,
+    "circular": true
+  },
+  "codec_reset_released_on_success": true,
+  "undefined_symbols": 0,
+  "host_result": "53 I2C host scenarios PASS",
+  "I2C": {
+    "kernel": "PCLK1",
+    "kernel_hz": 79027200,
+    "timingr": 4036243761,
+    "analog_filter": true,
+    "digital_filter": 0,
+    "address_7bit": 24,
+    "transaction_timeout_ms": 10,
+    "poll_limit": 100000
+  },
+  "limits": [
+    "Zero PCM, muted codec diagnostic only; no producer, MP3/SPI/FatFs/UI application",
+    "Build is separate from execution/MMIO model report; no silicon timing or signal integrity proof"
+  ],
+  "sha256": {
+    "scripts/build_stm32_codec.py": "d39c0e7d29a76da03352edabc1f66ec2dcc1a6826911f4601b6b204b376ea1b8",
+    "firmware/stm32-wired/codec/target.c": "601cfb721a4d39fcd289d624cf3f50167aae5b2a3cef92fd9b8dccc75909b88b",
+    "firmware/stm32-wired/codec/codec_target.h": "137e25e6fddb3ab393eabc7c61e4730baf4e764669f4f4489e1ecfa23b47a41f",
+    "firmware/stm32-wired/codec/i2c_bus.h": "e022e75b7d8d4eca74f50e3a5617f489e28a332aacc8f34d97ac170807e9154f",
+    "firmware/stm32-wired/codec/i2c_bus.c": "68e72652c7c5a02b5d5b5814c0b0b3d032c897870b2fe0c567cca25a98770ac4",
+    "firmware/stm32-wired/codec/codec_target.c": "a35b6030d7c93a8482b4c3758755b6c5cccc06159637e7b16aa511414d25717e",
+    "firmware/stm32-wired/stream/stream.c": "14b581ed9c7708e6ddd71d067fd83034786a04f3f9c974be4dc263cbf2afbd16",
+    "firmware/stm32-wired/stream/stream.h": "3065807cc3f53ac69ed68d601eb2f97e04442d796746df81c57f4fbe1f2d5b07",
+    "firmware/src/aic3206.c": "27a112007b59f4e5fc860fcc047176c2febd397b5ef719af754d98d1ab1eaddb",
+    "firmware/src/aic3206.h": "f432f9313dab6eb5ab2b1ac89e7a8089d90a37c2ec1c423ac9adf9c8652ba41d",
+    "firmware/tests/test_stm32_i2c.c": "4377814e1c3c3a3596e3449cb9efd3576b83b2a16f2f49bd07d120b57315cc77",
+    "firmware/stm32-wired/boot/boot_sequence.c": "535a7dfb6b414f05c36312d972c9d84412a650f232f494c65a817fede4b0275f",
+    "firmware/stm32-wired/boot/boot_sequence.h": "4edd862c2fa7515748118f32aba8b14d6de9e2d006ebaa88d2daa29866218f83",
+    "firmware/stm32-wired/boot/stm32l496re.ld": "e607ab0a499b3d292bc10a7982752eb45dedb0e6acea2deafb3ce9eb3879ceb8",
+    "firmware/stm32-wired/boot/vendor/st/startup_stm32l496xx.s": "14074203e22aa947c47a43f9a43a483975bcefc29c8954f24dc30a6d549e5861",
+    "firmware/stm32-wired/boot/vendor/st/stm32l496xx.h": "5ee0680415d5f219d9aadae212cd951b4c223366196d5018fcba6d392ffc44bf",
+    "firmware/stm32-wired/clock_contract.h": "620c490b0ea6418d1e2351de54d1f462bd8edaff93927a4672df41303e6b1f05",
+    "hardware/stm32-jack25/system-guard/connected-pinmap.json": "a20d0e0eec757d2645ce359aa54e0f3069666d2aeaefbd1ee0f0fd70cd61d754"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "status": "NATIVE_KICAD_FOOTPRINT_READ_PASS",
+  "kicad_version": "10.0.7",
+  "pads": [
+    {
+      "pin": "1",
+      "xy_mm": [
+        1.7,
+        4.205
+      ],
+      "size_mm": [
+        1.4,
+        2.5
+      ],
+      "drill_mm": [
+        0.0,
+        0.0
+      ],
+      "type": 1
+    },
+    {
+      "pin": "2",
+      "xy_mm": [
+        10.0,
+        -3.985
+      ],
+      "size_mm": [
+        1.4,
+        2.5
+      ],
+      "drill_mm": [
+        0.0,
+        0.0
+      ],
+      "type": 1
+    },
+    {
+      "pin": "3",
+      "xy_mm": [
+        4.7,
+        4.205
+      ],
+      "size_mm": [
+        1.4,
+        2.5
+      ],
+      "drill_mm": [
+        0.0,
+        0.0
+      ],
+      "type": 1
+    },
+    {
+      "pin": "",
+      "xy_mm": [
+        1.0,
+        0.0
+      ],
+      "size_mm": [
+        2.0,
+        2.0
+      ],
+      "drill_mm": [
+        2.0,
+        2.0
+      ],
+      "type": 3
+    },
+    {
+      "pin": "",
+      "xy_mm": [
+        6.4,
+        0.0
+      ],
+      "size_mm": [
+        1.5,
+        1.5
+      ],
+      "drill_mm": [
+        1.5,
+        1.5
+      ],
+      "type": 3
+    }
+  ],
+  "complete_board": false,
+  "design_ready": false,
+  "source_sha256": {
+    "hardware/stm32-jack25/libraries/Hyottoko.pretty/Jack_2.5mm_SJ1-2533-SMT-TR_Current_DRAFT.kicad_mod": "c09d87a7ac5b219f895b12b7d42f21836ccc93ffa2ef10b6d9fab57e8bfcd549",
+    "hardware/stm32-jack25/libraries/models/SJ1-2533-SMT-TR-oriented.step": "f958af92fa2b06f674249a3784372d83a849afe775046362148c419a20f02367",
+    "hardware/stm32-jack25/sj12533-land-evidence.json": "5ae4be6fcc52886c3496f3aedd32b38b65576d402c87defd5271adf88106b497",
+    "scripts/check_sj12533_footprint.py": "673ed993e28f3074b1aabb35de84dc6724514cde79d4316857809ca29f85c05a"
+  }
+}

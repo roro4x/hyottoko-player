@@ -1,0 +1,102 @@
+{
+  "status": "LINKED_DYNAMIC_PCM_MODEL_PASS",
+  "cases": [
+    {
+      "case": "64_dynamic_halves",
+      "result": "PASS",
+      "copied": 64,
+      "checked_words": 31881,
+      "inactive_half_stores": 32768
+    },
+    {
+      "case": "serial_receiver_and_negative_slots",
+      "result": "PASS",
+      "checked_stereo_frames": 256,
+      "negative_mismatches": 256
+    },
+    {
+      "case": "active_stream_restart_rejected",
+      "result": "PASS"
+    },
+    {
+      "case": "duplicate_enable_rejected",
+      "result": "PASS"
+    },
+    {
+      "case": "PCM_to_silence_then_codec_stop",
+      "result": "PASS"
+    },
+    {
+      "case": "producer_starvation",
+      "result": "PASS",
+      "copied": 8
+    },
+    {
+      "case": "late_margin",
+      "result": "PASS",
+      "DMA_state": [
+        3,
+        12,
+        135,
+        135
+      ],
+      "stores_before_fault": 0
+    },
+    {
+      "case": "wrong_phase",
+      "result": "PASS",
+      "DMA_state": [
+        3,
+        12,
+        135,
+        135
+      ],
+      "stores_before_fault": 0
+    },
+    {
+      "case": "wrong_event",
+      "result": "PASS",
+      "DMA_state": [
+        3,
+        10,
+        136,
+        134
+      ],
+      "stores_before_fault": 0
+    },
+    {
+      "case": "copy_budget",
+      "result": "PASS",
+      "DMA_state": [
+        3,
+        13,
+        135,
+        135
+      ],
+      "stores_before_fault": 16
+    },
+    {
+      "case": "dma_error",
+      "result": "PASS"
+    },
+    {
+      "case": "coalesced_flags",
+      "result": "PASS"
+    }
+  ],
+  "full_player": false,
+  "hardware_executed": false,
+  "limits": [
+    "Ideal bus/peripheral/codec events and direct IRQ calls; no physical CPU/bus WCET proof",
+    "DMA stores checked against current CNDTR in model; real race prevention needs bounded latency",
+    "Diagnostic ramp only, codec stays muted; no decoder/card/FatFs/UI/resume",
+    "Late service can already have emitted stale data before software detects it"
+  ],
+  "sha256": {
+    "scripts/emulate_stm32_pcm.py": "07f53b0c625e3028c57943c06dd2b5ecb9be4c3277e15c55a953a975e40a03c4",
+    "scripts/emulate_stm32_codec.py": "ac1af5be9ad900f2b1e4e590818c4002f7e09449773297ac90b9cc4170866998",
+    "scripts/emulate_stm32_stream.py": "908b8c3796eaa6a661738431454f60eb62705eb29bd74c8b88c4d44f28d89942",
+    "firmware/artifacts/stm32-wired-pcm/hyottoko-stm32-pcm.elf": "b884e954ba55e3d65da9fa080eb7fe0bc4271c02687aec39d0b1553737dc2645",
+    "firmware/artifacts/stm32-wired-pcm/hyottoko-stm32-pcm.bin": "846882d386715aacd6d29e30b0fc42d87e6036719591e6becd6156b5fa7859c4"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "design_ready": false,
+  "legacy_bq24074_with_103jt": {
+    "cold": {
+      "model_min_c": -2.6345820211605355,
+      "model_max_c": 2.2636891373436843,
+      "nominal_c": -0.23663031272643043
+    },
+    "hot": {
+      "model_min_c": 46.50697777924697,
+      "model_max_c": 56.29675069077281,
+      "nominal_c": 51.12744024258562
+    }
+  },
+  "legacy_meets_battery_0_to_45_c": false,
+  "proposed_external_window": {
+    "cold": {
+      "model_min_c": 4.937364254417281,
+      "model_max_c": 11.741485720927141,
+      "nominal_trip_c": 8.426831703310793
+    },
+    "hot": {
+      "model_min_c": 36.58244230962336,
+      "model_max_c": 41.07506221461385,
+      "nominal_trip_c": 38.795731487166975
+    },
+    "cold_resume": {
+      "model_min_c": 5.518740727597713,
+      "model_max_c": 13.50432079660872,
+      "nominal_trip_c": 9.406577029971281
+    },
+    "hot_resume": {
+      "model_min_c": 35.42984847364252,
+      "model_max_c": 40.70895195559628,
+      "nominal_trip_c": 38.16169017219424
+    }
+  },
+  "selected_resistor_tcr_scenario": {
+    "electronics_temperature_c": [
+      -40,
+      85
+    ],
+    "reference_temperature_c": 25,
+    "tcr_ppm_per_c": 100,
+    "resistor_total_bound_fraction": 0.01656499999999994,
+    "window": {
+      "cold": {
+        "model_min_c": 3.9626524500098954,
+        "model_max_c": 12.612472221847678,
+        "nominal_trip_c": 8.426831703310793
+      },
+      "hot": {
+        "model_min_c": 36.03991456705451,
+        "model_max_c": 41.638099164298794,
+        "nominal_trip_c": 38.795731487166975
+      },
+      "cold_resume": {
+        "model_min_c": 4.558541746819779,
+        "model_max_c": 14.343687759269752,
+        "nominal_trip_c": 9.406577029971281
+      },
+      "hot_resume": {
+        "model_min_c": 34.88079677354199,
+        "model_max_c": 41.27376803689003,
+        "nominal_trip_c": 38.16169017219424
+      }
+    },
+    "reference_min_loaded_a": 0.00020593719658024536,
+    "reference_max_a": 0.0009321070194437523,
+    "scope": "Initial tolerance plus TCR only; not aging, soldering, full NTC curve error or thermal coupling"
+  },
+  "reference_current_min_with_shorted_probe_a": 0.00029250425042504243,
+  "reference_current_min_guard_logic_loaded_a": 0.00021153818552067965,
+  "lm4040_required_min_current_a": 6.5e-05,
+  "reference_current_upper_bound_a": 0.0009259259259259259,
+  "proposed_nominal_components": {
+    "ntc": "Semitec 103JT-025",
+    "comparator": "TLV6710DDCR",
+    "shunt": "LM4040AIM3-2.5/NOPB",
+    "sensor_pullup_ohm": 10000,
+    "reference_feed_ohm": 3300,
+    "hot_divider_ohm": [
+      130000,
+      100000
+    ],
+    "cold_divider_ohm": [
+      294000,
+      100000
+    ]
+  },
+  "sources": {
+    "bq24074": "https://www.ti.com/lit/ds/symlink/bq24074.pdf",
+    "ntc": "https://static.chipdip.ru/lib/836/DOC028836559.pdf",
+    "comparator": "https://www.ti.com/lit/ds/symlink/tlv6710.pdf",
+    "shunt": "https://www.ti.com/lit/ds/symlink/lm4040-n.pdf"
+  },
+  "limits": [
+    "Exploratory static model; integrated in Rev C but no charge qualification release",
+    "R/T interpolation and B25/85 tolerance do not guarantee the complete thermistor error envelope",
+    "Independent entry/resume corner envelopes; not joint probability or device transient behaviour",
+    "Exact guard semiconductor and resistor offers documented; startup/brownout, component fault coverage and thermal coupling open",
+    "Input current bounds conservatively applied to proposed sub-1V comparator inputs",
+    "No pressure on sensor; film mounting and battery tolerance/swelling requirements still open",
+    "Thermistor aging, self-heating, gradients and thermal lag are not included"
+  ],
+  "script_sha256": "d65c6022f81fe82cff57213ab2f278afceb086d0d02eb0db35bd8104198d8fbf"
+}

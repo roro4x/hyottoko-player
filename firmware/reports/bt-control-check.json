@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "scope": "Actual C link controller and button filter; no radio/GAP adapter/NVS hardware execution",
+  "source_sha256": {
+    "firmware/bluetooth/main/bt_control.c": "4adb5284fdd0fe240a8a6caf63cbe4f2915709fce2746617b48889bd606d13ed",
+    "firmware/bluetooth/main/bt_control.h": "2bb5614242a05c9c5d195e20673500b790b4cf09dbfc1501ba2a9487c7cf4155",
+    "firmware/bluetooth/main/button.c": "f8f248070029259e11b3e0af024e0a1285507ffed234747e162948cc6d0e88a7",
+    "firmware/bluetooth/main/button.h": "fbb10e97f73be888443bbc3f0aaba8764a3ec19effb606b469f189d69c419a55",
+    "firmware/tests/bt_control_test.c": "e5ffda84526a8a6a846e8438c920861151e7243f5f8e6f36e14e9f1c520b95af",
+    "firmware/bluetooth/main/pairing_tone.c": "efa78aaf91e01bc9fa6e8b5ed467ef2ba0e3437794957cd7b0f25a6eb15d019e",
+    "firmware/bluetooth/main/pairing_tone.h": "c0568f4f951d1b05fc45a9d73f8be5012f93578bb5992d395c111577f2019896"
+  },
+  "checks": [
+    "No automatic candidate connection",
+    "SDP-required unique sink + explicit confirm",
+    "Up to eight qualified sinks with PREV/NEXT wrap; incomplete/overflow refusal",
+    "Multiple-sink trial emits tone action only; second PLAY required before STORE/music",
+    "PLAY before probe completion and wrong-peer probe-ready event cannot accept trial",
+    "Tone completion epochs reject stale callback results across a fresh activation",
+    "Trial cancel/timeout/lost link/failed SDK calls preserve previous peer; disconnect terminal fence",
+    "Three failed trial attempts return to explicit choice",
+    "Bounded stereo tone waveform, fades, silence, period and callback chunk independence",
+    "Store after successful selected connection (and multi-sink trial acceptance) only",
+    "Three bounded attempts and timeout cancellation",
+    "Late terminal events and outstanding-operation fences",
+    "Unrelated peers rejected",
+    "Cancellation and failed SDK calls",
+    "Button debounce/long/short/uint32 wrap"
+  ]
+}

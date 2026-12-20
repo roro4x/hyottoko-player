@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "returncode": 0,
+  "output": "{\n  \"status\": \"LOCAL_DOMAINS_VERIFIED_AS_SUBSETS_OF_SAVED_CAD\",\n  \"subset_checks\": [\n    {\n      \"model\": \"hook_transition_clamp\",\n      \"center_y_mm\": -13.0,\n      \"volume_outside_actual_parent_mm3\": 0.0\n    },\n    {\n      \"model\": \"hook_transition_clamp\",\n      \"center_y_mm\": -41.0,\n      \"volume_outside_actual_parent_mm3\": 0.0\n    },\n    {\n      \"model\": \"hook_roof_clamp\",\n      \"center_y_mm\": -13.0,\n      \"volume_outside_actual_parent_mm3\": 0.0\n    },\n    {\n      \"model\": \"hook_roof_clamp\",\n      \"center_y_mm\": -41.0,\n      \"volume_outside_actual_parent_mm3\": 0.0\n    },\n    {\n      \"model\": \"keeper_back_clamp\",\n      \"center_y_mm\": -13.0,\n      \"volume_outside_actual_parent_mm3\": 0.0\n    },\n    {\n      \"model\": \"keeper_back_clamp\",\n      \"center_y_mm\": -41.0,\n      \"volume_outside_actual_parent_mm3\": 0.0\n    }\n  ]\n}",
+  "elapsed_s": 0.3140281660016626,
+  "source": "/Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/export_retention_fem_geometry.py",
+  "source_sha256": "d37a98add7d4a2bb97f5d1d1ccaadbb725eb52778d4083a325f441ba894b85c5",
+  "engine": "/Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd",
+  "engine_sha256": "67a66f17b663637bcf022330b37559813e65417e2a96f9da1bb3ae34cad08b60"
+}

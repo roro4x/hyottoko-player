@@ -1,0 +1,32 @@
+/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/artifacts/stm32-wired-clock/test_stm32_wired_clock-m4f.o  :
+section               size   addr
+.text                    0      0
+.data                    0      0
+.bss                     0      0
+.rodata.main.str1.4    335      0
+.text.startup.main     184      0
+.rodata.__func__.0       5      0
+.comment                57      0
+.ARM.attributes         52      0
+Total                  633
+
+
+/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/artifacts/stm32-wired-clock/aic3206-m4f.o  :
+section                size   addr
+.text                     0      0
+.data                     0      0
+.bss                      0      0
+.text.poll              176      0
+.text.wr                 80      0
+.text.aic3206_plan      248      0
+.text.aic3206_bind       80      0
+.text.aic3206_start     912      0
+.text.aic3206_volume     92      0
+.text.aic3206_mute      168      0
+.text.aic3206_stop      296      0
+.text.aic3206_abort      40      0
+.comment                 57      0
+.ARM.attributes          52      0
+Total                  2201
+
+

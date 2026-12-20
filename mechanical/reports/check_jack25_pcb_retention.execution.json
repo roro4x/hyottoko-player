@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "returncode": 0,
+  "output": "{\n  \"native_reopen\": \"PASS\",\n  \"valid_shapes\": 16,\n  \"nominal_contacts_mm\": {\n    \"pcb_to_clamp_1\": 0.0,\n    \"pcb_to_clamp_2\": 0.0,\n    \"pcb_to_clamp_3\": 0.0,\n    \"pcb_to_clamp_4\": 0.0,\n    \"pcb_to_lower\": 0.0\n  },\n  \"nominal_gaps_mm\": {\n    \"jack_to_clamp_1\": 0.75,\n    \"jack_to_clamp_2\": 0.4549994490190006,\n    \"jack_to_clamp_3\": 0.45500000000000185,\n    \"jack_to_clamp_4\": 1.1999999999999993,\n    \"jack_to_lower\": 0.3749999999527951,\n    \"jack_to_upper\": 0.3999999999999986\n  },\n  \"native_vertical_corner_checks\": [\n    {\n      \"mount_mm\": 1.0,\n      \"roof_gap_mm\": 0.2999999999999998\n    },\n    {\n      \"mount_mm\": 1.25,\n      \"roof_gap_mm\": 0.04999999999999982\n    }\n  ],\n  \"scope\": \"Local nominal geometry and two vertical endpoints; no full assembly tolerance or load proof\",\n  \"sha256\": {\n    \"mechanical/check_jack25_pcb_retention.py\": \"9116aa0f8b990186a49342ee00b83ca6b05368d3d371aa9f94519c8cd3ed349d\",\n    \"mechanical/jack25-pcb-retention/jack25-pcb-retention.FCStd\": \"69548892f035aa47ba7cd10b5324a5f7dd333515301c21fb1e432ffce035d697\",\n    \"mechanical/jack25-pcb-retention/jack25-pcb-retention.step\": \"efcabc6df8595b6a4604fa4c95df2f5dabb4d8a6952bc6b81b9f3e61dd90affc\"\n  }\n}",
+  "elapsed_s": 2.40420845799963,
+  "source": "/Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/check_jack25_pcb_retention.py",
+  "source_sha256": "9116aa0f8b990186a49342ee00b83ca6b05368d3d371aa9f94519c8cd3ed349d",
+  "engine": "/Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd",
+  "engine_sha256": "67a66f17b663637bcf022330b37559813e65417e2a96f9da1bb3ae34cad08b60"
+}

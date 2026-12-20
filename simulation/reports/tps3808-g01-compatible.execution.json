@@ -1,0 +1,24 @@
+{
+  "deck": "/Users/aldnsnk/Documents/dev/hyottoko-player/simulation/decks/tps3808-g01-compatible.cir",
+  "deck_sha256": "9f6cd6921778f26242aba900a6537a97952d19d336c710bfd596073bf5b020d4",
+  "engine": "/Applications/KiCad/KiCad.app/Contents/Frameworks/libngspice.0.dylib",
+  "engine_sha256": "8f1f7fc039c97666d09fcaefe35500710f74238f1e01d2de1fe20a82e06f4b71",
+  "elapsed_s": 3.124114291,
+  "command_status": {
+    "load": 0,
+    "run": 0,
+    "write": 0
+  },
+  "controlled_exit_events": [],
+  "error_messages": [],
+  "output_exists": true,
+  "output_sha256": "32992a654a5076e24baccc99add29d0dedcc6291b81c0ac886734da9ccc1edda",
+  "vectors": [
+    "v(VDD)",
+    "v(SENSE)",
+    "v(MR)",
+    "v(RESET)",
+    "v(CT)"
+  ],
+  "scope": "Execution evidence only; output acceptance and model applicability require separate review"
+}

@@ -1,0 +1,54 @@
+{
+  "design_ready": false,
+  "cases": [
+    {
+      "name": "low-input",
+      "vin_v_scenario": 2.75,
+      "source_R_ohm_scenario": 0.25,
+      "load_low_a_scenario": 0.2,
+      "load_high_a_scenario": 0.5,
+      "tight_settings": false,
+      "deck": "simulation/pwm-operating-study/low-input.cir",
+      "parent_deck": "simulation/power-mode-diagnostic/vin3p0-forced_PWM.cir"
+    },
+    {
+      "name": "tight-reference",
+      "vin_v_scenario": 3.0,
+      "source_R_ohm_scenario": 0.25,
+      "load_low_a_scenario": 0.2,
+      "load_high_a_scenario": 0.5,
+      "tight_settings": true,
+      "deck": "simulation/pwm-operating-study/tight-reference.cir",
+      "parent_deck": "simulation/power-mode-diagnostic/vin3p0-forced_PWM.cir"
+    },
+    {
+      "name": "light-load",
+      "vin_v_scenario": 4.2,
+      "source_R_ohm_scenario": 0.25,
+      "load_low_a_scenario": 0.01,
+      "load_high_a_scenario": 0.2,
+      "tight_settings": false,
+      "deck": "simulation/pwm-operating-study/light-load.cir",
+      "parent_deck": "simulation/power-mode-diagnostic/vin4p2-forced_PWM.cir"
+    }
+  ],
+  "native_mode": "U3.7=U3.5=VSYS; fixed frequency",
+  "scope": [
+    "Isolated unchanged TI typical model, ideal terminal source and enable, inherited lumped effective capacitor scenarios",
+    "2.75V is a terminal-voltage scenario; no particular cell/protection, SOC, swelling or discharge curve implied",
+    "Light-load source current is not a qualified Iq or efficiency measurement; controlled internal sources may not conserve external-port power",
+    "No full BQ24074/USB/PCM or PCB parasitic, thermal or RF qualification"
+  ],
+  "source_sha256": {
+    "scripts/build_pwm_operating_study.py": "c4f7d2cb72f3ce777d2aad3c18dac34f60feea7804b13e4efd35fd9d2cd637db",
+    "hardware/pwm-draft/hyottoko-player-draft.net": "fe32a6828c2b8a4f98464db60840877af70f9fcab9af06862d121173d71ee795",
+    "hardware/pwm-draft/artifact-manifest.json": "e668a9791be02dd476f5a222cadbc67a7fa8a4ca0fca5b95593cca1120e5cd9b",
+    "simulation/power-mode-diagnostic/vin3p0-forced_PWM.cir": "f971210e834a26acdc4d55258ef9612022085ed31b8a44c339aaa69a2181df83",
+    "simulation/power-mode-diagnostic/vin4p2-forced_PWM.cir": "9a93085b4f6c5f1cab1db2d86fe7b054dcbc8b32dd7f9241f487ea0ff7d93a75"
+  },
+  "artifact_sha256": {
+    "simulation/pwm-operating-study/low-input.cir": "520003e04de9a4a917013b832a935881836fe21b4c425f50e9445c61d094d0db",
+    "simulation/pwm-operating-study/tight-reference.cir": "06cb796c7e662184a6d780b909fd489131ce721ccd04280f68c607fd6ba398f5",
+    "simulation/pwm-operating-study/light-load.cir": "72ac718f80607a37d05d1ec01456114f3bacc42eede43f3f05a1f8126278ed3e"
+  }
+}

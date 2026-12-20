@@ -1,0 +1,1 @@
+(fp_lib_table (lib (name "Hyottoko") (type "KiCad") (uri "${KIPRJMOD}/libraries/Hyottoko.pretty") (options "") (descr "Project-local manufacturer footprints")))

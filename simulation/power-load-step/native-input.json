@@ -1,0 +1,88 @@
+{
+  "design_ready": false,
+  "status": "DECKS_DERIVED_FROM_CURRENT_ELECTRICAL_VARIANT",
+  "cases": [
+    {
+      "name": "vin3p0-effective",
+      "deck": "simulation/power-load-step/vin3p0-effective.cir",
+      "battery_terminal_v_scenario": 3.0,
+      "load_has_low_voltage_rolloff": false,
+      "downstream_source_R_ohm_scenario": 0.25,
+      "l_uH": 1.5,
+      "dcr_ohm_at25C": 0.1,
+      "input_effective_uF_scenario": 8.261999999999999,
+      "output_effective_uF_scenario": 13.2192,
+      "stop_s": 0.0009
+    },
+    {
+      "name": "vin4p2-effective",
+      "deck": "simulation/power-load-step/vin4p2-effective.cir",
+      "battery_terminal_v_scenario": 4.2,
+      "load_has_low_voltage_rolloff": false,
+      "downstream_source_R_ohm_scenario": 0.25,
+      "l_uH": 1.5,
+      "dcr_ohm_at25C": 0.1,
+      "input_effective_uF_scenario": 8.261999999999999,
+      "output_effective_uF_scenario": 13.2192,
+      "stop_s": 0.0009
+    },
+    {
+      "name": "vin3p0-effective-bounded",
+      "deck": "simulation/power-load-step/vin3p0-effective-bounded.cir",
+      "battery_terminal_v_scenario": 3.0,
+      "load_has_low_voltage_rolloff": true,
+      "downstream_source_R_ohm_scenario": 0.25,
+      "l_uH": 1.5,
+      "dcr_ohm_at25C": 0.1,
+      "input_effective_uF_scenario": 8.261999999999999,
+      "output_effective_uF_scenario": 13.2192,
+      "stop_s": 0.0009
+    },
+    {
+      "name": "vin4p2-effective-bounded",
+      "deck": "simulation/power-load-step/vin4p2-effective-bounded.cir",
+      "battery_terminal_v_scenario": 4.2,
+      "load_has_low_voltage_rolloff": true,
+      "downstream_source_R_ohm_scenario": 0.25,
+      "l_uH": 1.5,
+      "dcr_ohm_at25C": 0.1,
+      "input_effective_uF_scenario": 8.261999999999999,
+      "output_effective_uF_scenario": 13.2192,
+      "stop_s": 0.0009
+    }
+  ],
+  "native_netlist": "hardware/alps-rc-study/schematic/hyottoko-alps-rc.net",
+  "capacitor_groups": {
+    "input": [
+      "C3",
+      "C4",
+      "C19"
+    ],
+    "output": [
+      "C6",
+      "C7",
+      "C8",
+      "C11"
+    ]
+  },
+  "PS_SYNC": "GND as native PCB/schematic",
+  "scope": [
+    "Isolated TPS63031, ideal battery terminal and enable; no BQ24074, PCM, USB or battery chemistry",
+    "0.2 to0.5A output load is a source-capability scenario, not measured player demand or SD worst case",
+    "Remote and local capacitors lumped; ESR/ESL and trace dynamics omitted; effective factors inherited assumptions, not guaranteed bounds",
+    "Unmodified TI typical PSpice model; prior reverse-current applicability question remains open"
+  ],
+  "source_sha256": {
+    "scripts/build_power_load_step.py": "c09af55e196ef439c788fc2f618aabbe7b6a3d47d05fb4eb88196f4ee9f4c873",
+    "hardware/alps-rc-study/schematic/hyottoko-alps-rc.net": "96c53786d7f2d0b8f98a9789a6f0f0f0af4b8629fcb4449a16dd0e07e5810e07",
+    "hardware/alps-rc-study/schematic/bom-draft.csv": "529b55057b8ab42939c97fda3061c25da17fae7d7b0a04d9c39bdd0a8907498a",
+    "hardware/rev-c/reports/power-capacitance-budget.json": "048128a420d63f32e4733b6dd91cc5b7685237f4571b93ba9758d5ae468e8dce",
+    "simulation/vendor/tps63031/original/SLVMBA5/TPS63031_TRANS.LIB": "549047c4c8a11f3f20d1dff78e21166d62e27fc29d864bd883376f444e3aba9f"
+  },
+  "artifact_sha256": {
+    "simulation/power-load-step/vin3p0-effective.cir": "152c8e5193c7704d88a80c186e31c61099983af6ab078a3a5f57bea5dffe8d04",
+    "simulation/power-load-step/vin4p2-effective.cir": "52cb08888c16431d1ad1154b49da891139a03ebd3b0da5c2210bd2458740bf08",
+    "simulation/power-load-step/vin3p0-effective-bounded.cir": "e95ceeedfc151a362a62a2755a6e3aa2e937442af1f497093fc1e559055f58f2",
+    "simulation/power-load-step/vin4p2-effective-bounded.cir": "d49c8bb254799839e00d4b87897d7a9b05157fc8bfea80c48dac4d92114173ff"
+  }
+}

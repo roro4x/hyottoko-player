@@ -1,0 +1,82 @@
+{
+  "status": "LINKED_ARM_FATFS_MODEL_PASS",
+  "cases": [
+    {
+      "case": "fat16-sfd",
+      "result": "PASS",
+      "MP3_bytes": 6269,
+      "fnv32": 3140418385,
+      "SPI_sector_reads": 18
+    },
+    {
+      "case": "fat16-sfd_unicode_LFN255_subdir",
+      "result": "PASS"
+    },
+    {
+      "case": "fat16-sfd_missing_file",
+      "result": "PASS"
+    },
+    {
+      "case": "fat32-sfd",
+      "result": "PASS",
+      "MP3_bytes": 6269,
+      "fnv32": 3140418385,
+      "SPI_sector_reads": 19
+    },
+    {
+      "case": "fat32-sfd_unicode_LFN255_subdir",
+      "result": "PASS"
+    },
+    {
+      "case": "fat32-sfd_missing_file",
+      "result": "PASS"
+    },
+    {
+      "case": "fat32-mbr",
+      "result": "PASS",
+      "MP3_bytes": 6269,
+      "fnv32": 3140418385,
+      "SPI_sector_reads": 20
+    },
+    {
+      "case": "fat32-mbr_unicode_LFN255_subdir",
+      "result": "PASS"
+    },
+    {
+      "case": "fat32-mbr_missing_file",
+      "result": "PASS"
+    },
+    {
+      "case": "signature",
+      "result": "PASS",
+      "FRESULT": 13
+    },
+    {
+      "case": "fat_size",
+      "result": "PASS",
+      "FRESULT": 13
+    },
+    {
+      "case": "file_crc",
+      "result": "PASS",
+      "FRESULT": 1
+    }
+  ],
+  "full_player": false,
+  "hardware_executed": false,
+  "limits": [
+    "Generated FAT images, ideal SPI/SD/codec, nominal time, no physical card or CPU WCET proof",
+    "Reads real MP3 bytes but does not decode/play them; codec stays muted",
+    "Re-probes run in SILENCE, full decoder/SD/PCM buffering remains unqualified",
+    "Static non-reentrant FatFs workspace; one foreground filesystem caller only"
+  ],
+  "sha256": {
+    "scripts/emulate_stm32_fatfs.py": "5dcb2d04a9291c094bca9d1b60186f1e940a8d4711ec408e8cbfa8c0acea5b4a",
+    "scripts/emulate_stm32_sd.py": "3443651ada62b749583126ff28078698bede52d95da4bc57f22184e0283a17db",
+    "scripts/emulate_stm32_codec.py": "ac1af5be9ad900f2b1e4e590818c4002f7e09449773297ac90b9cc4170866998",
+    "scripts/emulate_stm32_stream.py": "908b8c3796eaa6a661738431454f60eb62705eb29bd74c8b88c4d44f28d89942",
+    "firmware/artifacts/stm32-wired-fatfs/hyottoko-stm32-fatfs.elf": "4a6f4f6b3a3b499062e45d5507719161133fefa21e1a08add327bfd42fefaa9c",
+    "firmware/artifacts/stm32-wired-fatfs/hyottoko-stm32-fatfs.bin": "1870eb3cdf637f6407cd45eac8752c30825ccec64596e4ba26e15cb394abb4a2",
+    "firmware/artifacts/stm32-fatfs-images/manifest.json": "3c1178c01f5a67259297518f89b9cf1d063e6446a9d4de9a2431b6feff1bf545"
+  }
+}

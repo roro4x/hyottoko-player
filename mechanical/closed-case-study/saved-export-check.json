@@ -1,0 +1,34 @@
+{
+  "status": "SAVED_CAD_AND_DRAFT_MESH_RELOAD_PASS",
+  "design_ready": false,
+  "print_ready": false,
+  "fcstd_objects": 96,
+  "step_solids": 97,
+  "stl": [
+    {
+      "file": "lower-shell-DRAFT.stl",
+      "closed": true,
+      "facets": 1628,
+      "bbox_error_mm": 7.629394502828291e-07
+    },
+    {
+      "file": "upper-shell-DRAFT.stl",
+      "closed": true,
+      "facets": 4168,
+      "bbox_error_mm": 7.629394502828291e-07
+    }
+  ],
+  "bottom_skin_grid_probes": 4505,
+  "top_skin_grid_probes_excluding_functional_button_holes": 4425,
+  "button_hole_grid_points_excluded": 80,
+  "unchanged_board_usb_conflict_mm3": 18.24755989600882,
+  "source_sha256": {
+    "mechanical/check_closed_case_exports.py": "f80cb782ab589bcf1129fd27f1bcc5cecb8f945e8e4b6f5a5305cf18c3d3f81d",
+    "mechanical/closed-case-study/assembly-check.json": "8624364e31834569ebdb4e5e1f4b031fd1694e5f17caf3d625caae2f92e540b6",
+    "mechanical/closed-case-study/whole-card-case-study.step": "fc390c1c1946f392e5eabd3d5b48cd8996ec495625bf0e96e22a8601bb67d465",
+    "mechanical/closed-case-study/whole-card-case-study.FCStd": "8438cdb86d3a36f7d8c6accbec15cea19b18f58a25138bdfb7ff25d927cfa5db",
+    "mechanical/closed-case-study/unchanged-board-usb-conflict.FCStd": "8bc4b7897da4460ae165885d70c422ae700912d09829ec27a3ed24ca0f0b7d44",
+    "mechanical/closed-case-study/lower-shell-DRAFT.stl": "28ae3917375f4f6cc4a2a47b8b0e4cb3e5ca9965574902a4edccda481ed8884d",
+    "mechanical/closed-case-study/upper-shell-DRAFT.stl": "af100e0a8704c9be41b4246e6aec4831091a8111f74cebef02abadd3f9211aaf"
+  }
+}

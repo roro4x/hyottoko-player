@@ -1,0 +1,98 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-21T19:05:01",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.7",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/d1463a7d-146f-544b-b311-32394036901e",
+            "violations": [
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U201 Вывод 8 [DIN_MFP1, Вход, Линия]",
+                            "pos": {
+                                "x": 66.04,
+                                "y": 96.52
+                            },
+                            "uuid": "9b03db45-811c-5f47-a504-3232181e60e2"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'I2S_BCLK'",
+                            "pos": {
+                                "x": 60.96,
+                                "y": 86.36
+                            },
+                            "uuid": "efea51ff-71c8-5db8-b531-db09023a4ddc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'I2S_LRCLK'",
+                            "pos": {
+                                "x": 60.96,
+                                "y": 91.44
+                            },
+                            "uuid": "88917040-3d79-5492-8acd-fc20fd016b86"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'I2S_DOUT'",
+                            "pos": {
+                                "x": 60.96,
+                                "y": 96.52
+                            },
+                            "uuid": "30a62c58-e2af-5aa8-b6c7-d26f831101c7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                }
+            ]
+        }
+    ],
+    "source": "hyottoko-audio.kicad_sch"
+}

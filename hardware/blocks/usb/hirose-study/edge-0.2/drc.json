@@ -1,0 +1,153 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-22T06:40:45",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.7",
+    "schematic_parity": [],
+    "source": "cx90m-coupon.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH конт. пл. SH [GND] у J1",
+                    "pos": {
+                        "x": 14.6,
+                        "y": 16.77
+                    },
+                    "uuid": "d0eae4f3-04ba-4933-a141-066ebd492703"
+                },
+                {
+                    "description": "PTH конт. пл. SH [GND] у J1",
+                    "pos": {
+                        "x": 14.6,
+                        "y": 20.0
+                    },
+                    "uuid": "c55a60f9-4625-4833-a3d8-9b03bf1f095c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH конт. пл. SH [GND] у J1",
+                    "pos": {
+                        "x": 25.4,
+                        "y": 16.77
+                    },
+                    "uuid": "3585acf4-1497-4273-8aac-e19068e02be7"
+                },
+                {
+                    "description": "PTH конт. пл. SH [GND] у J1",
+                    "pos": {
+                        "x": 14.6,
+                        "y": 16.77
+                    },
+                    "uuid": "d0eae4f3-04ba-4933-a141-066ebd492703"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH конт. пл. SH [GND] у J1",
+                    "pos": {
+                        "x": 25.4,
+                        "y": 20.0
+                    },
+                    "uuid": "0f644b49-61dd-4dcf-a230-3e40857226f0"
+                },
+                {
+                    "description": "PTH конт. пл. SH [GND] у J1",
+                    "pos": {
+                        "x": 25.4,
+                        "y": 16.77
+                    },
+                    "uuid": "3585acf4-1497-4273-8aac-e19068e02be7"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Нарушение отступа от контура платы (ограничение настроек контура зазор 0.2000 mm; текущий 0.1750 mm)",
+            "items": [
+                {
+                    "description": "Сегмент на Edge.Cuts",
+                    "pos": {
+                        "x": 15.325,
+                        "y": 17.4
+                    },
+                    "uuid": "4bed4ec9-3170-4ac9-8bc0-a8ee56015e6c"
+                },
+                {
+                    "description": "PTH конт. пл. SH [GND] у J1",
+                    "pos": {
+                        "x": 14.6,
+                        "y": 20.0
+                    },
+                    "uuid": "c55a60f9-4625-4833-a3d8-9b03bf1f095c"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Нарушение отступа от контура платы (ограничение настроек контура зазор 0.2000 mm; текущий 0.1750 mm)",
+            "items": [
+                {
+                    "description": "Сегмент на Edge.Cuts",
+                    "pos": {
+                        "x": 24.675,
+                        "y": 23.0
+                    },
+                    "uuid": "926490df-e49d-4bbf-bb5a-78eb86af1439"
+                },
+                {
+                    "description": "PTH конт. пл. SH [GND] у J1",
+                    "pos": {
+                        "x": 25.4,
+                        "y": 20.0
+                    },
+                    "uuid": "0f644b49-61dd-4dcf-a230-3e40857226f0"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        }
+    ]
+}

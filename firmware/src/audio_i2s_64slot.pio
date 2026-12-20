@@ -1,0 +1,21 @@
+; Copyright (c) 2020 Raspberry Pi (Trading) Ltd.
+; SPDX-License-Identifier: BSD-3-Clause
+; Derived from pico-extras audio_i2s.pio; licence in third_party/pico-extras.
+; Original project adaptation: 64 bits/channel, FIFO words [L<<16,0,R<<16,0].
+; Y must be 62; X is copied from Y at each channel boundary. Data changes
+; on BCLK falling edges; WS changes one bit BEFORE the next channel MSB.
+.program audio_i2s_64slot
+.side_set 2
+.wrap_target
+left_bits:
+    out pins, 1      side 0b00
+    jmp x-- left_bits side 0b01
+    out pins, 1      side 0b10
+    mov x, y         side 0b11
+right_bits:
+    out pins, 1      side 0b10
+    jmp x-- right_bits side 0b11
+    out pins, 1      side 0b00
+public entry_point:
+    mov x, y         side 0b01
+.wrap

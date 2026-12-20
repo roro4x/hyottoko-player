@@ -1,0 +1,16 @@
+{
+  "design_ready": false,
+  "status": "NATIVE_PWM_CONNECTION_MATCHES_EXISTING_PAIRED_MODEL",
+  "simulation_rerun": false,
+  "scope": "Mode connection and unchanged component topology match previous isolated forced PWM simulations; new route parasitics not simulated",
+  "cases": [
+    "vin3p0-forced_PWM",
+    "vin4p2-forced_PWM"
+  ],
+  "source_sha256": {
+    "hardware/pwm-draft/hyottoko-player-draft.net": "fe32a6828c2b8a4f98464db60840877af70f9fcab9af06862d121173d71ee795",
+    "simulation/power-mode-diagnostic/mode-check.json": "a1241775c22df4ce699d11a058dd7119f7fa680792dd43cb3d82ce4b4faf79fd",
+    "simulation/power-mode-diagnostic/vin3p0-forced_PWM.cir": "f971210e834a26acdc4d55258ef9612022085ed31b8a44c339aaa69a2181df83",
+    "simulation/power-mode-diagnostic/vin4p2-forced_PWM.cir": "9a93085b4f6c5f1cab1db2d86fe7b054dcbc8b32dd7f9241f487ea0ff7d93a75"
+  }
+}

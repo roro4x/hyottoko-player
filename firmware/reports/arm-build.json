@@ -1,0 +1,39 @@
+{
+  "status": "cross_compile_pass",
+  "target": "RP2354A A4, ARM Cortex-M33",
+  "sdk": "2.2.0",
+  "sdk_commit": "a1438dff1d38bd9c65dbd693f0e5db4b9ae91779",
+  "compiler": "arm-none-eabi-gcc (xPack GNU Arm Embedded GCC arm64) 15.2.1 20251203",
+  "compiler_archive_sha256": "574082d35e49a2bcbdc355836b2a3ae5e5bb3b9456c9f5e37177db2ab4aad870",
+  "minimp3_commit": "ea99364f61c14656440e8d77e9c233ccf3124633",
+  "minimp3_header_sha256": "57e437c5c1f0e8b243885d3929c8973b5e6c778451e0100ab4251d19915cb3ad",
+  "picotool_commit": "a7eb3988f0645239185fadb4e25d8279478c2dbb",
+  "uf2_info": "File /Users/aldnsnk/Documents/dev/hyottoko-player/firmware/bringup/build/decoder_probe.uf2 family ID 'rp2350-arm-s':\n\nProgram Information\n features:            UART stdin / stdout\n binary start:        0x10000000\n binary end:          0x100106d8\n target chip:         RP2350\n image type:          ARM Secure\n\nFixed Pin Information\n 16:                  UART0 TX\n 17:                  UART0 RX\n\nBuild Information\n sdk version:         2.2.0\n pico_board:          hyottoko_rp2354\n boot2_name:          boot2_generic_03h\n build date:          Oct 21 2026\n build attributes:    Release\n\nMetadata Block 1\n address:             0x10000138\n next block address:  0x100106c4\n block type:          image def\n target chip:         RP2350\n image type:          ARM Secure\n\nMetadata Block 2\n address:             0x100106c4\n next block address:  0x10000138\n block type:          ignored\n",
+  "elf_size_output": "   text\t   data\t    bss\t    dec\t    hex\tfilename\n  71384\t      0\t  47324\t 118708\t  1cfb4\t/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/bringup/build/decoder_probe.elf\n",
+  "source_stack_usage": "/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/bringup/../third_party/minimp3/minimp3.h:248:17:get_bits\t12\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/bringup/../third_party/minimp3/minimp3.h:1047:13:L3_dct3_9\t16\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/bringup/../third_party/minimp3/minimp3.h:1087:13:L3_imdct36\t120\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/bringup/../third_party/minimp3/minimp3.h:1153:13:L3_imdct12\t40\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/bringup/../third_party/minimp3/minimp3.h:1451:13:mp3d_synth_pair\t20\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/bringup/../third_party/minimp3/minimp3.h:301:12:hdr_frame_bytes\t16\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/bringup/../third_party/minimp3/minimp3.h:273:12:hdr_compare\t0\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/bringup/../third_party/minimp3/minimp3.h:1708:6:mp3dec_init\t0\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/bringup/../third_party/minimp3/minimp3.h:1713:5:mp3dec_decode_frame\t16632\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/bringup/decoder_probe.c:66:13:worker\t128\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/bringup/decoder_probe.c:74:5:main\t8\tstatic\n",
+  "fpu_arithmetic_instructions_found": 196,
+  "files": [
+    {
+      "file": "decoder_probe.elf",
+      "bytes": 495196,
+      "sha256": "4d3bc78ca8e998573e580ce57b4b1f6ee37df6f1a2669f4ec6fc6092cc0594cf"
+    },
+    {
+      "file": "decoder_probe.bin",
+      "bytes": 67288,
+      "sha256": "1803c2b2eda17ee8fdc79ffae2d9ded9d23375a6566369393dcaaeb1816bd11b"
+    },
+    {
+      "file": "decoder_probe.hex",
+      "bytes": 189348,
+      "sha256": "a68589830b30d23aca6b3af263aeb1132fc837ebc0a6d643a6e8f67043416b9f"
+    },
+    {
+      "file": "decoder_probe.uf2",
+      "bytes": 134656,
+      "sha256": "a76b3833aa03c61a9b4d3b9639e96b914409e98fc3085f7e21da42009b792b72"
+    }
+  ],
+  "hardware_executed": false,
+  "player_firmware_complete": false
+}

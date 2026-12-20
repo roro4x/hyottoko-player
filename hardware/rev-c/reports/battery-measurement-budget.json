@@ -1,0 +1,38 @@
+{
+  "status": "SWITCHED_DIVIDER_NETS_AND_PASSIVE_SCENARIO_PASS",
+  "design_ready": false,
+  "critical_pins_checked": 18,
+  "nominal_divider": 0.5,
+  "resistor_temperature_scenario_c": [
+    -40,
+    85
+  ],
+  "divider_ratio_range": [
+    0.49175053621514603,
+    0.508249463784854
+  ],
+  "nominal_x2_conversion_scale_error_fraction": [
+    -0.016498927569707944,
+    0.016498927569708055
+  ],
+  "battery_voltage_scenario_max_v": 4.25,
+  "adc_voltage_scenario_max_v": 2.1600602210856295,
+  "nominal_tau_ms": 5.0,
+  "capacitance_scenario_nf": 126.5,
+  "tau_scenario_max_ms": 6.429773625,
+  "firmware_settle_ms": 80,
+  "passive_step_residual_fraction": 3.948725597089833e-06,
+  "not_proven": [
+    "MOSFET switching, leakage, input clamp/injection and off-state behavior",
+    "ADC sample capacitor kickback, input loading, noise and absolute accuracy",
+    "Tolerance correlation, capacitor combined environment and complete analog transient",
+    "Pack-specific warning threshold, SOC, battery current and full player off-state current"
+  ],
+  "source_sha256": {
+    "scripts/battery_measurement_budget.py": "fd2cb1decc1ec895fcdbd83ba8234575f67a21c08900ddea26b6f8231a473dd9",
+    "hardware/rev-c/reports/hyottoko-bt-rev-c.net": "18940ae68ee3da1d081dafd990441aa8aa6c616d27faac0807d68cfbfa202769",
+    "firmware/bluetooth/main/battery_monitor.h": "02eb43dfc2b5af6406924f138e0eced3deba236a437d90128188cc80b7070eb9",
+    "docs/datasheets/murata-grm188r71c104ka01.pdf": "7d29426aa6fc1a42a774799703f6862f65b37c18ca7bd7420a03ae923c448d7b",
+    "docs/datasheets/yageo-rc-series.pdf": "099eba204158f0f86e81ff723f4d0f1bf82eaf73548943fb9dea9a21ef9ddff1"
+  }
+}

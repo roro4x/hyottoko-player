@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "returncode": 0,
+  "output": "{\"status\": \"SAVED_CAD_AND_DRAFT_MESH_RELOAD_PASS\", \"fcstd_objects\": 96, \"step_solids\": 97, \"stl\": [{\"file\": \"lower-shell-DRAFT.stl\", \"closed\": true, \"facets\": 1628, \"bbox_error_mm\": 7.629394502828291e-07}, {\"file\": \"upper-shell-DRAFT.stl\", \"closed\": true, \"facets\": 4168, \"bbox_error_mm\": 7.629394502828291e-07}], \"bottom_skin_grid_probes\": 4505, \"top_skin_grid_probes_excluding_functional_button_holes\": 4425}",
+  "elapsed_s": 7.581195417005802,
+  "source": "/Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/check_closed_case_exports.py",
+  "source_sha256": "f80cb782ab589bcf1129fd27f1bcc5cecb8f945e8e4b6f5a5305cf18c3d3f81d",
+  "engine": "/Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd",
+  "engine_sha256": "67a66f17b663637bcf022330b37559813e65417e2a96f9da1bb3ae34cad08b60"
+}

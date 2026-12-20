@@ -1,0 +1,159 @@
+{
+  "revision": "B-controller-01",
+  "status": "Schematic assignment; PCB and enclosure not frozen",
+  "mcu": "RP2354A A4, SC1511(13)-A4",
+  "i2c_instance": 0,
+  "spi_instance": 1,
+  "uart_instance": 0,
+  "pins": [
+    {
+      "gpio": 0,
+      "net": "I2C_SDA",
+      "macro": "I2C_SDA",
+      "purpose": "codec I2C0 SDA"
+    },
+    {
+      "gpio": 1,
+      "net": "I2C_SCL",
+      "macro": "I2C_SCL",
+      "purpose": "codec I2C0 SCL"
+    },
+    {
+      "gpio": 2,
+      "net": "I2S_DOUT",
+      "macro": "I2S_DATA",
+      "purpose": "PIO data to codec DIN"
+    },
+    {
+      "gpio": 3,
+      "net": "I2S_BCLK",
+      "macro": "I2S_BCLK",
+      "purpose": "PIO side-set bit 0"
+    },
+    {
+      "gpio": 4,
+      "net": "I2S_LRCLK",
+      "macro": "I2S_WCLK",
+      "purpose": "PIO side-set bit 1; must follow BCLK"
+    },
+    {
+      "gpio": 5,
+      "net": "AUDIO_RESET_N",
+      "macro": "AUDIO_RESET",
+      "purpose": "codec reset, default low"
+    },
+    {
+      "gpio": 10,
+      "net": "SD_SCK_MCU",
+      "macro": "SD_SCK",
+      "purpose": "SPI1 SCK"
+    },
+    {
+      "gpio": 11,
+      "net": "SD_MOSI_MCU",
+      "macro": "SD_MOSI",
+      "purpose": "SPI1 TX"
+    },
+    {
+      "gpio": 12,
+      "net": "SD_MISO",
+      "macro": "SD_MISO",
+      "purpose": "SPI1 RX"
+    },
+    {
+      "gpio": 13,
+      "net": "SD_CS",
+      "macro": "SD_CS",
+      "purpose": "software card chip select"
+    },
+    {
+      "gpio": 14,
+      "net": "SD_DETECT_N",
+      "macro": "SD_DETECT",
+      "purpose": "card insertion switch"
+    },
+    {
+      "gpio": 16,
+      "net": "UART_TX",
+      "macro": "UART_TX",
+      "purpose": "UART0 debug output"
+    },
+    {
+      "gpio": 17,
+      "net": "UART_RX",
+      "macro": "UART_RX",
+      "purpose": "UART0 debug input"
+    },
+    {
+      "gpio": 18,
+      "net": "KEY_PREV_N",
+      "macro": "KEY_PREV",
+      "purpose": "previous track"
+    },
+    {
+      "gpio": 19,
+      "net": "KEY_NEXT_N",
+      "macro": "KEY_NEXT",
+      "purpose": "next track"
+    },
+    {
+      "gpio": 20,
+      "net": "KEY_PLAY_N",
+      "macro": "KEY_PLAY",
+      "purpose": "play/pause"
+    },
+    {
+      "gpio": 21,
+      "net": "KEY_VOL_DOWN_N",
+      "macro": "KEY_VOL_DOWN",
+      "purpose": "volume down"
+    },
+    {
+      "gpio": 22,
+      "net": "KEY_VOL_UP_N",
+      "macro": "KEY_VOL_UP",
+      "purpose": "volume up"
+    },
+    {
+      "gpio": 23,
+      "net": "LED_STATUS",
+      "macro": "LED_STATUS",
+      "purpose": "status indicator"
+    },
+    {
+      "gpio": 24,
+      "net": "BAT_SENSE_EN",
+      "macro": "BAT_SENSE_EN",
+      "purpose": "enable switched battery divider"
+    },
+    {
+      "gpio": 26,
+      "net": "BAT_ADC",
+      "macro": "BAT_ADC",
+      "purpose": "ADC0 battery voltage"
+    },
+    {
+      "gpio": 27,
+      "net": "USB_PGOOD_N",
+      "macro": "USB_PGOOD",
+      "purpose": "BQ24074 open-drain power-good"
+    },
+    {
+      "gpio": 28,
+      "net": "CHARGE_N",
+      "macro": "CHARGE",
+      "purpose": "BQ24074 open-drain charging status"
+    }
+  ],
+  "unused_gpio": [
+    6,
+    7,
+    8,
+    9,
+    15,
+    25,
+    29
+  ],
+  "programming": "SWD fixture; UART debug; USB ROM boot through internal fixture only",
+  "usb_c_role": "Charging only for first microSD prototype"
+}

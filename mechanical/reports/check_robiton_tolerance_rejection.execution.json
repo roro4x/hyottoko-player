@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "returncode": 0,
+  "output": "{\n  \"status\": \"REJECTED_RETAIL_UPPER_ENVELOPE_FOR_CURRENT_4P9MM_CASE\",\n  \"conflicts\": [\n    {\n      \"object\": \"LowerShell\",\n      \"intersection_mm3\": 186.65999999999872\n    },\n    {\n      \"object\": \"UpperShell\",\n      \"intersection_mm3\": 195.464999999995\n    }\n  ]\n}\nRecompute......",
+  "elapsed_s": 0.49086762499064207,
+  "source": "/Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/check_robiton_tolerance_rejection.py",
+  "source_sha256": "2983fa6c299e589dbf08279ec1154bcb245f3193322f2d49e8044a5a3404e501",
+  "engine": "/Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd",
+  "engine_sha256": "67a66f17b663637bcf022330b37559813e65417e2a96f9da1bb3ae34cad08b60"
+}

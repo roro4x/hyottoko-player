@@ -1,0 +1,100 @@
+/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/artifacts/stm32-size-probe/stm32-size-probe.o  :
+section                                     size   addr
+.text                                          0      0
+.data                                          0      0
+.bss                                           0      0
+.bss.reserve_events                         3072      0
+.bss.reserve_uart_buffers                   1280      0
+.bss.reserve_stereo_i2s_dma                 4096      0
+.bss.reserve_platform_and_heap_metadata     8192      0
+.bss.reserve_other_stacks                   8192      0
+.bss.reserve_decoder_stack                 32768      0
+.bss.size_renderer                            32      0
+.bss.size_ui_control                         144      0
+.bss.size_resume_store                       568      0
+.bss.size_resume_points                      816      0
+.bss.size_tracker                           1320      0
+.bss.size_playlist_paths                   32768      0
+.bss.size_playlist                           516      0
+.bss.size_music_ring                       32788      0
+.bss.size_compressed_input                 16384      0
+.bss.size_converted                         1024      0
+.bss.size_converter                          552      0
+.bss.size_decoded                           4608      0
+.bss.size_decoder                           6668      0
+.debug_info                                 2458      0
+.debug_abbrev                                231      0
+.debug_aranges                                24      0
+.debug_line                                  785      0
+.debug_str                                  2112      0
+.comment                                      57      0
+.ARM.attributes                               52      0
+Total                                     161507
+
+
+/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/artifacts/stm32-size-probe/decoder.o  :
+section                        size   addr
+.text                             0      0
+.data                             0      0
+.bss                              0      0
+.text.hdr_compare                92      0
+.text.hdr_frame_bytes           144      0
+.text.L3_dct3_9                 316      0
+.text.L3_imdct36               1220      0
+.text.L3_imdct12                352      0
+.text.mp3d_synth_pair           480      0
+.text.mp3dec_init                12      0
+.text.mp3dec_decode_frame     11944      0
+.rodata.g_win.0                 960      0
+.rodata.g_mdct_window.4         144      0
+.rodata.g_pan.6                  56      0
+.rodata.tab32.7                  28      0
+.rodata.tab33.8                  16      0
+.rodata.g_linbits.9              32      0
+.rodata.tabs.10                4328      0
+.rodata.tabindex.11              64      0
+.rodata.g_expfrac.12             16      0
+.rodata.g_mod.14                 24      0
+.rodata.g_scfc_decode.15         16      0
+.rodata.g_scf_partitions.16      84      0
+.rodata.g_scf_mixed.17          320      0
+.rodata.g_scf_short.18          320      0
+.rodata.g_scf_long.19           184      0
+.rodata.halfrate.20              90      0
+.rodata.g_hz.21                  12      0
+.rodata.g_pow43                 580      0
+.debug_info                   16648      0
+.debug_abbrev                  1086      0
+.debug_loclists               25124      0
+.debug_aranges                   88      0
+.debug_rnglists                3616      0
+.debug_line                   19991      0
+.debug_str                     2480      0
+.comment                         57      0
+.debug_frame                    376      0
+.ARM.attributes                  52      0
+Total                         91352
+
+
+/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/artifacts/stm32-size-probe/sample_rate.o  :
+section                       size   addr
+.text                            0      0
+.data                            0      0
+.bss                             0      0
+.text.sample_rate_init         120      0
+.text.sample_rate_process     1012      0
+.text.sample_rate_finished      48      0
+.rodata.rate_coeffs          49920      0
+.debug_info                   1387      0
+.debug_abbrev                  558      0
+.debug_loclists               1733      0
+.debug_aranges                  48      0
+.debug_rnglists                215      0
+.debug_line                   2049      0
+.debug_str                     828      0
+.comment                        57      0
+.debug_frame                   124      0
+.ARM.attributes                 52      0
+Total                        58151
+
+

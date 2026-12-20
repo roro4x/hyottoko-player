@@ -1,0 +1,1 @@
+(fp_lib_table (lib (name "Hyottoko") (type "KiCad") (uri "${KIPRJMOD}/libraries/Hyottoko.pretty") (options "") (descr "Integrated STM32 wired draft")) (lib (name "HyottokoAlps") (type "KiCad") (uri "${KIPRJMOD}/libraries/HyottokoAlps.pretty") (options "") (descr "Audited ALPS button candidate")))

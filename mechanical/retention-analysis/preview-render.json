@@ -1,0 +1,12 @@
+{
+  "method": "Actual CST element stresses and mesh-refinement/fit scenario results; no deformed geometry exaggeration",
+  "design_ready": false,
+  "strength_qualified": false,
+  "source_sha256": {
+    "scripts/render_retention_analysis.py": "ed7a4a39f4c96da245638bda46bf450a246679e09bd86e30e78d056537593bf0",
+    "mechanical/retention-analysis/fem-report.json": "e4d4bd4f03c42c19c7cc1f180d2877ba393b152f98d306f71d5de9b820f0469b",
+    "mechanical/retention-analysis/hook_transition_clamp-field.npz": "29104ae152e4e68d898298a668a09f2d99ea658e0e61090750139f67842cb2c6",
+    "mechanical/retention-analysis/hook_roof_clamp-field.npz": "37fca0beab71290a672fb7e13db51f4071e4683872cac0654191a66f653bd92d",
+    "mechanical/retention-analysis/keeper_back_clamp-field.npz": "b77d0332a610e38c38bb5d08eb1df3f17d42c31e7b5a981c175ab02fe0fcf394"
+  }
+}

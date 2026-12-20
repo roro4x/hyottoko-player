@@ -1,0 +1,20 @@
+{
+  "status": "DIAGNOSTIC_EDGE_COPPER_PROFILE",
+  "design_ready": false,
+  "corner_radius_mm": 0.5,
+  "contact_row_shift_mm": 0,
+  "board_thickness_mm": 0.8,
+  "intentional_contact_edge_clearance_mm": 0,
+  "standard_fab_profile_qualified": false,
+  "pads": 20,
+  "plated_slots": 4,
+  "logical_contact_numbers": 16,
+  "source_sha256": {
+    "scripts/build_usb4500_milling_coupon.py": "c3787f15a687f0ccfba6502b6c96a1cea7b7142e8e73921b2e75486003428f59",
+    "hardware/rev-c/libraries/Hyottoko.pretty/USB_C_GCT_USB4500_16P_MidMount_DRAFT.kicad_mod": "14f33c23c57ff047f26e1eb167d2bdccc013943a8fb9c9e131e383b1c2e869db"
+  },
+  "outputs_sha256": {
+    "hardware/blocks/usb/milling-study/libraries/HyottokoUSB.pretty/USB_C_GCT_USB4500_R050_EDGE_COPPER_DRAFT.kicad_mod": "eb857bf42740a3343b1b19d03d7e131b47e12ac62bd3a45f3c2b9dfc39fde80d",
+    "hardware/blocks/usb/milling-study/usb4500-r050.kicad_pcb": "4dbb5d66c1aa42925605e33fd89027a459a3b1c84a50bd3b7534d1c767c2003e"
+  }
+}

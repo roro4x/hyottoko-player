@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "returncode": 0,
+  "output": "{\n  \"status\": \"OFFICIAL_STEP_INSPECTED\",\n  \"case_fit_qualified\": false,\n  \"module\": \"SJ1-2533-SMT-TR\",\n  \"whole\": {\n    \"min\": [\n      -4.645000550981,\n      -1.850000000047205,\n      -10.399999999999999\n    ],\n    \"max\": [\n      4.845,\n      1.9843857005360614,\n      1.2000000000000086\n    ],\n    \"size\": [\n      9.490000550981,\n      3.834385700583266,\n      11.600000000000007\n    ]\n  },\n  \"solids\": [\n    {\n      \"min\": [\n        -4.645000550981,\n        -1.850000000047205,\n        -10.399999999999999\n      ],\n      \"max\": [\n        4.845,\n        1.9843857005360614,\n        1.2000000000000086\n      ],\n      \"size\": [\n        9.490000550981,\n        3.834385700583266,\n        11.600000000000007\n      ]\n    }\n  ],\n  \"source_sha256\": \"37c49f375c9ed57bec44e811fe32cfccfcd86842b0047209c962141b22581221\",\n  \"limits\": [\n    \"Nominal vendor geometry only; drawing tolerances and full PCB/case stack not applied\",\n    \"Do not mistake nominal body height for whole connector including front barrel/pegs\"\n  ]\n}\nRecompute......",
+  "elapsed_s": 0.4520603750133887,
+  "source": "/Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/inspect_jack25.py",
+  "source_sha256": "046dc40112945cfe811d3da4e85a7814be21c000c6a7f9d21de6f675b33c82d2",
+  "engine": "/Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd",
+  "engine_sha256": "67a66f17b663637bcf022330b37559813e65417e2a96f9da1bb3ae34cad08b60"
+}

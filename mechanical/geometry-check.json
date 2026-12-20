@@ -1,0 +1,61 @@
+{
+  "envelope_mm": [
+    86,
+    54.7,
+    4.9
+  ],
+  "corner_radius_assumed_mm": 2,
+  "intersection_volumes_mm3": [
+    [
+      "BatterySpace_UNSELECTED",
+      "PCBZone",
+      0.0
+    ],
+    [
+      "BatterySpace_UNSELECTED",
+      "ElectronicHeightBudget",
+      0.0
+    ],
+    [
+      "BatterySpace_UNSELECTED",
+      "RFReserve_NOT_ANTENNA_DESIGN",
+      0.0
+    ],
+    [
+      "BatterySpace_UNSELECTED",
+      "USBReserve_UNSELECTED",
+      0.0
+    ],
+    [
+      "PCBZone",
+      "ElectronicHeightBudget",
+      0.0
+    ],
+    [
+      "PCBZone",
+      "RFReserve_NOT_ANTENNA_DESIGN",
+      0.0
+    ],
+    [
+      "PCBZone",
+      "USBReserve_UNSELECTED",
+      0.0
+    ],
+    [
+      "ElectronicHeightBudget",
+      "RFReserve_NOT_ANTENNA_DESIGN",
+      0.0
+    ],
+    [
+      "ElectronicHeightBudget",
+      "USBReserve_UNSELECTED",
+      0.0
+    ],
+    [
+      "RFReserve_NOT_ANTENNA_DESIGN",
+      "USBReserve_UNSELECTED",
+      0.0
+    ]
+  ],
+  "note": "Volumes only; mechanical feasibility and battery swelling are not validated"
+}

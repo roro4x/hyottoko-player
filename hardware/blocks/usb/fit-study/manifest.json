@@ -1,0 +1,33 @@
+{
+  "status": "DIAGNOSTIC_ONLY",
+  "design_ready": false,
+  "date": "2026-10-22",
+  "files": {
+    "hardware/blocks/usb/fit-study/README.md": "d88cadac3abfc6bdcaca8c55f8dbed267628d27b8c69671e506197dcd30c89da",
+    "hardware/blocks/usb/fit-study/comparison.json": "d7f148aff562e9f25db76c7d9c1ef46260173d013470f36cf79a65d0e8775714",
+    "hardware/blocks/usb/fit-study/current-row-drc.json": "18a7a09892e9e2dfa51dbad0111a07def74c873de40ceec5e71adfcad467e32a",
+    "hardware/blocks/usb/fit-study/demo-row-drc.json": "964626c36086b673b06a8d5321c9a057eefec9130097a66c958fb5ce76b26084",
+    "hardware/blocks/usb/fit-study/fit-comparison.png": "18b466b850aea37faaf87076c7caebe531efd6609068c7e343996610de6ea318",
+    "hardware/blocks/usb/fit-study/fit-comparison.svg": "da042db96df605cd8eaeb2f9e75ecb8a39868bdff4d9c553e1deb11c20744f4e",
+    "hardware/blocks/usb/fit-study/fp-lib-table": "9188eea77b30412adffe402587f5b8d58ef60fa726411eff7808f4c89e2511d0",
+    "hardware/blocks/usb/fit-study/usb4500-current-row.kicad_pcb": "d3b345e6293ffe4a8fb6e23f1a688fb6e460aa4219b59bcc30c7465072e7dac7",
+    "hardware/blocks/usb/fit-study/usb4500-demo-row.kicad_pcb": "2e3578269807c6f7aabe57c52b60ffadefc9e6c33d137603d2d5d46b5a426d35",
+    "mechanical/check_usb4500_fit.py": "d60692d15874a37acdfa4c5a2507e6339ebd9c086b0f1eba381a058d61eb79c1",
+    "mechanical/components/usb4500-reference/GCT_USB4500-03-0-A_REVA.kicad_mod": "6a52a2a4a3d49eb6794ce2a48b10e892e28f8cdf4f0693acb5309a176490e3c2",
+    "mechanical/components/usb4500-reference/LICENSE.txt": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+    "mechanical/components/usb4500-reference/README.md": "ec2ea09213fb8564c2ac120d012ca7447cc08f5ce6ea408cbd4f33d2f4ed0302",
+    "mechanical/components/usb4500-reference/USB4500-03-0-A_REVA.step": "0b31bb16ecb77c09baa2f7e07a1f27610197645a3a6a61bfd3f64729c42b5d72",
+    "mechanical/components/usb4500-reference/provenance.json": "67f36a954a42f601f9f69ac8d3517bdf9369f460bb0968935cc5024150d12a71",
+    "mechanical/components/usb4500-reference/source-commit.json": "a2a183d0cbd327bc3a11505a9cb918c13629afce943e87884356edb4f7f48e0f",
+    "mechanical/inspect_usb4500.py": "a440a8a0357f793d1812bab98812cd52ea30605654458931fa91350ed8281c9a",
+    "mechanical/reports/check_usb4500_fit.execution.json": "aaccf67258c6be120c03f69ad27ee88599ea26a282e299834031dba15b02ebbf",
+    "mechanical/reports/inspect_usb4500.execution.json": "bcf8489175c481e71dd5e7b842f79fc13009f29caf18c9b0688cdc315f60ffdf",
+    "mechanical/reports/usb4500-diagnostic-assembly.FCStd": "32e9b09b03549d59e2951e568a3d298b8de6328e48c863ff3e31721cdd74378d",
+    "mechanical/reports/usb4500-diagnostic-assembly.step": "53de887f96c1bab06b801a9b2480f06d29277a72be9eb4aeb684c1fa97407c5d",
+    "mechanical/reports/usb4500-fit.json": "6d9ec4780d89f66af38d2852fe97e188748435f790d664e8890a3ff9faa50058",
+    "mechanical/reports/usb4500-step-inspection.json": "3176601908baf7466aa5f7fb135a1e496b5958654babf4bc0f8f3e8900cc6296",
+    "scripts/build_usb4500_fit_coupons.py": "49612d2b3f57319e80bcdf086710ddc7339449044210a2c2e896debb38847a5e",
+    "scripts/render_usb4500_fit.py": "e24ccd36ff27d1fcef7c1389b65db91fac8c4cf0ce9dc67218e87f8cbf643355",
+    "scripts/run_freecad_headless.py": "60d8c48d817077b3ac15b5095e739dbc66996e3c07edfd36bffeac5a151ea856"
+  }
+}

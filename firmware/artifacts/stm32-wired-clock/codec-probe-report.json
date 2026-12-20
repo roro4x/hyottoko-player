@@ -1,0 +1,84 @@
+{
+  "status": "HOST_CODEC_CLOCK_CHECK_AND_M4F_OBJECT_COMPILE_PASS",
+  "host_sanitizers": [
+    "AddressSanitizer",
+    "UndefinedBehaviorSanitizer"
+  ],
+  "host_stdout": "STM32 wired clock / actual codec driver plan: PASS\n",
+  "compiler": "arm-none-eabi-gcc (xPack GNU Arm Embedded GCC arm64) 15.2.1 20251203",
+  "flags": [
+    "-std=c11",
+    "-O3",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-mcpu=cortex-m4",
+    "-mthumb",
+    "-mfloat-abi=hard",
+    "-mfpu=fpv4-sp-d16",
+    "-ffunction-sections",
+    "-fdata-sections",
+    "-fstack-usage"
+  ],
+  "objects": [
+    "firmware/artifacts/stm32-wired-clock/test_stm32_wired_clock-m4f.o",
+    "firmware/artifacts/stm32-wired-clock/aic3206-m4f.o"
+  ],
+  "largest_compiler_frames": [
+    {
+      "function": "firmware/src/aic3206.c:68:12:aic3206_start",
+      "bytes": 56,
+      "kind": "static"
+    },
+    {
+      "function": "firmware/src/aic3206.c:48:19:poll",
+      "bytes": 40,
+      "kind": "static"
+    },
+    {
+      "function": "firmware/src/aic3206.c:10:6:aic3206_plan",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "firmware/tests/test_stm32_wired_clock.c:9:5:main",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "firmware/src/aic3206.c:43:19:wr",
+      "bytes": 24,
+      "kind": "static"
+    },
+    {
+      "function": "firmware/src/aic3206.c:117:12:aic3206_volume",
+      "bytes": 24,
+      "kind": "static"
+    },
+    {
+      "function": "firmware/src/aic3206.c:124:12:aic3206_mute",
+      "bytes": 24,
+      "kind": "static"
+    },
+    {
+      "function": "firmware/src/aic3206.c:133:12:aic3206_stop",
+      "bytes": 24,
+      "kind": "static"
+    }
+  ],
+  "application_linked": false,
+  "hardware_executed": false,
+  "clock_startup_implemented": false,
+  "limits": [
+    "Object compilation only; printf/assert callbacks in the probe are not linked as target firmware",
+    "Per-function stack usage is not the bound for a complete call chain",
+    "Host codec-plan check does not execute STM32 peripherals or measure sound"
+  ],
+  "sha256": {
+    "scripts/build_stm32_wired_clock_probe.py": "fa736984bf9d9497ae7a071e3a7bf6aa6e7439a05e259d34b01bcd2f06f61e5e",
+    "firmware/tests/test_stm32_wired_clock.c": "7b836bf04f5ffd0e4d094b0671246c2cc3a6717dd799c71dcae0eb956b60a1ea",
+    "firmware/src/aic3206.c": "27a112007b59f4e5fc860fcc047176c2febd397b5ef719af754d98d1ab1eaddb",
+    "firmware/src/aic3206.h": "f432f9313dab6eb5ab2b1ac89e7a8089d90a37c2ec1c423ac9adf9c8652ba41d",
+    "firmware/stm32-wired/clock_contract.h": "620c490b0ea6418d1e2351de54d1f462bd8edaff93927a4672df41303e6b1f05"
+  }
+}

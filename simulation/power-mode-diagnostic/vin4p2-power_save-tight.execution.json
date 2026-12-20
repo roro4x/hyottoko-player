@@ -1,0 +1,26 @@
+{
+  "deck": "/Users/aldnsnk/Documents/dev/hyottoko-player/simulation/power-mode-diagnostic/vin4p2-power_save-tight.cir",
+  "deck_sha256": "642d55cb2e752e21d3b1297abea1c0c605b9eb6019cf1907a46e0b46163de85c",
+  "engine": "/Applications/KiCad/KiCad.app/Contents/Frameworks/libngspice.0.dylib",
+  "engine_sha256": "8f1f7fc039c97666d09fcaefe35500710f74238f1e01d2de1fe20a82e06f4b71",
+  "elapsed_s": 394.665599833,
+  "command_status": {
+    "load": 0,
+    "run": 0,
+    "write": 0
+  },
+  "controlled_exit_events": [],
+  "error_messages": [],
+  "output_exists": true,
+  "output_sha256": "3aa84334638171647147f37c5b89e1105cb2b9021e0bf78c07161f4afee55589",
+  "vectors": [
+    "v(VSYS)",
+    "v(OUT)",
+    "i(L_POWER)",
+    "i(V_BAT)",
+    "v(x_u3.psoff_n)",
+    "v(x_u3.buckdrv)",
+    "v(x_u3.boostdrv)"
+  ],
+  "scope": "Execution evidence only; output acceptance and model applicability require separate review"
+}

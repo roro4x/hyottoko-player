@@ -1,0 +1,749 @@
+{
+  "status": "NATIVE_STM32_SYSTEM_ALL_PIN_AND_END_TO_END_AUDIT_PASS",
+  "design_ready": false,
+  "components": 136,
+  "native_board_footprints_loaded": 135,
+  "assigned_pin_contracts_checked": 404,
+  "intended_NC_checked": 44,
+  "independent_anchors": 144,
+  "anchors": [
+    {
+      "ref": "U101",
+      "pin": "41",
+      "net": "MCU_I2S_BCLK"
+    },
+    {
+      "ref": "R111",
+      "pin": "1",
+      "net": "MCU_I2S_BCLK"
+    },
+    {
+      "ref": "R111",
+      "pin": "2",
+      "net": "I2S_BCLK"
+    },
+    {
+      "ref": "U201",
+      "pin": "6",
+      "net": "I2S_BCLK"
+    },
+    {
+      "ref": "U101",
+      "pin": "42",
+      "net": "MCU_I2S_LRCLK"
+    },
+    {
+      "ref": "R112",
+      "pin": "1",
+      "net": "MCU_I2S_LRCLK"
+    },
+    {
+      "ref": "R112",
+      "pin": "2",
+      "net": "I2S_LRCLK"
+    },
+    {
+      "ref": "U201",
+      "pin": "7",
+      "net": "I2S_LRCLK"
+    },
+    {
+      "ref": "U101",
+      "pin": "43",
+      "net": "MCU_I2S_DOUT"
+    },
+    {
+      "ref": "R113",
+      "pin": "1",
+      "net": "MCU_I2S_DOUT"
+    },
+    {
+      "ref": "R113",
+      "pin": "2",
+      "net": "I2S_DOUT"
+    },
+    {
+      "ref": "U201",
+      "pin": "8",
+      "net": "I2S_DOUT"
+    },
+    {
+      "ref": "U101",
+      "pin": "58",
+      "net": "I2C_SCL"
+    },
+    {
+      "ref": "U201",
+      "pin": "13",
+      "net": "I2C_SCL"
+    },
+    {
+      "ref": "R104",
+      "pin": "2",
+      "net": "I2C_SCL"
+    },
+    {
+      "ref": "U101",
+      "pin": "59",
+      "net": "I2C_SDA"
+    },
+    {
+      "ref": "U201",
+      "pin": "14",
+      "net": "I2C_SDA"
+    },
+    {
+      "ref": "R105",
+      "pin": "2",
+      "net": "I2C_SDA"
+    },
+    {
+      "ref": "R104",
+      "pin": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "R105",
+      "pin": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "Y101",
+      "pin": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "Y101",
+      "pin": "4",
+      "net": "+3V3"
+    },
+    {
+      "ref": "U101",
+      "pin": "26",
+      "net": "AUDIO_RESET_N"
+    },
+    {
+      "ref": "U201",
+      "pin": "3",
+      "net": "AUDIO_RESET_N"
+    },
+    {
+      "ref": "R106",
+      "pin": "1",
+      "net": "AUDIO_RESET_N"
+    },
+    {
+      "ref": "R106",
+      "pin": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "Y101",
+      "pin": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "Y101",
+      "pin": "3",
+      "net": "HSE_SOURCE"
+    },
+    {
+      "ref": "R101",
+      "pin": "1",
+      "net": "HSE_SOURCE"
+    },
+    {
+      "ref": "R101",
+      "pin": "2",
+      "net": "HSE_IN"
+    },
+    {
+      "ref": "U101",
+      "pin": "5",
+      "net": "HSE_IN"
+    },
+    {
+      "ref": "U201",
+      "pin": "31",
+      "net": "HP_L"
+    },
+    {
+      "ref": "J201",
+      "pin": "2",
+      "net": "HP_L"
+    },
+    {
+      "ref": "D201",
+      "pin": "1",
+      "net": "HP_L"
+    },
+    {
+      "ref": "U201",
+      "pin": "33",
+      "net": "HP_R"
+    },
+    {
+      "ref": "J201",
+      "pin": "3",
+      "net": "HP_R"
+    },
+    {
+      "ref": "D201",
+      "pin": "2",
+      "net": "HP_R"
+    },
+    {
+      "ref": "J201",
+      "pin": "1",
+      "net": "HP_RETURN"
+    },
+    {
+      "ref": "R201",
+      "pin": "1",
+      "net": "HP_RETURN"
+    },
+    {
+      "ref": "R202",
+      "pin": "2",
+      "net": "HP_RETURN"
+    },
+    {
+      "ref": "U201",
+      "pin": "28",
+      "net": "HP_SENSE"
+    },
+    {
+      "ref": "R202",
+      "pin": "1",
+      "net": "HP_SENSE"
+    },
+    {
+      "ref": "R201",
+      "pin": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "D201",
+      "pin": "3",
+      "net": "GND"
+    },
+    {
+      "ref": "U201",
+      "pin": "29",
+      "net": "+1V8_AUDIO"
+    },
+    {
+      "ref": "U202",
+      "pin": "5",
+      "net": "+1V8_AUDIO"
+    },
+    {
+      "ref": "U201",
+      "pin": "32",
+      "net": "+1V8_AUDIO"
+    },
+    {
+      "ref": "U202",
+      "pin": "5",
+      "net": "+1V8_AUDIO"
+    },
+    {
+      "ref": "U201",
+      "pin": "39",
+      "net": "+1V8_AUDIO"
+    },
+    {
+      "ref": "U202",
+      "pin": "5",
+      "net": "+1V8_AUDIO"
+    },
+    {
+      "ref": "U201",
+      "pin": "40",
+      "net": "+1V8_AUDIO"
+    },
+    {
+      "ref": "U202",
+      "pin": "5",
+      "net": "+1V8_AUDIO"
+    },
+    {
+      "ref": "U201",
+      "pin": "10",
+      "net": "+3V3"
+    },
+    {
+      "ref": "U201",
+      "pin": "30",
+      "net": "+3V3"
+    },
+    {
+      "ref": "U201",
+      "pin": "1",
+      "net": "GND"
+    },
+    {
+      "ref": "U201",
+      "pin": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "U201",
+      "pin": "5",
+      "net": "GND"
+    },
+    {
+      "ref": "U201",
+      "pin": "11",
+      "net": "GND"
+    },
+    {
+      "ref": "U201",
+      "pin": "12",
+      "net": "GND"
+    },
+    {
+      "ref": "U201",
+      "pin": "16",
+      "net": "GND"
+    },
+    {
+      "ref": "U201",
+      "pin": "21",
+      "net": "GND"
+    },
+    {
+      "ref": "U201",
+      "pin": "37",
+      "net": "GND"
+    },
+    {
+      "ref": "U201",
+      "pin": "41",
+      "net": "GND"
+    },
+    {
+      "ref": "U101",
+      "pin": "21",
+      "net": "SD_SCK_MCU"
+    },
+    {
+      "ref": "R12",
+      "pin": "1",
+      "net": "SD_SCK_MCU"
+    },
+    {
+      "ref": "R12",
+      "pin": "2",
+      "net": "SD_SCK"
+    },
+    {
+      "ref": "J5",
+      "pin": "5",
+      "net": "SD_SCK"
+    },
+    {
+      "ref": "U101",
+      "pin": "23",
+      "net": "SD_MOSI_MCU"
+    },
+    {
+      "ref": "R13",
+      "pin": "1",
+      "net": "SD_MOSI_MCU"
+    },
+    {
+      "ref": "R13",
+      "pin": "2",
+      "net": "SD_MOSI"
+    },
+    {
+      "ref": "J5",
+      "pin": "3",
+      "net": "SD_MOSI"
+    },
+    {
+      "ref": "U101",
+      "pin": "22",
+      "net": "SD_MISO"
+    },
+    {
+      "ref": "J5",
+      "pin": "7",
+      "net": "SD_MISO"
+    },
+    {
+      "ref": "U101",
+      "pin": "20",
+      "net": "SD_CS_N"
+    },
+    {
+      "ref": "J5",
+      "pin": "2",
+      "net": "SD_CS_N"
+    },
+    {
+      "ref": "U101",
+      "pin": "24",
+      "net": "SD_DETECT_N"
+    },
+    {
+      "ref": "J5",
+      "pin": "9",
+      "net": "SD_DETECT_N"
+    },
+    {
+      "ref": "J5",
+      "pin": "6",
+      "net": "GND"
+    },
+    {
+      "ref": "J5",
+      "pin": "10",
+      "net": "GND"
+    },
+    {
+      "ref": "U101",
+      "pin": "37",
+      "net": "BTN_PLAY_N"
+    },
+    {
+      "ref": "R21",
+      "pin": "2",
+      "net": "BTN_PLAY_N"
+    },
+    {
+      "ref": "R34",
+      "pin": "1",
+      "net": "BTN_PLAY_N"
+    },
+    {
+      "ref": "SW5",
+      "pin": "3",
+      "net": "GND"
+    },
+    {
+      "ref": "SW5",
+      "pin": "4",
+      "net": "GND"
+    },
+    {
+      "ref": "U101",
+      "pin": "38",
+      "net": "BTN_PREV_N"
+    },
+    {
+      "ref": "R19",
+      "pin": "2",
+      "net": "BTN_PREV_N"
+    },
+    {
+      "ref": "R32",
+      "pin": "1",
+      "net": "BTN_PREV_N"
+    },
+    {
+      "ref": "SW3",
+      "pin": "3",
+      "net": "GND"
+    },
+    {
+      "ref": "SW3",
+      "pin": "4",
+      "net": "GND"
+    },
+    {
+      "ref": "U101",
+      "pin": "39",
+      "net": "BTN_NEXT_N"
+    },
+    {
+      "ref": "R20",
+      "pin": "2",
+      "net": "BTN_NEXT_N"
+    },
+    {
+      "ref": "R33",
+      "pin": "1",
+      "net": "BTN_NEXT_N"
+    },
+    {
+      "ref": "SW4",
+      "pin": "3",
+      "net": "GND"
+    },
+    {
+      "ref": "SW4",
+      "pin": "4",
+      "net": "GND"
+    },
+    {
+      "ref": "U101",
+      "pin": "40",
+      "net": "BTN_VOL_UP_N"
+    },
+    {
+      "ref": "R23",
+      "pin": "2",
+      "net": "BTN_VOL_UP_N"
+    },
+    {
+      "ref": "R36",
+      "pin": "1",
+      "net": "BTN_VOL_UP_N"
+    },
+    {
+      "ref": "SW7",
+      "pin": "3",
+      "net": "GND"
+    },
+    {
+      "ref": "SW7",
+      "pin": "4",
+      "net": "GND"
+    },
+    {
+      "ref": "U101",
+      "pin": "51",
+      "net": "BTN_VOL_DOWN_N"
+    },
+    {
+      "ref": "R22",
+      "pin": "2",
+      "net": "BTN_VOL_DOWN_N"
+    },
+    {
+      "ref": "R35",
+      "pin": "1",
+      "net": "BTN_VOL_DOWN_N"
+    },
+    {
+      "ref": "SW6",
+      "pin": "3",
+      "net": "GND"
+    },
+    {
+      "ref": "SW6",
+      "pin": "4",
+      "net": "GND"
+    },
+    {
+      "ref": "U101",
+      "pin": "52",
+      "net": "STATUS_LED_CONTROL"
+    },
+    {
+      "ref": "R24",
+      "pin": "1",
+      "net": "STATUS_LED_CONTROL"
+    },
+    {
+      "ref": "R24",
+      "pin": "2",
+      "net": "LED_ANODE"
+    },
+    {
+      "ref": "D1",
+      "pin": "2",
+      "net": "LED_ANODE"
+    },
+    {
+      "ref": "D1",
+      "pin": "1",
+      "net": "GND"
+    },
+    {
+      "ref": "U3",
+      "pin": "5",
+      "net": "VSYS"
+    },
+    {
+      "ref": "U3",
+      "pin": "7",
+      "net": "VSYS"
+    },
+    {
+      "ref": "U2",
+      "pin": "10",
+      "net": "VSYS"
+    },
+    {
+      "ref": "U2",
+      "pin": "11",
+      "net": "VSYS"
+    },
+    {
+      "ref": "U2",
+      "pin": "4",
+      "net": "CHG_DISABLE"
+    },
+    {
+      "ref": "U903",
+      "pin": "4",
+      "net": "CHG_DISABLE"
+    },
+    {
+      "ref": "R909",
+      "pin": "2",
+      "net": "CHG_DISABLE"
+    },
+    {
+      "ref": "U2",
+      "pin": "5",
+      "net": "GND"
+    },
+    {
+      "ref": "R5",
+      "pin": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "U2",
+      "pin": "6",
+      "net": "USB_ILIM_MODE"
+    },
+    {
+      "ref": "R5",
+      "pin": "1",
+      "net": "USB_ILIM_MODE"
+    },
+    {
+      "ref": "U101",
+      "pin": "10",
+      "net": "CHARGE_N"
+    },
+    {
+      "ref": "U2",
+      "pin": "9",
+      "net": "CHARGE_N"
+    },
+    {
+      "ref": "R10",
+      "pin": "2",
+      "net": "CHARGE_N"
+    },
+    {
+      "ref": "U101",
+      "pin": "11",
+      "net": "USB_PGOOD_N"
+    },
+    {
+      "ref": "U2",
+      "pin": "7",
+      "net": "USB_PGOOD_N"
+    },
+    {
+      "ref": "R11",
+      "pin": "2",
+      "net": "USB_PGOOD_N"
+    },
+    {
+      "ref": "TH901",
+      "pin": "1",
+      "net": "GUARD_NTC"
+    },
+    {
+      "ref": "J902",
+      "pin": "1",
+      "net": "GUARD_NTC"
+    },
+    {
+      "ref": "TH901",
+      "pin": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "J902",
+      "pin": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "U101",
+      "pin": "8",
+      "net": "BATTERY_ADC"
+    },
+    {
+      "ref": "R28",
+      "pin": "2",
+      "net": "BATTERY_ADC"
+    },
+    {
+      "ref": "R29",
+      "pin": "1",
+      "net": "BATTERY_ADC"
+    },
+    {
+      "ref": "C18",
+      "pin": "1",
+      "net": "BATTERY_ADC"
+    },
+    {
+      "ref": "U101",
+      "pin": "9",
+      "net": "BATTERY_SENSE_ENABLE"
+    },
+    {
+      "ref": "Q2",
+      "pin": "1",
+      "net": "BATTERY_SENSE_ENABLE"
+    },
+    {
+      "ref": "R27",
+      "pin": "1",
+      "net": "BATTERY_SENSE_ENABLE"
+    },
+    {
+      "ref": "Q1",
+      "pin": "1",
+      "net": "SENSE_GATE"
+    },
+    {
+      "ref": "Q2",
+      "pin": "3",
+      "net": "SENSE_GATE"
+    },
+    {
+      "ref": "R26",
+      "pin": "2",
+      "net": "SENSE_GATE"
+    },
+    {
+      "ref": "Q1",
+      "pin": "2",
+      "net": "VBAT_PROTECTED"
+    },
+    {
+      "ref": "J2",
+      "pin": "1",
+      "net": "VBAT_PROTECTED"
+    },
+    {
+      "ref": "Q1",
+      "pin": "3",
+      "net": "VBAT_SENSE_SW"
+    },
+    {
+      "ref": "R28",
+      "pin": "1",
+      "net": "VBAT_SENSE_SW"
+    }
+  ],
+  "extra_numbered_footprint_pads": {
+    "J2": [
+      "MP"
+    ]
+  },
+  "ERC_errors": 0,
+  "ERC_warnings": 2,
+  "open_interfaces": [
+    "TEMPERATURE_OK",
+    "CHARGE_INHIBIT"
+  ],
+  "scope": "Integrated electrical netlist and footprint availability only; no new PCB or total power proof",
+  "sha256": {
+    "scripts/check_stm32_wired_system.py": "dc190fe36e34209f7622a740067e082bea3207041a3e64a878a67fd41868bc43",
+    "hardware/stm32-jack25/system/system.net": "a481ba0b2aee117e77708bf0c6f89b4cec5cca3e860cbba14a80da16bf698b43",
+    "hardware/stm32-jack25/system/composition.json": "f7fa7d4f318c254fe686ea586178acbf160c4dd5256320b1cfa24106c9bbda20",
+    "hardware/stm32-jack25/system/erc.json": "55f3d6ee00aa271d61f06881a200956bfe399ae78614122bf2657e83dab68751"
+  }
+}

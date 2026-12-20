@@ -1,0 +1,705 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-22T00:15:27",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.7",
+    "schematic_parity": [],
+    "source": "usb4500-demo-row.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH конт. пл. S3 [GND] у J1",
+                    "pos": {
+                        "x": 14.38,
+                        "y": 16.0
+                    },
+                    "uuid": "69ff453a-d284-4f6f-9ff1-43df66c4d4ac"
+                },
+                {
+                    "description": "PTH конт. пл. S1 [GND] у J1",
+                    "pos": {
+                        "x": 14.38,
+                        "y": 20.0
+                    },
+                    "uuid": "74205987-5b8b-468d-9b03-0549727a661d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. A1_B12 [GND] от J1 на F.Cu",
+                    "pos": {
+                        "x": 16.8,
+                        "y": 14.55
+                    },
+                    "uuid": "722a9bc7-563e-47a2-aac5-b3816956dd6e"
+                },
+                {
+                    "description": "PTH конт. пл. S3 [GND] у J1",
+                    "pos": {
+                        "x": 14.38,
+                        "y": 16.0
+                    },
+                    "uuid": "69ff453a-d284-4f6f-9ff1-43df66c4d4ac"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. B1_A12 [GND] от J1 на F.Cu",
+                    "pos": {
+                        "x": 23.2,
+                        "y": 14.55
+                    },
+                    "uuid": "121ed712-f3c5-47e8-af8c-11145887b797"
+                },
+                {
+                    "description": "Конт. пл. A1_B12 [GND] от J1 на F.Cu",
+                    "pos": {
+                        "x": 16.8,
+                        "y": 14.55
+                    },
+                    "uuid": "722a9bc7-563e-47a2-aac5-b3816956dd6e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH конт. пл. S2 [GND] у J1",
+                    "pos": {
+                        "x": 25.62,
+                        "y": 16.0
+                    },
+                    "uuid": "2d43ed94-128a-4d32-a26f-fc9be81b3fa2"
+                },
+                {
+                    "description": "Конт. пл. B1_A12 [GND] от J1 на F.Cu",
+                    "pos": {
+                        "x": 23.2,
+                        "y": 14.55
+                    },
+                    "uuid": "121ed712-f3c5-47e8-af8c-11145887b797"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH конт. пл. S4 [GND] у J1",
+                    "pos": {
+                        "x": 25.62,
+                        "y": 20.0
+                    },
+                    "uuid": "1c209798-981f-47b4-b28f-412345a3f1f1"
+                },
+                {
+                    "description": "PTH конт. пл. S2 [GND] у J1",
+                    "pos": {
+                        "x": 25.62,
+                        "y": 16.0
+                    },
+                    "uuid": "2d43ed94-128a-4d32-a26f-fc9be81b3fa2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. A4_B9 [VBUS] от J1 на F.Cu",
+                    "pos": {
+                        "x": 17.6,
+                        "y": 14.55
+                    },
+                    "uuid": "01305b06-956d-4c69-844c-6cfec9a2280a"
+                },
+                {
+                    "description": "Конт. пл. B4_A9 [VBUS] от J1 на F.Cu",
+                    "pos": {
+                        "x": 22.4,
+                        "y": 14.55
+                    },
+                    "uuid": "14baea53-e42b-48b9-9776-b6b3a020a048"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Нарушение отступа от контура платы (ограничение настроек контура зазор 0.5000 mm; текущий 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Сегмент от J1 на Edge.Cuts",
+                    "pos": {
+                        "x": 16.18,
+                        "y": 15.4
+                    },
+                    "uuid": "42a4679e-f424-4b9d-af2f-1153743945a5"
+                },
+                {
+                    "description": "Конт. пл. A1_B12 [GND] от J1 на F.Cu",
+                    "pos": {
+                        "x": 16.8,
+                        "y": 14.55
+                    },
+                    "uuid": "722a9bc7-563e-47a2-aac5-b3816956dd6e"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Нарушение отступа от контура платы (ограничение настроек контура зазор 0.5000 mm; текущий 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Сегмент от J1 на Edge.Cuts",
+                    "pos": {
+                        "x": 16.18,
+                        "y": 15.4
+                    },
+                    "uuid": "42a4679e-f424-4b9d-af2f-1153743945a5"
+                },
+                {
+                    "description": "Конт. пл. A4_B9 [VBUS] от J1 на F.Cu",
+                    "pos": {
+                        "x": 17.6,
+                        "y": 14.55
+                    },
+                    "uuid": "01305b06-956d-4c69-844c-6cfec9a2280a"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Нарушение отступа от контура платы (ограничение настроек контура зазор 0.5000 mm; текущий 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Сегмент от J1 на Edge.Cuts",
+                    "pos": {
+                        "x": 16.18,
+                        "y": 15.4
+                    },
+                    "uuid": "42a4679e-f424-4b9d-af2f-1153743945a5"
+                },
+                {
+                    "description": "Конт. пл. A5 [CONTACT_A5] от J1 на F.Cu",
+                    "pos": {
+                        "x": 18.75,
+                        "y": 14.55
+                    },
+                    "uuid": "ca2bb2fe-9ae3-478b-8cb3-0167e42dfe3d"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Нарушение отступа от контура платы (ограничение настроек контура зазор 0.5000 mm; текущий 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Сегмент от J1 на Edge.Cuts",
+                    "pos": {
+                        "x": 16.18,
+                        "y": 15.4
+                    },
+                    "uuid": "42a4679e-f424-4b9d-af2f-1153743945a5"
+                },
+                {
+                    "description": "Конт. пл. A6 [CONTACT_A6] от J1 на F.Cu",
+                    "pos": {
+                        "x": 19.75,
+                        "y": 14.55
+                    },
+                    "uuid": "74a39b38-b752-415c-8c73-b83f075a7bd5"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Нарушение отступа от контура платы (ограничение настроек контура зазор 0.5000 mm; текущий 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Сегмент от J1 на Edge.Cuts",
+                    "pos": {
+                        "x": 16.18,
+                        "y": 15.4
+                    },
+                    "uuid": "42a4679e-f424-4b9d-af2f-1153743945a5"
+                },
+                {
+                    "description": "Конт. пл. A7 [CONTACT_A7] от J1 на F.Cu",
+                    "pos": {
+                        "x": 20.25,
+                        "y": 14.55
+                    },
+                    "uuid": "723571ed-77bb-4269-a4db-ef0e126c50ef"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Нарушение отступа от контура платы (ограничение настроек контура зазор 0.5000 mm; текущий 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Сегмент от J1 на Edge.Cuts",
+                    "pos": {
+                        "x": 16.18,
+                        "y": 15.4
+                    },
+                    "uuid": "42a4679e-f424-4b9d-af2f-1153743945a5"
+                },
+                {
+                    "description": "Конт. пл. A8 [CONTACT_A8] от J1 на F.Cu",
+                    "pos": {
+                        "x": 21.25,
+                        "y": 14.55
+                    },
+                    "uuid": "37ccafd4-70e8-4e56-abfd-2e29a389497e"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Нарушение отступа от контура платы (ограничение настроек контура зазор 0.5000 mm; текущий 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Сегмент от J1 на Edge.Cuts",
+                    "pos": {
+                        "x": 16.18,
+                        "y": 15.4
+                    },
+                    "uuid": "42a4679e-f424-4b9d-af2f-1153743945a5"
+                },
+                {
+                    "description": "Конт. пл. B1_A12 [GND] от J1 на F.Cu",
+                    "pos": {
+                        "x": 23.2,
+                        "y": 14.55
+                    },
+                    "uuid": "121ed712-f3c5-47e8-af8c-11145887b797"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Нарушение отступа от контура платы (ограничение настроек контура зазор 0.5000 mm; текущий 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Сегмент от J1 на Edge.Cuts",
+                    "pos": {
+                        "x": 16.18,
+                        "y": 15.4
+                    },
+                    "uuid": "42a4679e-f424-4b9d-af2f-1153743945a5"
+                },
+                {
+                    "description": "Конт. пл. B4_A9 [VBUS] от J1 на F.Cu",
+                    "pos": {
+                        "x": 22.4,
+                        "y": 14.55
+                    },
+                    "uuid": "14baea53-e42b-48b9-9776-b6b3a020a048"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Нарушение отступа от контура платы (ограничение настроек контура зазор 0.5000 mm; текущий 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Сегмент от J1 на Edge.Cuts",
+                    "pos": {
+                        "x": 16.18,
+                        "y": 15.4
+                    },
+                    "uuid": "42a4679e-f424-4b9d-af2f-1153743945a5"
+                },
+                {
+                    "description": "Конт. пл. B5 [CONTACT_B5] от J1 на F.Cu",
+                    "pos": {
+                        "x": 21.75,
+                        "y": 14.55
+                    },
+                    "uuid": "87b6e81e-d14f-47bb-b93e-4ddc7d6bd545"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Нарушение отступа от контура платы (ограничение настроек контура зазор 0.5000 mm; текущий 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Сегмент от J1 на Edge.Cuts",
+                    "pos": {
+                        "x": 16.18,
+                        "y": 15.4
+                    },
+                    "uuid": "42a4679e-f424-4b9d-af2f-1153743945a5"
+                },
+                {
+                    "description": "Конт. пл. B6 [CONTACT_B6] от J1 на F.Cu",
+                    "pos": {
+                        "x": 20.75,
+                        "y": 14.55
+                    },
+                    "uuid": "a43a896e-627f-4525-800f-edc973382fee"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Нарушение отступа от контура платы (ограничение настроек контура зазор 0.5000 mm; текущий 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Сегмент от J1 на Edge.Cuts",
+                    "pos": {
+                        "x": 16.18,
+                        "y": 15.4
+                    },
+                    "uuid": "42a4679e-f424-4b9d-af2f-1153743945a5"
+                },
+                {
+                    "description": "Конт. пл. B7 [CONTACT_B7] от J1 на F.Cu",
+                    "pos": {
+                        "x": 19.25,
+                        "y": 14.55
+                    },
+                    "uuid": "6f098ff3-7a2f-4312-9ab6-b9f74918f1a0"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Нарушение отступа от контура платы (ограничение настроек контура зазор 0.5000 mm; текущий 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Сегмент от J1 на Edge.Cuts",
+                    "pos": {
+                        "x": 16.18,
+                        "y": 15.4
+                    },
+                    "uuid": "42a4679e-f424-4b9d-af2f-1153743945a5"
+                },
+                {
+                    "description": "Конт. пл. B8 [CONTACT_B8] от J1 на F.Cu",
+                    "pos": {
+                        "x": 18.25,
+                        "y": 14.55
+                    },
+                    "uuid": "749c3979-4a15-4677-b5eb-00fa3e8c0d70"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Апертура передней паяльной маски объединяет элементы с различ. цепями",
+            "items": [
+                {
+                    "description": "Конт. пл. A1_B12 [GND] от J1 на F.Cu",
+                    "pos": {
+                        "x": 16.8,
+                        "y": 14.55
+                    },
+                    "uuid": "722a9bc7-563e-47a2-aac5-b3816956dd6e"
+                },
+                {
+                    "description": "Конт. пл. A4_B9 [VBUS] от J1 на F.Cu",
+                    "pos": {
+                        "x": 17.6,
+                        "y": 14.55
+                    },
+                    "uuid": "01305b06-956d-4c69-844c-6cfec9a2280a"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Апертура передней паяльной маски объединяет элементы с различ. цепями",
+            "items": [
+                {
+                    "description": "Конт. пл. A4_B9 [VBUS] от J1 на F.Cu",
+                    "pos": {
+                        "x": 17.6,
+                        "y": 14.55
+                    },
+                    "uuid": "01305b06-956d-4c69-844c-6cfec9a2280a"
+                },
+                {
+                    "description": "Конт. пл. B8 [CONTACT_B8] от J1 на F.Cu",
+                    "pos": {
+                        "x": 18.25,
+                        "y": 14.55
+                    },
+                    "uuid": "749c3979-4a15-4677-b5eb-00fa3e8c0d70"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Апертура передней паяльной маски объединяет элементы с различ. цепями",
+            "items": [
+                {
+                    "description": "Конт. пл. B7 [CONTACT_B7] от J1 на F.Cu",
+                    "pos": {
+                        "x": 19.25,
+                        "y": 14.55
+                    },
+                    "uuid": "6f098ff3-7a2f-4312-9ab6-b9f74918f1a0"
+                },
+                {
+                    "description": "Конт. пл. A6 [CONTACT_A6] от J1 на F.Cu",
+                    "pos": {
+                        "x": 19.75,
+                        "y": 14.55
+                    },
+                    "uuid": "74a39b38-b752-415c-8c73-b83f075a7bd5"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Апертура передней паяльной маски объединяет элементы с различ. цепями",
+            "items": [
+                {
+                    "description": "Конт. пл. A7 [CONTACT_A7] от J1 на F.Cu",
+                    "pos": {
+                        "x": 20.25,
+                        "y": 14.55
+                    },
+                    "uuid": "723571ed-77bb-4269-a4db-ef0e126c50ef"
+                },
+                {
+                    "description": "Конт. пл. A6 [CONTACT_A6] от J1 на F.Cu",
+                    "pos": {
+                        "x": 19.75,
+                        "y": 14.55
+                    },
+                    "uuid": "74a39b38-b752-415c-8c73-b83f075a7bd5"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Апертура передней паяльной маски объединяет элементы с различ. цепями",
+            "items": [
+                {
+                    "description": "Конт. пл. A7 [CONTACT_A7] от J1 на F.Cu",
+                    "pos": {
+                        "x": 20.25,
+                        "y": 14.55
+                    },
+                    "uuid": "723571ed-77bb-4269-a4db-ef0e126c50ef"
+                },
+                {
+                    "description": "Конт. пл. B6 [CONTACT_B6] от J1 на F.Cu",
+                    "pos": {
+                        "x": 20.75,
+                        "y": 14.55
+                    },
+                    "uuid": "a43a896e-627f-4525-800f-edc973382fee"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Апертура передней паяльной маски объединяет элементы с различ. цепями",
+            "items": [
+                {
+                    "description": "Конт. пл. B1_A12 [GND] от J1 на F.Cu",
+                    "pos": {
+                        "x": 23.2,
+                        "y": 14.55
+                    },
+                    "uuid": "121ed712-f3c5-47e8-af8c-11145887b797"
+                },
+                {
+                    "description": "Конт. пл. B4_A9 [VBUS] от J1 на F.Cu",
+                    "pos": {
+                        "x": 22.4,
+                        "y": 14.55
+                    },
+                    "uuid": "14baea53-e42b-48b9-9776-b6b3a020a048"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Апертура передней паяльной маски объединяет элементы с различ. цепями",
+            "items": [
+                {
+                    "description": "Конт. пл. B5 [CONTACT_B5] от J1 на F.Cu",
+                    "pos": {
+                        "x": 21.75,
+                        "y": 14.55
+                    },
+                    "uuid": "87b6e81e-d14f-47bb-b93e-4ddc7d6bd545"
+                },
+                {
+                    "description": "Конт. пл. A8 [CONTACT_A8] от J1 на F.Cu",
+                    "pos": {
+                        "x": 21.25,
+                        "y": 14.55
+                    },
+                    "uuid": "37ccafd4-70e8-4e56-abfd-2e29a389497e"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Апертура передней паяльной маски объединяет элементы с различ. цепями",
+            "items": [
+                {
+                    "description": "Конт. пл. A5 [CONTACT_A5] от J1 на F.Cu",
+                    "pos": {
+                        "x": 18.75,
+                        "y": 14.55
+                    },
+                    "uuid": "ca2bb2fe-9ae3-478b-8cb3-0167e42dfe3d"
+                },
+                {
+                    "description": "Конт. пл. B7 [CONTACT_B7] от J1 на F.Cu",
+                    "pos": {
+                        "x": 19.25,
+                        "y": 14.55
+                    },
+                    "uuid": "6f098ff3-7a2f-4312-9ab6-b9f74918f1a0"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Апертура передней паяльной маски объединяет элементы с различ. цепями",
+            "items": [
+                {
+                    "description": "Конт. пл. B8 [CONTACT_B8] от J1 на F.Cu",
+                    "pos": {
+                        "x": 18.25,
+                        "y": 14.55
+                    },
+                    "uuid": "749c3979-4a15-4677-b5eb-00fa3e8c0d70"
+                },
+                {
+                    "description": "Конт. пл. A5 [CONTACT_A5] от J1 на F.Cu",
+                    "pos": {
+                        "x": 18.75,
+                        "y": 14.55
+                    },
+                    "uuid": "ca2bb2fe-9ae3-478b-8cb3-0167e42dfe3d"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Апертура передней паяльной маски объединяет элементы с различ. цепями",
+            "items": [
+                {
+                    "description": "Конт. пл. B5 [CONTACT_B5] от J1 на F.Cu",
+                    "pos": {
+                        "x": 21.75,
+                        "y": 14.55
+                    },
+                    "uuid": "87b6e81e-d14f-47bb-b93e-4ddc7d6bd545"
+                },
+                {
+                    "description": "Конт. пл. B4_A9 [VBUS] от J1 на F.Cu",
+                    "pos": {
+                        "x": 22.4,
+                        "y": 14.55
+                    },
+                    "uuid": "14baea53-e42b-48b9-9776-b6b3a020a048"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Апертура передней паяльной маски объединяет элементы с различ. цепями",
+            "items": [
+                {
+                    "description": "Конт. пл. A8 [CONTACT_A8] от J1 на F.Cu",
+                    "pos": {
+                        "x": 21.25,
+                        "y": 14.55
+                    },
+                    "uuid": "37ccafd4-70e8-4e56-abfd-2e29a389497e"
+                },
+                {
+                    "description": "Конт. пл. B6 [CONTACT_B6] от J1 на F.Cu",
+                    "pos": {
+                        "x": 20.75,
+                        "y": 14.55
+                    },
+                    "uuid": "a43a896e-627f-4525-800f-edc973382fee"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        }
+    ]
+}

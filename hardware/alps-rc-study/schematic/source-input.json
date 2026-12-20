@@ -1,0 +1,14 @@
+{
+  "design_ready": false,
+  "source_sha256": {
+    "hardware/rev-c/temperature_guard.kicad_sch": "b156707a96556a05b5b78b66b976c8060080ad8252a0080b64a61c24029cbd48",
+    "hardware/rev-c/power.kicad_sch": "3b019f067daa9298c4ac702c6f50c8d031dde7969287d53893102f31ad62945d",
+    "hardware/rev-c/hyottoko-bt-rev-c.kicad_sch": "49611d5bd2b3b6e203c683f58f0718bcad2a9f0e249f7927c8f1e4e30252654a",
+    "hardware/rev-c/controller.kicad_sch": "69f6be5d9bb61efa79e7d55176f1173c1be5efdcf7ee23d9f474f15352a2090f",
+    "hardware/rev-c/storage_controls.kicad_sch": "9e8823f4ae6a7226317df3b66041589f816d133db7a545fa2b1fa4f779166fe9",
+    "hardware/rev-c/connectivity.json": "78cca8b794ba0d164813c1bde956f99b39aee65d875de64394a09ae86303afee",
+    "hardware/rev-c/libraries/Hyottoko.kicad_sym": "baa5fab19b3e5f4346dedc6cee2e9e5a35b417d9fc167776a5805920e8801a4f"
+  },
+  "new_resistors": 5,
+  "changed_switches": 5
+}

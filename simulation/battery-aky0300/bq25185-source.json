@@ -1,0 +1,15 @@
+{
+  "retrieved_date": "2026-10-22",
+  "pdf": "docs/datasheets/bq25185.pdf",
+  "url": "https://www.ti.com/lit/ds/symlink/bq25185.pdf",
+  "revision": "SLUSF65B August2026",
+  "visually_reviewed_pages": [
+    7,
+    16
+  ],
+  "selected": false,
+  "order_or_vendor_message_sent": false,
+  "source_sha256": {
+    "docs/datasheets/bq25185.pdf": "c73ed7d63e6532bb05e26df30edd37c6ac2de310c1222a84a77625e15e133684"
+  }
+}

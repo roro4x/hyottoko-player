@@ -1,0 +1,12 @@
+{
+  "status": "STACKUP_COUPON_ONLY",
+  "design_ready": false,
+  "source_profile": "JLC04081H-3313",
+  "source_sha256": {
+    "scripts/build_stackup_coupon.py": "2c2e339d9808290bfdb6989527727969cf81995b36661e7394e3154d67b6047f",
+    "scripts/pcb_stackup.py": "f67961627c9276f884c28a0e6e47adae6240f730fe188c22c3787452bf2a1ebe",
+    "hardware/stackup-study/stackup.json": "3793961c75cf5c565013a543aca23664a2111fab9b7325cad9cf78890abf245d",
+    "hardware/blocks/usb/milling-study/usb4500-r050.kicad_pcb": "4dbb5d66c1aa42925605e33fd89027a459a3b1c84a50bd3b7534d1c767c2003e"
+  },
+  "board_sha256": "26477e2db1c2ab7962daf72b2fe5cb57c1ca4ed4d148f2bc748c451e0a378ca4"
+}

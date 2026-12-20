@@ -1,0 +1,5 @@
+firmware/bluetooth/main/main.c:150:13:step	128	static
+firmware/bluetooth/main/main.c:66:16:audio_data	32	static
+firmware/bluetooth/main/main.c:51:13:a2dp_event	144	static
+firmware/bluetooth/main/main.c:79:13:gap_event	160	static
+firmware/bluetooth/main/main.c:195:6:app_main	976	static

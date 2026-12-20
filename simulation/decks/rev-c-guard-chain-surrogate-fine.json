@@ -1,0 +1,55 @@
+{
+  "scope": "Actual Rev C R901..909/C901..905, unmodified TI TLV6710 and LVC models; adapted G01 surrogate for G25; ideal rails and CE load proxy",
+  "design_ready": false,
+  "surrogate_part": "TPS3808G01 with SENSE scaled by 0.405/2.33; hardware remains TPS3808G25",
+  "limitations": [
+    "Ideal TEMP_REF ignores LM4040 dynamics, reference collapse and current headroom",
+    "G01 hysteresis 1.5% typical/3% max differs from fixed version 1%/2.5%; no equivalence claim",
+    "No guaranteed startup, supply dropout, part tolerances, PCB, NTC thermal lag or BQ24074 charge-current simulation",
+    "CE input proxy uses assumed 10pF and 1uA sink; no vendor BQ24074 model"
+  ],
+  "cases_ms": [
+    [
+      "room",
+      0,
+      35
+    ],
+    [
+      "cold",
+      35,
+      40
+    ],
+    [
+      "hot",
+      40,
+      45
+    ],
+    [
+      "short",
+      45,
+      50
+    ],
+    [
+      "open",
+      50,
+      55
+    ],
+    [
+      "room_recovery",
+      55,
+      90
+    ]
+  ],
+  "source_sha256": {
+    "scripts/build_spice_guard_chain.py": "49310f76c4ac1892a472af026169ff0921d05906629f543a1d058fdf10301f5f",
+    "hardware/rev-c/reports/hyottoko-bt-rev-c.net": "5f5cc0734eafadf3ae4ca6eb13c63ed9a13ee4aad5a170f3ed40eb9ecbc647d3",
+    "simulation/vendor/tps3808/original/SLIM038A/TPS3808G01_PSPICE_TRANS/TPS3808G01_TRANS.lib": "f9d87b389c93bfc4c87c7b7d79c31df2a51045bc69b382fdb123c1dad456b651",
+    "simulation/vendor/tlv6710/original/tlv6710.lib": "f2386a1a973fefb0a65096f5cab9d9287a52c8ad5538b6b72cb4c98310955e67",
+    "simulation/models/TPS3808G01_ngspice.lib": "e82b350cef94481748f5d3f3a6f9f84ad43295097dd06296c59e91f732539a2b",
+    "simulation/vendor/sn74lvc1g17/original/SN74LVC1G17.cir": "9dcc25401f58b9da05ce0ee94a6f2892b31bf175e4d2aae658ed27db6a4deb63",
+    "simulation/vendor/sn74lvc1g06/original/SN74LVC1G06.cir": "1c4841b08c9039933d34537728a31eeee890a903a33f3b011286dcc5476dbfe6",
+    "simulation/decks/rev-c-guard-chain-surrogate.cir": "049461184ef0642e4579066eb0ac5f2fbf59f5a2e77bf0a5c9bf9b4e86f2cc7f",
+    "simulation/decks/rev-c-guard-chain-surrogate-fine.cir": "958ef40a150b39571ae3da95bfc900002bd2e55f6ea90cd29cff93fafe1bd705"
+  },
+  "maximum_step_s": 5e-07
+}

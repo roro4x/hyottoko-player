@@ -1,0 +1,34 @@
+{
+  "method": "orthographic triangle depth buffer; saved FreeCAD tessellation",
+  "design_ready": false,
+  "views": [
+    {
+      "open_view": true,
+      "rasterized_triangles": 5853,
+      "visible_pixels": {
+        "shell": 46253,
+        "pusher": 0,
+        "pcb": 50246,
+        "usb": 5929,
+        "battery": 138716,
+        "reserve": 119434
+      }
+    },
+    {
+      "open_view": false,
+      "rasterized_triangles": 4096,
+      "visible_pixels": {
+        "shell": 365213,
+        "pusher": 5135,
+        "pcb": 54,
+        "usb": 280,
+        "battery": 0,
+        "reserve": 0
+      }
+    }
+  ],
+  "source_sha256": {
+    "scripts/render_closed_case_study.py": "1a653113b9514ac0e8128e974a56b1bb6f6466ec723d78c94720e859043a44f1",
+    "mechanical/closed-case-study/scene-mesh.json": "6894208f30848ff4fd11e3866a11763123ec6f0eb6d38a694ec25e88b15c4502"
+  }
+}

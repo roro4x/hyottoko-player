@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "returncode": 0,
+  "output": "{\"status\": \"NATIVE_COUPON_BOARD_STEP_PASS\", \"solids\": 1, \"point_probes\": 7, \"connector_model_included\": false}\nRecompute......",
+  "elapsed_s": 0.2444261659984477,
+  "source": "/Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/check_cx90m_coupon.py",
+  "source_sha256": "b179b58386dc58d7488a53bab25b8a9591cc399d9feb0a038f9d270d48d71ff2",
+  "engine": "/Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd",
+  "engine_sha256": "67a66f17b663637bcf022330b37559813e65417e2a96f9da1bb3ae34cad08b60"
+}

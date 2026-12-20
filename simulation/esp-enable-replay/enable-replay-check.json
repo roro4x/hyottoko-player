@@ -1,0 +1,122 @@
+{
+  "design_ready": false,
+  "native_parts": {
+    "R8": {
+      "Reference": "R8",
+      "Value": "10k 1%",
+      "MPN": "RC0603FR-0710KL",
+      "Footprint": "Resistor_SMD:R_0603_1608Metric",
+      "Sheet": "controller",
+      "Qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open"
+    },
+    "C10": {
+      "Reference": "C10",
+      "Value": "1u 16V X7R",
+      "MPN": "GRM188R71C105KA12D",
+      "Footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "Sheet": "controller",
+      "Qualification": "Murata X7R 10%; manufacturer dimensions reviewed; startup/effective capacitance untested; ChipDip 9000122510 checked 2026-10-21; MOQ 5; physical qualification open"
+    }
+  },
+  "cases": [
+    {
+      "R_ohm_scenario": 9900.0,
+      "C_effective_f_scenario": 3e-07,
+      "EN_at900us_v": 0.5763107393452378,
+      "EN_at450us_v": 0.13063547098414105,
+      "EN_max_through900us_v": 0.5763107393452378,
+      "time_to0p6V_s_with_constant_tail": 0.000925945696493521,
+      "time_to0p75_final_VOUT_s_with_constant_tail": 0.004447223730916433,
+      "coarse_fine_EN_max_difference_v": 4.688726587043224e-06
+    },
+    {
+      "R_ohm_scenario": 9900.0,
+      "C_effective_f_scenario": 6e-07,
+      "EN_at900us_v": 0.3024477004837413,
+      "EN_at450us_v": 0.06649494585252914,
+      "EN_max_through900us_v": 0.3024477004837413,
+      "time_to0p6V_s_with_constant_tail": 0.001521019519694865,
+      "time_to0p75_final_VOUT_s_with_constant_tail": 0.008563575588540689,
+      "coarse_fine_EN_max_difference_v": 2.353560998945292e-06
+    },
+    {
+      "R_ohm_scenario": 9900.0,
+      "C_effective_f_scenario": 9e-07,
+      "EN_at900us_v": 0.20495431922209686,
+      "EN_at450us_v": 0.04459670028187007,
+      "EN_max_through900us_v": 0.20495431922209686,
+      "time_to0p6V_s_with_constant_tail": 0.0021167195293733555,
+      "time_to0p75_final_VOUT_s_with_constant_tail": 0.01268055363264209,
+      "coarse_fine_EN_max_difference_v": 1.5711241223639871e-06
+    },
+    {
+      "R_ohm_scenario": 9900.0,
+      "C_effective_f_scenario": 1.1e-06,
+      "EN_at900us_v": 0.16869384915429028,
+      "EN_at450us_v": 0.036568098690449254,
+      "EN_max_through900us_v": 0.16869384915429028,
+      "time_to0p6V_s_with_constant_tail": 0.0025139484348247728,
+      "time_to0p75_final_VOUT_s_with_constant_tail": 0.015425301227708783,
+      "coarse_fine_EN_max_difference_v": 1.2860951517125463e-06
+    },
+    {
+      "R_ohm_scenario": 10100.0,
+      "C_effective_f_scenario": 3e-07,
+      "EN_at900us_v": 0.5659726813000846,
+      "EN_at450us_v": 0.12813875562184793,
+      "EN_max_through900us_v": 0.5659726813000846,
+      "time_to0p6V_s_with_constant_tail": 0.0009379492847635249,
+      "time_to0p75_final_VOUT_s_with_constant_tail": 0.004530364249174777,
+      "coarse_fine_EN_max_difference_v": 4.5965838516015545e-06
+    },
+    {
+      "R_ohm_scenario": 10100.0,
+      "C_effective_f_scenario": 6e-07,
+      "EN_at900us_v": 0.2967457510671644,
+      "EN_at450us_v": 0.06520140544658239,
+      "EN_max_through900us_v": 0.2967457510671644,
+      "time_to0p6V_s_with_constant_tail": 0.001545082227218593,
+      "time_to0p75_final_VOUT_s_with_constant_tail": 0.008729912156041098,
+      "coarse_fine_EN_max_difference_v": 2.3071361561974313e-06
+    },
+    {
+      "R_ohm_scenario": 10100.0,
+      "C_effective_f_scenario": 9e-07,
+      "EN_at900us_v": 0.20102632792765932,
+      "EN_at450us_v": 0.043724004569203084,
+      "EN_max_through900us_v": 0.20102632792765932,
+      "time_to0p6V_s_with_constant_tail": 0.002152829180112545,
+      "time_to0p75_final_VOUT_s_with_constant_tail": 0.012930074073346304,
+      "coarse_fine_EN_max_difference_v": 1.5400958685574118e-06
+    },
+    {
+      "R_ohm_scenario": 10100.0,
+      "C_effective_f_scenario": 1.1e-06,
+      "EN_at900us_v": 0.16544146278646116,
+      "EN_at450us_v": 0.03585096931968389,
+      "EN_max_through900us_v": 0.16544146278646116,
+      "time_to0p6V_s_with_constant_tail": 0.00255808750884437,
+      "time_to0p75_final_VOUT_s_with_constant_tail": 0.015730275711685632,
+      "coarse_fine_EN_max_difference_v": 1.2606889371220842e-06
+    }
+  ],
+  "scope": [
+    "Open-loop replay of saved VOUT; no new TPS63031 solve, no feedback of EN into the load",
+    "Effective capacitances are engineering sensitivity scenarios, not manufacturer guaranteed minimums",
+    "External R8/C10 only; EN leakage, internal circuitry, power-cycle residual charge and flash/SD behavior unqualified",
+    "After900us VOUT is held at its last sample solely to estimate RC crossing times",
+    "0.6V is the ESP32 CHIP_PU maximum shutdown-low level; release inside the undefined band is not predicted",
+    "The earlier 0.2A startup sink represents an abstract total load and must not be called actual ESP32 startup consumption"
+  ],
+  "official_reference_urls": [
+    "https://documentation.espressif.com/esp32_datasheet_en.html",
+    "https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32/schematic-checklist.html"
+  ],
+  "source_sha256": {
+    "scripts/analyze_esp_enable_sequence.py": "a9fb53a7afcfffb54ed6ba1ba9a09d46212d74379f78762e631345660fae02df",
+    "hardware/pwm-draft/hyottoko-player-draft.net": "fe32a6828c2b8a4f98464db60840877af70f9fcab9af06862d121173d71ee795",
+    "hardware/pwm-draft/bom-draft.csv": "49ed8c2855c6cd9d4edb9116871f9e9b6cca0be39ac1856b0ab68b4908ce5235",
+    "simulation/pwm-operating-study/tight-reference.dat.gz": "8992971f0b3350d1905c79707386fdbde790a4ec881bdcafbea2090f4b93710f",
+    "simulation/pwm-operating-study/tight-reference.execution.json": "00a6d67cc73b9aa37d9d870e410ab773b5a7296bb3a4555d638207fd8d419e9d"
+  }
+}

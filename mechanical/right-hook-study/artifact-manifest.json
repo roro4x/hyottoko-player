@@ -1,0 +1,37 @@
+{
+  "status": "RIGHT_HOOK_NOMINAL_GEOMETRY_AND_HOOK_PACK_SEPARATION_EVIDENCE_PASS",
+  "design_ready": false,
+  "print_ready": false,
+  "retention_strength_qualified": false,
+  "continuous_whole_lid_path_certified": false,
+  "main_pcb_modified": false,
+  "scope": "Nominal rigid hooks, sampled whole assembly path, continuous hook/pack X separation and source integrity only",
+  "prior_manifests_checked": {
+    "hardware/layout-study/artifact-manifest.json": 129,
+    "mechanical/closed-case-study/artifact-manifest.json": 30,
+    "mechanical/mount-site-study/artifact-manifest.json": 11,
+    "mechanical/side-fastener-study/artifact-manifest.json": 23
+  },
+  "files": {
+    "mechanical/build_right_hook_study.py": "eeef8e6c28580260f75a36bc8e6728feaeaf83abea9486d6424d2ef159c6e7bf",
+    "mechanical/check_right_hook_study.py": "387826414d7ffaa2b0b2419fce045799a79b54fd32e600dfaca2362555710baa",
+    "mechanical/reports/build_right_hook_study.execution.json": "cf2e1da873c5d7a481e71dc6e606bd5434689c2da3623c5d9ab7884f06533447",
+    "mechanical/reports/check_right_hook_study.execution.json": "108d6419d510fc9da0a3883c2f1f36d29ced55cb58c36177475a987600b443fb",
+    "mechanical/right-hook-study/README.md": "464a1aa39711325c7cb9b180706a91a24afde8a89c0dc0dc32950fa37dca35aa",
+    "mechanical/right-hook-study/assembly-path.png": "7337a67069ec163fbb1a3f724c3d045c02bb67da9957435762abdcc5a21fdcea",
+    "mechanical/right-hook-study/assembly-path.svg": "a42e44028344d369df47cf7d8189c77ea9f02e5f0fa9dac217d7f10c1572d673",
+    "mechanical/right-hook-study/lower-right-hooks-DRAFT.step": "e25213442296ea1bb1d4afaff01e72b08fe1980f1c93da92ba524f9ae2d9a6ec",
+    "mechanical/right-hook-study/lower-right-hooks-DRAFT.stl": "2c565c71af21783d32b3a1a1791fa6bc735c48d6111a313c15f90d68c25255a4",
+    "mechanical/right-hook-study/preview-render.json": "af266260c44663b04d9fba1c7499a73f75cce30334e5e1b29853c4eb9e6b8c0e",
+    "mechanical/right-hook-study/right-hook-check.json": "3bd995183306c99473c0d680b2d978ea3f718b9aa467ef49ec2df5664de69a05",
+    "mechanical/right-hook-study/right-hook-sections.png": "95d658978f9b1ad72ea254a14067e791b8848d9b64bb7ff8bfc093592ea27cb8",
+    "mechanical/right-hook-study/right-hook-sections.svg": "b024792b0bf713b6d4c3910d0a5daaeaa1cb9cc4db219e9df9e9fe657d614b90",
+    "mechanical/right-hook-study/right-hook-study.FCStd": "04966fe19508a452e5e71c23f07f90fb0400c4817889b8c66901f0f4554dc305",
+    "mechanical/right-hook-study/saved-export-check.json": "c48fcaec7081859b46e41b35a2dcddc1f59061b540b6225c5b1dc54507f0dab4",
+    "mechanical/right-hook-study/saved-sections.json": "9c6729e73ec85e9a74cdbd46aae9f7d38ea64a551032770d64dd98703bc2118a",
+    "mechanical/right-hook-study/upper-right-hooks-DRAFT.step": "8e1cc50609c67b6f4e0dde8df265713eef2b82b6325c752a0579b057778a73c1",
+    "mechanical/right-hook-study/upper-right-hooks-DRAFT.stl": "942a75fd3bd264f8780360e602e35e924948523282e8f945723069877382527a",
+    "scripts/collect_right_hook_study.py": "8ba729629c3387adb900e71f532740bbdb849f2fff8f21c7727fadb416c38683",
+    "scripts/render_right_hook_study.py": "192a2dbd03f305f46615fd2e207e9ea22b10ab51d0aa4f1b414595be9c01051c"
+  }
+}

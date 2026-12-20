@@ -1,0 +1,93 @@
+{
+  "status": "REFERENCE_MODEL_COMMON_PLANE_MARGIN_INSUFFICIENT",
+  "design_ready": false,
+  "rejects_all_possible_4p9_cases": false,
+  "component_selected": false,
+  "main_pcb_modified": false,
+  "basis": "Measured third-party STEP surfaces, not current controlled component tolerances",
+  "case_height_mm": 4.9,
+  "panels_assumed_mm_each": 0.4,
+  "current_top_copper_plane_mm": 1.5200000000000002,
+  "esp_max_plus_solder_scenario_mm": 2.6499999999999995,
+  "usb_reference_below_tail_plane_mm": 1.3849996819970443,
+  "usb_reference_above_tail_plane_mm": 1.584037939251122,
+  "usb_solder_standoff_scenario_mm": [
+    0,
+    0.1
+  ],
+  "single_plane_intervals": [
+    {
+      "assumed_gap_each_mm": 0,
+      "plane_lower_bound_mm": 1.7849996819970442,
+      "plane_upper_bound_mm": 1.8500000000000005,
+      "signed_interval_width_mm": 0.06500031800295636,
+      "feasible_in_reference_scenario": true
+    },
+    {
+      "assumed_gap_each_mm": 0.1,
+      "plane_lower_bound_mm": 1.8849996819970443,
+      "plane_upper_bound_mm": 1.7500000000000009,
+      "signed_interval_width_mm": -0.13499968199704337,
+      "feasible_in_reference_scenario": false
+    },
+    {
+      "assumed_gap_each_mm": 0.2,
+      "plane_lower_bound_mm": 1.9849996819970444,
+      "plane_upper_bound_mm": 1.6500000000000004,
+      "signed_interval_width_mm": -0.334999681997044,
+      "feasible_in_reference_scenario": false
+    }
+  ],
+  "balanced_plane_mm": 1.8174998409985224,
+  "cases": {
+    "existing_plane": {
+      "usb_bottom_mm": 0.13500031800295598,
+      "usb_top_mm": 3.2040379392511222,
+      "usb_bottom_gap_mm": -0.26499968199704405,
+      "usb_top_gap_mm": 1.2959620607488775,
+      "esp_top_mm": 4.17,
+      "esp_top_gap_mm": 0.33000000000000007
+    },
+    "balanced_single_plane": {
+      "usb_bottom_mm": 0.4325001590014781,
+      "usb_top_mm": 3.5015377802496443,
+      "usb_bottom_gap_mm": 0.03250015900147807,
+      "usb_top_gap_mm": 0.998462219750356,
+      "esp_top_mm": 4.467499840998522,
+      "esp_top_gap_mm": 0.0325001590014784
+    },
+    "separate_usb_plane_hypothesis": {
+      "usb_bottom_mm": 0.6150003180029557,
+      "usb_top_mm": 3.6840379392511218,
+      "usb_bottom_gap_mm": 0.21500031800295571,
+      "usb_top_gap_mm": 0.8159620607488781,
+      "esp_top_mm": 4.17,
+      "esp_top_gap_mm": 0.33000000000000007
+    }
+  },
+  "necessary_screen_for_alternative_at_0p2_gap": {
+    "maximum_underhang_mm": 1.0500000000000005,
+    "at_current_plane_max_underhang_mm": 0.9200000000000002,
+    "at_current_plane_max_above_tail_plane_mm": 2.6799999999999993
+  },
+  "separate_plane_hypothesis": {
+    "usb_plane_mm": 2.0,
+    "offset_from_main_plane_mm": 0.47999999999999976,
+    "adopted": false,
+    "electrical_and_mechanical_connection_designed": false
+  },
+  "limitations": [
+    "Panel0.4 and clearances0.1/0.2 are engineering scenarios, not printer capabilities",
+    "Surface-model bounds are measured, not manufacturer worst-case dimensions",
+    "Single-plane failure here is not a proof that every closed4.9 design is impossible",
+    "Independent datums require an actual sub-board, joints, retention, wire routing and enclosure design",
+    "No body-PCB collision, pin mapping, assembly force or complete enclosure verification"
+  ],
+  "source_sha256": {
+    "scripts/check_cx90m_z_budget.py": "87eb46bfc9d627909198eb0730271221a1ea330a90881b80b2ee62bafd02142a",
+    "mechanical/reports/cx90m-reference/inspection.json": "8d27bbcd7832133591f5320b5dfa74f01ca6a8175cbb29df4dcab5737626b5d1",
+    "hardware/reports/bluetooth-mechanical-budget.json": "238639a63cd5e2e9548f142b1b6ebc34dbe05a6a80f73cc30fc506c285a7f48f",
+    "docs/datasheets/hirose-cx-catalog-chipdip.pdf": "334f9d3e31867517cdca569899a2595f7a2b5701a51a842b45f4bfc85e68ac53",
+    "scripts/bluetooth_mechanical_budget.py": "eb16ef67e4d77bc49cac7d5e112fa29a3af57d27eeed0d93bf4255f5d1867da4"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "method": "Actual saved CAD section outlines and source pose parameters",
+  "design_ready": false,
+  "source_sha256": {
+    "scripts/render_right_hook_study.py": "192a2dbd03f305f46615fd2e207e9ea22b10ab51d0aa4f1b414595be9c01051c",
+    "mechanical/right-hook-study/saved-sections.json": "9c6729e73ec85e9a74cdbd46aae9f7d38ea64a551032770d64dd98703bc2118a",
+    "mechanical/right-hook-study/saved-export-check.json": "c48fcaec7081859b46e41b35a2dcddc1f59061b540b6225c5b1dc54507f0dab4",
+    "mechanical/right-hook-study/right-hook-check.json": "3bd995183306c99473c0d680b2d978ea3f718b9aa467ef49ec2df5664de69a05"
+  }
+}

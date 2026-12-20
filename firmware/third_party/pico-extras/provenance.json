@@ -1,0 +1,8 @@
+{
+  "repository": "https://github.com/raspberrypi/pico-extras",
+  "commit": "4ccfef6fe068bbae8106d0d1f072c7f997472040",
+  "source": "src/rp2_common/pico_audio_i2s/audio_i2s.pio",
+  "source_sha256": "a0484a30baa3193cca17d986b4be39a60c96e4e00104856a2cf2632a639c2bcf",
+  "license_sha256": "483f865953435b66c443dee7558debe3cc3cf8fcbb6a112fd9fc6a795d53f1f6",
+  "adaptation": "firmware/src/audio_i2s_64slot.pio: 64-bit slots via Y loop count; reordered left/right loops; source not vendored in full"
+}

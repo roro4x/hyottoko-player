@@ -1,0 +1,2023 @@
+{
+  "design_ready": false,
+  "status": "FULL_NATIVE_GRAPH_AND_SCHEMATIC_PAD_NET_PARITY_PASS",
+  "drc_errors": 0,
+  "drc_warnings": 2,
+  "unconnected": 0,
+  "erc_violations": 0,
+  "footprints": 96,
+  "complete_nets": 55,
+  "active_physical_pads": 310,
+  "tracks_vias": 1208,
+  "parity_numbered_physical_pads": 336,
+  "unnetted_mounting_pads": [
+    [
+      "J2",
+      "MP"
+    ],
+    [
+      "J2",
+      "MP"
+    ]
+  ],
+  "footprint_ids_match_exported_schematic": true,
+  "antenna_fill_intersection_mm2": 0,
+  "graph": [
+    {
+      "net": "+3V3",
+      "physical_pads": 26,
+      "tracks_vias": 105
+    },
+    {
+      "net": "BAT_ADC",
+      "physical_pads": 4,
+      "tracks_vias": 13
+    },
+    {
+      "net": "BAT_SENSE_EN",
+      "physical_pads": 3,
+      "tracks_vias": 30
+    },
+    {
+      "net": "CC1",
+      "physical_pads": 2,
+      "tracks_vias": 10
+    },
+    {
+      "net": "CC2",
+      "physical_pads": 2,
+      "tracks_vias": 32
+    },
+    {
+      "net": "CHARGE_N",
+      "physical_pads": 3,
+      "tracks_vias": 38
+    },
+    {
+      "net": "CHG_DISABLE",
+      "physical_pads": 4,
+      "tracks_vias": 17
+    },
+    {
+      "net": "CHG_ILIM",
+      "physical_pads": 2,
+      "tracks_vias": 10
+    },
+    {
+      "net": "CHG_ISET",
+      "physical_pads": 2,
+      "tracks_vias": 3
+    },
+    {
+      "net": "CHG_TS_BIAS",
+      "physical_pads": 2,
+      "tracks_vias": 7
+    },
+    {
+      "net": "ESP_BOOT_N",
+      "physical_pads": 3,
+      "tracks_vias": 7
+    },
+    {
+      "net": "ESP_EN",
+      "physical_pads": 4,
+      "tracks_vias": 13
+    },
+    {
+      "net": "GND",
+      "physical_pads": 108,
+      "tracks_vias": 209
+    },
+    {
+      "net": "GUARD_NTC",
+      "physical_pads": 4,
+      "tracks_vias": 16
+    },
+    {
+      "net": "KEY_NEXT_N",
+      "physical_pads": 4,
+      "tracks_vias": 37
+    },
+    {
+      "net": "KEY_PLAY_N",
+      "physical_pads": 4,
+      "tracks_vias": 48
+    },
+    {
+      "net": "KEY_PLAY_SW_N",
+      "physical_pads": 3,
+      "tracks_vias": 6
+    },
+    {
+      "net": "KEY_PREV_N",
+      "physical_pads": 4,
+      "tracks_vias": 29
+    },
+    {
+      "net": "KEY_PREV_SW_N",
+      "physical_pads": 3,
+      "tracks_vias": 6
+    },
+    {
+      "net": "KEY_SW_NEXT_SW_N",
+      "physical_pads": 3,
+      "tracks_vias": 6
+    },
+    {
+      "net": "KEY_VOL_DOWN_N",
+      "physical_pads": 4,
+      "tracks_vias": 36
+    },
+    {
+      "net": "KEY_VOL_DOWN_SW_N",
+      "physical_pads": 3,
+      "tracks_vias": 6
+    },
+    {
+      "net": "KEY_VOL_UP_N",
+      "physical_pads": 4,
+      "tracks_vias": 41
+    },
+    {
+      "net": "KEY_VOL_UP_SW_N",
+      "physical_pads": 3,
+      "tracks_vias": 5
+    },
+    {
+      "net": "LED_ANODE",
+      "physical_pads": 2,
+      "tracks_vias": 3
+    },
+    {
+      "net": "LED_STATUS",
+      "physical_pads": 2,
+      "tracks_vias": 18
+    },
+    {
+      "net": "REG_EN",
+      "physical_pads": 3,
+      "tracks_vias": 19
+    },
+    {
+      "net": "REG_EN_ON",
+      "physical_pads": 2,
+      "tracks_vias": 8
+    },
+    {
+      "net": "REG_VINA",
+      "physical_pads": 3,
+      "tracks_vias": 4
+    },
+    {
+      "net": "SD_CS",
+      "physical_pads": 3,
+      "tracks_vias": 24
+    },
+    {
+      "net": "SD_DAT1",
+      "physical_pads": 2,
+      "tracks_vias": 9
+    },
+    {
+      "net": "SD_DAT2",
+      "physical_pads": 2,
+      "tracks_vias": 8
+    },
+    {
+      "net": "SD_DETECT_N",
+      "physical_pads": 3,
+      "tracks_vias": 19
+    },
+    {
+      "net": "SD_MISO",
+      "physical_pads": 3,
+      "tracks_vias": 24
+    },
+    {
+      "net": "SD_MOSI",
+      "physical_pads": 3,
+      "tracks_vias": 21
+    },
+    {
+      "net": "SD_MOSI_MCU",
+      "physical_pads": 2,
+      "tracks_vias": 3
+    },
+    {
+      "net": "SD_SCK",
+      "physical_pads": 2,
+      "tracks_vias": 9
+    },
+    {
+      "net": "SD_SCK_MCU",
+      "physical_pads": 2,
+      "tracks_vias": 1
+    },
+    {
+      "net": "SENSE_GATE",
+      "physical_pads": 3,
+      "tracks_vias": 12
+    },
+    {
+      "net": "SW_L1",
+      "physical_pads": 2,
+      "tracks_vias": 3
+    },
+    {
+      "net": "SW_L2",
+      "physical_pads": 2,
+      "tracks_vias": 3
+    },
+    {
+      "net": "TEMP_COLD",
+      "physical_pads": 3,
+      "tracks_vias": 8
+    },
+    {
+      "net": "TEMP_HOT",
+      "physical_pads": 3,
+      "tracks_vias": 12
+    },
+    {
+      "net": "TEMP_READY",
+      "physical_pads": 3,
+      "tracks_vias": 14
+    },
+    {
+      "net": "TEMP_READY_FAST",
+      "physical_pads": 2,
+      "tracks_vias": 6
+    },
+    {
+      "net": "TEMP_REF",
+      "physical_pads": 10,
+      "tracks_vias": 34
+    },
+    {
+      "net": "TEMP_WINDOW_OK",
+      "physical_pads": 4,
+      "tracks_vias": 17
+    },
+    {
+      "net": "UART_RX",
+      "physical_pads": 2,
+      "tracks_vias": 9
+    },
+    {
+      "net": "UART_TX",
+      "physical_pads": 2,
+      "tracks_vias": 9
+    },
+    {
+      "net": "USB_ILIM_MODE",
+      "physical_pads": 2,
+      "tracks_vias": 13
+    },
+    {
+      "net": "USB_PGOOD_N",
+      "physical_pads": 3,
+      "tracks_vias": 43
+    },
+    {
+      "net": "VBAT_PROTECTED",
+      "physical_pads": 7,
+      "tracks_vias": 32
+    },
+    {
+      "net": "VBAT_SENSE_SW",
+      "physical_pads": 2,
+      "tracks_vias": 23
+    },
+    {
+      "net": "VBUS",
+      "physical_pads": 14,
+      "tracks_vias": 46
+    },
+    {
+      "net": "VSYS",
+      "physical_pads": 8,
+      "tracks_vias": 24
+    }
+  ],
+  "series_isolation": [
+    {
+      "resistor": "R32",
+      "switch": "SW3",
+      "no_copper_bypass": true
+    },
+    {
+      "resistor": "R33",
+      "switch": "SW4",
+      "no_copper_bypass": true
+    },
+    {
+      "resistor": "R34",
+      "switch": "SW5",
+      "no_copper_bypass": true
+    },
+    {
+      "resistor": "R35",
+      "switch": "SW6",
+      "no_copper_bypass": true
+    },
+    {
+      "resistor": "R36",
+      "switch": "SW7",
+      "no_copper_bypass": true
+    }
+  ],
+  "schematic_pad_net_parity": [
+    {
+      "ref": "R22",
+      "pad": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "R22",
+      "pad": "2",
+      "net": "KEY_VOL_DOWN_N"
+    },
+    {
+      "ref": "R24",
+      "pad": "1",
+      "net": "LED_STATUS"
+    },
+    {
+      "ref": "R24",
+      "pad": "2",
+      "net": "LED_ANODE"
+    },
+    {
+      "ref": "C15",
+      "pad": "1",
+      "net": "KEY_PLAY_N"
+    },
+    {
+      "ref": "C15",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "R902",
+      "pad": "1",
+      "net": "TEMP_REF"
+    },
+    {
+      "ref": "R902",
+      "pad": "2",
+      "net": "GUARD_NTC"
+    },
+    {
+      "ref": "R36",
+      "pad": "1",
+      "net": "KEY_VOL_UP_N"
+    },
+    {
+      "ref": "R36",
+      "pad": "2",
+      "net": "KEY_VOL_UP_SW_N"
+    },
+    {
+      "ref": "U2",
+      "pad": "1",
+      "net": "CHG_TS_BIAS"
+    },
+    {
+      "ref": "U2",
+      "pad": "2",
+      "net": "VBAT_PROTECTED"
+    },
+    {
+      "ref": "U2",
+      "pad": "3",
+      "net": "VBAT_PROTECTED"
+    },
+    {
+      "ref": "U2",
+      "pad": "4",
+      "net": "CHG_DISABLE"
+    },
+    {
+      "ref": "U2",
+      "pad": "5",
+      "net": "GND"
+    },
+    {
+      "ref": "U2",
+      "pad": "6",
+      "net": "USB_ILIM_MODE"
+    },
+    {
+      "ref": "U2",
+      "pad": "7",
+      "net": "USB_PGOOD_N"
+    },
+    {
+      "ref": "U2",
+      "pad": "8",
+      "net": "GND"
+    },
+    {
+      "ref": "U2",
+      "pad": "9",
+      "net": "CHARGE_N"
+    },
+    {
+      "ref": "U2",
+      "pad": "10",
+      "net": "VSYS"
+    },
+    {
+      "ref": "U2",
+      "pad": "11",
+      "net": "VSYS"
+    },
+    {
+      "ref": "U2",
+      "pad": "12",
+      "net": "CHG_ILIM"
+    },
+    {
+      "ref": "U2",
+      "pad": "13",
+      "net": "VBUS"
+    },
+    {
+      "ref": "U2",
+      "pad": "14",
+      "net": "unconnected-(U2-TMR-Pad14)"
+    },
+    {
+      "ref": "U2",
+      "pad": "15",
+      "net": "unconnected-(U2-ITERM-Pad15)"
+    },
+    {
+      "ref": "U2",
+      "pad": "16",
+      "net": "CHG_ISET"
+    },
+    {
+      "ref": "U2",
+      "pad": "17",
+      "net": "GND"
+    },
+    {
+      "ref": "R30",
+      "pad": "1",
+      "net": "VSYS"
+    },
+    {
+      "ref": "R30",
+      "pad": "2",
+      "net": "REG_EN_ON"
+    },
+    {
+      "ref": "R9",
+      "pad": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "R9",
+      "pad": "2",
+      "net": "ESP_BOOT_N"
+    },
+    {
+      "ref": "R20",
+      "pad": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "R20",
+      "pad": "2",
+      "net": "KEY_NEXT_N"
+    },
+    {
+      "ref": "C904",
+      "pad": "1",
+      "net": "TEMP_REF"
+    },
+    {
+      "ref": "C904",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "R33",
+      "pad": "1",
+      "net": "KEY_NEXT_N"
+    },
+    {
+      "ref": "R33",
+      "pad": "2",
+      "net": "KEY_SW_NEXT_SW_N"
+    },
+    {
+      "ref": "Q1",
+      "pad": "1",
+      "net": "SENSE_GATE"
+    },
+    {
+      "ref": "Q1",
+      "pad": "2",
+      "net": "VBAT_PROTECTED"
+    },
+    {
+      "ref": "Q1",
+      "pad": "3",
+      "net": "VBAT_SENSE_SW"
+    },
+    {
+      "ref": "R32",
+      "pad": "1",
+      "net": "KEY_PREV_N"
+    },
+    {
+      "ref": "R32",
+      "pad": "2",
+      "net": "KEY_PREV_SW_N"
+    },
+    {
+      "ref": "R904",
+      "pad": "1",
+      "net": "TEMP_HOT"
+    },
+    {
+      "ref": "R904",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "R903",
+      "pad": "1",
+      "net": "GUARD_NTC"
+    },
+    {
+      "ref": "R903",
+      "pad": "2",
+      "net": "TEMP_HOT"
+    },
+    {
+      "ref": "R4",
+      "pad": "1",
+      "net": "CHG_ILIM"
+    },
+    {
+      "ref": "R4",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "SW4",
+      "pad": "1",
+      "net": "KEY_SW_NEXT_SW_N"
+    },
+    {
+      "ref": "SW4",
+      "pad": "2",
+      "net": "KEY_SW_NEXT_SW_N"
+    },
+    {
+      "ref": "SW4",
+      "pad": "3",
+      "net": "GND"
+    },
+    {
+      "ref": "SW4",
+      "pad": "4",
+      "net": "GND"
+    },
+    {
+      "ref": "C902",
+      "pad": "1",
+      "net": "VBUS"
+    },
+    {
+      "ref": "C902",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "R16",
+      "pad": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "R16",
+      "pad": "2",
+      "net": "SD_DAT1"
+    },
+    {
+      "ref": "R7",
+      "pad": "1",
+      "net": "VSYS"
+    },
+    {
+      "ref": "R7",
+      "pad": "2",
+      "net": "REG_VINA"
+    },
+    {
+      "ref": "C17",
+      "pad": "1",
+      "net": "KEY_VOL_UP_N"
+    },
+    {
+      "ref": "C17",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "R909",
+      "pad": "1",
+      "net": "VBUS"
+    },
+    {
+      "ref": "R909",
+      "pad": "2",
+      "net": "CHG_DISABLE"
+    },
+    {
+      "ref": "C20",
+      "pad": "1",
+      "net": "VBAT_PROTECTED"
+    },
+    {
+      "ref": "C20",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "C13",
+      "pad": "1",
+      "net": "KEY_PREV_N"
+    },
+    {
+      "ref": "C13",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "SW3",
+      "pad": "1",
+      "net": "KEY_PREV_SW_N"
+    },
+    {
+      "ref": "SW3",
+      "pad": "2",
+      "net": "KEY_PREV_SW_N"
+    },
+    {
+      "ref": "SW3",
+      "pad": "3",
+      "net": "GND"
+    },
+    {
+      "ref": "SW3",
+      "pad": "4",
+      "net": "GND"
+    },
+    {
+      "ref": "R10",
+      "pad": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "R10",
+      "pad": "2",
+      "net": "CHARGE_N"
+    },
+    {
+      "ref": "R6",
+      "pad": "1",
+      "net": "REG_EN"
+    },
+    {
+      "ref": "R6",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "R29",
+      "pad": "1",
+      "net": "BAT_ADC"
+    },
+    {
+      "ref": "R29",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "C901",
+      "pad": "1",
+      "net": "TEMP_REF"
+    },
+    {
+      "ref": "C901",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "SW1",
+      "pad": "1",
+      "net": "REG_EN_ON"
+    },
+    {
+      "ref": "SW1",
+      "pad": "2",
+      "net": "REG_EN"
+    },
+    {
+      "ref": "SW1",
+      "pad": "3",
+      "net": "GND"
+    },
+    {
+      "ref": "C903",
+      "pad": "1",
+      "net": "VBUS"
+    },
+    {
+      "ref": "C903",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "SW5",
+      "pad": "1",
+      "net": "KEY_PLAY_SW_N"
+    },
+    {
+      "ref": "SW5",
+      "pad": "2",
+      "net": "KEY_PLAY_SW_N"
+    },
+    {
+      "ref": "SW5",
+      "pad": "3",
+      "net": "GND"
+    },
+    {
+      "ref": "SW5",
+      "pad": "4",
+      "net": "GND"
+    },
+    {
+      "ref": "R34",
+      "pad": "1",
+      "net": "KEY_PLAY_N"
+    },
+    {
+      "ref": "R34",
+      "pad": "2",
+      "net": "KEY_PLAY_SW_N"
+    },
+    {
+      "ref": "R1",
+      "pad": "1",
+      "net": "CC1"
+    },
+    {
+      "ref": "R1",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "J2",
+      "pad": "1",
+      "net": "VBAT_PROTECTED"
+    },
+    {
+      "ref": "J2",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "R901",
+      "pad": "1",
+      "net": "VBUS"
+    },
+    {
+      "ref": "R901",
+      "pad": "2",
+      "net": "TEMP_REF"
+    },
+    {
+      "ref": "U903",
+      "pad": "1",
+      "net": "unconnected-(U903-NC-Pad1)"
+    },
+    {
+      "ref": "U903",
+      "pad": "2",
+      "net": "TEMP_READY_FAST"
+    },
+    {
+      "ref": "U903",
+      "pad": "3",
+      "net": "GND"
+    },
+    {
+      "ref": "U903",
+      "pad": "4",
+      "net": "CHG_DISABLE"
+    },
+    {
+      "ref": "U903",
+      "pad": "5",
+      "net": "TEMP_REF"
+    },
+    {
+      "ref": "U901",
+      "pad": "1",
+      "net": "TEMP_WINDOW_OK"
+    },
+    {
+      "ref": "U901",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "U901",
+      "pad": "3",
+      "net": "TEMP_HOT"
+    },
+    {
+      "ref": "U901",
+      "pad": "4",
+      "net": "TEMP_COLD"
+    },
+    {
+      "ref": "U901",
+      "pad": "5",
+      "net": "VBUS"
+    },
+    {
+      "ref": "U901",
+      "pad": "6",
+      "net": "TEMP_WINDOW_OK"
+    },
+    {
+      "ref": "SW7",
+      "pad": "1",
+      "net": "KEY_VOL_UP_SW_N"
+    },
+    {
+      "ref": "SW7",
+      "pad": "2",
+      "net": "KEY_VOL_UP_SW_N"
+    },
+    {
+      "ref": "SW7",
+      "pad": "3",
+      "net": "GND"
+    },
+    {
+      "ref": "SW7",
+      "pad": "4",
+      "net": "GND"
+    },
+    {
+      "ref": "R15",
+      "pad": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "R15",
+      "pad": "2",
+      "net": "SD_MISO"
+    },
+    {
+      "ref": "J5",
+      "pad": "1",
+      "net": "SD_DAT2"
+    },
+    {
+      "ref": "J5",
+      "pad": "2",
+      "net": "SD_CS"
+    },
+    {
+      "ref": "J5",
+      "pad": "3",
+      "net": "SD_MOSI"
+    },
+    {
+      "ref": "J5",
+      "pad": "4",
+      "net": "+3V3"
+    },
+    {
+      "ref": "J5",
+      "pad": "5",
+      "net": "SD_SCK"
+    },
+    {
+      "ref": "J5",
+      "pad": "6",
+      "net": "GND"
+    },
+    {
+      "ref": "J5",
+      "pad": "7",
+      "net": "SD_MISO"
+    },
+    {
+      "ref": "J5",
+      "pad": "8",
+      "net": "SD_DAT1"
+    },
+    {
+      "ref": "J5",
+      "pad": "9",
+      "net": "SD_DETECT_N"
+    },
+    {
+      "ref": "J5",
+      "pad": "10",
+      "net": "GND"
+    },
+    {
+      "ref": "J5",
+      "pad": "SH",
+      "net": "GND"
+    },
+    {
+      "ref": "J5",
+      "pad": "SH",
+      "net": "GND"
+    },
+    {
+      "ref": "J5",
+      "pad": "SH",
+      "net": "GND"
+    },
+    {
+      "ref": "J5",
+      "pad": "SH",
+      "net": "GND"
+    },
+    {
+      "ref": "C905",
+      "pad": "1",
+      "net": "TEMP_REF"
+    },
+    {
+      "ref": "C905",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "R5",
+      "pad": "1",
+      "net": "USB_ILIM_MODE"
+    },
+    {
+      "ref": "R5",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "C19",
+      "pad": "1",
+      "net": "VSYS"
+    },
+    {
+      "ref": "C19",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "Q2",
+      "pad": "1",
+      "net": "BAT_SENSE_EN"
+    },
+    {
+      "ref": "Q2",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "Q2",
+      "pad": "3",
+      "net": "SENSE_GATE"
+    },
+    {
+      "ref": "C10",
+      "pad": "1",
+      "net": "ESP_EN"
+    },
+    {
+      "ref": "C10",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "U902",
+      "pad": "1",
+      "net": "TEMP_READY"
+    },
+    {
+      "ref": "U902",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "U902",
+      "pad": "3",
+      "net": "TEMP_WINDOW_OK"
+    },
+    {
+      "ref": "U902",
+      "pad": "4",
+      "net": "unconnected-(U902-CT-Pad4)"
+    },
+    {
+      "ref": "U902",
+      "pad": "5",
+      "net": "TEMP_REF"
+    },
+    {
+      "ref": "U902",
+      "pad": "6",
+      "net": "VBUS"
+    },
+    {
+      "ref": "R907",
+      "pad": "1",
+      "net": "VBUS"
+    },
+    {
+      "ref": "R907",
+      "pad": "2",
+      "net": "TEMP_WINDOW_OK"
+    },
+    {
+      "ref": "R3",
+      "pad": "1",
+      "net": "CHG_ISET"
+    },
+    {
+      "ref": "R3",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "R35",
+      "pad": "1",
+      "net": "KEY_VOL_DOWN_N"
+    },
+    {
+      "ref": "R35",
+      "pad": "2",
+      "net": "KEY_VOL_DOWN_SW_N"
+    },
+    {
+      "ref": "R2",
+      "pad": "1",
+      "net": "CC2"
+    },
+    {
+      "ref": "R2",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "C14",
+      "pad": "1",
+      "net": "KEY_NEXT_N"
+    },
+    {
+      "ref": "C14",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "R13",
+      "pad": "1",
+      "net": "SD_MOSI_MCU"
+    },
+    {
+      "ref": "R13",
+      "pad": "2",
+      "net": "SD_MOSI"
+    },
+    {
+      "ref": "L1",
+      "pad": "1",
+      "net": "SW_L1"
+    },
+    {
+      "ref": "L1",
+      "pad": "2",
+      "net": "SW_L2"
+    },
+    {
+      "ref": "R25",
+      "pad": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "R25",
+      "pad": "2",
+      "net": "SD_MOSI"
+    },
+    {
+      "ref": "R26",
+      "pad": "1",
+      "net": "VBAT_PROTECTED"
+    },
+    {
+      "ref": "R26",
+      "pad": "2",
+      "net": "SENSE_GATE"
+    },
+    {
+      "ref": "U1",
+      "pad": "1",
+      "net": "GND"
+    },
+    {
+      "ref": "U1",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "U1",
+      "pad": "3",
+      "net": "+3V3"
+    },
+    {
+      "ref": "U1",
+      "pad": "4",
+      "net": "USB_PGOOD_N"
+    },
+    {
+      "ref": "U1",
+      "pad": "5",
+      "net": "unconnected-(U1-SENSOR_CAPP{slash}GPIO37{slash}ADC1_CH1-Pad5)"
+    },
+    {
+      "ref": "U1",
+      "pad": "6",
+      "net": "unconnected-(U1-SENSOR_CAPN{slash}GPIO38{slash}ADC1_CH2-Pad6)"
+    },
+    {
+      "ref": "U1",
+      "pad": "7",
+      "net": "BAT_ADC"
+    },
+    {
+      "ref": "U1",
+      "pad": "8",
+      "net": "ESP_EN"
+    },
+    {
+      "ref": "U1",
+      "pad": "9",
+      "net": "SD_DETECT_N"
+    },
+    {
+      "ref": "U1",
+      "pad": "10",
+      "net": "CHARGE_N"
+    },
+    {
+      "ref": "U1",
+      "pad": "11",
+      "net": "KEY_VOL_DOWN_N"
+    },
+    {
+      "ref": "U1",
+      "pad": "12",
+      "net": "KEY_VOL_UP_N"
+    },
+    {
+      "ref": "U1",
+      "pad": "13",
+      "net": "KEY_PREV_N"
+    },
+    {
+      "ref": "U1",
+      "pad": "14",
+      "net": "KEY_NEXT_N"
+    },
+    {
+      "ref": "U1",
+      "pad": "15",
+      "net": "KEY_PLAY_N"
+    },
+    {
+      "ref": "U1",
+      "pad": "16",
+      "net": "unconnected-(U1-MTMS{slash}GPIO14{slash}ADC2_CH6-Pad16)"
+    },
+    {
+      "ref": "U1",
+      "pad": "17",
+      "net": "unconnected-(U1-MTDI{slash}GPIO12{slash}ADC2_CH5-Pad17)"
+    },
+    {
+      "ref": "U1",
+      "pad": "18",
+      "net": "unconnected-(U1-MTCK{slash}GPIO13{slash}ADC2_CH4-Pad18)"
+    },
+    {
+      "ref": "U1",
+      "pad": "19",
+      "net": "unconnected-(U1-MTDO{slash}GPIO15{slash}ADC2_CH3-Pad19)"
+    },
+    {
+      "ref": "U1",
+      "pad": "20",
+      "net": "unconnected-(U1-GPIO2{slash}ADC2_CH2-Pad20)"
+    },
+    {
+      "ref": "U1",
+      "pad": "21",
+      "net": "ESP_BOOT_N"
+    },
+    {
+      "ref": "U1",
+      "pad": "22",
+      "net": "BAT_SENSE_EN"
+    },
+    {
+      "ref": "U1",
+      "pad": "23",
+      "net": "unconnected-(U1-NC-Pad23)"
+    },
+    {
+      "ref": "U1",
+      "pad": "24",
+      "net": "unconnected-(U1-NC-Pad24)"
+    },
+    {
+      "ref": "U1",
+      "pad": "25",
+      "net": "unconnected-(U1-SD_DATA2{slash}GPIO9-Pad25)"
+    },
+    {
+      "ref": "U1",
+      "pad": "26",
+      "net": "unconnected-(U1-SD_DATA3{slash}GPIO10-Pad26)"
+    },
+    {
+      "ref": "U1",
+      "pad": "27",
+      "net": "GND"
+    },
+    {
+      "ref": "U1",
+      "pad": "28",
+      "net": "unconnected-(U1-NC-Pad28)"
+    },
+    {
+      "ref": "U1",
+      "pad": "29",
+      "net": "unconnected-(U1-GPIO5-Pad29)"
+    },
+    {
+      "ref": "U1",
+      "pad": "30",
+      "net": "SD_SCK_MCU"
+    },
+    {
+      "ref": "U1",
+      "pad": "31",
+      "net": "SD_MOSI_MCU"
+    },
+    {
+      "ref": "U1",
+      "pad": "32",
+      "net": "SD_MISO"
+    },
+    {
+      "ref": "U1",
+      "pad": "33",
+      "net": "LED_STATUS"
+    },
+    {
+      "ref": "U1",
+      "pad": "34",
+      "net": "SD_CS"
+    },
+    {
+      "ref": "U1",
+      "pad": "35",
+      "net": "UART_RX"
+    },
+    {
+      "ref": "U1",
+      "pad": "36",
+      "net": "UART_TX"
+    },
+    {
+      "ref": "U1",
+      "pad": "37",
+      "net": "unconnected-(U1-NC-Pad37)"
+    },
+    {
+      "ref": "U1",
+      "pad": "38",
+      "net": "GND"
+    },
+    {
+      "ref": "U1",
+      "pad": "39",
+      "net": "GND"
+    },
+    {
+      "ref": "U1",
+      "pad": "40",
+      "net": "GND"
+    },
+    {
+      "ref": "U1",
+      "pad": "41",
+      "net": "GND"
+    },
+    {
+      "ref": "U1",
+      "pad": "42",
+      "net": "GND"
+    },
+    {
+      "ref": "U1",
+      "pad": "43",
+      "net": "GND"
+    },
+    {
+      "ref": "U1",
+      "pad": "44",
+      "net": "GND"
+    },
+    {
+      "ref": "U1",
+      "pad": "45",
+      "net": "GND"
+    },
+    {
+      "ref": "U1",
+      "pad": "46",
+      "net": "GND"
+    },
+    {
+      "ref": "U1",
+      "pad": "47",
+      "net": "GND"
+    },
+    {
+      "ref": "U1",
+      "pad": "48",
+      "net": "GND"
+    },
+    {
+      "ref": "U1",
+      "pad": "49",
+      "net": "GND"
+    },
+    {
+      "ref": "U1",
+      "pad": "50",
+      "net": "GND"
+    },
+    {
+      "ref": "U1",
+      "pad": "51",
+      "net": "GND"
+    },
+    {
+      "ref": "U1",
+      "pad": "52",
+      "net": "GND"
+    },
+    {
+      "ref": "U1",
+      "pad": "53",
+      "net": "GND"
+    },
+    {
+      "ref": "U1",
+      "pad": "54",
+      "net": "GND"
+    },
+    {
+      "ref": "U1",
+      "pad": "55",
+      "net": "GND"
+    },
+    {
+      "ref": "U1",
+      "pad": "55",
+      "net": "GND"
+    },
+    {
+      "ref": "U1",
+      "pad": "55",
+      "net": "GND"
+    },
+    {
+      "ref": "U1",
+      "pad": "55",
+      "net": "GND"
+    },
+    {
+      "ref": "U1",
+      "pad": "55",
+      "net": "GND"
+    },
+    {
+      "ref": "U1",
+      "pad": "55",
+      "net": "GND"
+    },
+    {
+      "ref": "U1",
+      "pad": "55",
+      "net": "GND"
+    },
+    {
+      "ref": "U1",
+      "pad": "55",
+      "net": "GND"
+    },
+    {
+      "ref": "U1",
+      "pad": "55",
+      "net": "GND"
+    },
+    {
+      "ref": "C9",
+      "pad": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "C9",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "C4",
+      "pad": "1",
+      "net": "VSYS"
+    },
+    {
+      "ref": "C4",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "C3",
+      "pad": "1",
+      "net": "VSYS"
+    },
+    {
+      "ref": "C3",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "C2",
+      "pad": "1",
+      "net": "VBAT_PROTECTED"
+    },
+    {
+      "ref": "C2",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "R28",
+      "pad": "1",
+      "net": "VBAT_SENSE_SW"
+    },
+    {
+      "ref": "R28",
+      "pad": "2",
+      "net": "BAT_ADC"
+    },
+    {
+      "ref": "R17",
+      "pad": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "R17",
+      "pad": "2",
+      "net": "SD_DAT2"
+    },
+    {
+      "ref": "J1",
+      "pad": "A1",
+      "net": "GND"
+    },
+    {
+      "ref": "J1",
+      "pad": "A4",
+      "net": "VBUS"
+    },
+    {
+      "ref": "J1",
+      "pad": "A5",
+      "net": "CC1"
+    },
+    {
+      "ref": "J1",
+      "pad": "A6",
+      "net": "unconnected-(J1-D+-PadA6)"
+    },
+    {
+      "ref": "J1",
+      "pad": "A7",
+      "net": "unconnected-(J1-D--PadA7)"
+    },
+    {
+      "ref": "J1",
+      "pad": "A8",
+      "net": "unconnected-(J1-SBU1-PadA8)"
+    },
+    {
+      "ref": "J1",
+      "pad": "A9",
+      "net": "VBUS"
+    },
+    {
+      "ref": "J1",
+      "pad": "A12",
+      "net": "GND"
+    },
+    {
+      "ref": "J1",
+      "pad": "B1",
+      "net": "GND"
+    },
+    {
+      "ref": "J1",
+      "pad": "B4",
+      "net": "VBUS"
+    },
+    {
+      "ref": "J1",
+      "pad": "B5",
+      "net": "CC2"
+    },
+    {
+      "ref": "J1",
+      "pad": "B6",
+      "net": "unconnected-(J1-D+-PadB6)"
+    },
+    {
+      "ref": "J1",
+      "pad": "B7",
+      "net": "unconnected-(J1-D--PadB7)"
+    },
+    {
+      "ref": "J1",
+      "pad": "B8",
+      "net": "unconnected-(J1-SBU2-PadB8)"
+    },
+    {
+      "ref": "J1",
+      "pad": "B9",
+      "net": "VBUS"
+    },
+    {
+      "ref": "J1",
+      "pad": "B12",
+      "net": "GND"
+    },
+    {
+      "ref": "J1",
+      "pad": "SH",
+      "net": "GND"
+    },
+    {
+      "ref": "J1",
+      "pad": "SH",
+      "net": "GND"
+    },
+    {
+      "ref": "J1",
+      "pad": "SH",
+      "net": "GND"
+    },
+    {
+      "ref": "J1",
+      "pad": "SH",
+      "net": "GND"
+    },
+    {
+      "ref": "R14",
+      "pad": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "R14",
+      "pad": "2",
+      "net": "SD_CS"
+    },
+    {
+      "ref": "R908",
+      "pad": "1",
+      "net": "TEMP_REF"
+    },
+    {
+      "ref": "R908",
+      "pad": "2",
+      "net": "TEMP_READY"
+    },
+    {
+      "ref": "R11",
+      "pad": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "R11",
+      "pad": "2",
+      "net": "USB_PGOOD_N"
+    },
+    {
+      "ref": "C12",
+      "pad": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "C12",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "R906",
+      "pad": "1",
+      "net": "TEMP_COLD"
+    },
+    {
+      "ref": "R906",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "D1",
+      "pad": "1",
+      "net": "GND"
+    },
+    {
+      "ref": "D1",
+      "pad": "2",
+      "net": "LED_ANODE"
+    },
+    {
+      "ref": "C7",
+      "pad": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "C7",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "C18",
+      "pad": "1",
+      "net": "BAT_ADC"
+    },
+    {
+      "ref": "C18",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "U3",
+      "pad": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "U3",
+      "pad": "2",
+      "net": "SW_L2"
+    },
+    {
+      "ref": "U3",
+      "pad": "3",
+      "net": "GND"
+    },
+    {
+      "ref": "U3",
+      "pad": "4",
+      "net": "SW_L1"
+    },
+    {
+      "ref": "U3",
+      "pad": "5",
+      "net": "VSYS"
+    },
+    {
+      "ref": "U3",
+      "pad": "6",
+      "net": "REG_EN"
+    },
+    {
+      "ref": "U3",
+      "pad": "7",
+      "net": "GND"
+    },
+    {
+      "ref": "U3",
+      "pad": "8",
+      "net": "REG_VINA"
+    },
+    {
+      "ref": "U3",
+      "pad": "9",
+      "net": "GND"
+    },
+    {
+      "ref": "U3",
+      "pad": "10",
+      "net": "+3V3"
+    },
+    {
+      "ref": "U3",
+      "pad": "11",
+      "net": "GND"
+    },
+    {
+      "ref": "C11",
+      "pad": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "C11",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "C5",
+      "pad": "1",
+      "net": "REG_VINA"
+    },
+    {
+      "ref": "C5",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "R12",
+      "pad": "1",
+      "net": "SD_SCK_MCU"
+    },
+    {
+      "ref": "R12",
+      "pad": "2",
+      "net": "SD_SCK"
+    },
+    {
+      "ref": "R905",
+      "pad": "1",
+      "net": "GUARD_NTC"
+    },
+    {
+      "ref": "R905",
+      "pad": "2",
+      "net": "TEMP_COLD"
+    },
+    {
+      "ref": "U904",
+      "pad": "1",
+      "net": "unconnected-(U904-NC-Pad1)"
+    },
+    {
+      "ref": "U904",
+      "pad": "2",
+      "net": "TEMP_READY"
+    },
+    {
+      "ref": "U904",
+      "pad": "3",
+      "net": "GND"
+    },
+    {
+      "ref": "U904",
+      "pad": "4",
+      "net": "TEMP_READY_FAST"
+    },
+    {
+      "ref": "U904",
+      "pad": "5",
+      "net": "TEMP_REF"
+    },
+    {
+      "ref": "R23",
+      "pad": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "R23",
+      "pad": "2",
+      "net": "KEY_VOL_UP_N"
+    },
+    {
+      "ref": "SW6",
+      "pad": "1",
+      "net": "KEY_VOL_DOWN_SW_N"
+    },
+    {
+      "ref": "SW6",
+      "pad": "2",
+      "net": "KEY_VOL_DOWN_SW_N"
+    },
+    {
+      "ref": "SW6",
+      "pad": "3",
+      "net": "GND"
+    },
+    {
+      "ref": "SW6",
+      "pad": "4",
+      "net": "GND"
+    },
+    {
+      "ref": "D901",
+      "pad": "1",
+      "net": "TEMP_REF"
+    },
+    {
+      "ref": "D901",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "D901",
+      "pad": "3",
+      "net": "unconnected-(D901-NC-Pad3)"
+    },
+    {
+      "ref": "R31",
+      "pad": "1",
+      "net": "CHG_TS_BIAS"
+    },
+    {
+      "ref": "R31",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "C6",
+      "pad": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "C6",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "R27",
+      "pad": "1",
+      "net": "BAT_SENSE_EN"
+    },
+    {
+      "ref": "R27",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "C16",
+      "pad": "1",
+      "net": "KEY_VOL_DOWN_N"
+    },
+    {
+      "ref": "C16",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "R8",
+      "pad": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "R8",
+      "pad": "2",
+      "net": "ESP_EN"
+    },
+    {
+      "ref": "R19",
+      "pad": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "R19",
+      "pad": "2",
+      "net": "KEY_PREV_N"
+    },
+    {
+      "ref": "J902",
+      "pad": "1",
+      "net": "GUARD_NTC"
+    },
+    {
+      "ref": "J902",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "C8",
+      "pad": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "C8",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "J3",
+      "pad": "1",
+      "net": "GND"
+    },
+    {
+      "ref": "J3",
+      "pad": "2",
+      "net": "+3V3"
+    },
+    {
+      "ref": "J3",
+      "pad": "3",
+      "net": "UART_RX"
+    },
+    {
+      "ref": "J3",
+      "pad": "4",
+      "net": "UART_TX"
+    },
+    {
+      "ref": "J3",
+      "pad": "5",
+      "net": "ESP_EN"
+    },
+    {
+      "ref": "J3",
+      "pad": "6",
+      "net": "ESP_BOOT_N"
+    },
+    {
+      "ref": "R18",
+      "pad": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "R18",
+      "pad": "2",
+      "net": "SD_DETECT_N"
+    },
+    {
+      "ref": "R21",
+      "pad": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "R21",
+      "pad": "2",
+      "net": "KEY_PLAY_N"
+    },
+    {
+      "ref": "C1",
+      "pad": "1",
+      "net": "VBUS"
+    },
+    {
+      "ref": "C1",
+      "pad": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "TP903",
+      "pad": "1",
+      "net": "CHG_DISABLE"
+    },
+    {
+      "ref": "TP901",
+      "pad": "1",
+      "net": "VBUS"
+    },
+    {
+      "ref": "TP902",
+      "pad": "1",
+      "net": "GND"
+    }
+  ],
+  "limits": [
+    "Semantic ref/pad/net/footprint parity; PCB-symbol instance UUID synchronization not claimed",
+    "No electrical, mechanical, RF, manufacturer edge process or fabrication release from ERC/DRC"
+  ],
+  "source_sha256": {
+    "scripts/check_alps_rc_study.py": "57ad2e1d428750c8b1caa6bb886966c345ae7dcbbe864229839ea988d5f8e0f3",
+    "hardware/alps-rc-study/hyottoko-alps-rc.kicad_pcb": "7f078a37be56b0b619ed9825b95c6d38782d4a09913717085cceb34db9203a44",
+    "hardware/alps-rc-study/schematic/hyottoko-alps-rc.net": "96c53786d7f2d0b8f98a9789a6f0f0f0af4b8629fcb4449a16dd0e07e5810e07",
+    "hardware/alps-rc-study/variant-input.json": "8382570920cba7c6b64be39e3b9c9c8d49c5c1fcda608a1ebcf2925bf7c9f947",
+    "hardware/alps-rc-study/drc.json": "88d420e19838405ccc72038650f2a59faa2c052fbe8c8ddd194876a21c43cd58",
+    "hardware/alps-rc-study/schematic/erc.json": "ac5db862da66ebe63b1ce49ee0ca00ac378f36639517c46bdc40d96987565507"
+  }
+}

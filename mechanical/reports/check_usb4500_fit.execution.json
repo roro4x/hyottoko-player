@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "returncode": 0,
+  "output": "\u001b[32;1m\n*******************************************************************\n******        Statistics on Transfer (Write)                 ******\u001b[0m\n\u001b[32;1m\n*******************************************************************\n******        Transfer Mode = 0  I.E.  As Is       ******\u001b[0m\n\u001b[32;1m******        Transferring Shape, ShapeType = 0                      ******\u001b[0m\n\u001b[32;1m** WorkSession : Sending all data\u001b[0m\n\u001b[32;1m Step File Name : /Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/reports/usb4500-diagnostic-assembly.step(27056 ents)  Write  Done\u001b[0m\nSTEP_ROUNDTRIP {\"valid\": true, \"solids\": 3, \"before_volume\": 329.381556710105, \"after_volume\": 329.3815577848477}\n{\"status\": \"NOMINAL_GEOMETRY_ONLY\", \"connector_board_intersection_mm3\": 0.0, \"aligned_bbox_mm\": [-5.775110642810891, 0.048495559215379715, -0.7956637061435852, 5.775110642810891, 7.250000000151407, 2.36433629385642], \"height_budget\": {\"connector_nominal_mm\": 3.160000000000005, \"case_outer_mm\": 4.9, \"panels_each_mm\": 0.4, \"connector_and_board_envelope_mm\": 3.1643362938564197, \"nominal_remaining_total_mm\": 0.9356637061435809}}\n[{\"case\": \"current-row\", \"min_overlap_length_mm\": 0.5004687726325596, \"min_tail_area_fraction\": 0.7144769220070386}, {\"case\": \"demo-row\", \"min_overlap_length_mm\": 0.20046877263255963, \"min_tail_area_fraction\": 0.28619230501759724}]\nRecompute......",
+  "elapsed_s": 1.238920915988274,
+  "source": "/Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/check_usb4500_fit.py",
+  "source_sha256": "d60692d15874a37acdfa4c5a2507e6339ebd9c086b0f1eba381a058d61eb79c1",
+  "engine": "/Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd",
+  "engine_sha256": "67a66f17b663637bcf022330b37559813e65417e2a96f9da1bb3ae34cad08b60"
+}

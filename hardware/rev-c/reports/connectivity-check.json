@@ -1,0 +1,19 @@
+{
+  "intended_connected_pins_checked": 288,
+  "critical_pin_checks": 81,
+  "sd_symbol_matches_footprint": true,
+  "erc_violations": 0,
+  "erc_errors": 0,
+  "erc_warnings": 0,
+  "ignored_erc_rules": [],
+  "design_ready": false,
+  "open_erc_issues": [],
+  "errors": [],
+  "scope": "Connectivity and selected pin invariants only; not a design release or electrical simulation.",
+  "pts841_land_checks": {
+    "numbered_pads": 4,
+    "npth_holes": 2,
+    "mechanical_qualification": false
+  },
+  "offboard_pins_checked_from_schematic": 2
+}

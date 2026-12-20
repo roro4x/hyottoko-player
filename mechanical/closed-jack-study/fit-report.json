@@ -1,0 +1,33 @@
+{
+  "status": "research_only",
+  "design_ready": false,
+  "source": "Contact PJ-S3246-S124 R1 2011-03-23",
+  "coupon_mm": [
+    26,
+    18,
+    4.9
+  ],
+  "printed_panels_mm": 0.3,
+  "jack_nominal_height_mm": 3.9,
+  "jack_max_height_mm": 4.1,
+  "nominal_vertical_gap_each_mm": 0.2,
+  "max_envelope_vertical_gap_each_mm": 0.1,
+  "jack_max_width_including_terminals_mm": 8.5,
+  "jack_max_length_mm": 12.3,
+  "nominal_axis_z_mm": 2.3,
+  "nominal_terminal_bottom_z_mm": 1.8,
+  "nominal_0p8_pcb_bottom_z_mm": 1.0,
+  "envelope_tray_intersection_mm3": 0.0,
+  "envelope_lid_intersection_mm3": 0.0,
+  "tray_valid": true,
+  "lid_valid": true,
+  "gates": [
+    "No confirmed retail/RF delivery source or MOQ",
+    "General tolerances do not establish all correlated datum positions",
+    "No supplier STEP; rectangular envelope omits detailed contacts and front geometry",
+    "0.3 mm PETG panels require slicer and physical strength/warp/fit validation",
+    "Print and assembly tolerances not qualified; panel joint and retention not designed",
+    "TRS compatibility and contact mapping need physical confirmation",
+    "This coupon does not validate the complete 86 x 54.7 mm unsupported panel span"
+  ]
+}

@@ -1,0 +1,17 @@
+Isolated TPS63031 load step; scenario only
+.include "/Users/aldnsnk/Documents/dev/hyottoko-player/simulation/vendor/tps63031/original/SLVMBA5/TPS63031_TRANS.LIB"
+V_BAT BAT 0 4.2
+R_SOURCE BAT VSYS .25
+C_IN VSYS 0 8.261999999999999u
+V_ENABLE EN 0 PWL(0 0 50u 0 51u 3.3)
+R_VINA VSYS VINA .05
+C_VINA VINA 0 100n
+L_POWER L1 IND_DCR 1.5u IC=0
+R_DCR IND_DCR L2 .1
+C_OUT OUT 0 13.2192u
+V_LOAD LOAD_COMMAND 0 PWL(0 .2 500u .2 501u .5 700u .5 701u .2)
+B_LOAD OUT 0 I={V(LOAD_COMMAND)*LIMIT(V(OUT)/.5,0,1)}
+X_U3 EN OUT L1 L2 0 VSYS OUT 0 VINA 0 0 TPS63031_TRANS
+.options method=gear maxord=2 reltol=.0002 abstol=100p vntol=100n
+.tran 10n .9m 0 10n
+.end

@@ -1,0 +1,76 @@
+{
+  "status": "SAVED_SIDE_FASTENER_CAD_AND_INTACT_PANELS_PASS",
+  "design_ready": false,
+  "print_ready": false,
+  "case_intersection_checks": 200,
+  "wide_panel_boolean_comparison": [
+    {
+      "object": "LowerShell",
+      "z_range_mm": [
+        0.0,
+        0.4
+      ],
+      "removed_volume_mm3": 0.0,
+      "added_volume_mm3": 0.0
+    },
+    {
+      "object": "UpperShell",
+      "z_range_mm": [
+        4.5,
+        4.9
+      ],
+      "removed_volume_mm3": 0.0,
+      "added_volume_mm3": 0.0
+    }
+  ],
+  "exports": [
+    {
+      "object": "LowerShell",
+      "valid_step_solid": true,
+      "closed_stl": true,
+      "stl_bbox_error_mm": 7.629394502828291e-07
+    },
+    {
+      "object": "UpperShell",
+      "valid_step_solid": true,
+      "closed_stl": true,
+      "stl_bbox_error_mm": 7.629394502828291e-07
+    }
+  ],
+  "conditional_card_access_checks": [
+    {
+      "envelope": "card_access_envelope_bbox_xyz_mm",
+      "shell": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "envelope": "card_access_envelope_bbox_xyz_mm",
+      "shell": "UpperShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "envelope": "withdrawal_sweep_bbox_xyz_mm",
+      "shell": "LowerShell",
+      "intersection_mm3": 0.0
+    },
+    {
+      "envelope": "withdrawal_sweep_bbox_xyz_mm",
+      "shell": "UpperShell",
+      "intersection_mm3": 0.0
+    }
+  ],
+  "previous_manifests_checked": {
+    "hardware/layout-study/artifact-manifest.json": 129,
+    "mechanical/closed-case-study/artifact-manifest.json": 30,
+    "mechanical/mount-site-study/artifact-manifest.json": 11
+  },
+  "scope": "Nominal saved geometry only; no thread strength, FDM tolerances or complete far-right retention proof",
+  "source_sha256": {
+    "mechanical/check_side_fastener_study.py": "65aac31e47228b5681ee2876aa7e3d59e98e187290203373c0042461d08e9ac1",
+    "mechanical/side-fastener-study/side-fastener-check.json": "107f056fbd36868c14e01ce2e44bf60917b2ca9eff18242a3da765dc47db87d9",
+    "mechanical/mount-site-study/bottom-support-study.FCStd": "8c66f9f7b90b2fd8c152b4dbd722ac73bd41aeac0b6f3e55120f9c65ae2a21d2",
+    "mechanical/side-fastener-study/side-fastener-study.FCStd": "9d714ab3fb4355ca065052eb628cbcc0aa63f3228fb115137f3bd0bfbbd7422a",
+    "mechanical/side-fastener-study/fastener-source.json": "fdd64d0dd1727ca5132f59b55ebd3cff285a1130171a0594677e5d4145e055e2",
+    "mechanical/sd-card-access-study/access-coupon-check.json": "72af02551262523dfb550f8689b2841af4046c025b75aeed960c0189eafd8dec"
+  }
+}

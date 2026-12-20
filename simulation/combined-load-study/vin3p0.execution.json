@@ -1,0 +1,23 @@
+{
+  "deck": "/Users/aldnsnk/Documents/dev/hyottoko-player/simulation/combined-load-study/vin3p0.cir",
+  "deck_sha256": "d1b95fd817baf25d527e589f72968319e92f6eea7d8f9bd7599e5b058203762d",
+  "engine": "/Applications/KiCad/KiCad.app/Contents/Frameworks/libngspice.0.dylib",
+  "engine_sha256": "8f1f7fc039c97666d09fcaefe35500710f74238f1e01d2de1fe20a82e06f4b71",
+  "elapsed_s": 186.56745529100002,
+  "command_status": {
+    "load": 0,
+    "run": 0,
+    "write": 0
+  },
+  "controlled_exit_events": [],
+  "error_messages": [],
+  "output_exists": true,
+  "output_sha256": "db0227e2d96fe0611fe25844e357d3b083f75128beb46c52b23e5dd176d936b5",
+  "vectors": [
+    "v(VSYS)",
+    "v(OUT)",
+    "i(L_POWER)",
+    "i(V_BAT)"
+  ],
+  "scope": "Execution evidence only; output acceptance and model applicability require separate review"
+}

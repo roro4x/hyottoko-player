@@ -1,0 +1,77 @@
+{
+  "status": "REFERENCE_DIFFERENCE_REQUIRES_REVIEW",
+  "design_ready": false,
+  "scope": "Native comparison with mechanically aligned mounting slots; no 3D/case/contact-overlap proof",
+  "cases": [
+    {
+      "case": "current-row",
+      "board": "hardware/blocks/usb/fit-study/usb4500-current-row.kicad_pcb",
+      "land_row_y_mm": 14.85,
+      "flat_rear_cut_y_mm": 15.4,
+      "nominal_land_edge_to_flat_cut_mm": 0.0,
+      "land_pad_objects": 16,
+      "slot_objects": 4,
+      "slot_centres_mm": [
+        [
+          14.38,
+          16.0
+        ],
+        [
+          14.38,
+          20.0
+        ],
+        [
+          25.62,
+          16.0
+        ],
+        [
+          25.62,
+          20.0
+        ]
+      ],
+      "board_sha256": "d3b345e6293ffe4a8fb6e23f1a688fb6e460aa4219b59bcc30c7465072e7dac7"
+    },
+    {
+      "case": "demo-row",
+      "board": "hardware/blocks/usb/fit-study/usb4500-demo-row.kicad_pcb",
+      "land_row_y_mm": 14.55,
+      "flat_rear_cut_y_mm": 15.4,
+      "nominal_land_edge_to_flat_cut_mm": 0.3,
+      "land_pad_objects": 12,
+      "slot_objects": 4,
+      "slot_centres_mm": [
+        [
+          14.38,
+          20.0
+        ],
+        [
+          25.62,
+          16.0
+        ],
+        [
+          14.38,
+          16.0
+        ],
+        [
+          25.62,
+          20.0
+        ]
+      ],
+      "board_sha256": "2e3578269807c6f7aabe57c52b60ffadefc9e6c33d137603d2d5d46b5a426d35"
+    }
+  ],
+  "observed_smd_row_shift_mm": 0.3,
+  "interpretation": "Demo shifts SMD row 0.3mm rearward relative to the mounting slots; it also changes shell copper sizes/mask. It is not an interchangeable manufacturer footprint.",
+  "gates": [
+    "Qualify original contact-tail overlap for shifted lands using aligned STEP and tolerances",
+    "Reference cutout uses small arcs; minimum routing tool and profile tolerance not selected",
+    "0.3mm reference land/edge clearance differs from default 0.5mm study criterion",
+    "PCB/enclosure Z stack, plug access and mating-load support not verified by these coupons"
+  ],
+  "source_sha256": {
+    "scripts/build_usb4500_fit_coupons.py": "49612d2b3f57319e80bcdf086710ddc7339449044210a2c2e896debb38847a5e",
+    "mechanical/components/usb4500-reference/GCT_USB4500-03-0-A_REVA.kicad_mod": "6a52a2a4a3d49eb6794ce2a48b10e892e28f8cdf4f0693acb5309a176490e3c2",
+    "hardware/rev-c/libraries/Hyottoko.pretty/USB_C_GCT_USB4500_16P_MidMount_DRAFT.kicad_mod": "14f33c23c57ff047f26e1eb167d2bdccc013943a8fb9c9e131e383b1c2e869db",
+    "docs/datasheets/gct-usb4500-drawing.pdf": "5bb1cce99b10718bb005201edfdf6c8a480ccbbbddf9bec69d4a5a3ed18143e9"
+  }
+}

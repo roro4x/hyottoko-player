@@ -1,0 +1,48 @@
+{
+  "status": "LED_SOURCE_ECAD_BODY_ENVELOPE_INTEGRITY_PASS",
+  "design_ready": false,
+  "hardware_tested": false,
+  "remaining_bom_missing_mpns": [],
+  "external_assembly_missing_mpns": [
+    "BT1"
+  ],
+  "limits": [
+    "No optical-path/visibility proof",
+    "No exact vendor CAD attached to PCB; separate conservative body envelope only",
+    "Whole board/case and system simulation incomplete"
+  ],
+  "files_sha256": {
+    "docs/datasheets/ck-pcm12smtr.pdf": "1c2ca483dd7a2399181d55c75a0352ecf0e76f002516d1d6ecd5e5bdaa26ed69",
+    "docs/datasheets/ck-pts841-2022-p2.png": "9089c410d4240767060caa99ea081e7b2f9ff46e9374600bce46e605bb8c21a5",
+    "docs/datasheets/gct-usb4500-drawing.pdf": "5bb1cce99b10718bb005201edfdf6c8a480ccbbbddf9bec69d4a5a3ed18143e9",
+    "docs/datasheets/hirose-dm3d-sf-drawing.pdf": "ea2cf1d30b80504654f23bd3facc30b8ab2783a5a5172952a8a1b0249e69d395",
+    "docs/datasheets/kingbright-kp-1608surc-offer.pdf": "1a3324391d93bda89247a2cabc122fdb5a202127cd605f6d0ca43c6b00c3fd4c",
+    "docs/datasheets/kingbright-kp-1608surc-v19a.pdf": "2226c0b2c9db24728243472078e363495c88864cb4cc6604ee7dedba5481c9fe",
+    "docs/research/sources/battery-connection/selection.json": "aa27016a27cb2086d383a92fc4d01643aca08d32b9e7fbc192373e8a4f13c243",
+    "docs/research/sources/chipdip-kp1608surc.txt": "e1048f42085c22ba346d871d9b6229e4511e61f8326ecdc40e047abc189da76d",
+    "docs/research/sources/controls-z-and-card-access.json": "c69404e32b132f34868d261098a095f834a5e47ace353397d1ed0151fc68b121",
+    "docs/research/sources/status-led.json": "3ce2fa9b516cade7e1c620b1cc6cc89fa45b49f104754e51157d235cb12325f2",
+    "docs/research/status-led-2026-10-22.md": "8edb80846f142c8aca3ff431f8ba46a18fa67ef94093d8de1cc63be30653accc",
+    "hardware/layout-study/hyottoko-xy-study.kicad_pcb": "277fd68799208ec378c56fd86d4c2a773f453c12963cfb8b0031d06b7ef94100",
+    "hardware/reports/bluetooth-mechanical-budget.json": "238639a63cd5e2e9548f142b1b6ebc34dbe05a6a80f73cc30fc506c285a7f48f",
+    "hardware/rev-c/battery-assembly-bom-draft.csv": "4398b38ea23103dbc2a25b8bd723407ebb7347ad81532d065afbddddffaa1a2b",
+    "hardware/rev-c/bom-draft.csv": "ecaa78ba037ddb2289490deb58686e42a95bd52fc8b27be32b2582868be8cea5",
+    "hardware/rev-c/connectivity.json": "78cca8b794ba0d164813c1bde956f99b39aee65d875de64394a09ae86303afee",
+    "hardware/rev-c/libraries/Hyottoko.pretty/LED_Kingbright_KP1608SURC.kicad_mod": "03ae795ea350b9bfa42342267a292af6f3c377f3e13347c8b2a886ebfa625e2e",
+    "hardware/rev-c/reports/hyottoko-bt-rev-c.net": "18940ae68ee3da1d081dafd990441aa8aa6c616d27faac0807d68cfbfa202769",
+    "hardware/rev-c/reports/hyottoko-bt-rev-c.pdf": "557f2f33ca38db2705503f2bbcc241d4c0ce709dd3caf49a4f4d6337afc9ce39",
+    "hardware/rev-c/reports/status-led-check.json": "71a1974b3dc373290d2fc432aaecb7614c046421d4ddace58818df4c5906d2ad",
+    "hardware/rev-c/storage_controls.kicad_sch": "9e8823f4ae6a7226317df3b66041589f816d133db7a545fa2b1fa4f779166fe9",
+    "hardware/stackup-study/stackup.json": "3793961c75cf5c565013a543aca23664a2111fab9b7325cad9cf78890abf245d",
+    "mechanical/build_status_led_envelope.py": "cc71c3411cc91740cd9dff891ceb0f91a3a8335d642e44c3f6b7456218c5b4b7",
+    "mechanical/components/status-led/KP1608SURC-max-body.FCStd": "9be919dc41fe6c4e7f20e3c053b7db788236c0dd96c214f2cd73cd66d5df3228",
+    "mechanical/components/status-led/KP1608SURC-max-body.step": "742fef8b35b2fb7403180f8fa76236417c3db72081672c59b7b34d7e9963bcf6",
+    "mechanical/components/status-led/README.md": "8fb11cdddc37626f2ed879de1b1b2a777a8212bd73d6b6d1861c0e202995b921",
+    "mechanical/components/status-led/envelope-check.json": "32dadfe1c0e190cab6a05b1be08a19c08c96733e9a202b1c849ca64fd1250ba2",
+    "scripts/bluetooth_mechanical_budget.py": "eb16ef67e4d77bc49cac7d5e112fa29a3af57d27eeed0d93bf4255f5d1867da4",
+    "scripts/build_bluetooth_revision.py": "e60dfdd752c0085d5b7e9a32e7fbdfa6d8c48cf3b01f19ad6a82a7fabdf4ee5b",
+    "scripts/check_status_led.py": "ca3e8722eb20a3319a993312ec256982a5f2736528a46a392c495977a96eaeb4",
+    "scripts/collect_status_led_artifacts.py": "51acd91f6c6a7e2232b873530a14d9e37a1202213cf555ecbd57a8aca5b514f3",
+    "scripts/status_led.py": "40f1c7e1b57b8a4524d3fc8dc89908ff950932be1455e61d9836a07e6067b2bf"
+  }
+}

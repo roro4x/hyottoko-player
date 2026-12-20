@@ -1,0 +1,54 @@
+{
+  "design_ready": false,
+  "status": "PAIRED_DIAGNOSTIC_DECKS_CREATED",
+  "cases": [
+    {
+      "name": "vin3p0-forced_PWM",
+      "vin_v": 3.0,
+      "mode": "forced_PWM",
+      "tight": false,
+      "deck": "simulation/power-mode-diagnostic/vin3p0-forced_PWM.cir",
+      "parent_deck": "simulation/power-load-step/vin3p0-effective-bounded.cir",
+      "changes": [
+        "PS_SYNC tied to VSYS instead of0"
+      ],
+      "native_hardware_changed": false
+    },
+    {
+      "name": "vin4p2-forced_PWM",
+      "vin_v": 4.2,
+      "mode": "forced_PWM",
+      "tight": false,
+      "deck": "simulation/power-mode-diagnostic/vin4p2-forced_PWM.cir",
+      "parent_deck": "simulation/power-load-step/vin4p2-effective-bounded.cir",
+      "changes": [
+        "PS_SYNC tied to VSYS instead of0"
+      ],
+      "native_hardware_changed": false
+    },
+    {
+      "name": "vin4p2-power_save-tight",
+      "vin_v": 4.2,
+      "mode": "power_save",
+      "tight": true,
+      "deck": "simulation/power-mode-diagnostic/vin4p2-power_save-tight.cir",
+      "parent_deck": "simulation/power-load-step/vin4p2-effective-bounded.cir",
+      "changes": [
+        "reltol, abstol, vntol tightened10x; maximum step50ns to10ns"
+      ],
+      "native_hardware_changed": false
+    }
+  ],
+  "scope": "Same isolated converter/bounded load/effective capacitor scenario as parent; no battery/BQ24074/USB qualification",
+  "source_sha256": {
+    "scripts/build_power_mode_diagnostic.py": "55dc34b2f2f0c3ed50c0344cfe9629ae50f96355691b746bda1e9a4c090fbd19",
+    "simulation/power-load-step/artifact-manifest.json": "4fd739873cb5be087805bb7adadbf2771c66e1e333c95a7b1becff0154b51150",
+    "simulation/power-load-step/vin3p0-effective-bounded.cir": "e95ceeedfc151a362a62a2755a6e3aa2e937442af1f497093fc1e559055f58f2",
+    "simulation/power-load-step/vin4p2-effective-bounded.cir": "d49c8bb254799839e00d4b87897d7a9b05157fc8bfea80c48dac4d92114173ff"
+  },
+  "artifact_sha256": {
+    "simulation/power-mode-diagnostic/vin3p0-forced_PWM.cir": "f971210e834a26acdc4d55258ef9612022085ed31b8a44c339aaa69a2181df83",
+    "simulation/power-mode-diagnostic/vin4p2-forced_PWM.cir": "9a93085b4f6c5f1cab1db2d86fe7b054dcbc8b32dd7f9241f487ea0ff7d93a75",
+    "simulation/power-mode-diagnostic/vin4p2-power_save-tight.cir": "642d55cb2e752e21d3b1297abea1c0c605b9eb6019cf1907a46e0b46163de85c"
+  }
+}

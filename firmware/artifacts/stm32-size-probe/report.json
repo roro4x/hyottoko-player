@@ -1,0 +1,218 @@
+{
+  "status": "CORTEX_M4F_OBJECTS_COMPILED",
+  "application_built": false,
+  "hardware_tested": false,
+  "realtime_proven": false,
+  "ram_bank_placement_proven": false,
+  "target_assumption": "Cortex-M4F objects; STM32L452RE/L496RE aggregate memory comparison only, no production linker script",
+  "compiler": "arm-none-eabi-gcc (xPack GNU Arm Embedded GCC arm64) 15.2.1 20251203",
+  "flags": [
+    "-std=c11",
+    "-O3",
+    "-g",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-mcpu=cortex-m4",
+    "-mthumb",
+    "-mfloat-abi=hard",
+    "-mfpu=fpv4-sp-d16",
+    "-ffunction-sections",
+    "-fdata-sections",
+    "-fstack-usage",
+    "-I/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/bluetooth/main",
+    "-I/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/third_party/minimp3"
+  ],
+  "scenario_reserved_ram_bytes": 155788,
+  "total_sram_bytes": 163840,
+  "unreserved_sram_bytes": 8052,
+  "candidate_sram_budgets": {
+    "STM32L452RE": {
+      "total_bytes": 163840,
+      "unreserved_bytes": 8052
+    },
+    "STM32L496RE": {
+      "total_bytes": 327680,
+      "unreserved_bytes": 171892
+    }
+  },
+  "allocations": [
+    {
+      "name": "size_music_ring",
+      "bytes": 32788,
+      "kind": "existing_type_or_capacity"
+    },
+    {
+      "name": "reserve_decoder_stack",
+      "bytes": 32768,
+      "kind": "assumed_reserve"
+    },
+    {
+      "name": "size_playlist_paths",
+      "bytes": 32768,
+      "kind": "existing_type_or_capacity"
+    },
+    {
+      "name": "size_compressed_input",
+      "bytes": 16384,
+      "kind": "existing_type_or_capacity"
+    },
+    {
+      "name": "reserve_other_stacks",
+      "bytes": 8192,
+      "kind": "assumed_reserve"
+    },
+    {
+      "name": "reserve_platform_and_heap_metadata",
+      "bytes": 8192,
+      "kind": "assumed_reserve"
+    },
+    {
+      "name": "size_decoder",
+      "bytes": 6668,
+      "kind": "existing_type_or_capacity"
+    },
+    {
+      "name": "size_decoded",
+      "bytes": 4608,
+      "kind": "existing_type_or_capacity"
+    },
+    {
+      "name": "reserve_stereo_i2s_dma",
+      "bytes": 4096,
+      "kind": "assumed_reserve"
+    },
+    {
+      "name": "reserve_events",
+      "bytes": 3072,
+      "kind": "assumed_reserve"
+    },
+    {
+      "name": "size_tracker",
+      "bytes": 1320,
+      "kind": "existing_type_or_capacity"
+    },
+    {
+      "name": "reserve_uart_buffers",
+      "bytes": 1280,
+      "kind": "assumed_reserve"
+    },
+    {
+      "name": "size_converted",
+      "bytes": 1024,
+      "kind": "existing_type_or_capacity"
+    },
+    {
+      "name": "size_resume_points",
+      "bytes": 816,
+      "kind": "existing_type_or_capacity"
+    },
+    {
+      "name": "size_resume_store",
+      "bytes": 568,
+      "kind": "existing_type_or_capacity"
+    },
+    {
+      "name": "size_converter",
+      "bytes": 552,
+      "kind": "existing_type_or_capacity"
+    },
+    {
+      "name": "size_playlist",
+      "bytes": 516,
+      "kind": "existing_type_or_capacity"
+    },
+    {
+      "name": "size_ui_control",
+      "bytes": 144,
+      "kind": "existing_type_or_capacity"
+    },
+    {
+      "name": "size_renderer",
+      "bytes": 32,
+      "kind": "existing_type_or_capacity"
+    }
+  ],
+  "largest_compiler_frames": [
+    {
+      "function": "firmware/third_party/minimp3/minimp3.h:1713:5:mp3dec_decode_frame",
+      "bytes": 16560,
+      "kind": "static"
+    },
+    {
+      "function": "firmware/third_party/minimp3/minimp3.h:1087:13:L3_imdct36",
+      "bytes": 128,
+      "kind": "static"
+    },
+    {
+      "function": "firmware/bluetooth/main/sample_rate.c:35:8:sample_rate_process",
+      "bytes": 80,
+      "kind": "static"
+    },
+    {
+      "function": "firmware/bluetooth/main/sample_rate.c:7:6:sample_rate_init",
+      "bytes": 24,
+      "kind": "static"
+    },
+    {
+      "function": "firmware/third_party/minimp3/minimp3.h:301:12:hdr_frame_bytes",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "firmware/third_party/minimp3/minimp3.h:1153:13:L3_imdct12",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "firmware/third_party/minimp3/minimp3.h:273:12:hdr_compare",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "firmware/third_party/minimp3/minimp3.h:1047:13:L3_dct3_9",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "firmware/third_party/minimp3/minimp3.h:1451:13:mp3d_synth_pair",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "firmware/third_party/minimp3/minimp3.h:1708:6:mp3dec_init",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "firmware/bluetooth/main/sample_rate.c:66:6:sample_rate_finished",
+      "bytes": 0,
+      "kind": "static"
+    }
+  ],
+  "limits": [
+    "Objects are not a linked firmware image; section sizes include unreferenced functions",
+    "HAL/FatFs/RTOS/BM83 driver and heap metadata reserves are assumptions, not a verified port",
+    "Per-function stack frames are not a whole-call-chain stack bound",
+    "SRAM bank accessibility, DMA alignment/cache policy, audio clocks and real-time remain open",
+    "A Cortex-M4 compile does not establish the system current or battery compatibility"
+  ],
+  "source_sha256": {
+    "firmware/bluetooth/main/audio_output.h": "5daa0b65839f0b8b043c62f85c512d6addc50c13a501319c5f0c077e06c23ff7",
+    "firmware/bluetooth/main/audio_source.h": "32ab3de433343bc1a04aa247f8cffc1bbfd898c14088b667f4efd15f5dab1e7e",
+    "firmware/bluetooth/main/battery_monitor.h": "02eb43dfc2b5af6406924f138e0eced3deba236a437d90128188cc80b7070eb9",
+    "firmware/bluetooth/main/board_pins.h": "ae334bed5ead2e360f4cf2802f2bf1773f33d0cbab4a140fed1800d0a46489bc",
+    "firmware/bluetooth/main/bt_control.h": "2bb5614242a05c9c5d195e20673500b790b4cf09dbfc1501ba2a9487c7cf4155",
+    "firmware/bluetooth/main/bt_pcm.h": "4426c28a78e8488cb33e181109c6efbc0261b68db598c2767731a0f56ede8774",
+    "firmware/bluetooth/main/button.h": "fbb10e97f73be888443bbc3f0aaba8764a3ec19effb606b469f189d69c419a55",
+    "firmware/bluetooth/main/pairing_tone.h": "c0568f4f951d1b05fc45a9d73f8be5012f93578bb5992d395c111577f2019896",
+    "firmware/bluetooth/main/playback_resume.h": "0d11a1bdd050552f934547fe6211cf89f0afe0869b45fab8ea7daa2cba61155c",
+    "firmware/bluetooth/main/playlist.h": "0c5e5f15f1dab248f99eac57206cc5a049edcab1ab7e90fc3e609ba220208500",
+    "firmware/bluetooth/main/sample_rate.c": "a36df41ea3e673d4bf5e89786086348b98b7842af16bbd7ce492b0a1749028d4",
+    "firmware/bluetooth/main/sample_rate.h": "74e1e15c8598cebf4150cb61ed352ed3f79d4816ac500c36a07d742b653b2faa",
+    "firmware/bluetooth/main/sample_rate_coeffs.h": "16cc25297fc9ddc8ff847a0cb5eae3e537670366735a4560300f335025ec6d1e",
+    "firmware/experiments/stm32-size-probe.c": "04566689d7c23beada69d5c066a3ad13e481e86d569cc80b4941d1013e9ace98",
+    "firmware/third_party/minimp3/minimp3.h": "57e437c5c1f0e8b243885d3929c8973b5e6c778451e0100ab4251d19915cb3ad",
+    "scripts/build_stm32_size_probe.py": "571d1adc4cdb714a1ebd4973f493749afc34e64d7861a13c33a3b239ac2d25ba"
+  }
+}

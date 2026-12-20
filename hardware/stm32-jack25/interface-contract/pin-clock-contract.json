@@ -1,0 +1,388 @@
+{
+  "status": "WIRED_PIN_CLOCK_CONTRACT_CHECKED_NOT_COMPLETE_PORT",
+  "design_ready": false,
+  "controller": "STM32L496RET6",
+  "codec": "TLV320AIC3206IRSBR",
+  "assignments": [
+    {
+      "port": "PA8",
+      "pin": "41",
+      "net": "MCU_I2S_BCLK",
+      "function": "SAI1_SCK_A",
+      "alternate_function": "AF13",
+      "codec_net": "I2S_BCLK",
+      "series_resistor_ohms": 33
+    },
+    {
+      "port": "PA9",
+      "pin": "42",
+      "net": "MCU_I2S_LRCLK",
+      "function": "SAI1_FS_A",
+      "alternate_function": "AF13",
+      "codec_net": "I2S_LRCLK",
+      "series_resistor_ohms": 33
+    },
+    {
+      "port": "PA10",
+      "pin": "43",
+      "net": "MCU_I2S_DOUT",
+      "function": "SAI1_SD_A",
+      "alternate_function": "AF13",
+      "codec_net": "I2S_DOUT",
+      "series_resistor_ohms": 33
+    },
+    {
+      "port": "PA5",
+      "pin": "21",
+      "net": "SD_SCK",
+      "function": "SPI1_SCK",
+      "alternate_function": "AF5"
+    },
+    {
+      "port": "PA6",
+      "pin": "22",
+      "net": "SD_MISO",
+      "function": "SPI1_MISO",
+      "alternate_function": "AF5"
+    },
+    {
+      "port": "PA7",
+      "pin": "23",
+      "net": "SD_MOSI",
+      "function": "SPI1_MOSI",
+      "alternate_function": "AF5"
+    },
+    {
+      "port": "PA4",
+      "pin": "20",
+      "net": "SD_CS_N",
+      "function": "GPIO",
+      "alternate_function": null
+    },
+    {
+      "port": "PC4",
+      "pin": "24",
+      "net": "SD_DETECT_N",
+      "function": "GPIO input; external pull-up",
+      "alternate_function": null
+    },
+    {
+      "port": "PC6",
+      "pin": "37",
+      "net": "BTN_PLAY_N",
+      "function": "GPIO input",
+      "alternate_function": null
+    },
+    {
+      "port": "PC7",
+      "pin": "38",
+      "net": "BTN_PREV_N",
+      "function": "GPIO input",
+      "alternate_function": null
+    },
+    {
+      "port": "PC8",
+      "pin": "39",
+      "net": "BTN_NEXT_N",
+      "function": "GPIO input",
+      "alternate_function": null
+    },
+    {
+      "port": "PC9",
+      "pin": "40",
+      "net": "BTN_VOL_UP_N",
+      "function": "GPIO input",
+      "alternate_function": null
+    },
+    {
+      "port": "PC10",
+      "pin": "51",
+      "net": "BTN_VOL_DOWN_N",
+      "function": "GPIO input",
+      "alternate_function": null
+    },
+    {
+      "port": "PC11",
+      "pin": "52",
+      "net": "STATUS_LED_CONTROL",
+      "function": "GPIO; driver pending",
+      "alternate_function": null
+    },
+    {
+      "port": "PC0",
+      "pin": "8",
+      "net": "BATTERY_ADC",
+      "function": "Analog input; ADC channel/filter pending",
+      "alternate_function": null
+    },
+    {
+      "port": "PC1",
+      "pin": "9",
+      "net": "BATTERY_SENSE_ENABLE",
+      "function": "GPIO; switch circuit pending",
+      "alternate_function": null
+    },
+    {
+      "port": "PC2",
+      "pin": "10",
+      "net": "CHARGE_N",
+      "function": "GPIO input",
+      "alternate_function": null
+    },
+    {
+      "port": "PC3",
+      "pin": "11",
+      "net": "USB_PGOOD_N",
+      "function": "GPIO input",
+      "alternate_function": null
+    },
+    {
+      "port": "PB12",
+      "pin": "33",
+      "net": "TEMPERATURE_OK",
+      "function": "GPIO input; hardware guard pending",
+      "alternate_function": null
+    },
+    {
+      "port": "PB13",
+      "pin": "34",
+      "net": "CHARGE_INHIBIT",
+      "function": "GPIO; hardware guard must dominate",
+      "alternate_function": null
+    },
+    {
+      "port": "PB6",
+      "pin": "58",
+      "net": "I2C_SCL",
+      "function": "I2C1_SCL",
+      "alternate_function": "AF4"
+    },
+    {
+      "port": "PB7",
+      "pin": "59",
+      "net": "I2C_SDA",
+      "function": "I2C1_SDA",
+      "alternate_function": "AF4"
+    },
+    {
+      "port": "PB0",
+      "pin": "26",
+      "net": "AUDIO_RESET_N",
+      "function": "GPIO output; low/reset at boot",
+      "alternate_function": null
+    },
+    {
+      "port": "PH0",
+      "pin": "5",
+      "net": "HSE_IN",
+      "function": "HSE bypass input from 22.5792MHz oscillator",
+      "alternate_function": null
+    }
+  ],
+  "all_native_pins": {
+    "1": "VBAT",
+    "2": "PC13",
+    "3": "PC14",
+    "4": "PC15",
+    "5": "PH0",
+    "6": "PH1",
+    "7": "NRST",
+    "8": "PC0",
+    "9": "PC1",
+    "10": "PC2",
+    "11": "PC3",
+    "12": "VSSA",
+    "13": "VDDA",
+    "14": "PA0",
+    "15": "PA1",
+    "16": "PA2",
+    "17": "PA3",
+    "18": "VSS",
+    "19": "VDD",
+    "20": "PA4",
+    "21": "PA5",
+    "22": "PA6",
+    "23": "PA7",
+    "24": "PC4",
+    "25": "PC5",
+    "26": "PB0",
+    "27": "PB1",
+    "28": "PB2",
+    "29": "PB10",
+    "30": "PB11",
+    "31": "VSS",
+    "32": "VDD",
+    "33": "PB12",
+    "34": "PB13",
+    "35": "PB14",
+    "36": "PB15",
+    "37": "PC6",
+    "38": "PC7",
+    "39": "PC8",
+    "40": "PC9",
+    "41": "PA8",
+    "42": "PA9",
+    "43": "PA10",
+    "44": "PA11",
+    "45": "PA12",
+    "46": "PA13",
+    "47": "VSS",
+    "48": "VDDUSB",
+    "49": "PA14",
+    "50": "PA15",
+    "51": "PC10",
+    "52": "PC11",
+    "53": "PC12",
+    "54": "PD2",
+    "55": "PB3",
+    "56": "PB4",
+    "57": "PB5",
+    "58": "PB6",
+    "59": "PB7",
+    "60": "PH3",
+    "61": "PB8",
+    "62": "PB9",
+    "63": "VSS",
+    "64": "VDD"
+  },
+  "power_pins": {
+    "VBAT": [
+      "1"
+    ],
+    "VSSA": [
+      "12"
+    ],
+    "VDDA": [
+      "13"
+    ],
+    "VSS": [
+      "18",
+      "31",
+      "47",
+      "63"
+    ],
+    "VDDUSB": [
+      "48"
+    ],
+    "VDD": [
+      "19",
+      "32",
+      "64"
+    ]
+  },
+  "clock": {
+    "hse_hz": 22579200,
+    "reference_mpn": "KC3225K22.5792C10E00",
+    "reference_tolerance_ppm": 50,
+    "reference_vcc_V": [
+      1.6,
+      3.63
+    ],
+    "reference_icc_max_at_3v3_mA": 3.5,
+    "reference_height_max_mm": 0.8,
+    "voltage_scaling": "Range1",
+    "hse_mode": "bypass",
+    "pll": {
+      "M": 4,
+      "N": 28,
+      "P": 7,
+      "R": 2,
+      "Q_enabled": false,
+      "PLLPDIV": 0,
+      "PLLP_bit": 0,
+      "input_hz": 5644800,
+      "vco_hz": 158054400
+    },
+    "sysclk_hz": 79027200,
+    "ahb_divider": 1,
+    "apb1_divider": 1,
+    "apb2_divider": 1,
+    "sai_kernel": "main PLL P",
+    "sai_kernel_hz": 22579200,
+    "sai_mckdiv": 1,
+    "mclk_internal_hz": 11289600,
+    "mclk_external_pin_used": false,
+    "pcm_nominal_hz": 44100,
+    "bclk_nominal_hz": 5644800,
+    "nominal_rounding_error_ppm": 0,
+    "reference_frequency_limits_hz": [
+      44097.795,
+      44102.205
+    ],
+    "sd_spi_init_hz": 308700,
+    "sd_spi_transfer_hz": 9878400,
+    "format": {
+      "protocol": "I2S",
+      "data_bits": 16,
+      "frame_bits": 128,
+      "fs_active_bits": 64,
+      "slots": 4,
+      "slot_bits": 32,
+      "enabled_slots": [
+        0,
+        2
+      ],
+      "slot_mask": 5,
+      "dma_samples_per_frame": 2,
+      "dma_memory_and_peripheral_width_bits": 16,
+      "fifo_order": "L,R signed 16-bit interleaved",
+      "MSB_first": true,
+      "FS_one_bit_early": true,
+      "left_FS_level": 0,
+      "transmit_on": "falling BCLK",
+      "codec_samples_on": "rising BCLK"
+    },
+    "codec": {
+      "mclk_pin": "GND; PLL input selects BCLK",
+      "P": 1,
+      "R": 1,
+      "J": 16,
+      "D": 0,
+      "NDAC": 8,
+      "MDAC": 4,
+      "DOSR": 64,
+      "pll_hz": 90316800,
+      "processing_block": 8,
+      "existing_driver": "firmware/src/aic3206.c"
+    },
+    "registers": {
+      "RCC_PLLCFGR": 16849971,
+      "RCC_CCIPR_SAI1_VALUE": 8388608,
+      "SAI_CR1_DISABLED": 1048704,
+      "SAI_CR2": 1,
+      "SAI_FRCR": 343935,
+      "SAI_SLOTR": 328576
+    }
+  },
+  "startup_order": [
+    "Start from MSI; keep codec reset low via external pull-down",
+    "Set Range1/flash latency, configure HSE bypass, wait for readiness with timeout",
+    "Configure main PLL while off; wait lock and switch SYSCLK with bounded checks",
+    "Start zero-filled continuous SAI/DMA before codec PLL initialization",
+    "Run existing codec muted startup/calibration; unmute only when PCM stream is ready"
+  ],
+  "stop_order": [
+    "Mute codec while zero PCM and clocks continue",
+    "Stop/reset codec, then stop SAI/DMA; do not remove BCLK during codec shutdown"
+  ],
+  "limits": [
+    "Configuration contract only: no startup, DMA IRQ, FatFs or linked STM32 application yet",
+    "Registers are disabled-state payloads, not an executable MMIO sequence",
+    "Full PLL startup/flash/DMA/underrun handling and errata audit remain open",
+    "Integer ratios are exact nominally, not an assertion of zero physical clock error or jitter",
+    "Full reference manual download failed; device datasheet, exact device header and official HAL reviewed",
+    "No physical clock/audio operation or full PCB validation claimed"
+  ],
+  "sha256": {
+    "scripts/build_stm32_wired_contract.py": "1ae44a17e1094f62bb420bc82f28969aa421fad1244fa9f46b6c5ce63d401c03",
+    "hardware/bm83-stm32/interface-contract/pin-allocation.json": "16c85009d5e6b7da7abfcc205d51aa9b30abd0fe839042fa9283574efb996625",
+    "docs/research/sources/stm32-wired-clock-2026-10-22/stm32l496xx.h": "5ee0680415d5f219d9aadae212cd951b4c223366196d5018fcba6d392ffc44bf",
+    "docs/research/sources/stm32-wired-clock-2026-10-22/stm32l4xx_hal_sai.c": "418efb9ba14b7c5949597cd172e781844222ef73908b10a36baf4f8b35c626ae",
+    "docs/research/sources/stm32-wired-clock-2026-10-22/stm32l4xx_hal_sai.h": "37949a12bcf274ce88d079c7e74ce32eca87948a45d5511217f066bb3c2d6844",
+    "docs/research/sources/stm32-wired-clock-2026-10-22/stm32l4xx_hal_rcc_ex.h": "805b14b4d6f24550594bc028dc8c60360d9577f806f0065c50286536a3e0728c",
+    "docs/research/sources/stm32-wired-clock-2026-10-22/stm32l4xx_hal_gpio_ex.h": "a237a268feb40543acab3d26f100ef556cd3b922dceb433362a41f2804e36c22",
+    "docs/research/sources/stm32-wired-clock-2026-10-22/kc3225k.pdf": "7138138074c3b7411a29e5b7892b5943ca0a68511a2bf50219566bc6f963bd2f",
+    "docs/research/sources/stm32-wired-clock-2026-10-22/af-page-101.txt": "5de9256a83f19ff2f66a4f4005a1197ca9dba7f61482c5d23cd79303fd65f10f",
+    "docs/research/sources/stm32-bm83-feasibility-2026-10-22/l496-af-page-109.txt": "89da82c730aa4a85899da30572b70c691b82e0d4917dfcf62ab4f753fdd979f9"
+  }
+}

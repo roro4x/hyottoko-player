@@ -1,0 +1,41 @@
+{
+  "status": "REOPENED_ALPS_ASSEMBLY_AND_EXPORTS_PASS",
+  "design_ready": false,
+  "print_ready": false,
+  "repeated_nominal_checks": 2505,
+  "exports": [
+    {
+      "object": "LowerShell",
+      "step_volume_error_mm3": 5.834781404701062e-07,
+      "stl_bbox_error_mm": 7.629394431774017e-07
+    },
+    {
+      "object": "UpperShell",
+      "step_volume_error_mm3": 1.5234036254696548e-10,
+      "stl_bbox_error_mm": 7.629394502828291e-07
+    },
+    {
+      "object": "SW3PrintedPusher",
+      "step_volume_error_mm3": 1.0658141036401503e-14,
+      "stl_bbox_error_mm": 0.005102295563656156
+    }
+  ],
+  "continuous_press_checks": 595,
+  "continuous_new_guide_removal_checks": 550,
+  "sampled_whole_lid_removal_checks": 1760,
+  "source_sha256": {
+    "mechanical/check_alps_actuator_study.py": "c7d8f15dac7e13947eb874610253f9007a2872ebe105637de58d94356f7dc545",
+    "mechanical/alps-actuator-study/assembly-check.json": "71ea33689fc47b5a205d95cbc27e555e19a473e480775b72feb262ca74d436e2"
+  },
+  "artifact_sha256": {
+    "mechanical/alps-actuator-study/alps-actuator-study.FCStd": "0542cb8bd7fbcf4c15df16fac397fa39fc853a403fe40ad8d030e7a14c413f9a",
+    "mechanical/alps-actuator-study/scene-mesh.json": "b747eec60464b54e22859e076d38e74ad652aefea2725fad0d9740a16c70ac37",
+    "mechanical/alps-actuator-study/saved-sections.json": "e42fbd643ef7068fd865850aa8dc78a4532ab965a3c3260703244b013eaf45df",
+    "mechanical/alps-actuator-study/lower-eight-supports-DRAFT.step": "a799d1f32df81bd6685db6b9ea23e304500c41d8acfab31ebc77b5ba85c2d409",
+    "mechanical/alps-actuator-study/upper-guides-DRAFT.step": "5bb04bd4f2c84c5890aaabe2e318b97fb3b6a7076367d9c0d76fadce6ad7f50e",
+    "mechanical/alps-actuator-study/button-guided-DRAFT.step": "b632ace58bf35aacf8fe1e7d3ad332a1b1ea6f3573d654dd68055ec6fd9a4135",
+    "mechanical/alps-actuator-study/button-guided-DRAFT.stl": "47a66bea4f87ed1f11b4169b4f4f29d87f316bc372f0eb6bab7b83ff67893565",
+    "mechanical/alps-actuator-study/upper-guides-DRAFT.stl": "71bf59cfab8a7164bfdc5a9e3c0e7f26ba900ed492ea87ed698e6725658a7445",
+    "mechanical/alps-actuator-study/lower-eight-supports-DRAFT.stl": "b187c78fae8b261b50589899193e768059712465517bf76939c83a09716a3bcb"
+  }
+}

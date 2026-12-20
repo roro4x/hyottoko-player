@@ -1,0 +1,96 @@
+{
+  "status": "SETTLED_PASS_TRANSIENT_REVIEW",
+  "cases": [
+    {
+      "name": "room",
+      "start_s": 0,
+      "stop_s": 0.0002,
+      "expected_window_ok": true,
+      "settled_min_v": 4.9999985,
+      "settled_max_v": 4.9999985,
+      "samples": 1000,
+      "status": "PASS"
+    },
+    {
+      "name": "cold_0c",
+      "start_s": 0.0002,
+      "stop_s": 0.0004,
+      "expected_window_ok": false,
+      "settled_min_v": 0.00259864896,
+      "settled_max_v": 0.00259864896,
+      "samples": 1003,
+      "status": "PASS"
+    },
+    {
+      "name": "hot_45c",
+      "start_s": 0.0004,
+      "stop_s": 0.0006000000000000001,
+      "expected_window_ok": false,
+      "settled_min_v": 0.00259864896,
+      "settled_max_v": 0.00259864896,
+      "samples": 1117,
+      "status": "PASS"
+    },
+    {
+      "name": "probe_short",
+      "start_s": 0.0006,
+      "stop_s": 0.0007999999999999999,
+      "expected_window_ok": false,
+      "settled_min_v": 0.00259864896,
+      "settled_max_v": 0.00259864896,
+      "samples": 1000,
+      "status": "PASS"
+    },
+    {
+      "name": "probe_open",
+      "start_s": 0.0008,
+      "stop_s": 0.001,
+      "expected_window_ok": false,
+      "settled_min_v": 0.00259864896,
+      "settled_max_v": 0.00259864896,
+      "samples": 1184,
+      "status": "PASS"
+    },
+    {
+      "name": "room_recovery",
+      "start_s": 0.001,
+      "stop_s": 0.0012000000000000001,
+      "expected_window_ok": true,
+      "settled_min_v": 4.99999843,
+      "settled_max_v": 4.9999985,
+      "samples": 1000,
+      "status": "PASS"
+    }
+  ],
+  "data_points": 23054,
+  "last_time_s": 0.0012,
+  "fault_to_fault_transients": [
+    {
+      "interval_s": [
+        0.0004,
+        0.0006
+      ],
+      "peak_v": 1.53767588,
+      "peak_time_s": 0.000410025116,
+      "time_above_mr_guaranteed_low_s": 5.429149999998362e-08
+    },
+    {
+      "interval_s": [
+        0.0008,
+        0.001
+      ],
+      "peak_v": 1.49552781,
+      "peak_time_s": 0.000828184747,
+      "time_above_mr_guaranteed_low_s": 0.0
+    }
+  ],
+  "mr_note": "At 5V TPS3808 guarantees LOW to 1.5V and HIGH from 3.5V. A pulse into the undefined region requires full supervisor/CE simulation, not a high-level assertion.",
+  "scope": "Nominal TLV6710 + actual resistor network only; ideal 2.5V and 5V sources, no supervisor/logic/CE/thermal lag",
+  "hardware_tested": false,
+  "design_ready": false,
+  "source_sha256": {
+    "scripts/analyze_spice_first_pass.py": "eb1bb7ba6ee7f13a03cc88875a37f7eb1f673165db8ee68cfa7793651c0aafb2",
+    "simulation/reports/rev-c-guard-frontend.dat": "87dc0f16254d75e8056f6157495faa6b7db1b2aa1d8e858fc116f4241012ca6a",
+    "simulation/decks/rev-c-guard-frontend.json": "22a57dc4c6212f0215e50eb8eb4e1ab050382429a5ec3dc9ac020fa3a56eb863"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "status": "SAVED_HORIZONTAL_FASTENER_GEOMETRY_AND_SOURCE_EVIDENCE_PASS",
+  "design_ready": false,
+  "print_ready": false,
+  "whole_case_retention_complete": false,
+  "main_pcb_modified": false,
+  "scope": "Three candidate screw paths, nominal seating, intact broad panels and saved CAD only; no strength/FDM/whole prototype qualification",
+  "files": {
+    "mechanical/build_side_fastener_study.py": "61bdf8a6085d5f2a81f45463904266ec42ee3e604445e78faf3ead019d0bc889",
+    "mechanical/check_side_fastener_study.py": "65aac31e47228b5681ee2876aa7e3d59e98e187290203373c0042461d08e9ac1",
+    "mechanical/reports/build_side_fastener_study.execution.json": "79dfd005698e5490ecd7bcb1158ee112ee1d126078a6fd1994e07dd13485cdc6",
+    "mechanical/reports/check_side_fastener_study.execution.json": "68e1a3f3b856bdd5b410fc1b6dade48eb68b47970b7afea2e923fd2fd0d199f1",
+    "mechanical/side-fastener-study/README.md": "a8e7fb862368be4391266a01780ceb0e21b677fffd20533fae0eb27a7125e439",
+    "mechanical/side-fastener-study/fastener-source.json": "fdd64d0dd1727ca5132f59b55ebd3cff285a1130171a0594677e5d4145e055e2",
+    "mechanical/side-fastener-study/krepcom-m1p2x4.html": "695b2fdb632d8fa5f75483aa9eea2a2118e5599202bff2f928c2395e65b317e3",
+    "mechanical/side-fastener-study/krepcom-m1p2x4.txt": "37f5880486ffc51149def0fa94c23df92811bd3eb3748e41f1ae5bb9b26eabb6",
+    "mechanical/side-fastener-study/lower-side-screws-DRAFT.step": "b9bfbd664611d9c1b6706da7f658b14e7103698f17d6f23fb20f20e5384b2556",
+    "mechanical/side-fastener-study/lower-side-screws-DRAFT.stl": "1932eef0693fc3c81667489ecc666cbb81e20855faf0f0603dd9371013df105c",
+    "mechanical/side-fastener-study/pts-m1p2x4.html": "f4e3a8016ab5237cdd1fb3c0e0ea3ba9e82e8467ed91e456c10ea169cebe31b5",
+    "mechanical/side-fastener-study/pts-m1p2x4.txt": "7d2760c2699dce9178ba6a9a05f7829553a7ae71d3805f43e1a440756ed45ab5",
+    "mechanical/side-fastener-study/saved-export-check.json": "6542c541cdc9fea3efc03661ef03b75c7126ce31d9f35df522fba424b8105f55",
+    "mechanical/side-fastener-study/saved-sections.json": "3ffcb099b64ffd73ad5000cda7d2e4bf127b51be9f225c7e0e58e15eca13ed76",
+    "mechanical/side-fastener-study/section-render.json": "479a6666dff3dfa534302a51abf5c845bb3467525d9184e0214b5a2432cb97fd",
+    "mechanical/side-fastener-study/side-fastener-check.json": "107f056fbd36868c14e01ce2e44bf60917b2ca9eff18242a3da765dc47db87d9",
+    "mechanical/side-fastener-study/side-fastener-sections.png": "b101f019e345a3ea0a534bee0ba902fea6d8ba4105c9f25c39595ee88630ac9a",
+    "mechanical/side-fastener-study/side-fastener-sections.svg": "b4d2549386debfa72f1c3f488d09f33cea945832fc4c0438e3d30e3ce43d821c",
+    "mechanical/side-fastener-study/side-fastener-study.FCStd": "9d714ab3fb4355ca065052eb628cbcc0aa63f3228fb115137f3bd0bfbbd7422a",
+    "mechanical/side-fastener-study/upper-side-screws-DRAFT.step": "cac97ec0f1fe57a56acc3f7781ae88f317fc8a5af773d5566b47bc9a7f322d1a",
+    "mechanical/side-fastener-study/upper-side-screws-DRAFT.stl": "79be9c624cbfff66e950c75c536470522e28405b1effe6ef2c5ae1991283cdbe",
+    "scripts/collect_side_fastener_study.py": "fdb91184fe052516039ff747deb87adaf5520f7c4c9f6deacbc27b66390871a3",
+    "scripts/render_side_fastener_sections.py": "1e96382f953053107bc292fb109312581912109bcff956c830b7bbab37726523"
+  }
+}

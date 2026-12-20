@@ -1,0 +1,36 @@
+{
+  "status": "XTENSA_RESOURCE_PLACEMENT_PASS",
+  "design_ready": false,
+  "hardware_tested": false,
+  "binary_bytes": 878640,
+  "symbols": {
+    "converter": {
+      "address_hex": "3ffcfc78",
+      "section": ".dram0.bss",
+      "bytes": 552
+    },
+    "converted": {
+      "address_hex": "3ffcf874",
+      "section": ".dram0.bss",
+      "bytes": 1024
+    },
+    "rate_coeffs": {
+      "address_hex": "3f419bb0",
+      "section": ".flash.rodata",
+      "bytes": 49920
+    }
+  },
+  "resampler_static_ram_bytes": 1576,
+  "object_undefined_symbols": [
+    "U memset"
+  ],
+  "scope": "Linked ESP32 ELF placement and code dependency check; no timing/heap/stack or radio execution",
+  "source_sha256": {
+    "scripts/check_sample_rate_target.py": "9b405b6d9b3fcd73103a64b609270ce61750f74e8c19642268af7ff9a11798f1",
+    "firmware/bluetooth/build/hyottoko_bt_probe.elf": "bef900806ad9ba624128061793c6ccbe5f04492ce0b35bd2d5a5e1766249feed",
+    "firmware/bluetooth/build/hyottoko_bt_probe.bin": "3b46cc54a4360e208af9edf6965873fada4535972e31288c5ba793df9c53efc4",
+    "firmware/bluetooth/build/esp-idf/main/CMakeFiles/__idf_main.dir/sample_rate.c.obj": "8ce485acf6a4080c75d86dd0e3650947049a068c42b33e3f09eae3a47e373156",
+    "firmware/bluetooth/main/sample_rate.c": "a36df41ea3e673d4bf5e89786086348b98b7842af16bbd7ce492b0a1749028d4",
+    "firmware/bluetooth/main/sample_rate_coeffs.h": "16cc25297fc9ddc8ff847a0cb5eae3e537670366735a4560300f335025ec6d1e"
+  }
+}

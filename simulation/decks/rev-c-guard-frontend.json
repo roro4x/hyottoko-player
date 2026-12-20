@@ -1,0 +1,49 @@
+{
+  "cases": [
+    {
+      "name": "room",
+      "start_s": 0,
+      "stop_s": 0.0002,
+      "expected_window_ok": true
+    },
+    {
+      "name": "cold_0c",
+      "start_s": 0.0002,
+      "stop_s": 0.0004,
+      "expected_window_ok": false
+    },
+    {
+      "name": "hot_45c",
+      "start_s": 0.0004,
+      "stop_s": 0.0006000000000000001,
+      "expected_window_ok": false
+    },
+    {
+      "name": "probe_short",
+      "start_s": 0.0006,
+      "stop_s": 0.0007999999999999999,
+      "expected_window_ok": false
+    },
+    {
+      "name": "probe_open",
+      "start_s": 0.0008,
+      "stop_s": 0.001,
+      "expected_window_ok": false
+    },
+    {
+      "name": "room_recovery",
+      "start_s": 0.001,
+      "stop_s": 0.0012000000000000001,
+      "expected_window_ok": true
+    }
+  ],
+  "scope": "Nominal TLV6710 + actual resistor network only; ideal 2.5V and 5V sources, no supervisor/logic/CE/thermal lag",
+  "vendor_model_modified": false,
+  "design_ready": false,
+  "source_sha256": {
+    "scripts/build_spice_guard_frontend.py": "a5b19863d7422edaac693e9e3e814205623ae514394a1a89d10782a01525086b",
+    "hardware/rev-c/reports/hyottoko-bt-rev-c.net": "5f5cc0734eafadf3ae4ca6eb13c63ed9a13ee4aad5a170f3ed40eb9ecbc647d3",
+    "simulation/vendor/tlv6710/original/tlv6710.lib": "f2386a1a973fefb0a65096f5cab9d9287a52c8ad5538b6b72cb4c98310955e67",
+    "simulation/decks/rev-c-guard-frontend.cir": "d40eb762b2e61e92b3ee06c0184c8c8dbc492aed56baeaa2120523be58314b2f"
+  }
+}

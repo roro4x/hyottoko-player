@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "returncode": 0,
+  "output": "{\n  \"nominal_conflicts\": [],\n  \"path_conflict_poses\": 0,\n  \"path_conflict_objects\": []\n}\nRecompute......\n<TopoShape> TopoShapeExpansion.cpp(922): hasher mismatch\n<TopoShape> TopoShapeExpansion.cpp(922): hasher mismatch\n<TopoShape> TopoShapeExpansion.cpp(983): hasher mismatch\n<TopoShape> TopoShapeExpansion.cpp(983): hasher mismatch\n<TopoShape> TopoShapeExpansion.cpp(983): hasher mismatch\n<TopoShape> TopoShapeExpansion.cpp(922): hasher mismatch\n<TopoShape> TopoShapeExpansion.cpp(922): hasher mismatch\n<TopoShape> TopoShapeExpansion.cpp(922): hasher mismatch\n<TopoShape> TopoShapeExpansion.cpp(983): hasher mismatch\n<TopoShape> TopoShapeExpansion.cpp(983): hasher mismatch\n<TopoShape> TopoShapeExpansion.cpp(983): hasher mismatch\n<TopoShape> TopoShapeExpansion.cpp(922): hasher mismatch\n<TopoShape> TopoShapeExpansion.cpp(983): hasher mismatch\n<TopoShape> TopoShapeExpansion.cpp(983): hasher mismatch\n<TopoShape> TopoShapeExpansion.cpp(983): hasher mismatch",
+  "elapsed_s": 61.015631207992556,
+  "source": "/Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/build_robiton_hook_candidate.py",
+  "source_sha256": "258b198315315f496f4c4e73908204ab1cc69db890b2d02525c3edf09c99dc52",
+  "engine": "/Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd",
+  "engine_sha256": "67a66f17b663637bcf022330b37559813e65417e2a96f9da1bb3ae34cad08b60"
+}

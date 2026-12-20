@@ -1,0 +1,22 @@
+{
+  "status": "ANALYTICAL_POWER_LIMIT_EVIDENCE_PASS_NOT_DEVICE_QUALIFICATION",
+  "design_ready": false,
+  "battery_selected": false,
+  "pcb_modified": false,
+  "scope": "Power conservation feasibility and charge-protocol clarification; no actual SoC/SD/PCM/transient load bound",
+  "prior_manifests_checked": {
+    "hardware/layout-study/artifact-manifest.json": 129,
+    "mechanical/five-screw-case-study/artifact-manifest.json": 30,
+    "mechanical/retention-analysis/artifact-manifest.json": 25
+  },
+  "files": {
+    "docs/datasheets/bq25185.pdf": "c73ed7d63e6532bb05e26df30edd37c6ac2de310c1222a84a77625e15e133684",
+    "scripts/analyze_aky0300_power.py": "a6346e0b390336ea0ce6e3faf99456355b2b44a78feb2a75a01cc603b7ab0c1e",
+    "scripts/collect_aky0300_power.py": "c0a18abb7379adee280e630e2e1a0d5b1bcdf834c388a1b5653e9586ca4434d1",
+    "simulation/battery-aky0300/README.md": "6058f9202143ab86b57b578996909ffb5f8bd9c87791f625fc1b911ee5d71805",
+    "simulation/battery-aky0300/bq25185-source.json": "2fa6a25aa0fbec2b123ef1a61783db593f06c2ca5d0ddd987fd9ef9101b42f64",
+    "simulation/battery-aky0300/power-check.json": "0d2324631d8a8ab57c371e482a2d92aa6205e7087d7019abaa191327c973f8d6",
+    "simulation/battery-aky0300/power-envelope.png": "a0408c2dec91f881767e1815fb78195a565dfc7357feb5efa9cc93ca763eee31",
+    "simulation/battery-aky0300/power-envelope.svg": "656f2b3d863f42395b2e5b9076532d7f3dc06d682208011e3e6c85c07a2eb0ae"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "status": "INTEGRITY_AND_SCOPED_CHECKS_PASS_FULL_PROTOTYPE_OPEN",
+  "design_ready": false,
+  "print_ready": false,
+  "prior_manifests_unchanged": {
+    "simulation/power-load-step/artifact-manifest.json": 29,
+    "hardware/alps-rc-study/artifact-manifest.json": 60,
+    "mechanical/pcb-spring-retention/artifact-manifest.json": 32
+  },
+  "files": {
+    "scripts/analyze_power_mode_diagnostic.py": "6848719cce94a63f5b6e7b67ae974b742161ee8238adfddc0d8f4f5708f9f663",
+    "scripts/build_power_mode_diagnostic.py": "55dc34b2f2f0c3ed50c0344cfe9629ae50f96355691b746bda1e9a4c090fbd19",
+    "scripts/collect_mode_and_integrated_draft.py": "31703c37b399a88b59a48978cd01bbaf5601c7c944cf93fd15164f7dd60da10a",
+    "scripts/run_ngspice_shared.py": "576f0fd530641864335b7ee7c02c78b586bb9e680e98c22e5a436fd8ce229eac",
+    "simulation/power-mode-diagnostic/README.md": "a9e36bed3657fe4a014b957fc6d5651ed161cd340212a8fef720b0ff31653fb7",
+    "simulation/power-mode-diagnostic/mode-check.json": "a1241775c22df4ce699d11a058dd7119f7fa680792dd43cb3d82ce4b4faf79fd",
+    "simulation/power-mode-diagnostic/mode-comparison.png": "f2ba186ae0ac9becd4eab95fbb770c6c5d695381b21f9cb2cf85609798e67ab4",
+    "simulation/power-mode-diagnostic/mode-comparison.svg": "1cbbd0ba2197e5aa55fbd7fd73c5f596bc37eeebe834bf4680d070e711a3d7e4",
+    "simulation/power-mode-diagnostic/native-input.json": "402b4498b329687e85ed7781bdc8faeb80619d4517bb49da1ac8e670191be2e7",
+    "simulation/power-mode-diagnostic/vin3p0-forced_PWM.cir": "f971210e834a26acdc4d55258ef9612022085ed31b8a44c339aaa69a2181df83",
+    "simulation/power-mode-diagnostic/vin3p0-forced_PWM.dat.gz": "af023748f9c62fc118cea27bb48e92dc586caad23c6b51a7cf309b31fc14baa9",
+    "simulation/power-mode-diagnostic/vin3p0-forced_PWM.execution.json": "526c48fc2f5c8852053b0fa3ab52e6b8d4560ea5d41503418bbc92b1751d9154",
+    "simulation/power-mode-diagnostic/vin3p0-forced_PWM.log": "a401e3dc4cebb5bdf87ec100cb9a0d7c952ce91376f71c0c9055fb9e1d3cffe6",
+    "simulation/power-mode-diagnostic/vin4p2-forced_PWM.cir": "9a93085b4f6c5f1cab1db2d86fe7b054dcbc8b32dd7f9241f487ea0ff7d93a75",
+    "simulation/power-mode-diagnostic/vin4p2-forced_PWM.dat.gz": "60276f5a261248d4c7099ac96850a4fd5241104859c60568e73de9fabccc7b67",
+    "simulation/power-mode-diagnostic/vin4p2-forced_PWM.execution.json": "58baf9bdd127d46282093883a69da9136d7247e63961c569b65c693c6f01551b",
+    "simulation/power-mode-diagnostic/vin4p2-forced_PWM.log": "eaa593cb7506d42afac3b1364e1016cb7a1abb1b4e74b1a25ede053389c20971",
+    "simulation/power-mode-diagnostic/vin4p2-power_save-tight.cir": "642d55cb2e752e21d3b1297abea1c0c605b9eb6019cf1907a46e0b46163de85c",
+    "simulation/power-mode-diagnostic/vin4p2-power_save-tight.dat.gz": "d58e28ff45748065bf7f394ef25e64dcec839bbe3bf4082944375e17682de033",
+    "simulation/power-mode-diagnostic/vin4p2-power_save-tight.execution.json": "68b23c957ed81b2409b3b09aaffaeacd76832d590635b41dc56503722db7b6db",
+    "simulation/power-mode-diagnostic/vin4p2-power_save-tight.log": "9c868904153ac3b7426b84656ddee61152c6f6f2367aded9b7cec8d28645f8ae"
+  }
+}

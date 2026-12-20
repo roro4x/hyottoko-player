@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "returncode": 0,
+  "output": "Recompute......\nRecompute......\n\u001b[32;1m\n*******************************************************************\n******        Statistics on Transfer (Write)                 ******\u001b[0m\n\u001b[32;1m\n*******************************************************************\n******        Transfer Mode = 0  I.E.  As Is       ******\u001b[0m\n\u001b[32;1m******        Transferring Shape, ShapeType = 0                      ******\u001b[0m\n\u001b[32;1m** WorkSession : Sending all data\u001b[0m\n\u001b[32;1m Step File Name : /Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/five-screw-case-study/lower-five-screws-DRAFT.step(3250 ents)  Write  Done\u001b[0m\nsaving......\n\u001b[32;1m\n*******************************************************************\n******        Statistics on Transfer (Write)                 ******\u001b[0m\n\u001b[32;1m\n*******************************************************************\n******        Transfer Mode = 0  I.E.  As Is       ******\u001b[0m\n\u001b[32;1m******        Transferring Shape, ShapeType = 0                      ******\u001b[0m\n\u001b[32;1m** WorkSession : Sending all data\u001b[0m\n\u001b[32;1m Step File Name : /Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/five-screw-case-study/upper-five-screws-DRAFT.step(3650 ents)  Write  Done\u001b[0m\n{\n  \"status\": \"FIVE_SIDE_SCREWS_CONDITIONAL_GEOMETRY_PASS\",\n  \"object_count\": 106,\n  \"boss_battery_gaps_mm\": [\n    45.1,\n    3.0066592756745814,\n    0.19999999999999574,\n    0.20000000000000284,\n    0.20000000000000284\n  ],\n  \"wire_reserve_centerline_lengths_mm\": [\n    70.87875959474385,\n    70.87875959474385\n  ]\n}\nsaving......",
+  "elapsed_s": 5.556215584016172,
+  "source": "/Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/build_five_screw_study.py",
+  "source_sha256": "22bb424dfaa0d7ed1562d2cd67bed209c7ed85e4b596e93a20c746e8727dfe60",
+  "engine": "/Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd",
+  "engine_sha256": "67a66f17b663637bcf022330b37559813e65417e2a96f9da1bb3ae34cad08b60"
+}

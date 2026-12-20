@@ -1,0 +1,20 @@
+/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/artifacts/stm32-wired-boot/hyottoko-stm32-boot.elf  :
+section             size        addr
+.isr_vector          428   134217728
+.text               1504   134218156
+.data                  8   536870912
+.bss                  24   536870920
+.ARM.attributes       50           0
+.debug_info         8337           0
+.debug_abbrev       1579           0
+.debug_loclists     1767           0
+.debug_aranges       216           0
+.debug_rnglists      227           0
+.debug_macro      124059           0
+.debug_line         4088           0
+.debug_str        693861           0
+.debug_frame         412           0
+.debug_line_str      148           0
+Total             836708
+
+

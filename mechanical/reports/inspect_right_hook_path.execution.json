@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "returncode": 0,
+  "output": "[\n  {\n    \"phase\": \"enter_from_above\",\n    \"pose\": {\n      \"phase\": \"enter_from_above\",\n      \"angle_deg\": 65.0,\n      \"shift_x_mm\": -0.0476,\n      \"lift_z_mm\": 0.6191554505461094,\n      \"conflicts\": [\n        {\n          \"object\": \"LowerShell\",\n          \"intersection_mm3\": 0.00041109428213739296\n        }\n      ]\n    },\n    \"interference_solids\": [\n      {\n        \"volume_mm3\": 0.00020554714106869935,\n        \"bbox_mm\": [\n          85.99510489514942,\n          -45.0,\n          3.0895024137713247,\n          86.0,\n          -37.0,\n          3.1\n        ]\n      },\n      {\n        \"volume_mm3\": 0.00020554714106869938,\n        \"bbox_mm\": [\n          85.99510489514942,\n          -17.0,\n          3.0895024137713247,\n          86.0,\n          -9.0,\n          3.1\n        ]\n      }\n    ]\n  }\n]",
+  "elapsed_s": 0.2756308749958407,
+  "source": "/Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/inspect_right_hook_path.py",
+  "source_sha256": "a457378aeed545c2a647307cd52a53967461b669c1724733d094a0722b99634e",
+  "engine": "/Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd",
+  "engine_sha256": "67a66f17b663637bcf022330b37559813e65417e2a96f9da1bb3ae34cad08b60"
+}

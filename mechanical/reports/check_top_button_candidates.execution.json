@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "returncode": 0,
+  "output": "{\n  \"design_ready\": false,\n  \"replacement_adopted\": false,\n  \"models\": [\n    {\n      \"path\": \"/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Button_Switch_SMD.3dshapes/SW_Push_1P1T-SH_NO_CK_KMR2xxG.step\",\n      \"sha256\": \"240fbd4fecce88248dd9f9898624c5e433deb8f661a3f13a0e66d2c8adbaba39\",\n      \"valid\": true,\n      \"solids\": 1,\n      \"bbox_xyz_mm\": [\n        -2.3,\n        -1.4,\n        -0.040000000000000036,\n        2.3,\n        1.4,\n        1.9\n      ],\n      \"provenance\": \"Installed KiCad nominal library model, not manufacturer-certified maximum geometry\"\n    },\n    {\n      \"path\": \"/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Button_Switch_SMD.3dshapes/SW_SPDT_PCM12.step\",\n      \"sha256\": \"a10ea113b1599b80249c9f289ca60875d1442ab8e7b62a025b047afe6e77cf92\",\n      \"valid\": true,\n      \"solids\": 1,\n      \"bbox_xyz_mm\": [\n        -3.85,\n        -3.13,\n        -0.5000000000000449,\n        3.85,\n        1.8700002156553284,\n        1.5000000000000904\n      ],\n      \"provenance\": \"Installed KiCad nominal library model, not manufacturer-certified maximum geometry\"\n    }\n  ],\n  \"scope\": \"Read-only STEP validation and nominal bounding boxes; no case, PCB or footprint changes\"\n}",
+  "elapsed_s": 0.28646083298372105,
+  "source": "/Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/check_top_button_candidates.py",
+  "source_sha256": "e9bb389466f876e3165fccf2ff8cda37842924c6abccca5f6696d4d2556a8824",
+  "engine": "/Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd",
+  "engine_sha256": "67a66f17b663637bcf022330b37559813e65417e2a96f9da1bb3ae34cad08b60"
+}

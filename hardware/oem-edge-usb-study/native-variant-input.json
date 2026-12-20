@@ -1,0 +1,48 @@
+{
+  "status": "OEM_LANDS_EDGE_COPPER_PROCESS_EXCEPTION_CANDIDATE",
+  "design_ready": false,
+  "fabrication_ready": false,
+  "factory_exception_approved": false,
+  "authoritative_source_board_modified": false,
+  "variants": [
+    {
+      "name": "oem-edge",
+      "board": "hardware/oem-edge-usb-study/oem-edge/hyottoko-usb-cut.kicad_pcb",
+      "contact_row_shift_away_from_cut_mm": 0,
+      "nominal_contact_copper_to_flat_cut_mm": 0,
+      "changed_pad_objects": [],
+      "tracks_and_via_uuids_unchanged": true,
+      "changed_track_via_uuids": [
+        "15c67b21-7f65-4409-ac58-8232c6770bd6",
+        "366566b0-21c0-4bbc-b8b6-ff99dba95f3c",
+        "3969111d-6088-4d3c-9fef-be0d6863b91e",
+        "4a2e599d-1ecf-496b-ab9d-7cb4212a96dd",
+        "768dad6e-c946-40ae-bf7c-30d1e0176722",
+        "800e4cef-5d84-4d06-a2b9-451661c8a7aa",
+        "84011d20-8890-4fda-9551-3238ba7cca08",
+        "8f5e3b7f-e5b7-454b-9efa-38e640b8461e",
+        "fd03b950-f9e1-4018-94b5-98b2f0c38dbb"
+      ],
+      "footprints": 91,
+      "track_via_objects": 1174,
+      "global_edge_rule_mm": 0.5,
+      "j1_smd_edge_rule_mm": 0,
+      "native_touch_allowance_mm": -1e-06,
+      "design_ready": false,
+      "main_source_modified": false,
+      "board_sha256": "2d31bf826a151fba2b0417c38c334bd838dc46215fe8bf84c788fde31cd5333d"
+    }
+  ],
+  "source_sha256": {
+    "scripts/build_oem_edge_usb_study.py": "963f575c9218f934b9cc6df516b1fbb50b0b05f3b0d2cc21b7949a2e2e552ae6",
+    "hardware/native-usb-cut-study/oem-row/hyottoko-usb-cut.kicad_pcb": "d5b0ea763672ce90f78d499bd29773b0c2397c58aab28e8eae699603c66ecead",
+    "hardware/native-usb-cut-study/clearance-row/hyottoko-usb-cut.kicad_pcb": "992c76b2d82c21660e391f18c788ded6bc6bc908d0cc83bce46b9118872465fe",
+    "hardware/native-usb-cut-study/native-variant-input.json": "7ef05fe5f42bdabbc84cd2fd3b9107652010a56a9e5b08edfa24c0b55d636b32"
+  },
+  "limits": [
+    "Zero nominal contact-to-edge gap is intentional and requires a qualified edge process",
+    "AISLER public response concernsUSB4505 and is not approval of thisUSB4500 design or delivery toRussia",
+    "AISLER current full rules are not met by this existing board; no AISLER stackup conversion performed",
+    "Existing component/profile/placement tolerance chain remains open"
+  ]
+}

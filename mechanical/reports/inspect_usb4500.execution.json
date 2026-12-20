@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "returncode": 0,
+  "output": "READING_USB4500_STEP\n{\"valid\": true, \"solids\": 2, \"bbox_raw_mm\": [-5.275110642810891, -0.7956637061435852, -7.20150444078462, 6.275110642810891, 2.36433629385642, 1.8968498527536376e-10], \"volume_mm3\": 98.06461316403471}",
+  "elapsed_s": 0.46952212500036694,
+  "source": "/Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/inspect_usb4500.py",
+  "source_sha256": "a440a8a0357f793d1812bab98812cd52ea30605654458931fa91350ed8281c9a",
+  "engine": "/Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd",
+  "engine_sha256": "67a66f17b663637bcf022330b37559813e65417e2a96f9da1bb3ae34cad08b60"
+}

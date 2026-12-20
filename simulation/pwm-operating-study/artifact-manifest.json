@@ -1,0 +1,31 @@
+{
+  "design_ready": false,
+  "parent_manifest_sha256": {
+    "hardware/pwm-draft/artifact-manifest.json": "e668a9791be02dd476f5a222cadbc67a7fa8a4ca0fca5b95593cca1120e5cd9b",
+    "mechanical/pwm-draft/artifact-manifest.json": "ea9402769b56ef5b58a3b93658554f970c08ad4e45b4a1bb555c7e9e3723c139",
+    "simulation/power-mode-diagnostic/artifact-manifest.json": "f6e626bb5cd7e24d3443601bb0c317417acda4164fcf5db1f054a795208d6379"
+  },
+  "files": {
+    "docs/research/retail-battery-decision-2026-10-22.md": "4e7dbab7c5026308479745c7d3ccff3ae975df1f7ebab5609a6540ee2f18acc9",
+    "scripts/analyze_pwm_operating_study.py": "dc3a61a0f158220a6893a9563c199edf1a89f06b6ed7391e77255aead189042e",
+    "scripts/build_pwm_operating_study.py": "c4f7d2cb72f3ce777d2aad3c18dac34f60feea7804b13e4efd35fd9d2cd637db",
+    "scripts/collect_pwm_operating_study.py": "add85740443838f251572b578f5b86af0621dafaaf227e5215d556812030058e",
+    "simulation/pwm-operating-study/README.md": "7e6d23fbbbace86be4a753dbf172a6bf2032d06dee4ea8e2fd85b58a20d34dc2",
+    "simulation/pwm-operating-study/light-load.cir": "72ac718f80607a37d05d1ec01456114f3bacc42eede43f3f05a1f8126278ed3e",
+    "simulation/pwm-operating-study/light-load.dat.gz": "6f79bc17f24aa4cdea36960de512fe867bb0a77967a14a7db85d450e218cf8ef",
+    "simulation/pwm-operating-study/light-load.execution.json": "2589e5b587c5dfbd0deaf29399f9b1c48f15c9ca1d2e93eb83d6a3f7dac6cc74",
+    "simulation/pwm-operating-study/light-load.log": "82416e68b7dedccba1ef9ad89a18832f4fde6cbb903860ab41b58476c6b7c0c0",
+    "simulation/pwm-operating-study/low-input.cir": "520003e04de9a4a917013b832a935881836fe21b4c425f50e9445c61d094d0db",
+    "simulation/pwm-operating-study/low-input.dat.gz": "3a9643278e7fe33fc2afade8b03b37f6a9aba14ef7300e095e38aec46bb2d63b",
+    "simulation/pwm-operating-study/low-input.execution.json": "66e8a58b75656ecc3c982ab641a1b32b1ef846842773e4e184d0de91102ed185",
+    "simulation/pwm-operating-study/low-input.log": "4709a9d8e796a169c3956887c78066880bf893cb291a7f17fa2153671d95d8fc",
+    "simulation/pwm-operating-study/native-input.json": "3ff4dbe54e2340fd86e187918b0e1c8a09fdf782b1ef18a678f194138bcb1079",
+    "simulation/pwm-operating-study/operating-check.json": "5fed6e946d24c54231913e547fbd1f5e5f6519aece5fb37dee7196b4b7390516",
+    "simulation/pwm-operating-study/operating-comparison.png": "a206c49d8223f5f700d29f4531be95ce798d27eecaca23d9abf54b705a24e01c",
+    "simulation/pwm-operating-study/operating-comparison.svg": "222d6506a35b60495bd9a812f2b2aa71f32574ecfc4c6abd31a521e7553351ff",
+    "simulation/pwm-operating-study/tight-reference.cir": "06cb796c7e662184a6d780b909fd489131ce721ccd04280f68c607fd6ba398f5",
+    "simulation/pwm-operating-study/tight-reference.dat.gz": "8992971f0b3350d1905c79707386fdbde790a4ec881bdcafbea2090f4b93710f",
+    "simulation/pwm-operating-study/tight-reference.execution.json": "00a6d67cc73b9aa37d9d870e410ab773b5a7296bb3a4555d638207fd8d419e9d",
+    "simulation/pwm-operating-study/tight-reference.log": "a8eaf884de45d50d6b728b5a7500c3b4da7d16f71cac82762ff0d19f09b72c73"
+  }
+}

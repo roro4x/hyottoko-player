@@ -1,0 +1,9 @@
+(version 1)
+# OEM SMD lands intentionally reach U-cut edge. All other copper retains0.5mm.
+# Process exception requires explicit factory approval; NOT a fabrication release.
+# KiCad native grid allowance1nm permits exact boundary contact; separate audit
+# requires zero nominal outside-copper area. This is NOT a milling tolerance.
+# No severity-ignore, no generic board-wide zero-clearance rule.
+(rule "USB4500 OEM edge copper - PROCESS APPROVAL REQUIRED"
+ (condition "A.Type == 'Pad' && A.Pad_Type == 'SMD' && A.memberOfFootprint('J1')")
+ (constraint edge_clearance (min -0.000001mm)))

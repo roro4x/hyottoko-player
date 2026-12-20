@@ -1,0 +1,37 @@
+reference,value,mpn,footprint,qualification
+U101,RP2354A0A4 / SC1511(13)-A4,SC1511(13)-A4,Package_DFN_QFN:QFN-60-1EP_7x7mm_P0.4mm_EP3.4x3.4mm,"Candidate: 2MB internal flash, A4 required; RF unit procurement not qualified"
+L101,3.3u / DOT at CORE,AOTA-B201610S3R3-101-T,Hyottoko:L_Abracon_AOTA_B201610,"Required exact inductor; RF listing ambiguous MOQ/stock, not qualified"
+C101,4.7u 10V X5R / VIN,,Capacitor_SMD:C_0402_1005Metric,Exact MPN and procurement pending
+C102,4.7u 10V X5R / VOUT,,Capacitor_SMD:C_0402_1005Metric,Exact MPN and procurement pending
+R101,33R 1% / AVDD filter,,Resistor_SMD:R_0402_1005Metric,Exact MPN and procurement pending
+C103,4.7u 10V X5R / AVDD,,Capacitor_SMD:C_0402_1005Metric,Exact MPN and procurement pending
+C104,100n 10V X7R / pin1,,Capacitor_SMD:C_0402_1005Metric,Exact MPN and procurement pending
+C105,100n 10V X7R / pin11,,Capacitor_SMD:C_0402_1005Metric,Exact MPN and procurement pending
+C106,100n 10V X7R / pin20,,Capacitor_SMD:C_0402_1005Metric,Exact MPN and procurement pending
+C107,100n 10V X7R / pin30,,Capacitor_SMD:C_0402_1005Metric,Exact MPN and procurement pending
+C108,100n 10V X7R / pin38,,Capacitor_SMD:C_0402_1005Metric,Exact MPN and procurement pending
+C109,100n 10V X7R / pin45,,Capacitor_SMD:C_0402_1005Metric,Exact MPN and procurement pending
+C110,100n 10V X7R / pin53,,Capacitor_SMD:C_0402_1005Metric,Exact MPN and procurement pending
+C111,100n 10V X7R / pin54,,Capacitor_SMD:C_0402_1005Metric,Exact MPN and procurement pending
+C112,100n 10V X7R / pin44,,Capacitor_SMD:C_0402_1005Metric,Exact MPN and procurement pending
+C113,4.7u 10V X5R / DVDD6,,Capacitor_SMD:C_0402_1005Metric,Exact MPN and procurement pending
+C114,100n 10V X7R / DVDD23,,Capacitor_SMD:C_0402_1005Metric,Exact MPN and procurement pending
+C115,100n 10V X7R / DVDD39,,Capacitor_SMD:C_0402_1005Metric,Exact MPN and procurement pending
+Y101,ABM8-272-T3 / 12MHz,ABM8-272-T3,Hyottoko:Crystal_ABM8_272,"Recommended crystal; Zener under order, RF shipment advertised"
+R102,1k / crystal drive,,Resistor_SMD:R_0402_1005Metric,Exact MPN and procurement pending
+C116,15p C0G / XIN,,Capacitor_SMD:C_0402_1005Metric,Exact MPN and procurement pending
+C117,15p C0G / XOUT,,Capacitor_SMD:C_0402_1005Metric,Exact MPN and procurement pending
+R103,10k / RUN pullup,,Resistor_SMD:R_0402_1005Metric,Exact MPN and procurement pending
+R104,10k / flash CS pullup,,Resistor_SMD:R_0402_1005Metric,Exact MPN and procurement pending
+R105,1k / BOOTSEL isolation,,Resistor_SMD:R_0402_1005Metric,Exact MPN and procurement pending
+R106,27R / USB DM,,Resistor_SMD:R_0402_1005Metric,Exact MPN and procurement pending
+R107,27R / USB DP,,Resistor_SMD:R_0402_1005Metric,Exact MPN and procurement pending
+Q101,"BSS84,215","BSS84,215",Package_TO_SOT_SMD:SOT-23,Candidate transferred from Rev A; datasheet/procurement qualification open
+Q102,"2N7002,215","2N7002,215",Package_TO_SOT_SMD:SOT-23,Candidate transferred from Rev A; datasheet/procurement qualification open
+R108,1M / PMOS gate pullup,,Resistor_SMD:R_0402_1005Metric,Exact MPN and procurement pending
+R109,100k / sense default OFF,,Resistor_SMD:R_0402_1005Metric,Exact MPN and procurement pending
+R110,100k 1% / ADC top,,Resistor_SMD:R_0402_1005Metric,Exact MPN and procurement pending
+R111,100k 1% / ADC bottom,,Resistor_SMD:R_0402_1005Metric,Exact MPN and procurement pending
+C118,100n 10V / ADC filter,,Capacitor_SMD:C_0402_1005Metric,Exact MPN and procurement pending
+R112,10k / charge pullup,,Resistor_SMD:R_0402_1005Metric,Exact MPN and procurement pending
+R113,10k / power-good pullup,,Resistor_SMD:R_0402_1005Metric,Exact MPN and procurement pending

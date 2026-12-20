@@ -1,0 +1,19 @@
+{
+  "status": "NATIVE_CORE_NETLIST_AND_OSCILLATOR_FOOTPRINT_PASS",
+  "mcu_pins_checked": 64,
+  "independently_anchored_connections": 27,
+  "oscillator_SMT_pads": 4,
+  "ERC_errors": 0,
+  "ERC_warnings": 20,
+  "warning_scope": "Unjoined external interfaces; retained and not suppressed",
+  "full_player_schematic": false,
+  "design_ready": false,
+  "kicad_version": "10.0.7",
+  "sha256": {
+    "scripts/check_stm32_wired_core.py": "a26a039dcc3a771c0a6378ee23062dfd85b194d656ff1cc0e85c0a1e40fe3a03",
+    "hardware/stm32-jack25/controller/core.net": "4981b5aa7f7bd64b098e7dd4b7321ba9b03ee03a41d7cf8e2aebf0a0685a33b7",
+    "hardware/stm32-jack25/controller/connectivity.json": "dff0c2bffc18bde75ddb24d23dc2cb93e2164d886b160d193cea58efac97e7be",
+    "hardware/stm32-jack25/controller/erc.json": "b152f5c9554df52be163942ccc27528e39c6236544fd9540d252c67a01e700f8",
+    "hardware/stm32-jack25/libraries/Hyottoko.pretty/Oscillator_Kyocera_KC3225K.kicad_mod": "32897208a1157388aa7c89910be2806b66402bed9cd05af74f6103b3198d2ea8"
+  }
+}

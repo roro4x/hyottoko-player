@@ -1,0 +1,41 @@
+{
+  "status": "READ_ONLY_NATIVE_FSCK_PASS",
+  "cases": [
+    {
+      "image": "firmware/artifacts/stm32-fatfs-images/fat16-sfd.img",
+      "view": "firmware/artifacts/stm32-fatfs-images/fat16-sfd.img",
+      "command": [
+        "/sbin/fsck_msdos",
+        "-n",
+        "/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/artifacts/stm32-fatfs-images/fat16-sfd.img"
+      ],
+      "result": "PASS",
+      "output": "** /Users/aldnsnk/Documents/dev/hyottoko-player/firmware/artifacts/stm32-fatfs-images/fat16-sfd.img\n** Phase 1 - Preparing FAT\n** Phase 2 - Checking Directories\n** Phase 3 - Checking for Orphan Clusters\nWarning: 5 files, 4021 KiB free (8042 clusters)\n",
+      "canonical_image_unchanged": true
+    },
+    {
+      "image": "firmware/artifacts/stm32-fatfs-images/fat32-sfd.img",
+      "view": "firmware/artifacts/stm32-fatfs-images/fat32-sfd.img",
+      "command": [
+        "/sbin/fsck_msdos",
+        "-n",
+        "/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/artifacts/stm32-fatfs-images/fat32-sfd.img"
+      ],
+      "result": "PASS",
+      "output": "** /Users/aldnsnk/Documents/dev/hyottoko-player/firmware/artifacts/stm32-fatfs-images/fat32-sfd.img\n** Phase 1 - Preparing FAT\n** Phase 2 - Checking Directories\n** Phase 3 - Checking for Orphan Clusters\nWarning: 5 files, 34356 KiB free (68713 clusters)\n",
+      "canonical_image_unchanged": true
+    },
+    {
+      "image": "firmware/artifacts/stm32-fatfs-images/fat32-mbr.img",
+      "view": "firmware/artifacts/stm32-fatfs-images/fat32-mbr-volume.img",
+      "command": [
+        "/sbin/fsck_msdos",
+        "-n",
+        "/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/artifacts/stm32-fatfs-images/fat32-mbr-volume.img"
+      ],
+      "result": "PASS",
+      "output": "** /Users/aldnsnk/Documents/dev/hyottoko-player/firmware/artifacts/stm32-fatfs-images/fat32-mbr-volume.img\n** Phase 1 - Preparing FAT\n** Phase 2 - Checking Directories\n** Phase 3 - Checking for Orphan Clusters\nWarning: 5 files, 34356 KiB free (68713 clusters)\n",
+      "canonical_image_unchanged": true
+    }
+  ]
+}

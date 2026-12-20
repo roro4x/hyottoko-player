@@ -1,0 +1,43 @@
+Bluetooth probe build collected: 880608 bytes; no hardware proof
+/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/bluetooth/build/hyottoko_bt_probe.elf  :
+section                 size         addr
+.rtc.text                  0   1074528256
+.rtc.dummy                 0   1073217536
+.rtc.force_fast            0   1073217536
+.rtc_noinit                0   1342177280
+.rtc.force_slow           28   1342177280
+.rtc_fast_reserved         0   1073225728
+.rtc_slow_reserved        24   1342185448
+.iram0.vectors          1027   1074266112
+.iram0.text            96087   1074267140
+.dram0.data            18624   1073470304
+.ext_ram_noinit            0   1065353216
+.noinit                    0   1073488928
+.ext_ram.bss               0   1065353216
+.dram0.bss             97672   1073488928
+.flash.appdesc           256   1061158944
+.flash.rodata         196280   1061159200
+.flash.text           568184   1074593824
+.iram0.text_end            1   1074363227
+.iram0.data                0   1074363228
+.iram0.bss                 0   1074363228
+.dram0.heap_start          0   1073586600
+.debug_aranges         52416            0
+.debug_info          3414256            0
+.debug_abbrev         400986            0
+.debug_line          2663075            0
+.debug_frame          129464            0
+.debug_str            457563            0
+.debug_loc           1149389            0
+.debug_ranges         157656            0
+.debug_line_str         9933            0
+.debug_loclists        77670            0
+.debug_rnglists         3843            0
+.comment                 207            0
+.xtensa.info              56            0
+.xt.prop                 240            0
+.xt.lit                    0            0
+Total                9494937
+
+
+

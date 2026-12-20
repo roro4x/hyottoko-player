@@ -1,0 +1,107 @@
+Reference,Value,MPN,Footprint,Qualification,sheet
+J1,USB4500-03-0-A / CHARGE ONLY,USB4500-03-0-A,Hyottoko:USB_C_GCT_USB4500_16P_MidMount_DRAFT,Candidate land pattern; PCB cutout and closed-case fit NOT qualified,power
+R1,5.1k 1%,,Resistor_SMD:R_0603_1608Metric,candidate,power
+R2,5.1k 1%,,Resistor_SMD:R_0603_1608Metric,candidate,power
+C1,1u 16V X7R,,Capacitor_SMD:C_0603_1608Metric,candidate,power
+U2,BQ24074RGTR,BQ24074RGTR,Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm,candidate,power
+R3,8.87k 1%,,Resistor_SMD:R_0603_1608Metric,candidate,power
+R4,1.18k 1%,,Resistor_SMD:R_0603_1608Metric,candidate,power
+R5,100k 1%,,Resistor_SMD:R_0603_1608Metric,candidate,power
+C2,4.7u 10V X5R,,Capacitor_SMD:C_0805_2012Metric,candidate,power
+C3,4.7u 10V X5R,,Capacitor_SMD:C_0805_2012Metric,candidate,power
+J2,PROTECTED LiPo + NTC,,,OPEN: protected pack and connection mechanism,power
+SW1,POWER / MPN UNRELEASED,,,OPEN: physical low-profile switch,power
+R6,100k 1%,,Resistor_SMD:R_0603_1608Metric,candidate,power
+U3,TPS63031DSKR,TPS63031DSKR,Package_SON:WSON-10-1EP_2.5x2.5mm_P0.5mm_EP1.2x2mm,candidate,power
+R7,0R,,Resistor_SMD:R_0603_1608Metric,candidate,power
+L1,1.5uH LPS3015-152MRC,LPS3015-152MRC,Hyottoko:L_Coilcraft_LPS3015,CANDIDATE: manufacturer land pattern; sourcing documented; layout/thermal review pending,power
+C4,10u 10V X5R,,Capacitor_SMD:C_0805_2012Metric,candidate,power
+C5,100n 16V X7R,,Capacitor_SMD:C_0603_1608Metric,candidate,power
+C6,10u 10V X5R,,Capacitor_SMD:C_0805_2012Metric,candidate,power
+C7,10u 10V X5R,,Capacitor_SMD:C_0805_2012Metric,candidate,power
+U101,RP2354A0A4 / SC1511(13)-A4,SC1511(13)-A4,Package_DFN_QFN:QFN-60-1EP_7x7mm_P0.4mm_EP3.4x3.4mm,"Candidate: 2MB internal flash, A4 required; RF unit procurement not qualified",controller
+L101,3.3u / DOT at CORE,AOTA-B201610S3R3-101-T,Hyottoko:L_Abracon_AOTA_B201610,"Required exact inductor; RF listing ambiguous MOQ/stock, not qualified",controller
+C101,4.7u 10V X5R / VIN,,Capacitor_SMD:C_0402_1005Metric,Exact MPN and procurement pending,controller
+C102,4.7u 10V X5R / VOUT,,Capacitor_SMD:C_0402_1005Metric,Exact MPN and procurement pending,controller
+R101,33R 1% / AVDD filter,,Resistor_SMD:R_0402_1005Metric,Exact MPN and procurement pending,controller
+C103,4.7u 10V X5R / AVDD,,Capacitor_SMD:C_0402_1005Metric,Exact MPN and procurement pending,controller
+C104,100n 10V X7R / pin1,,Capacitor_SMD:C_0402_1005Metric,Exact MPN and procurement pending,controller
+C105,100n 10V X7R / pin11,,Capacitor_SMD:C_0402_1005Metric,Exact MPN and procurement pending,controller
+C106,100n 10V X7R / pin20,,Capacitor_SMD:C_0402_1005Metric,Exact MPN and procurement pending,controller
+C107,100n 10V X7R / pin30,,Capacitor_SMD:C_0402_1005Metric,Exact MPN and procurement pending,controller
+C108,100n 10V X7R / pin38,,Capacitor_SMD:C_0402_1005Metric,Exact MPN and procurement pending,controller
+C109,100n 10V X7R / pin45,,Capacitor_SMD:C_0402_1005Metric,Exact MPN and procurement pending,controller
+C110,100n 10V X7R / pin53,,Capacitor_SMD:C_0402_1005Metric,Exact MPN and procurement pending,controller
+C111,100n 10V X7R / pin54,,Capacitor_SMD:C_0402_1005Metric,Exact MPN and procurement pending,controller
+C112,100n 10V X7R / pin44,,Capacitor_SMD:C_0402_1005Metric,Exact MPN and procurement pending,controller
+C113,4.7u 10V X5R / DVDD6,,Capacitor_SMD:C_0402_1005Metric,Exact MPN and procurement pending,controller
+C114,100n 10V X7R / DVDD23,,Capacitor_SMD:C_0402_1005Metric,Exact MPN and procurement pending,controller
+C115,100n 10V X7R / DVDD39,,Capacitor_SMD:C_0402_1005Metric,Exact MPN and procurement pending,controller
+Y101,ABM8-272-T3 / 12MHz,ABM8-272-T3,Hyottoko:Crystal_ABM8_272,"Recommended crystal; Zener under order, RF shipment advertised",controller
+R102,1k / crystal drive,,Resistor_SMD:R_0402_1005Metric,Exact MPN and procurement pending,controller
+C116,15p C0G / XIN,,Capacitor_SMD:C_0402_1005Metric,Exact MPN and procurement pending,controller
+C117,15p C0G / XOUT,,Capacitor_SMD:C_0402_1005Metric,Exact MPN and procurement pending,controller
+R103,10k / RUN pullup,,Resistor_SMD:R_0402_1005Metric,Exact MPN and procurement pending,controller
+R104,10k / flash CS pullup,,Resistor_SMD:R_0402_1005Metric,Exact MPN and procurement pending,controller
+R105,1k / BOOTSEL isolation,,Resistor_SMD:R_0402_1005Metric,Exact MPN and procurement pending,controller
+R106,27R / USB DM,,Resistor_SMD:R_0402_1005Metric,Exact MPN and procurement pending,controller
+R107,27R / USB DP,,Resistor_SMD:R_0402_1005Metric,Exact MPN and procurement pending,controller
+Q101,"BSS84,215","BSS84,215",Package_TO_SOT_SMD:SOT-23,Candidate transferred from Rev A; datasheet/procurement qualification open,controller
+Q102,"2N7002,215","2N7002,215",Package_TO_SOT_SMD:SOT-23,Candidate transferred from Rev A; datasheet/procurement qualification open,controller
+R108,1M / PMOS gate pullup,,Resistor_SMD:R_0402_1005Metric,Exact MPN and procurement pending,controller
+R109,100k / sense default OFF,,Resistor_SMD:R_0402_1005Metric,Exact MPN and procurement pending,controller
+R110,100k 1% / ADC top,,Resistor_SMD:R_0402_1005Metric,Exact MPN and procurement pending,controller
+R111,100k 1% / ADC bottom,,Resistor_SMD:R_0402_1005Metric,Exact MPN and procurement pending,controller
+C118,100n 10V / ADC filter,,Capacitor_SMD:C_0402_1005Metric,Exact MPN and procurement pending,controller
+R112,10k / charge pullup,,Resistor_SMD:R_0402_1005Metric,Exact MPN and procurement pending,controller
+R113,10k / power-good pullup,,Resistor_SMD:R_0402_1005Metric,Exact MPN and procurement pending,controller
+U201,TLV320AIC3206IRSBR,TLV320AIC3206IRSBR,Hyottoko:WQFN_TI_RSB0040B,Candidate; RSB pin map reviewed; full integration pending,audio
+U202,TPS7A2018PDBVR,TPS7A2018PDBVR,Package_TO_SOT_SMD:SOT-23-5,Candidate; RF supplier under order; thermal review pending,audio
+C201,4.7u 10V X7R,,Capacitor_SMD:C_0805_2012Metric,MPN qualification pending,audio
+C202,4.7u 10V X7R,,Capacitor_SMD:C_0805_2012Metric,MPN qualification pending,audio
+C203,100n 10V X7R,,Capacitor_SMD:C_0603_1608Metric,MPN qualification pending,audio
+C204,100n 10V X7R,,Capacitor_SMD:C_0603_1608Metric,MPN qualification pending,audio
+C205,100n 10V X7R,,Capacitor_SMD:C_0603_1608Metric,MPN qualification pending,audio
+C206,100n 10V X7R,,Capacitor_SMD:C_0603_1608Metric,MPN qualification pending,audio
+C207,100n 10V X7R,,Capacitor_SMD:C_0603_1608Metric,MPN qualification pending,audio
+C208,100n 10V X7R,,Capacitor_SMD:C_0603_1608Metric,MPN qualification pending,audio
+C209,10u 10V X7R / CP,,Capacitor_SMD:C_0805_2012Metric,MPN qualification pending,audio
+C210,2.2u 10V X7R / FLY,,Capacitor_SMD:C_0805_2012Metric,MPN qualification pending,audio
+C211,2.2u 10V X7R / HOLD,,Capacitor_SMD:C_0805_2012Metric,MPN qualification pending,audio
+C212,10u 10V X7R / REF,,Capacitor_SMD:C_0805_2012Metric,MPN qualification pending,audio
+C213,100n 10V X7R,,Capacitor_SMD:C_0603_1608Metric,MPN qualification pending,audio
+R201,0R / return at jack,,Resistor_SMD:R_0603_1608Metric,MPN qualification pending,audio
+R202,0R / Kelvin sense,,Resistor_SMD:R_0603_1608Metric,MPN qualification pending,audio
+R203,100k / reset default LOW,,Resistor_SMD:R_0603_1608Metric,MPN qualification pending,audio
+R204,100k / unused GPIO,,Resistor_SMD:R_0603_1608Metric,MPN qualification pending,audio
+R205,4.7k / I2C pullup,,Resistor_SMD:R_0603_1608Metric,MPN qualification pending,audio
+R206,4.7k / I2C pullup,,Resistor_SMD:R_0603_1608Metric,MPN qualification pending,audio
+D201,"PESD5V0S2BT,215","PESD5V0S2BT,215",Package_TO_SOT_SMD:SOT-23,Candidate; AN-CHIP under order MOQ50; device ESD rating does not certify assembled player,audio
+J5,DM3D-SF,DM3D-SF,Connector_Card:microSD_HC_Hirose_DM3D-SF,pin map reviewed; procurement and geometry qualification pending,storage_controls
+R12,22R,,Resistor_SMD:R_0603_1608Metric,candidate,storage_controls
+R13,22R,,Resistor_SMD:R_0603_1608Metric,candidate,storage_controls
+C11,10u 10V X5R,,Capacitor_SMD:C_0805_2012Metric,candidate,storage_controls
+C12,100n 16V X7R,,Capacitor_SMD:C_0603_1608Metric,candidate,storage_controls
+R25,10k 1%,,Resistor_SMD:R_0603_1608Metric,candidate,storage_controls
+R14,10k 1%,,Resistor_SMD:R_0603_1608Metric,candidate,storage_controls
+R15,10k 1%,,Resistor_SMD:R_0603_1608Metric,candidate,storage_controls
+R16,10k 1%,,Resistor_SMD:R_0603_1608Metric,candidate,storage_controls
+R17,10k 1%,,Resistor_SMD:R_0603_1608Metric,candidate,storage_controls
+R18,10k 1%,,Resistor_SMD:R_0603_1608Metric,candidate,storage_controls
+SW3,PREV / MPN OPEN,,,OPEN: low-profile physical button,storage_controls
+R19,10k 1%,,Resistor_SMD:R_0603_1608Metric,candidate,storage_controls
+C13,10n 16V,,Capacitor_SMD:C_0603_1608Metric,candidate,storage_controls
+SW4,NEXT / MPN OPEN,,,OPEN: low-profile physical button,storage_controls
+R20,10k 1%,,Resistor_SMD:R_0603_1608Metric,candidate,storage_controls
+C14,10n 16V,,Capacitor_SMD:C_0603_1608Metric,candidate,storage_controls
+SW5,PLAY / PAUSE / MPN OPEN,,,OPEN: low-profile physical button,storage_controls
+R21,10k 1%,,Resistor_SMD:R_0603_1608Metric,candidate,storage_controls
+C15,10n 16V,,Capacitor_SMD:C_0603_1608Metric,candidate,storage_controls
+SW6,VOL- / MPN OPEN,,,OPEN: low-profile physical button,storage_controls
+R22,10k 1%,,Resistor_SMD:R_0603_1608Metric,candidate,storage_controls
+C16,10n 16V,,Capacitor_SMD:C_0603_1608Metric,candidate,storage_controls
+SW7,VOL+ / MPN OPEN,,,OPEN: low-profile physical button,storage_controls
+R23,10k 1%,,Resistor_SMD:R_0603_1608Metric,candidate,storage_controls
+C17,10n 16V,,Capacitor_SMD:C_0603_1608Metric,candidate,storage_controls
+R24,2.2k 1%,,Resistor_SMD:R_0603_1608Metric,candidate,storage_controls
+D1,STATUS LED / low-current,,LED_SMD:LED_0603_1608Metric,OPEN: LED MPN and lightpipe,storage_controls

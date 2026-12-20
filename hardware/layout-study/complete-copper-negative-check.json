@@ -1,0 +1,46 @@
+{
+  "status": "PHYSICAL_CONNECTIVITY_NEGATIVE_PROBES_PASS",
+  "saved_board_unchanged": true,
+  "hardware_tested": false,
+  "scope": "Three isolated native-process in-memory graph probes; not electrical, RF or manufacturing validation",
+  "checks": [
+    {
+      "probe": "remove pad escape",
+      "target": [
+        "R25",
+        "2"
+      ],
+      "root": [
+        "R13",
+        "2"
+      ],
+      "unchanged_netname": "SD_MOSI",
+      "removed_segments": 1,
+      "result": "DISCONNECTED_DETECTED"
+    },
+    {
+      "probe": "remove pad escape",
+      "target": [
+        "U1",
+        "4"
+      ],
+      "root": [
+        "U2",
+        "7"
+      ],
+      "unchanged_netname": "USB_PGOOD_N",
+      "removed_segments": 1,
+      "result": "DISCONNECTED_DETECTED"
+    },
+    {
+      "probe": "add isolated same-net track",
+      "unchanged_netname": "CHARGE_N",
+      "result": "ISOLATED_TRACK_DETECTED"
+    }
+  ],
+  "source_sha256": {
+    "scripts/check_complete_copper_negative.py": "24dec7c8398658fe50bf28e80db6b87577f28060a456cea2c5ddeeba4671f18c",
+    "hardware/layout-study/hyottoko-xy-study.kicad_pcb": "277fd68799208ec378c56fd86d4c2a773f453c12963cfb8b0031d06b7ef94100",
+    "scripts/check_pcb_power_layout.py": "50cd04503c89a383f14449adaea98467dfa57693139dbfd1c5ea54da4e22b563"
+  }
+}

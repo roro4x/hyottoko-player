@@ -1,0 +1,1 @@
+(sym_lib_table (lib (name "Hyottoko") (type "KiCad") (uri "${KIPRJMOD}/libraries/Hyottoko.kicad_sym") (options "") (descr "Integrated STM32 wired draft")))

@@ -1,0 +1,93 @@
+{
+  "scope": "Live-remount checkpoint implementation, host ASan/UBSan, ESP32 build; no physical execution or seamless-audio guarantee",
+  "files": [
+    {
+      "path": "firmware/artifacts/media-resume-2026-10-22/firmware/bluetooth/main/audio_source.c",
+      "original_path": "firmware/bluetooth/main/audio_source.c",
+      "bytes": 18704,
+      "sha256": "fc9f491232181a1fd352f8e9bcfa80696d78996ea6b2b8499beda34f877591b8"
+    },
+    {
+      "path": "firmware/artifacts/media-resume-2026-10-22/firmware/tests/audio_source_host_test.c",
+      "original_path": "firmware/tests/audio_source_host_test.c",
+      "bytes": 23501,
+      "sha256": "50e1a96855b22a17ec2be31d146c2eedcfd422afa2570468acad132c9346eaed"
+    },
+    {
+      "path": "firmware/artifacts/media-resume-2026-10-22/scripts/verify_audio_source_host.py",
+      "original_path": "scripts/verify_audio_source_host.py",
+      "bytes": 6412,
+      "sha256": "ddda6eaa078875dc1475bb19aa1c112c23dffda9affb4ca31505832bce78cd75"
+    },
+    {
+      "path": "firmware/artifacts/media-resume-2026-10-22/scripts/collect_bluetooth_artifacts.py",
+      "original_path": "scripts/collect_bluetooth_artifacts.py",
+      "bytes": 5409,
+      "sha256": "3b3b37440337d3cf823033d23e96468f0739e85e8da0a6c8f3706a71efa37499"
+    },
+    {
+      "path": "firmware/artifacts/media-resume-2026-10-22/firmware/reports/audio-source-host-check.json",
+      "original_path": "firmware/reports/audio-source-host-check.json",
+      "bytes": 11782,
+      "sha256": "d707f74cff44df79bb2ca251942bb9872121664b360b4bce7a1986bc953d5623"
+    },
+    {
+      "path": "firmware/artifacts/media-resume-2026-10-22/firmware/reports/bluetooth-build.json",
+      "original_path": "firmware/reports/bluetooth-build.json",
+      "bytes": 10110,
+      "sha256": "6012dce593ea43240eb0ad2c3c89c490905ce2bb1b07c258f0956c40adad5b45"
+    },
+    {
+      "path": "firmware/artifacts/media-resume-2026-10-22/firmware/reports/bluetooth-stack-frames.json",
+      "original_path": "firmware/reports/bluetooth-stack-frames.json",
+      "bytes": 12448,
+      "sha256": "aa87e3c413b69df17377d007a895613e8d85668a5be1bcc8eca705f2e7901535"
+    },
+    {
+      "path": "firmware/artifacts/media-resume-2026-10-22/firmware/reports/media-resume-host.log",
+      "original_path": "firmware/reports/media-resume-host.log",
+      "bytes": 3353,
+      "sha256": "0f8d912da09a0518ead5e6cc08a92f84cf28cc3c635f6b3a504e2956315d7002"
+    },
+    {
+      "path": "firmware/artifacts/media-resume-2026-10-22/firmware/reports/media-resume-build.log",
+      "original_path": "firmware/reports/media-resume-build.log",
+      "bytes": 4836,
+      "sha256": "c95106fc3fd438a5b9adf788e01fbdac7370959acac7b03bb76d70d3761ee4bf"
+    },
+    {
+      "path": "firmware/artifacts/media-resume-2026-10-22/firmware/reports/media-resume-stack.log",
+      "original_path": "firmware/reports/media-resume-stack.log",
+      "bytes": 878,
+      "sha256": "d691cd1cb3b5ad811350ab9bc90a0f3d7bbb0f95e4c248707ea02c067d986834"
+    },
+    {
+      "path": "firmware/artifacts/media-resume-2026-10-22/firmware/bluetooth/media-recovery.md",
+      "original_path": "firmware/bluetooth/media-recovery.md",
+      "bytes": 11797,
+      "sha256": "6df709acca1112c168e7540508aa22ee3ffb5138a8ef9a8f68cccbefa544e34b"
+    },
+    {
+      "path": "firmware/artifacts/media-resume-2026-10-22/firmware/bluetooth/playback-resume.md",
+      "original_path": "firmware/bluetooth/playback-resume.md",
+      "bytes": 15470,
+      "sha256": "e3183c98765445ea97cd8c56e4adccacabebfeada761eba2a91a7b0585b74214"
+    },
+    {
+      "path": "firmware/artifacts/media-resume-2026-10-22/firmware/bluetooth/README.md",
+      "original_path": "firmware/bluetooth/README.md",
+      "bytes": 23905,
+      "sha256": "9d723d56af0782ef7eafac7ca4f48ad8106cb7a4e4b75534deaaad438d10f7a0"
+    },
+    {
+      "path": "firmware/artifacts/media-resume-2026-10-22/docs/media-resume-2026-10-22.md",
+      "original_path": "docs/media-resume-2026-10-22.md",
+      "bytes": 3134,
+      "sha256": "38f284bdcf7d0996aec01863d8e54c47c8634ee2a3985d4d8a98b9f7485228c8"
+    }
+  ],
+  "build_bin": {
+    "bytes": 880608,
+    "sha256": "bec77678389bb528c84272d29f4f17827d0719dd8820f1f7746ac75d079313a1"
+  }
+}

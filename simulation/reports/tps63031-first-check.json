@@ -1,0 +1,42 @@
+{
+  "status": "REVIEW_REQUIRED",
+  "solver_completed": true,
+  "data_points": 1282067,
+  "last_time_s": 0.002,
+  "nominal_startup_voltage_band_pass": true,
+  "steady_interval_s": [
+    0.001,
+    0.002
+  ],
+  "steady_vout_min_v": 3.290419,
+  "steady_vout_max_v": 3.36647411,
+  "steady_ripple_peak_to_peak_v": 0.07605510999999998,
+  "steady_time_weighted_mean_v": 3.334030813797285,
+  "last_exit_from_five_percent_band_s": 0.000480732395,
+  "inductor_current_min_a": -0.820741888,
+  "inductor_current_max_a": 1.06923425,
+  "nominal_conditions": {
+    "input_v": 3.7,
+    "source_resistance_ohm": 0.05,
+    "load_resistance_ohm": 16.5,
+    "l_h": 1.5e-06,
+    "dcr_ohm": 0.1,
+    "input_cap_f": 3e-05,
+    "output_cap_f": 4e-05
+  },
+  "scope": "First isolated regulator study using unmodified TI TPS63031 transient model; lumped nominal capacitors, ideal enable source and fixed resistor load",
+  "review_items": [
+    "Substantial negative inductor current observed: investigate model/mode compatibility before efficiency or loss claims",
+    "No source/BQ24074/USB100 interaction, load burst, depleted battery, effective-capacitance/ESR/ESL corners, thermal or PCB simulation",
+    "Ideal enable voltage replaces actual switch/R30/R6; all nominal bulk is lumped without PCB impedance",
+    "TI model is 2015 PSpice typical model, not a guarantee of hardware behaviour or all current-limit corners"
+  ],
+  "hardware_tested": false,
+  "design_ready": false,
+  "source_sha256": {
+    "scripts/analyze_spice_first_pass.py": "eb1bb7ba6ee7f13a03cc88875a37f7eb1f673165db8ee68cfa7793651c0aafb2",
+    "simulation/reports/tps63031-first-transient.dat.gz": "70198eb39f73a3b62a78c7b085d061a6dfc7800e1436147af9cd6e8dbcfb2e5a",
+    "simulation/decks/tps63031-first-transient.cir": "daf2e29d2fd38b30384991af3626723b2b225e80d131149fa405b5643e82316e",
+    "simulation/vendor/tps63031/original/SLVMBA5/TPS63031_TRANS.LIB": "549047c4c8a11f3f20d1dff78e21166d62e27fc29d864bd883376f444e3aba9f"
+  }
+}

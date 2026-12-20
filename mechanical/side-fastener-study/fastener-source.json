@@ -1,0 +1,46 @@
+{
+  "retrieved_date": "2026-10-22",
+  "candidate_fastener": "DIN963 M1.2x4 A2, slotted countersunk",
+  "selected_for_final_bom": false,
+  "retail": {
+    "vendor": "Крепком",
+    "sku": "WN00089356",
+    "url": "https://krepcom.ru/catalog/vinty-razdel/vint_potay_s_polnoy_rezboy_din_963_1_2x4_nerzh_stal_a2.htm",
+    "price_rub": 27,
+    "quantity_input_min": 1,
+    "quantity_step": 1,
+    "page_shown_stock": 4906,
+    "schema_availability": "InStock",
+    "stock_is_page_statement_not_physical_audit": true,
+    "order_or_vendor_message_sent": false
+  },
+  "dimensions": {
+    "source_vendor": "PTS",
+    "reference_part": "A96301204A4",
+    "reference_material": "A4; RF candidate A2, same nominal DIN963 size",
+    "url": "https://www.pts-uk.com/products/machine-screws/slot-countersunk-machine-screws/metric-a4/A96301204A4",
+    "thread_nominal_mm": 1.2,
+    "pitch_mm": 0.25,
+    "head_diameter_range_mm": [
+      2.06,
+      2.3
+    ],
+    "head_height_max_mm": 0.72,
+    "slot_width_nominal_mm": 0.3,
+    "reference_part_out_of_stock": true
+  },
+  "assumptions": {
+    "countersink_angle_deg": 90,
+    "exact_candidate_head_rim_and_angle_tolerance_qualified": false,
+    "length_stress_tolerance_mm": 0.25,
+    "length_stress_tolerance_is_supplier_spec": false,
+    "pilot_drill_or_tapping_process_selected": false,
+    "petg_thread_strength_qualified": false
+  },
+  "snapshot_sha256": {
+    "mechanical/side-fastener-study/krepcom-m1p2x4.html": "695b2fdb632d8fa5f75483aa9eea2a2118e5599202bff2f928c2395e65b317e3",
+    "mechanical/side-fastener-study/krepcom-m1p2x4.txt": "37f5880486ffc51149def0fa94c23df92811bd3eb3748e41f1ae5bb9b26eabb6",
+    "mechanical/side-fastener-study/pts-m1p2x4.html": "f4e3a8016ab5237cdd1fb3c0e0ea3ba9e82e8467ed91e456c10ea169cebe31b5",
+    "mechanical/side-fastener-study/pts-m1p2x4.txt": "7d2760c2699dce9178ba6a9a05f7829553a7ae71d3805f43e1a440756ed45ab5"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "design_ready": false,
+  "source_sha256": {
+    "scripts/render_robiton_hook_sections.py": "2c2016331f6424fcd771d0979a08d116783be1f14933c7d43da7ba6c373c3202",
+    "mechanical/robiton-hook-candidate/saved-sections.json": "23d240dc86ce550a63fc5bb69644344a6d6ed39d13d109ce7a4050fc233d3d14"
+  }
+}

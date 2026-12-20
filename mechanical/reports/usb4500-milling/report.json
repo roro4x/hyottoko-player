@@ -1,0 +1,85 @@
+{
+  "status": "NOMINAL_MILLING_STUDY_ONLY",
+  "design_ready": false,
+  "cases": [
+    {
+      "case": "rounded-r025",
+      "cutter_radius_mm": 0.25,
+      "nominal_intersection_mm3": 0.0,
+      "nominal_intersection_bbox_mm": null,
+      "board_valid": true,
+      "step_sha256": "1ea7fd9b5cba8903b23c2aa1e6fc91da6e4ec7f7b817594fbc209c0b158ad7da",
+      "relief_centre_mm": [],
+      "contact_row_shift_mm": 0,
+      "flat_cut_back_y_mm": 0.55,
+      "contact_copper_to_opening_min_mm": 0.0,
+      "shell_copper_bbox_to_opening_min_mm": 0.5
+    },
+    {
+      "case": "rounded-r050",
+      "cutter_radius_mm": 0.5,
+      "nominal_intersection_mm3": 0.0,
+      "nominal_intersection_bbox_mm": null,
+      "board_valid": true,
+      "step_sha256": "d56ffcc17dbb0469bbcf39468f7680d231dd075e353bfeeccddb15b1af1d89dc",
+      "relief_centre_mm": [],
+      "contact_row_shift_mm": 0,
+      "flat_cut_back_y_mm": 0.55,
+      "contact_copper_to_opening_min_mm": 0.0,
+      "shell_copper_bbox_to_opening_min_mm": 0.5
+    },
+    {
+      "case": "relieved-r050",
+      "cutter_radius_mm": 0.5,
+      "nominal_intersection_mm3": 0.0,
+      "nominal_intersection_bbox_mm": null,
+      "board_valid": true,
+      "step_sha256": "6faba0f95c320e302947b212746353d41b058340694e53fd21af91d173ffdf3c",
+      "relief_centre_mm": [
+        [
+          -4.25,
+          0.75
+        ],
+        [
+          4.25,
+          0.75
+        ]
+      ],
+      "contact_row_shift_mm": 0,
+      "flat_cut_back_y_mm": 0.55,
+      "contact_copper_to_opening_min_mm": 0.0,
+      "shell_copper_bbox_to_opening_min_mm": 0.3700000000000001
+    }
+  ],
+  "longitudinal_tolerance_chain": {
+    "nominal_body_rear_y_mm": 0.75,
+    "body_rear_y_interval_from_component_dimensions_mm": [
+      0.2500000000000009,
+      1.2500000000000009
+    ],
+    "flat_back_y_mm": 0.55,
+    "nominal_body_to_flat_edge_mm": 0.2,
+    "independent_component_worst_body_to_flat_edge_mm": -0.29999999999999916,
+    "pcb_profile_and_placement_tolerance_added": false,
+    "interpretation": "Conservative independent drawing dimensions do not guarantee rear clearance; does not prove physical incompatibility or statistical yield."
+  },
+  "manufacturing": {
+    "standard_routed_copper_clearance_mm": 0.2,
+    "source": "https://jlcpcb.com/capabilities/Capab",
+    "edge_copper_special_note_source": "https://www.eurocircuits.com/technical-guidelines/pcb-design-guidelines/copper-layers/",
+    "selected_fabricator": null,
+    "delivery_to_russia_qualified": false
+  },
+  "limitations": [
+    "All candidates retain zero gap at contact land front ends",
+    "Swept tool nominal geometry does not prove CAM approval, milling tolerance or strength",
+    "Connector tolerances are not represented by scaling or distorting the nominal STEP",
+    "No enclosure, pin identity, paste/assembly, RF or battery qualification"
+  ],
+  "source_sha256": {
+    "mechanical/study_usb4500_milling.py": "50841f196ffa91e034142eb518afc1aed2cafc30c5cf3416a30626f9e3c12374",
+    "mechanical/components/usb4500-reference/USB4500-03-0-A_REVA.step": "0b31bb16ecb77c09baa2f7e07a1f27610197645a3a6a61bfd3f64729c42b5d72",
+    "mechanical/reports/usb4500-fit.json": "6d9ec4780d89f66af38d2852fe97e188748435f790d664e8890a3ff9faa50058",
+    "docs/datasheets/gct-usb4500-drawing.pdf": "5bb1cce99b10718bb005201edfdf6c8a480ccbbbddf9bec69d4a5a3ed18143e9"
+  }
+}

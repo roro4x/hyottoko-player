@@ -1,0 +1,22 @@
+Reference,Value,MPN,Footprint,Qualification
+U101,STM32L496RET6,STM32L496RET6,Package_QFP:LQFP-64_10x10mm_P0.5mm,Native pin map checked; retail candidate documented; full board/power/firmware open
+Y101,KC3225K22.5792C10E00,KC3225K22.5792C10E00,Hyottoko:Oscillator_Kyocera_KC3225K,ChipDip 8004959722 MOQ1; datasheet reviewed; HSE bypass input
+R101,0R / HSE link,RC0603JR-070RL,Resistor_SMD:R_0603_1608Metric,Exact MPN and procurement pending
+C110,100n / Y101,,Capacitor_SMD:C_0603_1608Metric,Exact MPN and procurement pending
+R102,10k / BOOT0,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,Exact MPN and procurement pending
+R103,10k / NRST,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,Exact MPN and procurement pending
+C109,100n / NRST,,Capacitor_SMD:C_0603_1608Metric,Exact MPN and procurement pending
+R104,2.2k / I2C,RC0603FR-072K2L,Resistor_SMD:R_0603_1608Metric,Exact MPN and procurement pending
+R105,2.2k / I2C,RC0603FR-072K2L,Resistor_SMD:R_0603_1608Metric,Exact MPN and procurement pending
+R106,100k / codec reset,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,Exact MPN and procurement pending
+C101,100n / VDD pin19,,Capacitor_SMD:C_0603_1608Metric,Exact MPN and procurement pending
+C102,100n / VDD pin32,,Capacitor_SMD:C_0603_1608Metric,Exact MPN and procurement pending
+C103,100n / VDD pin64,,Capacitor_SMD:C_0603_1608Metric,Exact MPN and procurement pending
+C104,4.7u / bulk,,Capacitor_SMD:C_0603_1608Metric,Exact MPN and procurement pending
+C105,100n / VBAT,,Capacitor_SMD:C_0603_1608Metric,Exact MPN and procurement pending
+C106,100n / VDDUSB,,Capacitor_SMD:C_0603_1608Metric,Exact MPN and procurement pending
+C107,1u / VDDA,,Capacitor_SMD:C_0603_1608Metric,Exact MPN and procurement pending
+C108,100n / VDDA,,Capacitor_SMD:C_0603_1608Metric,Exact MPN and procurement pending
+R111,33R / SAI source,RC0603FR-0733RL,Resistor_SMD:R_0603_1608Metric,Exact MPN and procurement pending
+R112,33R / SAI source,RC0603FR-0733RL,Resistor_SMD:R_0603_1608Metric,Exact MPN and procurement pending
+R113,33R / SAI source,RC0603FR-0733RL,Resistor_SMD:R_0603_1608Metric,Exact MPN and procurement pending

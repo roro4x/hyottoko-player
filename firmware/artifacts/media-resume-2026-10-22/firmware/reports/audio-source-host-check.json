@@ -1,0 +1,205 @@
+{
+  "status": "PASS",
+  "scope": "Actual producer, minimp3, playlist and PCM renderer on host ASan/UBSan with fake SD mount and pthread task/queue shim; not IDF, SD hardware, radio, stack or realtime proof",
+  "checks": [
+    "Ring-full NEXT while callback offline waits for discard acknowledgement",
+    "Paused track change and resume-capable producer",
+    "PREV/NEXT wrap and decoder/resampler reset",
+    "Actual stereo 48/32kHz and mono22.05kHz MP3 conversion; ring contains nonzero PCM with expected channel relationship",
+    "Corrupt-track explicit recovery",
+    "Natural EOF advances after resampler tail and ring drain",
+    "No automatic busy-loop over corrupt tracks",
+    "Missing library waits for retry with commands disabled; mount config never formats",
+    "Removal with full/offline PCM ring closes file before unmount and SPI free without waiting for callback",
+    "Failed mount releases owned bus before retry; insertion rescans changed library",
+    "A real PREV/NEXT API call preempted across media generations cannot select a new-card track",
+    "Read error and fopen EIO with asserted card-detect remount; repeated reinsertion works",
+    "Unmount/SPI-free errors latch source fault; no stale pointer reuse or new mount",
+    "Actual consumed-PCM checkpoint serialized and cold-loaded by another process for 44.1/48kHz stereo and 22.05kHz mono; saved B selected and MP3 offset sought with decoder reset/nonzero output",
+    "Automatic track prefill alone never publishes a resume point; changed sampled file identity, missing path and invalid nonterminated API checkpoint never apply stale seek",
+    "Explicit decodable selection checkpoints zero offset without a callback; no PCM publication until consumer flush ack",
+    "Selected-but-unconsumed B survives serialization/cold boot in offline and paused scenarios",
+    "Corrupt explicit C preserves B checkpoint; removal of prepared file closes before unmount even while no callback",
+    "Live remount uses consumed B checkpoint after full-ring offline removal; matching sampled identity seeks, changed identity restarts B, missing B selects A; renderer flush fence and nonzero PCM verified"
+  ],
+  "case_count": 24,
+  "cases": [
+    {
+      "scenario": "convert48000",
+      "mode": "normal",
+      "return_code": 0,
+      "output": "Actual source + minimp3 + resampler with mount/scheduler shims: ring-full skip, offline/paused discard, PREV/NEXT wrap, converted PCM channels, corrupt-track recovery and EOF PASS"
+    },
+    {
+      "scenario": "convert32000",
+      "mode": "normal",
+      "return_code": 0,
+      "output": "Actual source + minimp3 + resampler with mount/scheduler shims: ring-full skip, offline/paused discard, PREV/NEXT wrap, converted PCM channels, corrupt-track recovery and EOF PASS"
+    },
+    {
+      "scenario": "convert22050",
+      "mode": "normal",
+      "return_code": 0,
+      "output": "Actual source + minimp3 + resampler with mount/scheduler shims: ring-full skip, offline/paused discard, PREV/NEXT wrap, converted PCM channels, corrupt-track recovery and EOF PASS"
+    },
+    {
+      "scenario": "fatal",
+      "mode": "fatal",
+      "return_code": 0,
+      "output": "Actual source with mount/scheduler shims: missing library retries while refusing commands PASS"
+    },
+    {
+      "scenario": "recovery",
+      "mode": "recovery",
+      "return_code": 0,
+      "output": "Media recovery: offline removal closes before unmount, failed mount cleanup/retry, new playlist, stale command rejection, read/open-error remount and repeat reinsertion PASS"
+    },
+    {
+      "scenario": "unmount_fault",
+      "mode": "unmount_fault",
+      "return_code": 0,
+      "output": "Uncertain cleanup latches source fault without pointer reuse or new mount PASS"
+    },
+    {
+      "scenario": "bus_fault",
+      "mode": "bus_fault",
+      "return_code": 0,
+      "output": "Uncertain cleanup latches source fault without pointer reuse or new mount PASS"
+    },
+    {
+      "scenario": "resume_capture",
+      "mode": "resume_capture",
+      "return_code": 0,
+      "output": "Actual producer checkpoint after consumed PCM, serialized for a new process PASS"
+    },
+    {
+      "scenario": "resume_boot",
+      "mode": "resume_boot",
+      "return_code": 0,
+      "output": "Cold resume nonzero PCM within 128 output frames\nCold producer selects saved B, seeks saved earlier MP3 frame, resets decoder and produces nonzero PCM PASS"
+    },
+    {
+      "scenario": "resume_restart",
+      "mode": "resume_restart",
+      "return_code": 0,
+      "output": "Explicit queued NEXT/PREV restarts resumed same file at zero before callback, without retaining boot offset PASS"
+    },
+    {
+      "scenario": "resume_mismatch",
+      "mode": "resume_mismatch",
+      "return_code": 0,
+      "output": "Changed sampled file identity or missing saved path falls back without stale seek PASS"
+    },
+    {
+      "scenario": "resume_missing",
+      "mode": "resume_missing",
+      "return_code": 0,
+      "output": "Changed sampled file identity or missing saved path falls back without stale seek PASS"
+    },
+    {
+      "scenario": "resume_invalid",
+      "mode": "resume_invalid",
+      "return_code": 0,
+      "output": "Changed sampled file identity or missing saved path falls back without stale seek PASS"
+    },
+    {
+      "scenario": "resume_capture_rate48",
+      "mode": "resume_capture",
+      "return_code": 0,
+      "output": "Actual producer checkpoint after consumed PCM, serialized for a new process PASS"
+    },
+    {
+      "scenario": "resume_boot_rate48",
+      "mode": "resume_boot",
+      "return_code": 0,
+      "output": "Cold resume nonzero PCM within 128 output frames\nCold producer selects saved B, seeks saved earlier MP3 frame, resets decoder and produces nonzero PCM PASS"
+    },
+    {
+      "scenario": "resume_capture_rate22",
+      "mode": "resume_capture",
+      "return_code": 0,
+      "output": "Actual producer checkpoint after consumed PCM, serialized for a new process PASS"
+    },
+    {
+      "scenario": "resume_boot_rate22",
+      "mode": "resume_boot",
+      "return_code": 0,
+      "output": "Cold resume nonzero PCM within 512 output frames\nCold producer selects saved B, seeks saved earlier MP3 frame, resets decoder and produces nonzero PCM PASS"
+    },
+    {
+      "scenario": "selection_capture_offline",
+      "mode": "selection_capture_offline",
+      "return_code": 0,
+      "output": "Explicit selection without callback, paused cursor freeze, same-file zero-offset persistence, corrupt-file preservation and removal while waiting for flush PASS"
+    },
+    {
+      "scenario": "selection_boot",
+      "mode": "selection_boot",
+      "return_code": 0,
+      "output": "Cold boot restores selected-but-unconsumed B and preserves caller pause until PLAY PASS"
+    },
+    {
+      "scenario": "selection_capture_paused",
+      "mode": "selection_capture_paused",
+      "return_code": 0,
+      "output": "Explicit selection without callback, paused cursor freeze, same-file zero-offset persistence, corrupt-file preservation and removal while waiting for flush PASS"
+    },
+    {
+      "scenario": "selection_boot",
+      "mode": "selection_boot",
+      "return_code": 0,
+      "output": "Cold boot restores selected-but-unconsumed B and preserves caller pause until PLAY PASS"
+    },
+    {
+      "scenario": "media_resume",
+      "mode": "media_resume",
+      "return_code": 0,
+      "output": "Live remount: consumed B checkpoint restored only for matching identity; replacement/missing file fallback and offline flush fence PASS"
+    },
+    {
+      "scenario": "media_mismatch",
+      "mode": "media_mismatch",
+      "return_code": 0,
+      "output": "Live remount: consumed B checkpoint restored only for matching identity; replacement/missing file fallback and offline flush fence PASS"
+    },
+    {
+      "scenario": "media_missing",
+      "mode": "media_missing",
+      "return_code": 0,
+      "output": "Live remount: consumed B checkpoint restored only for matching identity; replacement/missing file fallback and offline flush fence PASS"
+    }
+  ],
+  "source_sha256": {
+    "firmware/bluetooth/main/audio_output.c": "cfe106630373958d8e83990549a9f340edf7dbed471460c9715db7a83fef305b",
+    "firmware/bluetooth/main/audio_output.h": "5daa0b65839f0b8b043c62f85c512d6addc50c13a501319c5f0c077e06c23ff7",
+    "firmware/bluetooth/main/audio_source.c": "fc9f491232181a1fd352f8e9bcfa80696d78996ea6b2b8499beda34f877591b8",
+    "firmware/bluetooth/main/audio_source.h": "32ab3de433343bc1a04aa247f8cffc1bbfd898c14088b667f4efd15f5dab1e7e",
+    "firmware/bluetooth/main/bt_pcm.c": "e2805c8f4a0cc9b474a80dbd10030e5e8e5e0f8730c3372bb86a0486e78485e3",
+    "firmware/bluetooth/main/bt_pcm.h": "4426c28a78e8488cb33e181109c6efbc0261b68db598c2767731a0f56ede8774",
+    "firmware/bluetooth/main/pairing_tone.c": "efa78aaf91e01bc9fa6e8b5ed467ef2ba0e3437794957cd7b0f25a6eb15d019e",
+    "firmware/bluetooth/main/pairing_tone.h": "c0568f4f951d1b05fc45a9d73f8be5012f93578bb5992d395c111577f2019896",
+    "firmware/bluetooth/main/playback_resume.c": "f58091ff2103abaa2f3dcac1dd6d5c5250520733d77fdf50dfdb92091756370d",
+    "firmware/bluetooth/main/playback_resume.h": "0d11a1bdd050552f934547fe6211cf89f0afe0869b45fab8ea7daa2cba61155c",
+    "firmware/bluetooth/main/playlist.c": "f8ec6f19c989e5a859fa0fd94cccec4be138cec3312d544d473cea88036bf836",
+    "firmware/bluetooth/main/playlist.h": "0c5e5f15f1dab248f99eac57206cc5a049edcab1ab7e90fc3e609ba220208500",
+    "firmware/bluetooth/main/sample_rate.c": "a36df41ea3e673d4bf5e89786086348b98b7842af16bbd7ce492b0a1749028d4",
+    "firmware/bluetooth/main/sample_rate.h": "74e1e15c8598cebf4150cb61ed352ed3f79d4816ac500c36a07d742b653b2faa",
+    "firmware/bluetooth/main/sample_rate_coeffs.h": "16cc25297fc9ddc8ff847a0cb5eae3e537670366735a4560300f335025ec6d1e",
+    "firmware/fixtures/mono22050_64.mp3": "30ad19d8230210f7bef4b2bcbbfe5cc56d201a9d369a8e02ca0c53d080485aa7",
+    "firmware/fixtures/stereo32000_192.mp3": "603dd33ba3af704c0e3229684077070afcc0d46b4f7480dc391f57a26b71123c",
+    "firmware/fixtures/stereo44100_128.mp3": "f580d16ee43cec484a4ac672bd6d8dc93d1534430d703fd5fdcf4b0a02d9960d",
+    "firmware/fixtures/stereo48000_320.mp3": "9ebf4b895b066cbf8103b58440c18bbb794afd4c3099a3f420f02f06a71d49c5",
+    "firmware/tests/audio_source_host_stubs/driver/gpio.h": "54c8ac6af5deb3e2df884e343d2d16796295b2c8d29701d8eba07b37a70ce54e",
+    "firmware/tests/audio_source_host_stubs/driver/spi_master.h": "54c8ac6af5deb3e2df884e343d2d16796295b2c8d29701d8eba07b37a70ce54e",
+    "firmware/tests/audio_source_host_stubs/esp_log.h": "54c8ac6af5deb3e2df884e343d2d16796295b2c8d29701d8eba07b37a70ce54e",
+    "firmware/tests/audio_source_host_stubs/esp_vfs_fat.h": "54c8ac6af5deb3e2df884e343d2d16796295b2c8d29701d8eba07b37a70ce54e",
+    "firmware/tests/audio_source_host_stubs/freertos/FreeRTOS.h": "54c8ac6af5deb3e2df884e343d2d16796295b2c8d29701d8eba07b37a70ce54e",
+    "firmware/tests/audio_source_host_stubs/freertos/queue.h": "54c8ac6af5deb3e2df884e343d2d16796295b2c8d29701d8eba07b37a70ce54e",
+    "firmware/tests/audio_source_host_stubs/freertos/task.h": "54c8ac6af5deb3e2df884e343d2d16796295b2c8d29701d8eba07b37a70ce54e",
+    "firmware/tests/audio_source_host_stubs/host_sdk.h": "7c2a9d951dc97128f1c8d3662dbab24c05779de5cd5c3d904ed49dbc95450f00",
+    "firmware/tests/audio_source_host_stubs/sdmmc_cmd.h": "54c8ac6af5deb3e2df884e343d2d16796295b2c8d29701d8eba07b37a70ce54e",
+    "firmware/tests/audio_source_host_test.c": "50e1a96855b22a17ec2be31d146c2eedcfd422afa2570468acad132c9346eaed",
+    "firmware/third_party/minimp3/minimp3.h": "57e437c5c1f0e8b243885d3929c8973b5e6c778451e0100ab4251d19915cb3ad",
+    "scripts/verify_audio_source_host.py": "ddda6eaa078875dc1475bb19aa1c112c23dffda9affb4ca31505832bce78cd75"
+  }
+}

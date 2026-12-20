@@ -1,0 +1,37 @@
+{
+  "status": "NOT_READY",
+  "native_drc_violations": 2,
+  "violation_types": {
+    "silk_edge_clearance": 2
+  },
+  "unconnected_items": 0,
+  "ignored_checks": [
+    {
+      "description": "Footprint has no courtyard defined",
+      "key": "missing_courtyard"
+    },
+    {
+      "description": "Track endpoint not centered on via",
+      "key": "track_not_centered_on_via"
+    },
+    {
+      "description": "Tuning profile track geometries",
+      "key": "tuning_profile_track_geometries"
+    },
+    {
+      "description": "Footprint doesn't match symbol's footprint filters",
+      "key": "footprint_filters_mismatch"
+    },
+    {
+      "description": "Footprint component type doesn't match footprint pads",
+      "key": "footprint_type_mismatch"
+    }
+  ],
+  "interpretation": "Counts describe the current routed copper study; no production acceptance. Default 0.5mm copper-to-edge criterion retained. No project-specific suppression added; KiCad default ignored checks listed explicitly.",
+  "sources": {
+    "scripts/render_pcb_placement_study.py": "2b7922dd12c5e372b57110471057b3df4a1c697dd4b86e23fd055cf209eec01c",
+    "hardware/layout-study/hyottoko-xy-study.kicad_pcb": "277fd68799208ec378c56fd86d4c2a773f453c12963cfb8b0031d06b7ef94100",
+    "hardware/layout-study/drc.json": "4c496e04920a7a3aa16424ee978baecc1937aad27aae8b5fbd0754a204a18caa",
+    "hardware/layout-study/fp-lib-table": "bfeb916bbd0815c9527542a0535403c6aa767b79dc6f118b3688dd297bf08dad"
+  }
+}

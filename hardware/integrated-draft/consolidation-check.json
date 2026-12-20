@@ -1,0 +1,434 @@
+{
+  "status": "CONSOLIDATED_NATIVE_DRAFT_UUID_LINKS_ADDED",
+  "design_ready": false,
+  "print_ready": false,
+  "project_basename": "hyottoko-player-draft",
+  "linked_footprints": 96,
+  "board_identical_except_instance_paths_and_text_fields": true,
+  "schematic_symbol_UUIDs_preserved": true,
+  "native_update_roundtrip_tested": false,
+  "links": [
+    {
+      "reference": "R22",
+      "instance_path": "/169bd83b-625a-5118-8591-c264ada75a54/3d8b1031-5d87-548a-a51c-8a9d5c2b701d"
+    },
+    {
+      "reference": "R24",
+      "instance_path": "/169bd83b-625a-5118-8591-c264ada75a54/419b37b5-be40-5272-82a0-02dcc2d796c4"
+    },
+    {
+      "reference": "C15",
+      "instance_path": "/169bd83b-625a-5118-8591-c264ada75a54/35d2db6e-9ca1-5bdf-92d6-8bb18bef89d5"
+    },
+    {
+      "reference": "R902",
+      "instance_path": "/8cefd90c-c606-5142-8314-57aeee8116c7/05da5652-95bb-5ffe-bbf8-9b2036e2f3b6"
+    },
+    {
+      "reference": "R36",
+      "instance_path": "/169bd83b-625a-5118-8591-c264ada75a54/8412fe18-f12a-5c07-8dbc-5d231a05fe17"
+    },
+    {
+      "reference": "U2",
+      "instance_path": "/a11909bb-3164-5f2d-a674-f04a3a2fe518/b5fb1e52-8033-5d0f-a70d-26215c33c255"
+    },
+    {
+      "reference": "R30",
+      "instance_path": "/a11909bb-3164-5f2d-a674-f04a3a2fe518/7d738ce2-a93d-520c-8e9d-8da98f344145"
+    },
+    {
+      "reference": "R9",
+      "instance_path": "/c429c50b-ca12-5abb-aee0-390c2971815d/576bbe47-0007-5a4a-8f00-af4d97e65fe9"
+    },
+    {
+      "reference": "R20",
+      "instance_path": "/169bd83b-625a-5118-8591-c264ada75a54/d3eb7c41-00f6-5b24-b65f-f5e0c14d6248"
+    },
+    {
+      "reference": "C904",
+      "instance_path": "/8cefd90c-c606-5142-8314-57aeee8116c7/10bd0aab-1ed7-5591-a9bf-c2de80ee70fb"
+    },
+    {
+      "reference": "R33",
+      "instance_path": "/169bd83b-625a-5118-8591-c264ada75a54/5001275f-8e76-50b2-8f00-24fe3b70f373"
+    },
+    {
+      "reference": "Q1",
+      "instance_path": "/c429c50b-ca12-5abb-aee0-390c2971815d/4419dea6-d5a1-56df-9e5b-250b162c15bb"
+    },
+    {
+      "reference": "R32",
+      "instance_path": "/169bd83b-625a-5118-8591-c264ada75a54/9ea7bc53-59a9-515f-9c53-6ed3e726ebe2"
+    },
+    {
+      "reference": "R904",
+      "instance_path": "/8cefd90c-c606-5142-8314-57aeee8116c7/4a6323b0-f9bd-5f7b-acf1-3e9a57de7907"
+    },
+    {
+      "reference": "R903",
+      "instance_path": "/8cefd90c-c606-5142-8314-57aeee8116c7/247e1842-5466-55c6-ab8a-f5aabe847f5e"
+    },
+    {
+      "reference": "R4",
+      "instance_path": "/a11909bb-3164-5f2d-a674-f04a3a2fe518/b1fd14b5-0759-5416-ba2f-f9d7d5b0c12e"
+    },
+    {
+      "reference": "SW4",
+      "instance_path": "/169bd83b-625a-5118-8591-c264ada75a54/5510f7c0-603b-5b2e-8dc4-fdf0ec4640be"
+    },
+    {
+      "reference": "C902",
+      "instance_path": "/8cefd90c-c606-5142-8314-57aeee8116c7/99ec365e-1270-562f-82fa-515416579562"
+    },
+    {
+      "reference": "R16",
+      "instance_path": "/169bd83b-625a-5118-8591-c264ada75a54/a66924ea-19ec-5999-ae27-3fd3efbeb06c"
+    },
+    {
+      "reference": "R7",
+      "instance_path": "/a11909bb-3164-5f2d-a674-f04a3a2fe518/63a47064-b978-5c4c-9baf-fa2e864a571c"
+    },
+    {
+      "reference": "C17",
+      "instance_path": "/169bd83b-625a-5118-8591-c264ada75a54/9c045353-a75f-5f86-8d78-691354b7fd6f"
+    },
+    {
+      "reference": "R909",
+      "instance_path": "/8cefd90c-c606-5142-8314-57aeee8116c7/375a4cd9-1b65-57a8-9bfc-e66a80ed6f60"
+    },
+    {
+      "reference": "C20",
+      "instance_path": "/a11909bb-3164-5f2d-a674-f04a3a2fe518/fa177bb7-ea5b-5745-9cac-2982bc507b4b"
+    },
+    {
+      "reference": "C13",
+      "instance_path": "/169bd83b-625a-5118-8591-c264ada75a54/006595ff-e0d7-59cd-8e07-505d92b2a5ae"
+    },
+    {
+      "reference": "SW3",
+      "instance_path": "/169bd83b-625a-5118-8591-c264ada75a54/150df0ea-85e4-525b-8340-e7cdb2e9817d"
+    },
+    {
+      "reference": "R10",
+      "instance_path": "/c429c50b-ca12-5abb-aee0-390c2971815d/39433fbc-3065-5042-a3d1-c40198923eb8"
+    },
+    {
+      "reference": "R6",
+      "instance_path": "/a11909bb-3164-5f2d-a674-f04a3a2fe518/94522e4d-9f96-5aca-b483-0a85ae6c1990"
+    },
+    {
+      "reference": "R29",
+      "instance_path": "/c429c50b-ca12-5abb-aee0-390c2971815d/ef98bae4-f57e-5d4e-b27c-50ba22567241"
+    },
+    {
+      "reference": "C901",
+      "instance_path": "/8cefd90c-c606-5142-8314-57aeee8116c7/bfeb25cf-b3ab-5122-941c-574b9f280484"
+    },
+    {
+      "reference": "SW1",
+      "instance_path": "/a11909bb-3164-5f2d-a674-f04a3a2fe518/0716f205-1c5b-5477-97c0-ea5a902dcf76"
+    },
+    {
+      "reference": "C903",
+      "instance_path": "/8cefd90c-c606-5142-8314-57aeee8116c7/be2beaf1-c510-5228-8726-41fa4200aae3"
+    },
+    {
+      "reference": "SW5",
+      "instance_path": "/169bd83b-625a-5118-8591-c264ada75a54/3222fb4b-da7f-5bf5-b7c4-2f78e2a2e249"
+    },
+    {
+      "reference": "R34",
+      "instance_path": "/169bd83b-625a-5118-8591-c264ada75a54/50bed76f-cc79-518d-8335-615e45e38bcd"
+    },
+    {
+      "reference": "R1",
+      "instance_path": "/a11909bb-3164-5f2d-a674-f04a3a2fe518/5ffcaf97-90da-5331-beef-cc13149b322d"
+    },
+    {
+      "reference": "J2",
+      "instance_path": "/a11909bb-3164-5f2d-a674-f04a3a2fe518/a4a6ba7e-9db5-54cc-9a73-7d3b57f9528a"
+    },
+    {
+      "reference": "R901",
+      "instance_path": "/8cefd90c-c606-5142-8314-57aeee8116c7/2af13ef4-f059-5f72-a9c8-1db62d411888"
+    },
+    {
+      "reference": "U903",
+      "instance_path": "/8cefd90c-c606-5142-8314-57aeee8116c7/7f1d819e-e2a8-561e-a6b2-194d1c347263"
+    },
+    {
+      "reference": "U901",
+      "instance_path": "/8cefd90c-c606-5142-8314-57aeee8116c7/413f7bb9-a7dc-5995-9f4d-2fae9b8c5d05"
+    },
+    {
+      "reference": "SW7",
+      "instance_path": "/169bd83b-625a-5118-8591-c264ada75a54/560e34d7-aff1-59cf-94f3-71edb0863a29"
+    },
+    {
+      "reference": "R15",
+      "instance_path": "/169bd83b-625a-5118-8591-c264ada75a54/bac2ef91-e2a0-5453-b510-48b273f32ac9"
+    },
+    {
+      "reference": "J5",
+      "instance_path": "/169bd83b-625a-5118-8591-c264ada75a54/fe05469a-7e62-5591-a436-cec143aaeafb"
+    },
+    {
+      "reference": "C905",
+      "instance_path": "/8cefd90c-c606-5142-8314-57aeee8116c7/19eb608d-32eb-5ad1-8394-b95af6fa9067"
+    },
+    {
+      "reference": "R5",
+      "instance_path": "/a11909bb-3164-5f2d-a674-f04a3a2fe518/a404a3bf-80b1-5a68-92a3-a4f1c0fda75c"
+    },
+    {
+      "reference": "C19",
+      "instance_path": "/a11909bb-3164-5f2d-a674-f04a3a2fe518/dbb6ab1e-b070-5d1f-aa26-70b2f57dfb26"
+    },
+    {
+      "reference": "Q2",
+      "instance_path": "/c429c50b-ca12-5abb-aee0-390c2971815d/56af3efd-b657-5ecc-a6b8-8a3896ef9d01"
+    },
+    {
+      "reference": "C10",
+      "instance_path": "/c429c50b-ca12-5abb-aee0-390c2971815d/d85865d2-52a6-5e0e-87f3-36df0e37558c"
+    },
+    {
+      "reference": "U902",
+      "instance_path": "/8cefd90c-c606-5142-8314-57aeee8116c7/b88c6d3b-3290-5076-a08b-ca3aad4f6361"
+    },
+    {
+      "reference": "R907",
+      "instance_path": "/8cefd90c-c606-5142-8314-57aeee8116c7/c0bb48c4-34e4-5361-b2c2-a06faaddd0df"
+    },
+    {
+      "reference": "R3",
+      "instance_path": "/a11909bb-3164-5f2d-a674-f04a3a2fe518/785644e9-ee81-55c0-82e1-c80ef6f5dd4c"
+    },
+    {
+      "reference": "R35",
+      "instance_path": "/169bd83b-625a-5118-8591-c264ada75a54/ad350a19-079a-5fee-a76a-8923dcd9c9b9"
+    },
+    {
+      "reference": "R2",
+      "instance_path": "/a11909bb-3164-5f2d-a674-f04a3a2fe518/6dcfbb0e-f2a0-5f4b-8c71-49fa3b239bf1"
+    },
+    {
+      "reference": "C14",
+      "instance_path": "/169bd83b-625a-5118-8591-c264ada75a54/765b7f1c-68fd-56d3-a54c-13308e6287f0"
+    },
+    {
+      "reference": "R13",
+      "instance_path": "/169bd83b-625a-5118-8591-c264ada75a54/3d134ea7-484e-5e4c-ad60-2014b365b747"
+    },
+    {
+      "reference": "L1",
+      "instance_path": "/a11909bb-3164-5f2d-a674-f04a3a2fe518/5bde8baa-73f6-5604-b02c-c2b29bbfd92d"
+    },
+    {
+      "reference": "R25",
+      "instance_path": "/169bd83b-625a-5118-8591-c264ada75a54/8f98aeac-531d-5d73-b4eb-49e8361f9bae"
+    },
+    {
+      "reference": "R26",
+      "instance_path": "/c429c50b-ca12-5abb-aee0-390c2971815d/185bb361-419b-527c-aeb2-8397093717a9"
+    },
+    {
+      "reference": "U1",
+      "instance_path": "/c429c50b-ca12-5abb-aee0-390c2971815d/42f5da05-e444-5f5c-aa41-3dbebedb7aae"
+    },
+    {
+      "reference": "C9",
+      "instance_path": "/c429c50b-ca12-5abb-aee0-390c2971815d/4d89cb40-e888-5a90-8a96-f4ce85d0957e"
+    },
+    {
+      "reference": "C4",
+      "instance_path": "/a11909bb-3164-5f2d-a674-f04a3a2fe518/bda72556-986c-5855-a66e-59ae2f11ceba"
+    },
+    {
+      "reference": "C3",
+      "instance_path": "/a11909bb-3164-5f2d-a674-f04a3a2fe518/c9a243f9-b747-5a39-9fa2-05a9d5f6af08"
+    },
+    {
+      "reference": "C2",
+      "instance_path": "/a11909bb-3164-5f2d-a674-f04a3a2fe518/4b456690-823d-5512-86a7-2fe3f1034349"
+    },
+    {
+      "reference": "R28",
+      "instance_path": "/c429c50b-ca12-5abb-aee0-390c2971815d/c1b56aa5-649e-5a69-924c-e11ca89b7bbd"
+    },
+    {
+      "reference": "R17",
+      "instance_path": "/169bd83b-625a-5118-8591-c264ada75a54/3f4157bc-1fe5-50db-bfc5-cb9b4f83fe5a"
+    },
+    {
+      "reference": "J1",
+      "instance_path": "/a11909bb-3164-5f2d-a674-f04a3a2fe518/acc5095a-edcc-56af-b7bb-13a79f62e9be"
+    },
+    {
+      "reference": "R14",
+      "instance_path": "/169bd83b-625a-5118-8591-c264ada75a54/99213edc-cb33-5b37-8810-1da7198bd531"
+    },
+    {
+      "reference": "R908",
+      "instance_path": "/8cefd90c-c606-5142-8314-57aeee8116c7/5a499c0c-8397-541d-b96f-0346835e8235"
+    },
+    {
+      "reference": "R11",
+      "instance_path": "/c429c50b-ca12-5abb-aee0-390c2971815d/ebf7d24e-7ba6-5afa-af3b-aeaf35333fa0"
+    },
+    {
+      "reference": "C12",
+      "instance_path": "/169bd83b-625a-5118-8591-c264ada75a54/d11b0a5c-0d00-5d40-b35c-aa3c596847b1"
+    },
+    {
+      "reference": "R906",
+      "instance_path": "/8cefd90c-c606-5142-8314-57aeee8116c7/372a8a29-cea5-53f9-bcf4-65a25d8f2b97"
+    },
+    {
+      "reference": "D1",
+      "instance_path": "/169bd83b-625a-5118-8591-c264ada75a54/bcfc75a1-fbd7-5e1a-bbac-f680081f5312"
+    },
+    {
+      "reference": "C7",
+      "instance_path": "/a11909bb-3164-5f2d-a674-f04a3a2fe518/bdcc6480-f3b0-52b1-905d-ebaf990cdeee"
+    },
+    {
+      "reference": "C18",
+      "instance_path": "/c429c50b-ca12-5abb-aee0-390c2971815d/5b7b9bfb-6789-571a-9d5a-6bd0fb62aad7"
+    },
+    {
+      "reference": "U3",
+      "instance_path": "/a11909bb-3164-5f2d-a674-f04a3a2fe518/e1abbcfc-681b-5ecf-a100-c6f56c0ed662"
+    },
+    {
+      "reference": "C11",
+      "instance_path": "/169bd83b-625a-5118-8591-c264ada75a54/9ec3ba5d-4fea-5d6a-b2d7-2f9e56e62ce1"
+    },
+    {
+      "reference": "C5",
+      "instance_path": "/a11909bb-3164-5f2d-a674-f04a3a2fe518/73738235-afdb-5850-8c04-672f1da32193"
+    },
+    {
+      "reference": "R12",
+      "instance_path": "/169bd83b-625a-5118-8591-c264ada75a54/5bff6a51-369c-590c-b1c5-3878ebd7abd2"
+    },
+    {
+      "reference": "R905",
+      "instance_path": "/8cefd90c-c606-5142-8314-57aeee8116c7/8cb643ff-960f-5d9b-9ff5-d5c101107166"
+    },
+    {
+      "reference": "U904",
+      "instance_path": "/8cefd90c-c606-5142-8314-57aeee8116c7/efabb3da-308e-56fa-a7d4-2b6cb5126ce5"
+    },
+    {
+      "reference": "R23",
+      "instance_path": "/169bd83b-625a-5118-8591-c264ada75a54/5e6f31ee-df77-5b0d-a810-c9ad35839e4d"
+    },
+    {
+      "reference": "SW6",
+      "instance_path": "/169bd83b-625a-5118-8591-c264ada75a54/799eb76e-ee4e-5b11-a0c0-a8ec32d15c83"
+    },
+    {
+      "reference": "D901",
+      "instance_path": "/8cefd90c-c606-5142-8314-57aeee8116c7/5242e254-efcb-5ebb-8a26-41ed4fb85fa2"
+    },
+    {
+      "reference": "R31",
+      "instance_path": "/a11909bb-3164-5f2d-a674-f04a3a2fe518/87b28c58-4b9a-5159-8ff9-221961e0f9eb"
+    },
+    {
+      "reference": "C6",
+      "instance_path": "/a11909bb-3164-5f2d-a674-f04a3a2fe518/8e72429a-cd6b-5113-be7a-4e6336501306"
+    },
+    {
+      "reference": "R27",
+      "instance_path": "/c429c50b-ca12-5abb-aee0-390c2971815d/2841c343-5724-5dfd-8503-a9fb44d1ab6c"
+    },
+    {
+      "reference": "C16",
+      "instance_path": "/169bd83b-625a-5118-8591-c264ada75a54/ebfa5c32-a039-5d2d-b37d-51b88ffe0118"
+    },
+    {
+      "reference": "R8",
+      "instance_path": "/c429c50b-ca12-5abb-aee0-390c2971815d/ba4f6eb3-0a24-5f39-bcf3-1a396322fb18"
+    },
+    {
+      "reference": "R19",
+      "instance_path": "/169bd83b-625a-5118-8591-c264ada75a54/96f1e80d-6ccc-59e2-bc29-736164df1b9c"
+    },
+    {
+      "reference": "J902",
+      "instance_path": "/8cefd90c-c606-5142-8314-57aeee8116c7/b9949f6b-1ddc-5175-8277-d78aab52295b"
+    },
+    {
+      "reference": "C8",
+      "instance_path": "/c429c50b-ca12-5abb-aee0-390c2971815d/8f51caf3-e87a-5acb-93ba-24f8be7d0f0f"
+    },
+    {
+      "reference": "J3",
+      "instance_path": "/c429c50b-ca12-5abb-aee0-390c2971815d/7c2b2bca-1671-51f1-b605-ac07507d2e85"
+    },
+    {
+      "reference": "R18",
+      "instance_path": "/169bd83b-625a-5118-8591-c264ada75a54/219caa26-bf09-5531-ae48-8ae6b90abea2"
+    },
+    {
+      "reference": "R21",
+      "instance_path": "/169bd83b-625a-5118-8591-c264ada75a54/52487dc7-ce7b-58d9-a102-597d7c907720"
+    },
+    {
+      "reference": "C1",
+      "instance_path": "/a11909bb-3164-5f2d-a674-f04a3a2fe518/a063c16a-f5d1-526b-b845-a3bb8602918d"
+    },
+    {
+      "reference": "TP903",
+      "instance_path": "/8cefd90c-c606-5142-8314-57aeee8116c7/3d8aab3c-e232-53d3-a908-0ebc813c39cd"
+    },
+    {
+      "reference": "TP901",
+      "instance_path": "/8cefd90c-c606-5142-8314-57aeee8116c7/d3b4ebf8-3af8-5eae-8032-1ea55bbc9bd5"
+    },
+    {
+      "reference": "TP902",
+      "instance_path": "/8cefd90c-c606-5142-8314-57aeee8116c7/ce7676dc-006d-5a2c-bc4b-b0456578a4c5"
+    }
+  ],
+  "source_sha256": {
+    "scripts/build_integrated_kicad_draft.py": "d3397242bd40ab976fce9f0ae054c03403ed03e3588ebf2c20ff21c3aa4c9818",
+    "hardware/alps-rc-study/artifact-manifest.json": "bafe1455a9735eac2b76f8a870877b799bab5e5cf6d85093fab909a579d79d74",
+    "hardware/alps-rc-study/hyottoko-alps-rc.kicad_pcb": "7f078a37be56b0b619ed9825b95c6d38782d4a09913717085cceb34db9203a44",
+    "hardware/alps-rc-study/schematic/hyottoko-alps-rc.net": "96c53786d7f2d0b8f98a9789a6f0f0f0af4b8629fcb4449a16dd0e07e5810e07"
+  },
+  "artifact_sha256": {
+    "hardware/integrated-draft/bom-draft.csv": "529b55057b8ab42939c97fda3061c25da17fae7d7b0a04d9c39bdd0a8907498a",
+    "hardware/integrated-draft/controller.kicad_sch": "9dbecc25d201d407d710c3c2d7658045fb2ba8b80f29320c1d153af9f9436e20",
+    "hardware/integrated-draft/fp-lib-table": "58acee498e4cb98f2056f8d029b0aa52b292d244ed80ae15586c3694ec6b09c8",
+    "hardware/integrated-draft/hyottoko-player-draft.kicad_dru": "236547204501b37312751c37a9229d0f589e557e6ff89e3efc8b983c48f341d1",
+    "hardware/integrated-draft/hyottoko-player-draft.kicad_pcb": "433589e4fb49bb20c196c55e839585ec21b674ece40428e5df4f60b65b9af808",
+    "hardware/integrated-draft/hyottoko-player-draft.kicad_prl": "5686f121eeb961e08fb952ec63c661088e0d88f0772347b6d83c1bc7da72d92b",
+    "hardware/integrated-draft/hyottoko-player-draft.kicad_pro": "c15f2442f3ecfe246b193196c113890ed24e4cfa92206b23ec633490adc90796",
+    "hardware/integrated-draft/hyottoko-player-draft.kicad_sch": "52a6825fd6ac9d8475d5fe8df503d53f18dfc98a7818abd00400ff7ce7968e3c",
+    "hardware/integrated-draft/hyottoko-player-draft.net": "cd7bf147d2b9be73de6de471df313a7b2dd3d5695a6a3ca2386dffb7e72bbe9c",
+    "hardware/integrated-draft/libraries/3dmodels/ESP32-MINI-1.STEP": "4bbb9aab91f8c06a6dcbbf8539a522bf38f8e86021a981ceac4ab3e89ad02b3d",
+    "hardware/integrated-draft/libraries/Espressif.kicad_sym": "224194c469771545868db9e52a5ba21fbe82e1d9c8b3e00b73008b5d1ffea358",
+    "hardware/integrated-draft/libraries/Hyottoko.kicad_sym": "14a0405aa783d077e0df6f44228dbfd6ab8ffb713a6b41be1c32183dc64280cb",
+    "hardware/integrated-draft/libraries/Hyottoko.pretty/ESP32-MINI-1.kicad_mod": "e7587183e423b7e29cca5270fb78ec0d5c8a05893cde696d2783937fcb3ddfd6",
+    "hardware/integrated-draft/libraries/Hyottoko.pretty/LED_Kingbright_KP1608SURC.kicad_mod": "03ae795ea350b9bfa42342267a292af6f3c377f3e13347c8b2a886ebfa625e2e",
+    "hardware/integrated-draft/libraries/Hyottoko.pretty/L_Coilcraft_LPS3015.kicad_mod": "1316163d71f3b85cb413ac925b276ba0240142aa5eef02f1a57e47acb1a7ea5d",
+    "hardware/integrated-draft/libraries/Hyottoko.pretty/SW_CK_PCM12SMTR_DRAFT.kicad_mod": "71fffc1e20f6855b6d1eaa3d4ba604b528965a6b0d48351e3f700d053c0d458f",
+    "hardware/integrated-draft/libraries/Hyottoko.pretty/SW_CK_PTS841_GKP_DRAFT.kicad_mod": "88cdb5b09f59733a27e938adcd86fef53808da96a2d841bdeb80df54ad121ef7",
+    "hardware/integrated-draft/libraries/Hyottoko.pretty/TI_DBV0005A.kicad_mod": "ae164deca18d5d3eacd0a40a0e4681746746df3d7497262c009aa961479f01fa",
+    "hardware/integrated-draft/libraries/Hyottoko.pretty/TI_DBV0006A.kicad_mod": "bd05df691b6fea8806a879b166f430166a53b84552e2f252ccfbd0fff2a14056",
+    "hardware/integrated-draft/libraries/Hyottoko.pretty/TI_DBZ0003A.kicad_mod": "0a3ad2d95c755d395fbfe0fc3e55e09c9cf1d46a35725483702cdccae847146c",
+    "hardware/integrated-draft/libraries/Hyottoko.pretty/TI_DDC0006A.kicad_mod": "66e8405be1e0a769ec7ad78761cdb74c760e26defb85fa4b4bc517e464b5b3c3",
+    "hardware/integrated-draft/libraries/Hyottoko.pretty/UART_Pogo_1x06_P2mm.kicad_mod": "e17ffce2ea341d88031a02ffa26e686bc45f2792699bed6cefb0937c9d81f863",
+    "hardware/integrated-draft/libraries/Hyottoko.pretty/USB_C_GCT_USB4500_16P_MidMount_DRAFT.kicad_mod": "14f33c23c57ff047f26e1eb167d2bdccc013943a8fb9c9e131e383b1c2e869db",
+    "hardware/integrated-draft/libraries/Hyottoko.pretty/WirePads_1x02_P2mm_DRAFT.kicad_mod": "ee8247cde6ca03963e224a2d7d2ccdb7bd972557edaf78ac3cb2e290d6502f7d",
+    "hardware/integrated-draft/libraries/HyottokoAlps.pretty/SW_ALPS_SKRPACE010_CANDIDATE.kicad_mod": "3e70f20eda39b161b8e68010cef179e69c381694b533f75cc030ac9b2d464dfc",
+    "hardware/integrated-draft/libraries/LICENSE-Espressif.md": "6eb43c2548ac6714db47ccbd62354bd194e918f606b071a5e9893680b941d75a",
+    "hardware/integrated-draft/power.kicad_sch": "e4f91f8f7cba08f45738346eac4d1bb53af9657add4724b3f7abb30f4a231955",
+    "hardware/integrated-draft/storage_controls.kicad_sch": "96a8576d52d5650dae1a81e5c9eda46a3784cac040252dbfb8758cef79f73519",
+    "hardware/integrated-draft/sym-lib-table": "57662d71c43f15410ee87951a62b27755a369de808703d27c925108baec8c76a",
+    "hardware/integrated-draft/temperature_guard.kicad_sch": "91cefab0b81a299b664f2a530f08767442405d03f4cbe9a20e2e058c22103af4"
+  }
+}

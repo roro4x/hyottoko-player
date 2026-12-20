@@ -1,0 +1,110 @@
+{
+  "status": "PASS",
+  "design_ready": false,
+  "hardware_tested": false,
+  "scenarios": [
+    {
+      "name": "charger_battery_local",
+      "references": [
+        "C2",
+        "C20"
+      ],
+      "rail": "VBAT_PROTECTED",
+      "voltage_scenario_v": 4.25,
+      "nominal_uf": 20,
+      "dc_bias_retention_allowance": 0.5,
+      "model_uf": 5.508,
+      "guaranteed_effective_capacitance": false
+    },
+    {
+      "name": "converter_input_local",
+      "references": [
+        "C4",
+        "C19"
+      ],
+      "rail": "VSYS",
+      "voltage_scenario_v": 4.5,
+      "nominal_uf": 20,
+      "dc_bias_retention_allowance": 0.5,
+      "model_uf": 5.508,
+      "guaranteed_effective_capacitance": false
+    },
+    {
+      "name": "charger_output_local",
+      "references": [
+        "C3"
+      ],
+      "rail": "VSYS",
+      "voltage_scenario_v": 4.5,
+      "nominal_uf": 10,
+      "dc_bias_retention_allowance": 0.5,
+      "model_uf": 2.754,
+      "guaranteed_effective_capacitance": false
+    },
+    {
+      "name": "converter_output_local",
+      "references": [
+        "C6",
+        "C7"
+      ],
+      "rail": "+3V3",
+      "voltage_scenario_v": 3.465,
+      "nominal_uf": 20,
+      "dc_bias_retention_allowance": 0.6,
+      "model_uf": 6.6096,
+      "guaranteed_effective_capacitance": false
+    }
+  ],
+  "usb_input": {
+    "reference": "C1",
+    "mpn": "GRM21BR71E475KA73L",
+    "nominal_uf": 4.7,
+    "voltage_scenario_v": 5.5,
+    "dc_bias_retention_allowance": 0.6,
+    "ac_retention_allowance": 0.6,
+    "model_uf": 1.1649420000000001,
+    "guaranteed_effective_capacitance": false,
+    "local_max_body_height_mm": 1.4
+  },
+  "allowances": {
+    "initial_retention": 0.9,
+    "temperature_retention": 0.85,
+    "small_signal_ac_retention_allowance": 0.8,
+    "aging_retention_allowance": 0.9
+  },
+  "charger_output_nominal_common_rail_uf": 30,
+  "charger_output_note": "C3+C4+C19 share VSYS. TPS input pair must be local to U3; C3 local to U2. Interconnect impedance not modelled.",
+  "converter_output_note": "20uF local nominal versus TI recommended nominal 10uF. Remote C8/C11 not counted as local converter output capacitors. No guaranteed effective stability minimum inferred.",
+  "local_z_budget_mm": {
+    "pcb_top": 1.53,
+    "solder_allowance": 0.1,
+    "body_max": 1.35,
+    "top": 2.98,
+    "roof": 4.5,
+    "nominal_gap": 1.52
+  },
+  "limits": [
+    "Typical DC/AC curves are not guaranteed limits; joint temperature/bias/aging behaviour unqualified",
+    "Aging multiplier is a design allowance, not a datasheet lifetime guarantee",
+    "No ESR/ESL, loop stability, trace impedance, inrush or load transient simulation/measurement",
+    "The X5R operating limit is 85C; actual PCB temperature remains unmeasured",
+    "Local Z only; complete XY placement, stencil/land review, assembly and enclosure still open"
+  ],
+  "sources": {
+    "selected_curve_pdf": "docs/datasheets/murata-grm21br61a106ke19.pdf",
+    "selected_curve_pages": [
+      2,
+      3
+    ],
+    "bq24074_capacitor_pin_guidance_page": 8,
+    "bq24074_out_regulation_page": 12,
+    "tps63031_capacitor_guidance_page": 12
+  },
+  "source_sha256": {
+    "scripts/power_capacitance_budget.py": "97991a9f2a975be9bac87d1b53278f9a016854b2c969b5d2e9a8cf68834b4d8e",
+    "hardware/rev-c/reports/hyottoko-bt-rev-c.net": "18940ae68ee3da1d081dafd990441aa8aa6c616d27faac0807d68cfbfa202769",
+    "docs/datasheets/murata-grm21br61a106ke19.pdf": "68b0c14fc7f366501a9ea328df9aa6b23fdff5c8cbb8b525fe07663bd6f82c6b",
+    "docs/datasheets/bq24074.pdf": "4fe4e4f9855501f83b400c6932e3098439e51c50539e40dc45b44a8d509e8db1",
+    "docs/datasheets/tps63031.pdf": "7332b6b39605281419571ff4564e6bda5217dbaa2458b77b130bb81956d20a54"
+  }
+}

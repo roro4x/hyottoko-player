@@ -1,0 +1,24 @@
+{
+  "status": "REVIEW_REQUIRED",
+  "solver_completed": true,
+  "design_ready": false,
+  "hardware_tested": false,
+  "data_points": 1061705,
+  "last_time_s": 0.0008,
+  "method": "Gear, maxord=2",
+  "output_range_0p6_0p8_ms_v": [
+    3.291445340857,
+    3.366359126022
+  ],
+  "inductor_current_all_a": [
+    -0.7705604220854,
+    1.084111996255
+  ],
+  "interpretation": "Substantial negative current persists with Gear; changing integration method alone did not remove it. Cause unresolved; no efficiency or hardware failure conclusion.",
+  "source_sha256": {
+    "simulation/decks/tps63031-gear-diagnostic.cir": "ef6b39d36bc4e632ce063a9069866a06e282f1523fb20a34866a31170376a9b9",
+    "simulation/reports/tps63031-gear-diagnostic.dat": "0122f1991e87f535d3966f0f72e7e14c9a0fc2f55d2039217e5e84020dfc8a46",
+    "simulation/reports/tps63031-gear-diagnostic.execution.json": "f37c78da1dae93aae32320acd9a3a12e4addc38a9ccccef4aa6e46e7dc043c19",
+    "simulation/vendor/tps63031/original/SLVMBA5/TPS63031_TRANS.LIB": "549047c4c8a11f3f20d1dff78e21166d62e27fc29d864bd883376f444e3aba9f"
+  }
+}

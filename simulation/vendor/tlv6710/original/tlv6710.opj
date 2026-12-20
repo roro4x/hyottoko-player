@@ -1,0 +1,70 @@
+(ExpressProject "TLV6710"
+  (ProjectVersion "19981106")
+  (SoftwareVersion "17.4-2019 S018 (3945310)  [5/16/2021]-[08/20/21]")
+  (ProjectType "Analog or A/D Mixed Mode")
+  (Folder "Design Resources"
+    (Folder "Library"
+      (File ".\library\tlv6710.olb"
+        (Type "Schematic Library")))
+    (Allegro Netlist Directory "allegro")
+    (DOCKED "TRUE")
+    (DOCKING_POSITION "61215")
+    (NoModify)
+    (File ".\tlv6710.dsn"
+      (Type "Schematic Design"))
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x")
+    (PSPICE_Regenerate_Netlist_Flag "FALSE"))
+  (Folder "Layout")
+  (Folder "Outputs"
+    (File ".\tlv6710-pspicefiles\tlv6710\tlv6710.net"
+      (Type "Report")))
+  (Folder "PSpice Resources"
+    (Folder "Simulation Profiles"
+      (ActiveProfile ".\tlv6710-pspicefiles\tlv6710\tlv6710_sim.sim")
+      (File.PSpice.{09528990-3187-11D2-BC7B-00A0C90CBF91}
+         ".\tlv6710-pspicefiles\tlv6710\tlv6710_sim.sim"
+        (DisplayName "TLV6710-TLV6710_SIM")
+        (Type "PSpice Profile")))
+    (Folder "Model Libraries"
+      (Sort User)
+      (File ".\tlv6710.lib"
+        (Type "PSpiceLibrary")
+        (DisplayName ".\tlv6710.lib")))
+    (Folder "Stimulus Files"
+      (Sort User))
+    (Folder "Include Files"
+      (Sort User)))
+  (DefaultLibraryBrowseDirectory "library\PSpice")
+  (Folder "Logs")
+  (MPSSessionName "a0491820")
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources" ".\tlv6710.dsn")
+      (Path "Design Resources" ".\tlv6710.dsn" "TLV6710")
+      (Path "Design Resources" "Library")
+      (Path "Outputs")
+      (Select "Design Resources" ".\tlv6710.dsn"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 0 200 0 721"))
+      (Tab 0))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 5 1274 24 739")
+        (Scroll "-133 10")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path "C:\MODELING\TLV6710\PSPICE\TLV6710.DSN")
+      (Schematic "TLV6710")
+      (Page "PAGE1")))
+  (PartMRUSelector
+    (TLV6710
+      (FullPartName "TLV6710.Normal")
+      (LibraryName "C:\MODELING\TLV6710\PSPICE\TLV6710.OLB")
+      (DeviceIndex "0")))
+  (LastUsedLibraryBrowseDirectory "C:\Modeling\TLV6710\PSPICE"))

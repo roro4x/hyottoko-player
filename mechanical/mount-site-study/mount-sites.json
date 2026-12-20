@@ -1,0 +1,871 @@
+{
+  "status": "NATIVE_READ_ONLY_MOUNT_SITE_SCREEN",
+  "design_ready": false,
+  "main_pcb_modified": false,
+  "selected_mounting_solution": null,
+  "assumptions": {
+    "hole_diameter_mm": 1.5,
+    "hole_edge_copper_gap_mm": 0.25,
+    "post_diameter_mm": 3.0,
+    "post_to_body_gap_mm": 0.2,
+    "grid_pitch_mm": 0.5,
+    "all_pad_copper_layers_included": true,
+    "all_tracks_and_vias_included": true,
+    "zones_separately_reported": true
+  },
+  "native_counts": {
+    "footprints": 91,
+    "tracks_and_vias": 1174,
+    "pad_layer_and_route_shapes": 1566,
+    "filled_zone_layers": 2
+  },
+  "body_and_reserve_free_grid_sites": 32,
+  "sites_passing_routed_copper_screen": 0,
+  "body_free_grid_sites": [
+    {
+      "xy_mm": [
+        30.5,
+        32.0
+      ],
+      "nearest_copper_distance_mm": 0.4
+    },
+    {
+      "xy_mm": [
+        30.0,
+        32.0
+      ],
+      "nearest_copper_distance_mm": 0.4
+    },
+    {
+      "xy_mm": [
+        29.5,
+        32.0
+      ],
+      "nearest_copper_distance_mm": 0.4
+    },
+    {
+      "xy_mm": [
+        29.0,
+        32.0
+      ],
+      "nearest_copper_distance_mm": 0.4
+    },
+    {
+      "xy_mm": [
+        28.5,
+        32.0
+      ],
+      "nearest_copper_distance_mm": 0.4
+    },
+    {
+      "xy_mm": [
+        20.0,
+        24.0
+      ],
+      "nearest_copper_distance_mm": 0.324263
+    },
+    {
+      "xy_mm": [
+        31.0,
+        32.0
+      ],
+      "nearest_copper_distance_mm": 0.2
+    },
+    {
+      "xy_mm": [
+        30.0,
+        37.5
+      ],
+      "nearest_copper_distance_mm": 0.2
+    },
+    {
+      "xy_mm": [
+        29.5,
+        37.5
+      ],
+      "nearest_copper_distance_mm": 0.2
+    },
+    {
+      "xy_mm": [
+        30.5,
+        32.5
+      ],
+      "nearest_copper_distance_mm": 0.15
+    },
+    {
+      "xy_mm": [
+        30.0,
+        32.5
+      ],
+      "nearest_copper_distance_mm": 0.15
+    },
+    {
+      "xy_mm": [
+        29.5,
+        32.5
+      ],
+      "nearest_copper_distance_mm": 0.15
+    },
+    {
+      "xy_mm": [
+        29.0,
+        32.5
+      ],
+      "nearest_copper_distance_mm": 0.15
+    },
+    {
+      "xy_mm": [
+        28.5,
+        32.5
+      ],
+      "nearest_copper_distance_mm": 0.15
+    },
+    {
+      "xy_mm": [
+        20.5,
+        24.0
+      ],
+      "nearest_copper_distance_mm": 0.110328
+    },
+    {
+      "xy_mm": [
+        31.5,
+        32.0
+      ],
+      "nearest_copper_distance_mm": 0.1
+    },
+    {
+      "xy_mm": [
+        32.0,
+        24.0
+      ],
+      "nearest_copper_distance_mm": 0.0
+    },
+    {
+      "xy_mm": [
+        31.5,
+        31.5
+      ],
+      "nearest_copper_distance_mm": 0.0
+    },
+    {
+      "xy_mm": [
+        31.5,
+        24.0
+      ],
+      "nearest_copper_distance_mm": 0.0
+    },
+    {
+      "xy_mm": [
+        31.0,
+        31.5
+      ],
+      "nearest_copper_distance_mm": 0.0
+    },
+    {
+      "xy_mm": [
+        31.0,
+        24.0
+      ],
+      "nearest_copper_distance_mm": 0.0
+    },
+    {
+      "xy_mm": [
+        30.5,
+        31.5
+      ],
+      "nearest_copper_distance_mm": 0.0
+    },
+    {
+      "xy_mm": [
+        30.5,
+        24.0
+      ],
+      "nearest_copper_distance_mm": 0.0
+    },
+    {
+      "xy_mm": [
+        30.0,
+        31.5
+      ],
+      "nearest_copper_distance_mm": 0.0
+    },
+    {
+      "xy_mm": [
+        30.0,
+        24.0
+      ],
+      "nearest_copper_distance_mm": 0.0
+    },
+    {
+      "xy_mm": [
+        29.5,
+        31.5
+      ],
+      "nearest_copper_distance_mm": 0.0
+    },
+    {
+      "xy_mm": [
+        29.0,
+        31.5
+      ],
+      "nearest_copper_distance_mm": 0.0
+    },
+    {
+      "xy_mm": [
+        28.5,
+        31.5
+      ],
+      "nearest_copper_distance_mm": 0.0
+    },
+    {
+      "xy_mm": [
+        22.0,
+        24.0
+      ],
+      "nearest_copper_distance_mm": 0.0
+    },
+    {
+      "xy_mm": [
+        21.5,
+        24.0
+      ],
+      "nearest_copper_distance_mm": 0.0
+    },
+    {
+      "xy_mm": [
+        21.0,
+        24.0
+      ],
+      "nearest_copper_distance_mm": 0.0
+    },
+    {
+      "xy_mm": [
+        19.5,
+        24.0
+      ],
+      "nearest_copper_distance_mm": 0.0
+    }
+  ],
+  "distinct_best_sites": [
+    {
+      "center_kicad_xy_mm": [
+        30.5,
+        32.0
+      ],
+      "nearest_copper_edge_distance_mm": 0.4,
+      "remaining_hole_edge_copper_gap_mm": -0.35,
+      "copper_gap_screen_pass": false,
+      "body_gap_screen_pass": true,
+      "nearest_body_or_reserved_region": {
+        "name": "C901",
+        "boss_edge_gap_mm": 0.7449999999999974
+      },
+      "nearest_copper": [
+        {
+          "kind": "track",
+          "net": "REG_EN",
+          "layer": "B.Cu",
+          "uuid": "5941cbb2-3cf0-4daa-a817-ced79b61cacb",
+          "center_to_edge_mm": 0.4
+        },
+        {
+          "kind": "track",
+          "net": "+3V3",
+          "layer": "In2.Cu",
+          "uuid": "413ed3f9-85c4-4eb7-bb74-7c3a722f6ea1",
+          "center_to_edge_mm": 0.65
+        },
+        {
+          "kind": "track",
+          "net": "VBAT_SENSE_SW",
+          "layer": "F.Cu",
+          "uuid": "b0631f5d-70bf-4cc2-a3c9-d6143cae1349",
+          "center_to_edge_mm": 0.7
+        },
+        {
+          "kind": "track",
+          "net": "BAT_SENSE_EN",
+          "layer": "B.Cu",
+          "uuid": "d69c4341-13a1-417d-b724-a6e5fddbbf72",
+          "center_to_edge_mm": 0.9
+        },
+        {
+          "kind": "via",
+          "net": "VBAT_SENSE_SW",
+          "layer": "F.Cu",
+          "uuid": "5567e3d7-57df-4e0d-9a9b-b4b24e8bc589",
+          "center_to_edge_mm": 1.14222
+        },
+        {
+          "kind": "track",
+          "net": "REG_EN",
+          "layer": "B.Cu",
+          "uuid": "6a419972-383a-406a-a49e-b7f87dadbab6",
+          "center_to_edge_mm": 1.339618
+        }
+      ],
+      "copper_items_in_proposed_drill_and_clearance": 4,
+      "filled_zones_in_proposed_drill_and_clearance": [
+        {
+          "net": "GND",
+          "layer": "In1.Cu"
+        }
+      ]
+    },
+    {
+      "center_kicad_xy_mm": [
+        20.0,
+        24.0
+      ],
+      "nearest_copper_edge_distance_mm": 0.324263,
+      "remaining_hole_edge_copper_gap_mm": -0.425737,
+      "copper_gap_screen_pass": false,
+      "body_gap_screen_pass": true,
+      "nearest_body_or_reserved_region": {
+        "name": "C19",
+        "boss_edge_gap_mm": 0.4750000000000014
+      },
+      "nearest_copper": [
+        {
+          "kind": "track",
+          "net": "UART_TX",
+          "layer": "B.Cu",
+          "uuid": "60cdf750-247a-47bb-94c7-53b279d07cf7",
+          "center_to_edge_mm": 0.324263
+        },
+        {
+          "kind": "track",
+          "net": "UART_TX",
+          "layer": "B.Cu",
+          "uuid": "abeeec4a-bf2c-41c5-8831-f862ed4394d4",
+          "center_to_edge_mm": 0.409902
+        },
+        {
+          "kind": "track",
+          "net": "VSYS",
+          "layer": "In2.Cu",
+          "uuid": "f45a41d0-86de-46dc-969d-67c06f45ee8b",
+          "center_to_edge_mm": 0.454594
+        },
+        {
+          "kind": "track",
+          "net": "LED_STATUS",
+          "layer": "In2.Cu",
+          "uuid": "48e80e76-54b1-4926-a4b4-b055a7c141ce",
+          "center_to_edge_mm": 0.465685
+        },
+        {
+          "kind": "via",
+          "net": "LED_STATUS",
+          "layer": "F.Cu",
+          "uuid": "45d7f636-791c-4cfe-ab32-89fbb06c3658",
+          "center_to_edge_mm": 0.481024
+        },
+        {
+          "kind": "track",
+          "net": "VSYS",
+          "layer": "In2.Cu",
+          "uuid": "db9ea82e-8228-4303-a92d-5e800d57a937",
+          "center_to_edge_mm": 0.486154
+        }
+      ],
+      "copper_items_in_proposed_drill_and_clearance": 13,
+      "filled_zones_in_proposed_drill_and_clearance": [
+        {
+          "net": "GND",
+          "layer": "In1.Cu"
+        }
+      ]
+    },
+    {
+      "center_kicad_xy_mm": [
+        30.0,
+        37.5
+      ],
+      "nearest_copper_edge_distance_mm": 0.2,
+      "remaining_hole_edge_copper_gap_mm": -0.55,
+      "copper_gap_screen_pass": false,
+      "body_gap_screen_pass": true,
+      "nearest_body_or_reserved_region": {
+        "name": "C901",
+        "boss_edge_gap_mm": 0.24499999999999744
+      },
+      "nearest_copper": [
+        {
+          "kind": "track",
+          "net": "VBAT_PROTECTED",
+          "layer": "B.Cu",
+          "uuid": "64545c9a-75f8-4224-82b7-2b819365216f",
+          "center_to_edge_mm": 0.2
+        },
+        {
+          "kind": "track",
+          "net": "VBAT_PROTECTED",
+          "layer": "B.Cu",
+          "uuid": "0b30d066-1779-44b2-b1ee-904cfcdf8000",
+          "center_to_edge_mm": 0.200001
+        },
+        {
+          "kind": "via",
+          "net": "VBAT_PROTECTED",
+          "layer": "F.Cu",
+          "uuid": "16af5e46-6a7e-4503-ab91-082885852651",
+          "center_to_edge_mm": 0.700001
+        },
+        {
+          "kind": "track",
+          "net": "VBAT_PROTECTED",
+          "layer": "In2.Cu",
+          "uuid": "ee4d2bed-7019-4edd-ac58-102437c28ef4",
+          "center_to_edge_mm": 0.841741
+        },
+        {
+          "kind": "via",
+          "net": "VBAT_PROTECTED",
+          "layer": "F.Cu",
+          "uuid": "4b749d9d-bd12-4aac-befb-4a809dc0f926",
+          "center_to_edge_mm": 1.186607
+        },
+        {
+          "kind": "via",
+          "net": "TEMP_REF",
+          "layer": "F.Cu",
+          "uuid": "c748164c-be6a-476d-a0d7-7e780188968a",
+          "center_to_edge_mm": 1.325
+        }
+      ],
+      "copper_items_in_proposed_drill_and_clearance": 4,
+      "filled_zones_in_proposed_drill_and_clearance": [
+        {
+          "net": "GND",
+          "layer": "In1.Cu"
+        }
+      ]
+    },
+    {
+      "center_kicad_xy_mm": [
+        32.0,
+        24.0
+      ],
+      "nearest_copper_edge_distance_mm": 0.0,
+      "remaining_hole_edge_copper_gap_mm": -0.75,
+      "copper_gap_screen_pass": false,
+      "body_gap_screen_pass": true,
+      "nearest_body_or_reserved_region": {
+        "name": "R907",
+        "boss_edge_gap_mm": 0.21524050791718619
+      },
+      "nearest_copper": [
+        {
+          "kind": "track",
+          "net": "VSYS",
+          "layer": "In2.Cu",
+          "uuid": "db9ea82e-8228-4303-a92d-5e800d57a937",
+          "center_to_edge_mm": 0.0
+        },
+        {
+          "kind": "track",
+          "net": "BAT_SENSE_EN",
+          "layer": "B.Cu",
+          "uuid": "0c0e983e-4afd-4720-bd2c-71d8c8b811e0",
+          "center_to_edge_mm": 0.7
+        },
+        {
+          "kind": "track",
+          "net": "BAT_SENSE_EN",
+          "layer": "B.Cu",
+          "uuid": "df72f57e-a71f-46da-9fd5-48bdb301dbfb",
+          "center_to_edge_mm": 0.706226
+        },
+        {
+          "kind": "via",
+          "net": "BAT_SENSE_EN",
+          "layer": "F.Cu",
+          "uuid": "008e84b5-e408-4daa-875d-85fc9daa0cc0",
+          "center_to_edge_mm": 1.131782
+        },
+        {
+          "kind": "track",
+          "net": "VSYS",
+          "layer": "In2.Cu",
+          "uuid": "70e152c1-0e58-4dd8-a0d1-1bf2982f5ae7",
+          "center_to_edge_mm": 1.272004
+        },
+        {
+          "kind": "track",
+          "net": "+3V3",
+          "layer": "B.Cu",
+          "uuid": "79cbf659-69a2-4d07-aa48-beb8ffd7c3ac",
+          "center_to_edge_mm": 1.275
+        }
+      ],
+      "copper_items_in_proposed_drill_and_clearance": 3,
+      "filled_zones_in_proposed_drill_and_clearance": [
+        {
+          "net": "GND",
+          "layer": "In1.Cu"
+        }
+      ]
+    }
+  ],
+  "previously_considered_sites": [
+    {
+      "center_kicad_xy_mm": [
+        20.5,
+        23.5
+      ],
+      "nearest_copper_edge_distance_mm": 0.209902,
+      "remaining_hole_edge_copper_gap_mm": -0.540098,
+      "copper_gap_screen_pass": false,
+      "body_gap_screen_pass": false,
+      "nearest_body_or_reserved_region": {
+        "name": "expanded_RF_reserve",
+        "boss_edge_gap_mm": 0.1999999999999993
+      },
+      "nearest_copper": [
+        {
+          "kind": "via",
+          "net": "UART_TX",
+          "layer": "F.Cu",
+          "uuid": "e2bcb566-c844-4cd9-866b-29ff715c0d11",
+          "center_to_edge_mm": 0.209902
+        },
+        {
+          "kind": "track",
+          "net": "UART_TX",
+          "layer": "B.Cu",
+          "uuid": "60cdf750-247a-47bb-94c7-53b279d07cf7",
+          "center_to_edge_mm": 0.324263
+        },
+        {
+          "kind": "track",
+          "net": "UART_TX",
+          "layer": "In2.Cu",
+          "uuid": "59bd7cc2-27c5-4327-a11e-6b7de32c0f6e",
+          "center_to_edge_mm": 0.409902
+        },
+        {
+          "kind": "track",
+          "net": "SD_CS",
+          "layer": "F.Cu",
+          "uuid": "02231011-63e0-4dc4-86bf-6160c2bab671",
+          "center_to_edge_mm": 0.536395
+        },
+        {
+          "kind": "track",
+          "net": "VSYS",
+          "layer": "In2.Cu",
+          "uuid": "db9ea82e-8228-4303-a92d-5e800d57a937",
+          "center_to_edge_mm": 0.55948
+        },
+        {
+          "kind": "track",
+          "net": "VSYS",
+          "layer": "In2.Cu",
+          "uuid": "f45a41d0-86de-46dc-969d-67c06f45ee8b",
+          "center_to_edge_mm": 0.55948
+        }
+      ],
+      "copper_items_in_proposed_drill_and_clearance": 12,
+      "filled_zones_in_proposed_drill_and_clearance": [
+        {
+          "net": "GND",
+          "layer": "In1.Cu"
+        }
+      ]
+    },
+    {
+      "center_kicad_xy_mm": [
+        31.0,
+        23.5
+      ],
+      "nearest_copper_edge_distance_mm": 0.016228,
+      "remaining_hole_edge_copper_gap_mm": -0.733772,
+      "copper_gap_screen_pass": false,
+      "body_gap_screen_pass": false,
+      "nearest_body_or_reserved_region": {
+        "name": "expanded_RF_reserve",
+        "boss_edge_gap_mm": 0.1999999999999993
+      },
+      "nearest_copper": [
+        {
+          "kind": "via",
+          "net": "BAT_SENSE_EN",
+          "layer": "F.Cu",
+          "uuid": "008e84b5-e408-4daa-875d-85fc9daa0cc0",
+          "center_to_edge_mm": 0.016228
+        },
+        {
+          "kind": "track",
+          "net": "BAT_SENSE_EN",
+          "layer": "B.Cu",
+          "uuid": "df72f57e-a71f-46da-9fd5-48bdb301dbfb",
+          "center_to_edge_mm": 0.04142
+        },
+        {
+          "kind": "track",
+          "net": "BAT_SENSE_EN",
+          "layer": "In2.Cu",
+          "uuid": "44f006f4-4a70-44e1-b1db-72f31580920b",
+          "center_to_edge_mm": 0.216228
+        },
+        {
+          "kind": "track",
+          "net": "BAT_SENSE_EN",
+          "layer": "B.Cu",
+          "uuid": "0c0e983e-4afd-4720-bd2c-71d8c8b811e0",
+          "center_to_edge_mm": 0.347214
+        },
+        {
+          "kind": "track",
+          "net": "VSYS",
+          "layer": "In2.Cu",
+          "uuid": "db9ea82e-8228-4303-a92d-5e800d57a937",
+          "center_to_edge_mm": 0.5
+        },
+        {
+          "kind": "track",
+          "net": "+3V3",
+          "layer": "B.Cu",
+          "uuid": "8e2a642b-d8f5-4ef1-813a-48ef886539e5",
+          "center_to_edge_mm": 0.775
+        }
+      ],
+      "copper_items_in_proposed_drill_and_clearance": 6,
+      "filled_zones_in_proposed_drill_and_clearance": [
+        {
+          "net": "GND",
+          "layer": "In1.Cu"
+        }
+      ]
+    },
+    {
+      "center_kicad_xy_mm": [
+        30.0,
+        32.0
+      ],
+      "nearest_copper_edge_distance_mm": 0.4,
+      "remaining_hole_edge_copper_gap_mm": -0.35,
+      "copper_gap_screen_pass": false,
+      "body_gap_screen_pass": true,
+      "nearest_body_or_reserved_region": {
+        "name": "C901",
+        "boss_edge_gap_mm": 0.7449999999999974
+      },
+      "nearest_copper": [
+        {
+          "kind": "track",
+          "net": "REG_EN",
+          "layer": "B.Cu",
+          "uuid": "5941cbb2-3cf0-4daa-a817-ced79b61cacb",
+          "center_to_edge_mm": 0.4
+        },
+        {
+          "kind": "track",
+          "net": "+3V3",
+          "layer": "In2.Cu",
+          "uuid": "413ed3f9-85c4-4eb7-bb74-7c3a722f6ea1",
+          "center_to_edge_mm": 0.65
+        },
+        {
+          "kind": "track",
+          "net": "BAT_SENSE_EN",
+          "layer": "B.Cu",
+          "uuid": "d69c4341-13a1-417d-b724-a6e5fddbbf72",
+          "center_to_edge_mm": 0.9
+        },
+        {
+          "kind": "track",
+          "net": "VBAT_SENSE_SW",
+          "layer": "F.Cu",
+          "uuid": "b0631f5d-70bf-4cc2-a3c9-d6143cae1349",
+          "center_to_edge_mm": 1.2
+        },
+        {
+          "kind": "via",
+          "net": "VBAT_SENSE_SW",
+          "layer": "F.Cu",
+          "uuid": "5567e3d7-57df-4e0d-9a9b-b4b24e8bc589",
+          "center_to_edge_mm": 1.46918
+        },
+        {
+          "kind": "track",
+          "net": "+3V3",
+          "layer": "In2.Cu",
+          "uuid": "87554c51-b9e5-4590-959e-b44450a68c02",
+          "center_to_edge_mm": 1.6
+        }
+      ],
+      "copper_items_in_proposed_drill_and_clearance": 3,
+      "filled_zones_in_proposed_drill_and_clearance": [
+        {
+          "net": "GND",
+          "layer": "In1.Cu"
+        }
+      ]
+    },
+    {
+      "center_kicad_xy_mm": [
+        2.8,
+        25.8
+      ],
+      "nearest_copper_edge_distance_mm": 0.1,
+      "remaining_hole_edge_copper_gap_mm": -0.65,
+      "copper_gap_screen_pass": false,
+      "body_gap_screen_pass": false,
+      "nearest_body_or_reserved_region": {
+        "name": "R11",
+        "boss_edge_gap_mm": -0.054999999999999716
+      },
+      "nearest_copper": [
+        {
+          "kind": "track",
+          "net": "KEY_VOL_DOWN_N",
+          "layer": "B.Cu",
+          "uuid": "59d5df02-807d-48ab-bf0a-a764e80ac4ee",
+          "center_to_edge_mm": 0.1
+        },
+        {
+          "kind": "track",
+          "net": "ESP_EN",
+          "layer": "In2.Cu",
+          "uuid": "d204be71-3219-4dd2-9fa6-d9dc6391af40",
+          "center_to_edge_mm": 0.2
+        },
+        {
+          "kind": "track",
+          "net": "USB_PGOOD_N",
+          "layer": "In2.Cu",
+          "uuid": "7dd25763-775c-4513-9d40-6580e85cc66c",
+          "center_to_edge_mm": 0.306935
+        },
+        {
+          "kind": "via",
+          "net": "USB_PGOOD_N",
+          "layer": "F.Cu",
+          "uuid": "b4cb0357-1318-45c9-bad7-20ba5eca73cd",
+          "center_to_edge_mm": 0.407107
+        },
+        {
+          "kind": "track",
+          "net": "USB_PGOOD_N",
+          "layer": "B.Cu",
+          "uuid": "3f6db8ca-9c9f-4b8b-8092-263af808f0fb",
+          "center_to_edge_mm": 0.607107
+        },
+        {
+          "kind": "track",
+          "net": "KEY_VOL_UP_N",
+          "layer": "B.Cu",
+          "uuid": "4eef4fdf-d60d-45bc-94b5-dd7f14222505",
+          "center_to_edge_mm": 0.9
+        }
+      ],
+      "copper_items_in_proposed_drill_and_clearance": 6,
+      "filled_zones_in_proposed_drill_and_clearance": [
+        {
+          "net": "GND",
+          "layer": "In1.Cu"
+        }
+      ]
+    }
+  ],
+  "holeless_bottom_support_screen": {
+    "body_free_grid_sites": 561,
+    "sites": [
+      {
+        "target_mm": [
+          4.0,
+          12.0
+        ],
+        "center_kicad_xy_mm": [
+          9.5,
+          11.5
+        ],
+        "nearest_bottom_copper_distance_mm": 1.913594,
+        "nearest_bottom_copper": {
+          "kind": "via",
+          "net": "GND",
+          "layer": "F.Cu",
+          "uuid": "e125f7c9-9c90-4713-a79b-1c76f93d4c1c"
+        },
+        "post_edge_to_bottom_copper_mm": 0.413594,
+        "peg_reserve_gap_mm": 27.411092162005918
+      },
+      {
+        "target_mm": [
+          44.0,
+          28.0
+        ],
+        "center_kicad_xy_mm": [
+          43.0,
+          33.5
+        ],
+        "nearest_bottom_copper_distance_mm": 1.75,
+        "nearest_bottom_copper": {
+          "kind": "via",
+          "net": "TEMP_WINDOW_OK",
+          "layer": "F.Cu",
+          "uuid": "1e08f5ae-1609-465f-aefc-fdc77eaed426"
+        },
+        "post_edge_to_bottom_copper_mm": 0.25,
+        "peg_reserve_gap_mm": 6.574999999999999
+      },
+      {
+        "target_mm": [
+          4.0,
+          43.0
+        ],
+        "center_kicad_xy_mm": [
+          6.5,
+          39.5
+        ],
+        "nearest_bottom_copper_distance_mm": 1.8,
+        "nearest_bottom_copper": {
+          "kind": "track",
+          "net": "KEY_PREV_N",
+          "layer": "B.Cu",
+          "uuid": "36f6405e-1727-4df1-9589-409ef22a2a4f"
+        },
+        "post_edge_to_bottom_copper_mm": 0.30000000000000004,
+        "peg_reserve_gap_mm": 5.475000000000001
+      },
+      {
+        "target_mm": [
+          44.0,
+          44.0
+        ],
+        "center_kicad_xy_mm": [
+          43.5,
+          34.0
+        ],
+        "nearest_bottom_copper_distance_mm": 1.7,
+        "nearest_bottom_copper": {
+          "kind": "track",
+          "net": "TEMP_READY",
+          "layer": "B.Cu",
+          "uuid": "7b9f3a2a-82d5-467e-a0fe-007bd8a4ff27"
+        },
+        "post_edge_to_bottom_copper_mm": 0.19999999999999996,
+        "peg_reserve_gap_mm": 7.074999999999999
+      }
+    ],
+    "plastic_supports_are_not_retention": true,
+    "rf_performance_qualified": false,
+    "criteria": "Avoid all backside routed copper, pads, through vias and under-board component courtyard reserves by 0.2mm; filled internal zones may lie above the support"
+  },
+  "limits": [
+    "XY screen only; no fastener dimensions, head recess, thread strength or FDM tolerances qualified",
+    "Filled copper zones are not silently ignored: every proposed hole requires zone refilling and native DRC",
+    "No holes or keepouts added; trace reroutes, return paths and full electrical DRC not performed",
+    "Courtyards and conservative RF/card reserves are scenarios, not complete manufacturer body models",
+    "Metal must remain outside expanded RF reserve; RF performance is not established by this screen"
+  ],
+  "source_sha256": {
+    "scripts/screen_case_mount_sites.py": "7cb0c9a1a30ba8c69dd8e0fcae8d04f85061e30e9bb5dec4ef5aefc08b27ec17",
+    "hardware/layout-study/hyottoko-xy-study.kicad_pcb": "277fd68799208ec378c56fd86d4c2a773f453c12963cfb8b0031d06b7ef94100",
+    "hardware/layout-study/packing-report.json": "b99a55258d807145fa0b9893d4cc745dfdc21b9ec64a1bec33ad4b31737d334b",
+    "mechanical/sd-card-access-study/access-coupon-check.json": "72af02551262523dfb550f8689b2841af4046c025b75aeed960c0189eafd8dec"
+  }
+}

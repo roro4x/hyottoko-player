@@ -1,0 +1,111 @@
+{
+  "status": "LINKED_FILE_MP3_PCM_MODEL_PASS",
+  "cases": [
+    {
+      "case": "stereo44100_128",
+      "result": "PASS",
+      "output_frames": 17280,
+      "max_abs_error": 1,
+      "observed_stack_bytes": 16864,
+      "math_basic_block_instruction_estimate": {
+        "decode": 6789370,
+        "FIR": 143685
+      },
+      "math_instruction_estimate_per_output_second": 17693734.114583336,
+      "PCM_words": 34560,
+      "inactive_DMA_stores": 35840
+    },
+    {
+      "case": "stereo48000_320",
+      "result": "PASS",
+      "output_frames": 16935,
+      "max_abs_error": 1,
+      "observed_stack_bytes": 16936,
+      "math_basic_block_instruction_estimate": {
+        "decode": 7470759,
+        "FIR": 10367095
+      },
+      "math_instruction_estimate_per_output_second": 46451098.99025686,
+      "PCM_words": 33870,
+      "inactive_DMA_stores": 35328
+    },
+    {
+      "case": "stereo32000_192",
+      "result": "PASS",
+      "output_frames": 17464,
+      "max_abs_error": 1,
+      "observed_stack_bytes": 16936,
+      "math_basic_block_instruction_estimate": {
+        "decode": 5223648,
+        "FIR": 10545509
+      },
+      "math_instruction_estimate_per_output_second": 39820191.46243701,
+      "PCM_words": 34928,
+      "inactive_DMA_stores": 36352
+    },
+    {
+      "case": "mono22050_64",
+      "result": "PASS",
+      "output_frames": 18432,
+      "max_abs_error": 1,
+      "observed_stack_bytes": 16864,
+      "math_basic_block_instruction_estimate": {
+        "decode": 2795501,
+        "FIR": 11013985
+      },
+      "math_instruction_estimate_per_output_second": 33040274.12109375,
+      "PCM_words": 36864,
+      "inactive_DMA_stores": 37888
+    },
+    {
+      "case": "stereo44100_long",
+      "result": "PASS",
+      "output_frames": 207360,
+      "max_abs_error": 1,
+      "observed_stack_bytes": 16936,
+      "math_basic_block_instruction_estimate": {
+        "decode": 81242397,
+        "FIR": 1722840
+      },
+      "math_instruction_estimate_per_output_second": 17644516.549479164,
+      "PCM_words": 414720,
+      "inactive_DMA_stores": 415744
+    },
+    {
+      "case": "fat_size",
+      "result": "PASS"
+    },
+    {
+      "case": "file_crc",
+      "result": "PASS"
+    },
+    {
+      "case": "late_CRC_while_playing",
+      "result": "PASS"
+    },
+    {
+      "case": "120ms_SD_token_delay_while_playing",
+      "result": "PASS",
+      "output_frames": 207360
+    }
+  ],
+  "full_player": false,
+  "hardware_executed": false,
+  "limits": [
+    "Includes repeated diagnostic long stream, not all media/rates or physical continuous-playback proof",
+    "Math blocks advance nominal time at optimistic one-cycle/instruction; not cycle count or WCET",
+    "Direct IRQ calls, ideal SPI/SD/codec, no NVIC stacking or analog/hardware audio proof",
+    "Observed stack and guard cover these executions, not all MP3 inputs or real exceptions",
+    "No UI/playlist/resume; malformed MP3 may resynchronize/drop frames rather than classify truncation"
+  ],
+  "sha256": {
+    "scripts/emulate_stm32_playback.py": "91f5510abffe1bf1bd8ea811f965ccb81284b6c1c72641652823ccbd250ecc17",
+    "scripts/emulate_stm32_fatfs.py": "5dcb2d04a9291c094bca9d1b60186f1e940a8d4711ec408e8cbfa8c0acea5b4a",
+    "scripts/emulate_stm32_sd.py": "3443651ada62b749583126ff28078698bede52d95da4bc57f22184e0283a17db",
+    "scripts/emulate_stm32_codec.py": "ac1af5be9ad900f2b1e4e590818c4002f7e09449773297ac90b9cc4170866998",
+    "scripts/emulate_stm32_stream.py": "908b8c3796eaa6a661738431454f60eb62705eb29bd74c8b88c4d44f28d89942",
+    "firmware/artifacts/stm32-wired-playback/hyottoko-stm32-playback.elf": "ac7922b7e7a149930ab4ce2ddf6af3218be9dac88f586ed9ba60af1e3233c3d1",
+    "firmware/artifacts/stm32-wired-playback/hyottoko-stm32-playback.bin": "ff949dd0d70351532b2bd0b28bee263f8450c02a620c1499ba8d77d21d0f77aa",
+    "firmware/artifacts/stm32-playback-images/manifest.json": "a9e2f6c5e1fbd74d4f8f7dfccb6a313829396c0717f0dad526a46cad6c382495"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "status": "LINKED_STM32_SAI_DMA_ZERO_IMAGE_BUILD_PASS",
+  "full_player": false,
+  "hardware_executed": false,
+  "image_bytes": 2776,
+  "image_sha256": "f788650bb94328a6325292e5cb2f443e43eb9b509ed1c622c8229013adb2ccb6",
+  "DMA": {
+    "controller": 2,
+    "channel": 1,
+    "request": 1,
+    "word_bits": 16,
+    "words": 1024,
+    "stereo_frames": 512,
+    "circular": true
+  },
+  "codec_reset_released": false,
+  "undefined_symbols": 0,
+  "limits": [
+    "Zero source only; no producer ownership/refill or MP3/I2C/SPI/FatFs application",
+    "Build is separate from execution/MMIO model report; no silicon timing or signal integrity proof"
+  ],
+  "sha256": {
+    "scripts/build_stm32_stream.py": "b5c0759859369a23eceaccccd09ea666fbd281bcf6422d0eccc266a3f95ebe72",
+    "firmware/stm32-wired/stream/target.c": "bf12a5f2df22a536254d38639812209e74c15ba4679c01f555d64009f420b133",
+    "firmware/stm32-wired/stream/stream.h": "3065807cc3f53ac69ed68d601eb2f97e04442d796746df81c57f4fbe1f2d5b07",
+    "firmware/stm32-wired/stream/stream.c": "14b581ed9c7708e6ddd71d067fd83034786a04f3f9c974be4dc263cbf2afbd16",
+    "firmware/stm32-wired/boot/boot_sequence.c": "535a7dfb6b414f05c36312d972c9d84412a650f232f494c65a817fede4b0275f",
+    "firmware/stm32-wired/boot/boot_sequence.h": "4edd862c2fa7515748118f32aba8b14d6de9e2d006ebaa88d2daa29866218f83",
+    "firmware/stm32-wired/boot/stm32l496re.ld": "e607ab0a499b3d292bc10a7982752eb45dedb0e6acea2deafb3ce9eb3879ceb8",
+    "firmware/stm32-wired/boot/vendor/st/startup_stm32l496xx.s": "14074203e22aa947c47a43f9a43a483975bcefc29c8954f24dc30a6d549e5861",
+    "firmware/stm32-wired/boot/vendor/st/stm32l496xx.h": "5ee0680415d5f219d9aadae212cd951b4c223366196d5018fcba6d392ffc44bf",
+    "firmware/stm32-wired/clock_contract.h": "620c490b0ea6418d1e2351de54d1f462bd8edaff93927a4672df41303e6b1f05",
+    "hardware/stm32-jack25/system-guard/connected-pinmap.json": "a20d0e0eec757d2645ce359aa54e0f3069666d2aeaefbd1ee0f0fd70cd61d754"
+  }
+}

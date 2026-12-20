@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "scope": "Actual C queue/packing, pthread SPSC stress, ASan/UBSan, MP3-decoded PCM byte identity; NOT hardware DMA timing",
+  "concurrent_blocks": 12000,
+  "sanitizers": [
+    "address",
+    "undefined"
+  ],
+  "fixtures": [
+    {
+      "fixture": "stereo44100_128",
+      "stereo_frames": 17280,
+      "output_sha256": "8263b00c145041604ee1fe01272f25088481e18edf64ceea055094452e2959fe"
+    },
+    {
+      "fixture": "stereo48000_320",
+      "stereo_frames": 18432,
+      "output_sha256": "9b536ce22af2fdd25f2cb8c4cb6742992566b25a51a69c8532f99165570f7f51"
+    },
+    {
+      "fixture": "stereo32000_192",
+      "stereo_frames": 12672,
+      "output_sha256": "59db7f409361c781f27c0bf9dccf8b712a833108636efe3eabe7145f3a02d942"
+    },
+    {
+      "fixture": "mono22050_64",
+      "stereo_frames": 9216,
+      "output_sha256": "a021c7148e76275426447ed94d15a63978d5df895f182a6812147a173e8ab0ab"
+    }
+  ],
+  "source_sha256": {
+    "firmware/src/pcm_queue.c": "25c4d6e1cdd8756352407b908b4a9b96f914553447b32c137703ec734e06fca6",
+    "firmware/src/pcm_queue.h": "a1be65122a5f1fa89810ea69d179412a282483a8437d20e21c4ba007d5356244",
+    "firmware/tests/pcm_queue_test.c": "bddde7c35c06a4cb04a3643a7230aaf7420296a3be7a5841ce04b26b3ae46cf4",
+    "firmware/bringup/decoder_probe.c": "a9752f6c58fdea83971586a2c34772c72a1feee7e7abff075d87490299e322b3",
+    "firmware/third_party/minimp3/minimp3.h": "57e437c5c1f0e8b243885d3929c8973b5e6c778451e0100ab4251d19915cb3ad",
+    "scripts/verify_pcm_queue.py": "cdfe57c312b88add2e64adfb7e664f2ef41d2d25cc06913958782ed4a6bee8ab"
+  },
+  "limitations": [
+    "No SD streaming",
+    "No DMA/PIO hardware execution",
+    "One producer/one consumer only; reset must be quiescent"
+  ]
+}

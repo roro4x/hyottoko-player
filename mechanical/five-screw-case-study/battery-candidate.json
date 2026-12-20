@@ -1,0 +1,61 @@
+{
+  "status": "DOCUMENTED_CANDIDATE_NOT_BOM_QUALIFIED",
+  "retrieved_date": "2026-10-22",
+  "mpn": "AKY0300",
+  "capacity_mAh": 320,
+  "source_pdf": "docs/datasheets/akyga-aky0300.pdf",
+  "source_pdf_pages_reviewed": [
+    2,
+    3,
+    5,
+    7,
+    8
+  ],
+  "protected_body_t_w_l_max_mm": [
+    3.5,
+    31.0,
+    42.5
+  ],
+  "dimension_measurement_force_gf": 300,
+  "free_state_operating_envelope_qualified": false,
+  "wire_and_connector_included_in_body_dimensions": false,
+  "factory_wire": "AWG24 UL1571 standard; alternatives AWG22-AWG26",
+  "factory_connector": "JST SYP-02T-1",
+  "max_cell_discharge_mA": 320,
+  "max_cell_charge_mA": 320,
+  "standard_charge_mA": 64,
+  "quick_charge_mA": 160,
+  "current_player_peak_current_qualified": false,
+  "current_charger_mode_qualified": false,
+  "lead_conversion_qualified": false,
+  "retail": {
+    "url": "https://prom-elec.com/product/akyga-battery-aky0300",
+    "http_status": 200,
+    "page_price_rub": 484,
+    "page_shown_stock": 1051,
+    "page_lead_time_weeks": [
+      4,
+      6
+    ],
+    "quantity_input_default": 1,
+    "binding_moq_confirmed": false,
+    "payment_policy_url": "https://prom-elec.com/oplata/",
+    "delivery_policy_url": "https://prom-elec.com/dostavka/",
+    "policy_explicitly_mentions_individual_buyers": true,
+    "policy_also_lists_organization_receipt_documents": true,
+    "availability_price_and_execution_require_seller_confirmation": true,
+    "order_or_vendor_message_sent": false
+  },
+  "user_constraint": "Individual buyer; supplier restricted to legal entities is not acceptable",
+  "chipdip_exact_search_result": "Public search URL returned404; no offer qualified from that response",
+  "candidate_bom_selected": false,
+  "source_sha256": {
+    "docs/datasheets/akyga-aky0300.pdf": "a4ea4ced88f24120c04c08f9cf13edca63d6c414b4e2542abb969790ab0cc081",
+    "mechanical/five-screw-case-study/sources/delivery.txt": "657e3822c4c185e4531a7c6208eb7694a89d3a300fabe2246a3fe8c9427e8216",
+    "mechanical/five-screw-case-study/sources/product.html": "9bf9ff6fa263c6b9f683b0328ad19c449bf65772439ee0ca9ad77d723deeef7d",
+    "mechanical/five-screw-case-study/sources/payment.txt": "9d70573cbcbf58e0e1e0d1792236055433014eb60f827309d4186f19350bc66f",
+    "mechanical/five-screw-case-study/sources/payment.html": "6b69b026355df4a9096e44aa50d3af2fe4e4d088951e9f8668a0a25ccc646019",
+    "mechanical/five-screw-case-study/sources/product.txt": "dc1d3d8a8dc831a4c239bc30ad2eab8c3a4fb3c1e1890dfcf94832ecc76fc601",
+    "mechanical/five-screw-case-study/sources/delivery.html": "8141f7feba61fede6f7ac2e1286e8869951067d2565758caf518642a0c8a78f1"
+  }
+}

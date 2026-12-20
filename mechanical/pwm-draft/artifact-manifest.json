@@ -1,0 +1,24 @@
+{
+  "status": "PWM_HARDWARE_AND_NOMINAL_ASSEMBLY_VERIFIED_FULL_PROTOTYPE_OPEN",
+  "design_ready": false,
+  "print_ready": false,
+  "battery_selected": false,
+  "full_power_qualified": false,
+  "prior_manifests_unchanged": {
+    "hardware/integrated-draft/artifact-manifest.json": 39,
+    "simulation/power-mode-diagnostic/artifact-manifest.json": 21,
+    "mechanical/pcb-spring-retention/artifact-manifest.json": 32
+  },
+  "files": {
+    "mechanical/build_pwm_hardware_assembly.py": "396c0b47f5d1f057ef8732903708a54c86d1537e8e5c94b258fcce78b0ec1c7d",
+    "mechanical/pwm-draft/README.md": "14ec0f050ff737343bb5e4165b4765f3672cca933fae5911b2df2c630dbf5e4e",
+    "mechanical/pwm-draft/assembly-check.json": "20538afeca0b09112f784cdb920584d5bc442b10f8d985144e5f45275287d5fa",
+    "mechanical/pwm-draft/pwm-draft.20261022-135955.FCBak": "145fbdec8c36883d0ee3945c8bd54198b6044f659eb0f5cf6f1f20b819266e64",
+    "mechanical/pwm-draft/pwm-draft.FCStd": "1bcf7fee6de20a3dadee3182c4e1675bf33069d893b9a382b7a4282a64d02109",
+    "mechanical/reports/build_pwm_hardware_assembly.execution.json": "8cc4a88ded3eb7409ba8137a9fa86ba27b165e52c628064f3931e41e470e1159",
+    "scripts/build_pwm_hardware_draft.py": "956f0cc30d5c9f9aa59b24aca123469d6aa8b756ef73065bc0751e806aef18f7",
+    "scripts/check_pwm_hardware_draft.py": "e07e958cff0525bf0f1e0b7d96137cc2aa759996bb0bb11d33aad003d35493c0",
+    "scripts/collect_pwm_hardware_draft.py": "6a7035b2132aaea3c6b3d06b0520c4dcb4369e3129da06453cd0910749a6f439",
+    "scripts/render_pwm_hardware_draft.py": "2ed071377ebf2c42f511d10169a0e3308e22f561d22ac31526a1ffac4f09a269"
+  }
+}

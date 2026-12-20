@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "absent": [
+    "disk_write",
+    "f_write",
+    "f_mkfs",
+    "malloc",
+    "free",
+    "ff_memalloc"
+  ],
+  "image_sha256": "1870eb3cdf637f6407cd45eac8752c30825ccec64596e4ba26e15cb394abb4a2"
+}

@@ -1,0 +1,5 @@
+firmware/bluetooth/main/pairing_tone.c:7:6:pairing_tone_init	32	static
+firmware/bluetooth/main/pairing_tone.c:8:6:pairing_tone_set_active	32	static
+firmware/bluetooth/main/pairing_tone.c:12:6:pairing_tone_flush	32	static
+firmware/bluetooth/main/pairing_tone.c:13:6:pairing_tone_ready	32	static
+firmware/bluetooth/main/pairing_tone.c:17:6:pairing_tone_render	32	static

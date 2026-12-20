@@ -1,0 +1,31 @@
+{
+  "status": "GPIO_IMPLEMENTATION_CONTRACT_NOT_RUNNING_FIRMWARE",
+  "pins": {
+    "PB12": {
+      "package_pin": 33,
+      "mode": "input",
+      "pull": "none, external R91147k to GND",
+      "active_high": "hardware temperature-ready, before MCU inhibit",
+      "valid_when": "3V3 stable and USB_PGOOD_N low"
+    },
+    "PB13": {
+      "package_pin": 34,
+      "mode": "push-pull output",
+      "pull": "none, external R91010k to GND",
+      "active_high": "inhibit charging; cannot enable outside hardware window"
+    }
+  },
+  "boot_order": [
+    "Enable GPIOB clock",
+    "Set PB13 output latch HIGH using BSRR before selecting output MODER",
+    "Set PB13 output push-pull, low speed, no internal pull",
+    "Set PB12 digital input, no internal pull"
+  ],
+  "runtime_policy": "Keep PB13 HIGH throughout normal player operation; charging while playing remains unqualified",
+  "off_behavior": "External10k defaults inhibit LOW; autonomous guard controls CE with MCU power absent",
+  "reset_behavior": "Hardware guard may permit charge during reset until firmware asserts inhibit; strict switch-position interlock is not implemented",
+  "limitations": [
+    "Full STM32 application and GPIO init are not implemented by this contract",
+    "No numeric brownout-ramp guarantees inferred from static truth table"
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "status": "LOCAL_RETENTION_GEOMETRY_PASS_NOT_QUALIFIED",
+  "design_ready": false,
+  "case_xyz_mm": [
+    86,
+    54.7,
+    4.9
+  ],
+  "native_positive_volume_collisions": [],
+  "native_valid_shapes": 20,
+  "lower_solid_count": 1,
+  "upper_solid_count": 1,
+  "nominal_jack_mount_mm": 1.105,
+  "nominal_jack_to_cover_mm": 0.3999999999999986,
+  "geometry": {
+    "pcb_bottom_mm": 0.48,
+    "pcb_mm": 0.6,
+    "local_caps_mm": 0.25,
+    "ordinary_caps_mm": 0.4,
+    "local_patch_xy_mm": [
+      25,
+      14
+    ],
+    "retainer_thickness_mm": 1.0,
+    "post_xy_mm": 4.8,
+    "pcb_cutout_xy_mm": 5.0,
+    "post_top_mm": 2.6,
+    "screw_centres_xy_mm": [
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        24,
+        4
+      ],
+      [
+        24,
+        10
+      ]
+    ],
+    "screw": "DIN84 M1.2x3",
+    "nut": "DIN934 M1.2 AF3 h1",
+    "screw_head_envelope_mm": [
+      2.3,
+      0.8
+    ],
+    "nut_pocket_af_mm": 3.2,
+    "nut_pocket_z_mm": [
+      0.55,
+      1.65
+    ],
+    "nut_ceiling_mm": 0.95,
+    "retainer_z_mm": [
+      2.6,
+      3.6
+    ],
+    "retainer_width_y_mm": 5.0,
+    "pcb_support_tolerance_mm": 0.025,
+    "foot_final_clearance_requirement_mm": [
+      0,
+      0.025
+    ],
+    "retainers": [
+      {
+        "name": "Left",
+        "x_start_mm": 3.8,
+        "x_length_mm": 6.7,
+        "screw_x_local_mm": 2.2,
+        "foot_x_local_mm": 5.7
+      },
+      {
+        "name": "Right",
+        "x_start_mm": 19.7,
+        "x_length_mm": 6.5,
+        "screw_x_local_mm": 4.3,
+        "foot_x_local_mm": 1.0
+      }
+    ]
+  },
+  "vertical_corner_scenarios": [
+    {
+      "pcb_bottom_mm": 0.455,
+      "pcb_thickness_mm": 0.55,
+      "solder_mm": 0,
+      "mounting_plane_mm": 1.0050000000000001,
+      "roof_gap_mm": 0.29499999999999993,
+      "floor_gap_after_peg_trim_mm": 0.10500000000000004
+    },
+    {
+      "pcb_bottom_mm": 0.455,
+      "pcb_thickness_mm": 0.55,
+      "solder_mm": 0.05,
+      "mounting_plane_mm": 1.0550000000000002,
+      "roof_gap_mm": 0.24499999999999966,
+      "floor_gap_after_peg_trim_mm": 0.10500000000000004
+    },
+    {
+      "pcb_bottom_mm": 0.455,
+      "pcb_thickness_mm": 0.65,
+      "solder_mm": 0,
+      "mounting_plane_mm": 1.105,
+      "roof_gap_mm": 0.19499999999999984,
+      "floor_gap_after_peg_trim_mm": 0.10500000000000004
+    },
+    {
+      "pcb_bottom_mm": 0.455,
+      "pcb_thickness_mm": 0.65,
+      "solder_mm": 0.05,
+      "mounting_plane_mm": 1.155,
+      "roof_gap_mm": 0.14499999999999957,
+      "floor_gap_after_peg_trim_mm": 0.10500000000000004
+    },
+    {
+      "pcb_bottom_mm": 0.505,
+      "pcb_thickness_mm": 0.55,
+      "solder_mm": 0,
+      "mounting_plane_mm": 1.0550000000000002,
+      "roof_gap_mm": 0.24499999999999966,
+      "floor_gap_after_peg_trim_mm": 0.15500000000000003
+    },
+    {
+      "pcb_bottom_mm": 0.505,
+      "pcb_thickness_mm": 0.55,
+      "solder_mm": 0.05,
+      "mounting_plane_mm": 1.1050000000000002,
+      "roof_gap_mm": 0.1949999999999994,
+      "floor_gap_after_peg_trim_mm": 0.15500000000000003
+    },
+    {
+      "pcb_bottom_mm": 0.505,
+      "pcb_thickness_mm": 0.65,
+      "solder_mm": 0,
+      "mounting_plane_mm": 1.155,
+      "roof_gap_mm": 0.14499999999999957,
+      "floor_gap_after_peg_trim_mm": 0.15500000000000003
+    },
+    {
+      "pcb_bottom_mm": 0.505,
+      "pcb_thickness_mm": 0.65,
+      "solder_mm": 0.05,
+      "mounting_plane_mm": 1.205,
+      "roof_gap_mm": 0.09499999999999975,
+      "floor_gap_after_peg_trim_mm": 0.15500000000000003
+    }
+  ],
+  "required_operation": "Trim plastic locating pegs only if they project >0.05mm below PCB; never trim terminals",
+  "load_path": "Jack solder joints -> PCB -> positive post cutout bearing; FR4 strips and printed feet prevent board lift; no jack contact on thin skins",
+  "limits": [
+    "PCB is an unpopulated envelope; cutouts/keepouts are not yet transferred to a full STM32 board",
+    "Local 0.25mm caps and +/-0.025mm finished support datum are not a qualified PETG/FDM process",
+    "Nut insertion, tool access and full tolerance assembly sweep are not yet qualified",
+    "Fasteners are simplified dimensional envelopes, not OEM STEP or thread strength models",
+    "No full-assembly structural, solder, impact or jack-load proof; see separate local load study",
+    "Case halves have a diagnostic split; complete case fastening and seals remain open",
+    "Plastic peg trim is an unqualified future assembly operation; source jack geometry is preserved",
+    "Vertical worst-case interval assumes postprocessing achieves stated support/cap tolerances"
+  ],
+  "source_sha256": {
+    "docs/research/sources/jack25-screen-2026-10-22/sj1-2533.step": "37c49f375c9ed57bec44e811fe32cfccfcd86842b0047209c962141b22581221",
+    "mechanical/build_jack25_fr4_retention.py": "70acf0c25cc68b47e2277523a382fc45043792b9e0711a6003b5a8f268dac77d"
+  }
+}

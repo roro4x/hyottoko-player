@@ -1,0 +1,28 @@
+{
+  "status": "SAI_REGISTER_TO_I2S_BEHAVIORAL_MODEL_PASS",
+  "stereo_frames_checked": 292,
+  "negative_controls": [
+    {
+      "fault": "wrong_adjacent_active_slots",
+      "mismatched_channel_words": 275
+    },
+    {
+      "fault": "missing_I2S_one_bit_delay",
+      "mismatched_channel_words": 550
+    },
+    {
+      "fault": "swapped_frame_polarity",
+      "mismatched_channel_words": 582
+    }
+  ],
+  "active_slots": [
+    0,
+    2
+  ],
+  "DMA_halfwords_per_frame": 2,
+  "scope": "Digital format and configuration only; not silicon, DMA scheduling, signal integrity or acoustic output",
+  "sha256": {
+    "scripts/check_stm32_wired_serial_audio.py": "093edaf899a4d2349fb3227c102b81fbe30b1d9a34ca99fcc23ef9cd2cdbd97f",
+    "hardware/stm32-jack25/interface-contract/pin-clock-contract.json": "6c73a6935ab997883006cedfebe32fed340240b85d38677eeb20269a8a8bdc3e"
+  }
+}

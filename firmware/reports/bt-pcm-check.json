@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "scope": "Actual C ring on host, no ESP32 radio/SD/timing proof",
+  "checks": [
+    "signed little-endian stereo",
+    "mono duplication",
+    "empty/full/partial",
+    "silence tail",
+    "consumer flush",
+    "uint32 counter wrap",
+    "300001 concurrent frames",
+    "2000 concurrent acknowledged track discards and request counter wrap"
+  ],
+  "sanitizers": [
+    "address",
+    "undefined"
+  ],
+  "source_sha256": {
+    "firmware/bluetooth/main/bt_pcm.c": "e2805c8f4a0cc9b474a80dbd10030e5e8e5e0f8730c3372bb86a0486e78485e3",
+    "firmware/bluetooth/main/bt_pcm.h": "4426c28a78e8488cb33e181109c6efbc0261b68db598c2767731a0f56ede8774",
+    "firmware/tests/bt_pcm_test.c": "a32053261b295323f7b2f9406f6b67492e139e623f4f844eeb444200fa4426da"
+  }
+}

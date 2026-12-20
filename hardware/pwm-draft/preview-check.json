@@ -1,0 +1,8 @@
+{
+  "design_ready": false,
+  "source_sha256": {
+    "scripts/render_pwm_hardware_draft.py": "2ed071377ebf2c42f511d10169a0e3308e22f561d22ac31526a1ffac4f09a269",
+    "hardware/pwm-draft/hyottoko-player-draft.kicad_pcb": "6402c6bce34fc3ab98f042875eddae2a6dea318d98a01485e708d98a74271ae9",
+    "hardware/pwm-draft/variant-input.json": "99997dea92b1af8fcc97ae6ab314f451374a4a63d6ef69d1a70e8975211dc680"
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "status": "NOMINAL_RIGID_CAPTURE_BOUNDED_COMPLIANCE_LIMIT_REVIEW_REQUIRED",
+  "design_ready": false,
+  "rear_only_unbounded": true,
+  "rear_plus_front_cases": [
+    {
+      "uniform_upper_retainer_extra_deflection_mm": 0,
+      "maximum_module_lift_mm": 0.19588689388244368,
+      "module_roof_residual_gap_mm": 0.2594331061175567,
+      "roof_contact_risk": false,
+      "corners": [
+        {
+          "module_xy_mm": [
+            5.275,
+            1.0749999999999993
+          ],
+          "LP_status": 0,
+          "maximum_lift_mm": 0.19588689388244368,
+          "height_plane_coefficients": [
+            0.2169205542575021,
+            -0.00369711425804398,
+            -0.0014245420129082936
+          ]
+        },
+        {
+          "module_xy_mm": [
+            5.275,
+            20.725
+          ],
+          "LP_status": 0,
+          "maximum_lift_mm": 0.16789464332879572,
+          "height_plane_coefficients": [
+            0.2169205542575021,
+            -0.00369711425804398,
+            -0.0014245420129082936
+          ]
+        },
+        {
+          "module_xy_mm": [
+            19.125,
+            1.0749999999999993
+          ],
+          "LP_status": 0,
+          "maximum_lift_mm": 0.14468186140853456,
+          "height_plane_coefficients": [
+            0.2169205542575021,
+            -0.00369711425804398,
+            -0.0014245420129082936
+          ]
+        },
+        {
+          "module_xy_mm": [
+            19.125,
+            20.725
+          ],
+          "LP_status": 0,
+          "maximum_lift_mm": 0.11668961085488658,
+          "height_plane_coefficients": [
+            0.21692055425750206,
+            -0.00369711425804398,
+            -0.0014245420129082936
+          ]
+        }
+      ]
+    },
+    {
+      "uniform_upper_retainer_extra_deflection_mm": 0.05,
+      "maximum_module_lift_mm": 0.28505609175318464,
+      "module_roof_residual_gap_mm": 0.17026390824681575,
+      "roof_contact_risk": false,
+      "corners": [
+        {
+          "module_xy_mm": [
+            5.275,
+            1.0749999999999993
+          ],
+          "LP_status": 0,
+          "maximum_lift_mm": 0.28505609175318464,
+          "height_plane_coefficients": [
+            0.3156644336536702,
+            -0.0053800686726670575,
+            -0.002073004327597065
+          ]
+        },
+        {
+          "module_xy_mm": [
+            5.275,
+            20.725
+          ],
+          "LP_status": 0,
+          "maximum_lift_mm": 0.2443215567159022,
+          "height_plane_coefficients": [
+            0.3156644336536701,
+            -0.005380068672667056,
+            -0.002073004327597064
+          ]
+        },
+        {
+          "module_xy_mm": [
+            19.125,
+            1.0749999999999993
+          ],
+          "LP_status": 0,
+          "maximum_lift_mm": 0.21054214063674587,
+          "height_plane_coefficients": [
+            0.3156644336536702,
+            -0.0053800686726670575,
+            -0.002073004327597065
+          ]
+        },
+        {
+          "module_xy_mm": [
+            19.125,
+            20.725
+          ],
+          "LP_status": 0,
+          "maximum_lift_mm": 0.1698076055994635,
+          "height_plane_coefficients": [
+            0.3156644336536702,
+            -0.005380068672667058,
+            -0.0020730043275970656
+          ]
+        }
+      ]
+    },
+    {
+      "uniform_upper_retainer_extra_deflection_mm": 0.1,
+      "maximum_module_lift_mm": 0.3742252896239256,
+      "module_roof_residual_gap_mm": 0.0810947103760748,
+      "roof_contact_risk": false,
+      "corners": [
+        {
+          "module_xy_mm": [
+            5.275,
+            1.0749999999999993
+          ],
+          "LP_status": 0,
+          "maximum_lift_mm": 0.3742252896239256,
+          "height_plane_coefficients": [
+            0.4144083130498384,
+            -0.007063023087290138,
+            -0.0027214666422858366
+          ]
+        },
+        {
+          "module_xy_mm": [
+            5.275,
+            20.725
+          ],
+          "LP_status": 0,
+          "maximum_lift_mm": 0.3207484701030089,
+          "height_plane_coefficients": [
+            0.4144083130498383,
+            -0.007063023087290136,
+            -0.0027214666422858353
+          ]
+        },
+        {
+          "module_xy_mm": [
+            19.125,
+            1.0749999999999993
+          ],
+          "LP_status": 0,
+          "maximum_lift_mm": 0.2764024198649572,
+          "height_plane_coefficients": [
+            0.4144083130498384,
+            -0.007063023087290138,
+            -0.0027214666422858366
+          ]
+        },
+        {
+          "module_xy_mm": [
+            19.125,
+            20.725
+          ],
+          "LP_status": 0,
+          "maximum_lift_mm": 0.2229256003440405,
+          "height_plane_coefficients": [
+            0.4144083130498383,
+            -0.007063023087290134,
+            -0.0027214666422858366
+          ]
+        }
+      ]
+    },
+    {
+      "uniform_upper_retainer_extra_deflection_mm": 0.15,
+      "maximum_module_lift_mm": 0.4633944874946667,
+      "module_roof_residual_gap_mm": -0.008074487494666327,
+      "roof_contact_risk": true,
+      "corners": [
+        {
+          "module_xy_mm": [
+            5.275,
+            1.0749999999999993
+          ],
+          "LP_status": 0,
+          "maximum_lift_mm": 0.4633944874946667,
+          "height_plane_coefficients": [
+            0.5131521924460066,
+            -0.008745977501913218,
+            -0.0033699289569746097
+          ]
+        },
+        {
+          "module_xy_mm": [
+            5.275,
+            20.725
+          ],
+          "LP_status": 0,
+          "maximum_lift_mm": 0.3971753834901156,
+          "height_plane_coefficients": [
+            0.5131521924460066,
+            -0.00874597750191322,
+            -0.0033699289569746106
+          ]
+        },
+        {
+          "module_xy_mm": [
+            19.125,
+            1.0749999999999993
+          ],
+          "LP_status": 0,
+          "maximum_lift_mm": 0.34226269909316864,
+          "height_plane_coefficients": [
+            0.5131521924460066,
+            -0.008745977501913218,
+            -0.0033699289569746097
+          ]
+        },
+        {
+          "module_xy_mm": [
+            19.125,
+            20.725
+          ],
+          "LP_status": 0,
+          "maximum_lift_mm": 0.2760435950886175,
+          "height_plane_coefficients": [
+            0.5131521924460065,
+            -0.008745977501913214,
+            -0.00336992895697461
+          ]
+        }
+      ]
+    }
+  ],
+  "scope": "Small-angle vertical rigid-body plane z=a+b*x+c*y with eight lower point supports and ten upper line-end points",
+  "limits": [
+    "PCB bending, finite rotation XY shift, forces/dynamics and full case contact not modeled",
+    "Uniform retainer deflection allowance is a displacement scenario, not inferred from a particular applied force",
+    "Only module-to-flat-roof clearance checked; other bodies and button preload remain separate gates"
+  ],
+  "source_sha256": {
+    "scripts/check_rigid_pcb_capture.py": "3fb21d03e343c03a0d821a03219f93095bb41d52b201366dc5f206fa17bf528c",
+    "mechanical/pcb-spring-retention/native-input.json": "66c816cad3c8fa225ca05f0ed40b066256d04a3c0a698994db03f3c6fc581ad6",
+    "mechanical/pcb-spring-retention/module-bounds.json": "de2c0a8e051d596bd2991088f5fc73dd6dd911bf4a175ed2bc6584d240b9aba1",
+    "mechanical/alps-actuator-study/native-input.json": "821aa9d3ed36befae67c394c11460ffc7a417c72e089c998971e8420bfc3d0bf"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "status": "cross_compile_pass",
+  "scope": "READ-ONLY SD SPI initialization/CSD/sector0 diagnostic; NO FAT filesystem or audio",
+  "target": "RP2354A A4, Cortex-M33",
+  "sdk": "2.2.0",
+  "sdk_commit": "a1438dff1d38bd9c65dbd693f0e5db4b9ae91779",
+  "compiler": "arm-none-eabi-gcc (xPack GNU Arm Embedded GCC arm64) 15.2.1 20251203",
+  "source_sha256": {
+    "firmware/bringup/sd_probe.c": "e599fa839b04eec458f928a7fa10a715270ca380a9385a0779aac10e4e6a6158",
+    "firmware/bringup/CMakeLists.txt": "70cbc57c08b3ad6d5050b9aef7bab2ff15e11422ceb58410a2acb3c857603bca",
+    "firmware/bringup/hyottoko_rp2354.h": "6a7301a40ee1c964835296dee561d7ba843144bdd1497fb79f69e507bbb866ff",
+    "firmware/bringup/hyottoko_pinmap.h": "0b8d9a8b921987661fb64105e5b3056e9abbf2c46d114c21dc6e8347ad06811b",
+    "config/wired-pinmap.json": "59d07d766d5d1d425a87e317d64b3f4184a16d5bc4b5952dbcb1dfbe515f945c",
+    "firmware/src/sd_spi.c": "bc2e4480d9ff804e773a0557c4071551f96af25c3dde5c6768de761adeef5440",
+    "firmware/src/sd_spi.h": "6e6ad699cab203e3c9a4b26bd1e4d607b2d9461d5e99025445e1fad2f3d6aa66",
+    "firmware/src/sd_spi_pico.c": "df63d9c3dd481be84c09ebca2dd34adc82ab79457d26a1fbf45418e66a5dfc18",
+    "firmware/src/sd_spi_pico.h": "951766f8efe96fdd4821ed045ff82ab4bce434b34de99c1d588c75677702b4fe"
+  },
+  "uf2_info": "File /Users/aldnsnk/Documents/dev/hyottoko-player/firmware/bringup/build/sd_probe.uf2 family ID 'rp2350-arm-s':\n\nProgram Information\n features:            UART stdin / stdout\n binary start:        0x10000000\n binary end:          0x10004cc8\n target chip:         RP2350\n image type:          ARM Secure\n\nFixed Pin Information\n 16:                  UART0 TX\n 17:                  UART0 RX\n\nBuild Information\n sdk version:         2.2.0\n pico_board:          hyottoko_rp2354\n boot2_name:          boot2_generic_03h\n build date:          Oct 21 2026\n build attributes:    Release\n\nMetadata Block 1\n address:             0x10000138\n next block address:  0x10004cb4\n block type:          image def\n target chip:         RP2350\n image type:          ARM Secure\n\nMetadata Block 2\n address:             0x10004cb4\n next block address:  0x10000138\n block type:          ignored\n",
+  "elf_size_output": "   text\t   data\t    bss\t    dec\t    hex\tfilename\n  23752\t      0\t   1828\t  25580\t   63ec\t/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/bringup/build/sd_probe.elf\n",
+  "stack_usage": {
+    "CMakeFiles/sd_probe.dir/sd_probe.c.su": "/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/bringup/sd_probe.c:12:5:main\t48\tstatic\n",
+    "CMakeFiles/sd_spi.dir/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/sd_spi.c.su": "/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/sd_spi.c:14:18:transfer\t40\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/sd_spi.c:25:18:wait_byte\t32\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/sd_spi.c:35:18:command.part.0\t32\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/sd_spi.c:48:18:expect\t32\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/sd_spi.c:51:18:data\t24\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/sd_spi.c:4:9:sd_crc7\t8\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/sd_spi.c:9:10:sd_crc16\t4\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/sd_spi.c:57:11:sd_card_bind\t16\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/sd_spi.c:121:11:sd_card_initialize\t32\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/sd_spi.c:128:11:sd_card_read\t24\tstatic\n",
+    "CMakeFiles/sd_spi_pico.dir/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/sd_spi_pico.c.su": "/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/sd_spi_pico.c:4:13:present\t0\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/sd_spi_pico.c:5:13:select_card\t0\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/sd_spi_pico.c:7:13:sleep_card\t0\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/sd_spi_pico.c:6:17:now_ms\t8\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/sd_spi_pico.c:16:13:exchange\t56\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/sd_spi_pico.c:8:13:rate\t16\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/sd_spi_pico.c:31:11:sd_pico_bind\t56\tstatic\n"
+  },
+  "files": [
+    {
+      "file": "sd_probe.elf",
+      "bytes": 408448,
+      "sha256": "58532410e18b1cba2b0d9a7e29cf93fd00b213ef35326308cb09c7637192f15f"
+    },
+    {
+      "file": "sd_probe.bin",
+      "bytes": 19656,
+      "sha256": "4b6c86323829168712ddece432da702007d15a2932583eafa9b326c73418d776"
+    },
+    {
+      "file": "sd_probe.hex",
+      "bytes": 55379,
+      "sha256": "ed10178c3d51211198ac4e6a208bdec2dbad9246bb92d4080e7795b9931eccf0"
+    },
+    {
+      "file": "sd_probe.uf2",
+      "bytes": 39424,
+      "sha256": "de36b78b5c010cdc987aea26f3ff46f923ce643ef829d2b0ea79ba959b43f037"
+    }
+  ],
+  "hardware_executed": false,
+  "player_firmware_complete": false,
+  "limitations": [
+    "Physical card/power/SPI waveform/CRC performance untested",
+    "No FAT/exFAT or file streaming",
+    "No write/format APIs; MMC and SDUC unsupported",
+    "IRQ stays enabled during hardware FIFO polling; deadlines not measured on device"
+  ]
+}

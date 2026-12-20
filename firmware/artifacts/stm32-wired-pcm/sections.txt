@@ -1,0 +1,21 @@
+/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/artifacts/stm32-wired-pcm/hyottoko-stm32-pcm.elf  :
+section             size        addr
+.isr_vector          428   134217728
+.text               8084   134218160
+.ARM.exidx             8   134226244
+.data                  8   536870912
+.bss               11464   536870920
+.ARM.attributes       50           0
+.debug_info        31580           0
+.debug_abbrev       6652           0
+.debug_loclists     9225           0
+.debug_aranges       728           0
+.debug_rnglists     1107           0
+.debug_macro      128139           0
+.debug_line        18690           0
+.debug_str        713941           0
+.debug_frame        1904           0
+.debug_line_str      148           0
+Total             932156
+
+

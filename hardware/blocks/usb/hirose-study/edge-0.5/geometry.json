@@ -1,0 +1,37 @@
+{
+  "status": "CATALOG_DERIVED_MECHANICAL_COUPON",
+  "design_ready": false,
+  "main_pcb_modified": false,
+  "catalog_page_1_based": 21,
+  "source_date": "2025-02 catalog",
+  "native_pads": 22,
+  "signal_and_midplate_lands": 18,
+  "plated_slots": 4,
+  "configured_copper_edge_clearance_mm": 0.5,
+  "lower_shell_land_width_mm": 1.1,
+  "lower_shell_land_matches_catalog": true,
+  "lower_shell_minimum_nominal_annular_ring_mm": 0.30000000000000004,
+  "coupon_outline_internal_radius_mm": 0.5,
+  "outline_radius_is_manufacturer_specification": false,
+  "row_pad_size_mm": [
+    0.3,
+    0.9
+  ],
+  "row_y_mm": -3.85,
+  "notch_back_y_mm": -3.1,
+  "notch_width_mm": 9.35,
+  "nominal_row_pad_to_flat_cut_mm": 0.3,
+  "nominal_lower_shell_land_to_side_cut_mm": 0.1750000000000007,
+  "pin_electrical_mapping_qualified": false,
+  "paste_stencil_qualified": false,
+  "step_body_collision_verified": false,
+  "source_sha256": {
+    "scripts/build_cx90m_candidate.py": "805eb46d2facf0c9d0b77968a8e046c4453a6b07c04083fe32f141c261afc424",
+    "scripts/pcb_stackup.py": "f67961627c9276f884c28a0e6e47adae6240f730fe188c22c3787452bf2a1ebe",
+    "hardware/stackup-study/stackup.json": "3793961c75cf5c565013a543aca23664a2111fab9b7325cad9cf78890abf245d",
+    "hardware/stackup-study/stackup-coupon.kicad_pro": "3064252634212ae545bd08d656483cf42e04594ed1d8a7556fe738e48403023c",
+    "docs/datasheets/hirose-cx-catalog-chipdip.pdf": "334f9d3e31867517cdca569899a2595f7a2b5701a51a842b45f4bfc85e68ac53"
+  },
+  "pcb_sha256": "d24d197bd386f82e899aecf775a07c210cb04befc625545b5ecb4eafddc4921e",
+  "project_sha256": "3064252634212ae545bd08d656483cf42e04594ed1d8a7556fe738e48403023c"
+}

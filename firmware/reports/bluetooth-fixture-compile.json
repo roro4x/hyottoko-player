@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "scope": "Xtensa compile of alternate source branch only; not linked or executed",
+  "audio_source_sha256": "fc9f491232181a1fd352f8e9bcfa80696d78996ea6b2b8499beda34f877591b8",
+  "vectors_sha256": "12807b40a8f6f16c9742ac9b46f18641c3d45e1747807f6c772247ee151295c9"
+}

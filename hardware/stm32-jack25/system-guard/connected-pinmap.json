@@ -1,0 +1,565 @@
+{
+  "status": "NATIVE_CONNECTED_MCU_PINMAP",
+  "assignments": [
+    {
+      "port": "PA8",
+      "pin": "41",
+      "net": "MCU_I2S_BCLK",
+      "function": "SAI1_SCK_A",
+      "alternate_function": "AF13",
+      "codec_net": "I2S_BCLK",
+      "series_resistor_ohms": 33,
+      "source_standalone_net": "MCU_I2S_BCLK",
+      "native_members": [
+        {
+          "ref": "R111",
+          "pin": "1"
+        },
+        {
+          "ref": "U101",
+          "pin": "41"
+        }
+      ],
+      "single_pin_net": false
+    },
+    {
+      "port": "PA9",
+      "pin": "42",
+      "net": "MCU_I2S_LRCLK",
+      "function": "SAI1_FS_A",
+      "alternate_function": "AF13",
+      "codec_net": "I2S_LRCLK",
+      "series_resistor_ohms": 33,
+      "source_standalone_net": "MCU_I2S_LRCLK",
+      "native_members": [
+        {
+          "ref": "R112",
+          "pin": "1"
+        },
+        {
+          "ref": "U101",
+          "pin": "42"
+        }
+      ],
+      "single_pin_net": false
+    },
+    {
+      "port": "PA10",
+      "pin": "43",
+      "net": "MCU_I2S_DOUT",
+      "function": "SAI1_SD_A",
+      "alternate_function": "AF13",
+      "codec_net": "I2S_DOUT",
+      "series_resistor_ohms": 33,
+      "source_standalone_net": "MCU_I2S_DOUT",
+      "native_members": [
+        {
+          "ref": "R113",
+          "pin": "1"
+        },
+        {
+          "ref": "U101",
+          "pin": "43"
+        }
+      ],
+      "single_pin_net": false
+    },
+    {
+      "port": "PA5",
+      "pin": "21",
+      "net": "SD_SCK_MCU",
+      "function": "SPI1_SCK",
+      "alternate_function": "AF5",
+      "source_standalone_net": "SD_SCK",
+      "native_members": [
+        {
+          "ref": "R12",
+          "pin": "1"
+        },
+        {
+          "ref": "U101",
+          "pin": "21"
+        }
+      ],
+      "single_pin_net": false
+    },
+    {
+      "port": "PA6",
+      "pin": "22",
+      "net": "SD_MISO",
+      "function": "SPI1_MISO",
+      "alternate_function": "AF5",
+      "source_standalone_net": "SD_MISO",
+      "native_members": [
+        {
+          "ref": "J5",
+          "pin": "7"
+        },
+        {
+          "ref": "R15",
+          "pin": "2"
+        },
+        {
+          "ref": "U101",
+          "pin": "22"
+        }
+      ],
+      "single_pin_net": false
+    },
+    {
+      "port": "PA7",
+      "pin": "23",
+      "net": "SD_MOSI_MCU",
+      "function": "SPI1_MOSI",
+      "alternate_function": "AF5",
+      "source_standalone_net": "SD_MOSI",
+      "native_members": [
+        {
+          "ref": "R13",
+          "pin": "1"
+        },
+        {
+          "ref": "U101",
+          "pin": "23"
+        }
+      ],
+      "single_pin_net": false
+    },
+    {
+      "port": "PA4",
+      "pin": "20",
+      "net": "SD_CS_N",
+      "function": "GPIO",
+      "alternate_function": null,
+      "source_standalone_net": "SD_CS_N",
+      "native_members": [
+        {
+          "ref": "J5",
+          "pin": "2"
+        },
+        {
+          "ref": "R14",
+          "pin": "2"
+        },
+        {
+          "ref": "U101",
+          "pin": "20"
+        }
+      ],
+      "single_pin_net": false
+    },
+    {
+      "port": "PC4",
+      "pin": "24",
+      "net": "SD_DETECT_N",
+      "function": "GPIO input; external pull-up",
+      "alternate_function": null,
+      "source_standalone_net": "SD_DETECT_N",
+      "native_members": [
+        {
+          "ref": "J5",
+          "pin": "9"
+        },
+        {
+          "ref": "R18",
+          "pin": "2"
+        },
+        {
+          "ref": "U101",
+          "pin": "24"
+        }
+      ],
+      "single_pin_net": false
+    },
+    {
+      "port": "PC6",
+      "pin": "37",
+      "net": "BTN_PLAY_N",
+      "function": "GPIO input",
+      "alternate_function": null,
+      "source_standalone_net": "BTN_PLAY_N",
+      "native_members": [
+        {
+          "ref": "C15",
+          "pin": "1"
+        },
+        {
+          "ref": "R21",
+          "pin": "2"
+        },
+        {
+          "ref": "R34",
+          "pin": "1"
+        },
+        {
+          "ref": "U101",
+          "pin": "37"
+        }
+      ],
+      "single_pin_net": false
+    },
+    {
+      "port": "PC7",
+      "pin": "38",
+      "net": "BTN_PREV_N",
+      "function": "GPIO input",
+      "alternate_function": null,
+      "source_standalone_net": "BTN_PREV_N",
+      "native_members": [
+        {
+          "ref": "C13",
+          "pin": "1"
+        },
+        {
+          "ref": "R19",
+          "pin": "2"
+        },
+        {
+          "ref": "R32",
+          "pin": "1"
+        },
+        {
+          "ref": "U101",
+          "pin": "38"
+        }
+      ],
+      "single_pin_net": false
+    },
+    {
+      "port": "PC8",
+      "pin": "39",
+      "net": "BTN_NEXT_N",
+      "function": "GPIO input",
+      "alternate_function": null,
+      "source_standalone_net": "BTN_NEXT_N",
+      "native_members": [
+        {
+          "ref": "C14",
+          "pin": "1"
+        },
+        {
+          "ref": "R20",
+          "pin": "2"
+        },
+        {
+          "ref": "R33",
+          "pin": "1"
+        },
+        {
+          "ref": "U101",
+          "pin": "39"
+        }
+      ],
+      "single_pin_net": false
+    },
+    {
+      "port": "PC9",
+      "pin": "40",
+      "net": "BTN_VOL_UP_N",
+      "function": "GPIO input",
+      "alternate_function": null,
+      "source_standalone_net": "BTN_VOL_UP_N",
+      "native_members": [
+        {
+          "ref": "C17",
+          "pin": "1"
+        },
+        {
+          "ref": "R23",
+          "pin": "2"
+        },
+        {
+          "ref": "R36",
+          "pin": "1"
+        },
+        {
+          "ref": "U101",
+          "pin": "40"
+        }
+      ],
+      "single_pin_net": false
+    },
+    {
+      "port": "PC10",
+      "pin": "51",
+      "net": "BTN_VOL_DOWN_N",
+      "function": "GPIO input",
+      "alternate_function": null,
+      "source_standalone_net": "BTN_VOL_DOWN_N",
+      "native_members": [
+        {
+          "ref": "C16",
+          "pin": "1"
+        },
+        {
+          "ref": "R22",
+          "pin": "2"
+        },
+        {
+          "ref": "R35",
+          "pin": "1"
+        },
+        {
+          "ref": "U101",
+          "pin": "51"
+        }
+      ],
+      "single_pin_net": false
+    },
+    {
+      "port": "PC11",
+      "pin": "52",
+      "net": "STATUS_LED_CONTROL",
+      "function": "GPIO; driver pending",
+      "alternate_function": null,
+      "source_standalone_net": "STATUS_LED_CONTROL",
+      "native_members": [
+        {
+          "ref": "R24",
+          "pin": "1"
+        },
+        {
+          "ref": "U101",
+          "pin": "52"
+        }
+      ],
+      "single_pin_net": false
+    },
+    {
+      "port": "PC0",
+      "pin": "8",
+      "net": "BATTERY_ADC",
+      "function": "Analog input; ADC channel/filter pending",
+      "alternate_function": null,
+      "source_standalone_net": "BATTERY_ADC",
+      "native_members": [
+        {
+          "ref": "C18",
+          "pin": "1"
+        },
+        {
+          "ref": "R28",
+          "pin": "2"
+        },
+        {
+          "ref": "R29",
+          "pin": "1"
+        },
+        {
+          "ref": "U101",
+          "pin": "8"
+        }
+      ],
+      "single_pin_net": false
+    },
+    {
+      "port": "PC1",
+      "pin": "9",
+      "net": "BATTERY_SENSE_ENABLE",
+      "function": "GPIO; switch circuit pending",
+      "alternate_function": null,
+      "source_standalone_net": "BATTERY_SENSE_ENABLE",
+      "native_members": [
+        {
+          "ref": "Q2",
+          "pin": "1"
+        },
+        {
+          "ref": "R27",
+          "pin": "1"
+        },
+        {
+          "ref": "U101",
+          "pin": "9"
+        }
+      ],
+      "single_pin_net": false
+    },
+    {
+      "port": "PC2",
+      "pin": "10",
+      "net": "CHARGE_N",
+      "function": "GPIO input",
+      "alternate_function": null,
+      "source_standalone_net": "CHARGE_N",
+      "native_members": [
+        {
+          "ref": "R10",
+          "pin": "2"
+        },
+        {
+          "ref": "U101",
+          "pin": "10"
+        },
+        {
+          "ref": "U2",
+          "pin": "9"
+        }
+      ],
+      "single_pin_net": false
+    },
+    {
+      "port": "PC3",
+      "pin": "11",
+      "net": "USB_PGOOD_N",
+      "function": "GPIO input",
+      "alternate_function": null,
+      "source_standalone_net": "USB_PGOOD_N",
+      "native_members": [
+        {
+          "ref": "R11",
+          "pin": "2"
+        },
+        {
+          "ref": "U101",
+          "pin": "11"
+        },
+        {
+          "ref": "U2",
+          "pin": "7"
+        }
+      ],
+      "single_pin_net": false
+    },
+    {
+      "port": "PB12",
+      "pin": "33",
+      "net": "TEMPERATURE_OK",
+      "function": "GPIO input, no internal pull; isolated temperature-ready telemetry",
+      "alternate_function": null,
+      "source_standalone_net": "TEMPERATURE_OK",
+      "native_members": [
+        {
+          "ref": "R911",
+          "pin": "1"
+        },
+        {
+          "ref": "U101",
+          "pin": "33"
+        },
+        {
+          "ref": "U906",
+          "pin": "4"
+        }
+      ],
+      "single_pin_net": false
+    },
+    {
+      "port": "PB13",
+      "pin": "34",
+      "net": "CHARGE_INHIBIT",
+      "function": "GPIO push-pull output, active HIGH charging inhibit; external10k default LOW",
+      "alternate_function": null,
+      "source_standalone_net": "CHARGE_INHIBIT",
+      "native_members": [
+        {
+          "ref": "R910",
+          "pin": "1"
+        },
+        {
+          "ref": "U101",
+          "pin": "34"
+        },
+        {
+          "ref": "U905",
+          "pin": "6"
+        }
+      ],
+      "single_pin_net": false
+    },
+    {
+      "port": "PB6",
+      "pin": "58",
+      "net": "I2C_SCL",
+      "function": "I2C1_SCL",
+      "alternate_function": "AF4",
+      "source_standalone_net": "I2C_SCL",
+      "native_members": [
+        {
+          "ref": "R104",
+          "pin": "2"
+        },
+        {
+          "ref": "U101",
+          "pin": "58"
+        },
+        {
+          "ref": "U201",
+          "pin": "13"
+        }
+      ],
+      "single_pin_net": false
+    },
+    {
+      "port": "PB7",
+      "pin": "59",
+      "net": "I2C_SDA",
+      "function": "I2C1_SDA",
+      "alternate_function": "AF4",
+      "source_standalone_net": "I2C_SDA",
+      "native_members": [
+        {
+          "ref": "R105",
+          "pin": "2"
+        },
+        {
+          "ref": "U101",
+          "pin": "59"
+        },
+        {
+          "ref": "U201",
+          "pin": "14"
+        }
+      ],
+      "single_pin_net": false
+    },
+    {
+      "port": "PB0",
+      "pin": "26",
+      "net": "AUDIO_RESET_N",
+      "function": "GPIO output; low/reset at boot",
+      "alternate_function": null,
+      "source_standalone_net": "AUDIO_RESET_N",
+      "native_members": [
+        {
+          "ref": "R106",
+          "pin": "1"
+        },
+        {
+          "ref": "U101",
+          "pin": "26"
+        },
+        {
+          "ref": "U201",
+          "pin": "3"
+        }
+      ],
+      "single_pin_net": false
+    },
+    {
+      "port": "PH0",
+      "pin": "5",
+      "net": "HSE_IN",
+      "function": "HSE bypass input from 22.5792MHz oscillator",
+      "alternate_function": null,
+      "source_standalone_net": "HSE_IN",
+      "native_members": [
+        {
+          "ref": "R101",
+          "pin": "2"
+        },
+        {
+          "ref": "U101",
+          "pin": "5"
+        }
+      ],
+      "single_pin_net": false
+    }
+  ],
+  "clock_source": "hardware/stm32-jack25/interface-contract/pin-clock-contract.json",
+  "open_interfaces": [],
+  "scope": "Actual native MCU pinmap; guard logic has static checks, analog power transitions remain open",
+  "sha256": {
+    "hardware/stm32-jack25/system-guard/system.net": "820a0f05979e91a9f21b683c3276b3f16338e377a53886f301cfebdbc1ed7c9c"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "JST_ACH_PAD_NET_AND_ASSEMBLY_BOM_PASS",
+  "design_ready": false,
+  "electrical_pads": {
+    "1": "VBAT_PROTECTED",
+    "2": "GND"
+  },
+  "physical_retention_pads": 2,
+  "external_battery_mpn_open": true,
+  "nominal_mated_height_mm": 1.4,
+  "maximum_mated_height_qualified": false,
+  "wire_and_crimp_qualified": false,
+  "enclosure_fit_qualified": false,
+  "purchase_cost_rub_excluding_battery_crimp_shipping": 536,
+  "source_sha256": {
+    "scripts/check_battery_connection.py": "f851612f1522fde86c38e165017888da6e066f25da8d626cea65978f99275fd4",
+    "docs/research/sources/battery-connection/selection.json": "aa27016a27cb2086d383a92fc4d01643aca08d32b9e7fbc192373e8a4f13c243",
+    "hardware/rev-c/reports/hyottoko-bt-rev-c.net": "18940ae68ee3da1d081dafd990441aa8aa6c616d27faac0807d68cfbfa202769",
+    "hardware/layout-study/hyottoko-xy-study.kicad_pcb": "277fd68799208ec378c56fd86d4c2a773f453c12963cfb8b0031d06b7ef94100",
+    "hardware/rev-c/battery-assembly-bom-draft.csv": "4398b38ea23103dbc2a25b8bd723407ebb7347ad81532d065afbddddffaa1a2b",
+    "scripts/battery_connection.py": "4019e72017be4d480d97445fe86ebb650373f2cab21f71fe4f1a518d9e748176",
+    "docs/research/sources/battery-connection/chipdip-bm02b-achss-gan-etf.txt": "e406953eddeed8712085ed47edee97bf0baed0d97b2597c1e52e915c7f4df7fa",
+    "docs/research/sources/battery-connection/chipdip-achr-02v-s.txt": "5e80d31392eecc56ba97764755fb1f0e947fe8cbfdee6f813f9a736495c04702",
+    "docs/research/sources/battery-connection/chipdip-sach-003g-p0p2.txt": "4edc3ebe53b43d537998b8a0cf9a48d5d73d52ba4efc2ee4aaf2561397b765c2",
+    "docs/datasheets/jst-ach-chipdip-1.pdf": "8f57fd10e139697f2eae84c5f1a6896fc05537faa226f8afbd3ffb97dbfa5f86",
+    "docs/datasheets/jst-ach-chipdip-2.pdf": "6a06ef8a8f97ae9d5d4b25717cdc30dda63f3a3be6b0a471ada3e397ee2bbf72"
+  }
+}

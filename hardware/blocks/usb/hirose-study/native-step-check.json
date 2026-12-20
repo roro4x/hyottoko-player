@@ -1,0 +1,27 @@
+{
+  "status": "NATIVE_COUPON_BOARD_STEP_PASS",
+  "design_ready": false,
+  "connector_model_included": false,
+  "connector_collision_qualified": false,
+  "solids": 1,
+  "valid": true,
+  "bbox_mm": [
+    12.0,
+    -23.0,
+    0.0,
+    28.0,
+    -14.0,
+    0.7292
+  ],
+  "dielectric_body_height_mm": 0.7292,
+  "includes_outer_copper_or_mask": false,
+  "point_probes_checked": 7,
+  "volume_mm3": 60.84218990624755,
+  "source_sha256": {
+    "mechanical/check_cx90m_coupon.py": "b179b58386dc58d7488a53bab25b8a9591cc399d9feb0a038f9d270d48d71ff2",
+    "hardware/blocks/usb/hirose-study/native-custom-board.step": "acb9c37bc09fd22280d7112b4e633c261e792e62b2571cafc4f7103094db668a",
+    "hardware/blocks/usb/hirose-study/edge-0.2-shell-1.0/cx90m-coupon.kicad_pcb": "bcebdebe3dd430be8545ab3990206f47d8c77d5c01e46defb398f15a58b5aa49",
+    "hardware/stackup-study/stackup.json": "3793961c75cf5c565013a543aca23664a2111fab9b7325cad9cf78890abf245d"
+  },
+  "fcstd_sha256": "cbfcf00ca038204ca9bd3157c1aa1263fd301eff9aeeeafeaa8837b9e52ffb9d"
+}

@@ -1,0 +1,116 @@
+{
+  "status": "legacy BT draft; protected pack not selected; wired audio power not included",
+  "charger": {
+    "r_iset_ohm": 8870,
+    "nominal_fast_charge_ma": 100.33821871476889,
+    "range_from_ki_min_max_and_1pct_resistor_ma": [
+      88.96380055141928,
+      111.03139626251239
+    ],
+    "usb_input_default": "USB100; actual battery current may be reduced by input, thermal and DPPM loops",
+    "warning": "Do not infer charger rating from resistor alone. Battery limits and thermal design remain gates."
+  },
+  "adc": {
+    "divider_ohm": [
+      100000,
+      100000
+    ],
+    "at_battery_4v2_adc_v": 2.1,
+    "divider_current_when_enabled_ua": 21.000000000000004,
+    "worst_1pct_ratio": [
+      0.495,
+      0.505
+    ],
+    "rc_settling_5tau_ms": 24.999999999999996,
+    "firmware_wait_ms": 50,
+    "warning": "ESP32 ADC attenuation/calibration must be configured. Vbat is not a precise fuel gauge. Review power-off transient injection."
+  },
+  "runtime_scenarios": [
+    {
+      "capacity_mah": 400,
+      "usable_fraction_assumed": 0.8,
+      "battery_average_ma": 60,
+      "hours": 5.333
+    },
+    {
+      "capacity_mah": 400,
+      "usable_fraction_assumed": 0.8,
+      "battery_average_ma": 80,
+      "hours": 4.0
+    },
+    {
+      "capacity_mah": 400,
+      "usable_fraction_assumed": 0.8,
+      "battery_average_ma": 100,
+      "hours": 3.2
+    },
+    {
+      "capacity_mah": 400,
+      "usable_fraction_assumed": 0.8,
+      "battery_average_ma": 120,
+      "hours": 2.667
+    },
+    {
+      "capacity_mah": 450,
+      "usable_fraction_assumed": 0.8,
+      "battery_average_ma": 60,
+      "hours": 6.0
+    },
+    {
+      "capacity_mah": 450,
+      "usable_fraction_assumed": 0.8,
+      "battery_average_ma": 80,
+      "hours": 4.5
+    },
+    {
+      "capacity_mah": 450,
+      "usable_fraction_assumed": 0.8,
+      "battery_average_ma": 100,
+      "hours": 3.6
+    },
+    {
+      "capacity_mah": 450,
+      "usable_fraction_assumed": 0.8,
+      "battery_average_ma": 120,
+      "hours": 3.0
+    },
+    {
+      "capacity_mah": 500,
+      "usable_fraction_assumed": 0.8,
+      "battery_average_ma": 60,
+      "hours": 6.667
+    },
+    {
+      "capacity_mah": 500,
+      "usable_fraction_assumed": 0.8,
+      "battery_average_ma": 80,
+      "hours": 5.0
+    },
+    {
+      "capacity_mah": 500,
+      "usable_fraction_assumed": 0.8,
+      "battery_average_ma": 100,
+      "hours": 4.0
+    },
+    {
+      "capacity_mah": 500,
+      "usable_fraction_assumed": 0.8,
+      "battery_average_ma": 120,
+      "hours": 3.333
+    }
+  ],
+  "height": {
+    "case_mm": 4.9,
+    "panels_nominal_mm": [
+      0.6,
+      0.6
+    ],
+    "inner_height_nominal_mm": 3.7,
+    "pcb_top_target_mm": 1.55,
+    "module_max_above_pcb_mm": 2.55,
+    "module_top_mm": 4.1,
+    "lid_inner_mm": 4.3,
+    "nominal_remaining_top_clearance_mm": 0.2,
+    "warning": "This is a nominal budget; PCB bow, solder, printing tolerances and USB underhang are not yet included."
+  }
+}

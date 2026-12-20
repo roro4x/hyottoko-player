@@ -1,0 +1,23 @@
+{
+  "deck": "/Users/aldnsnk/Documents/dev/hyottoko-player/simulation/decks/tlv6710-vendor-reference.cir",
+  "deck_sha256": "8992be244a49cadd9f1f4bd6f6d3a7d033d1e3e8f1ec7ac6fba3e4795b919c04",
+  "engine": "/Applications/KiCad/KiCad.app/Contents/Frameworks/libngspice.0.dylib",
+  "engine_sha256": "8f1f7fc039c97666d09fcaefe35500710f74238f1e01d2de1fe20a82e06f4b71",
+  "elapsed_s": 0.45270416699999994,
+  "command_status": {
+    "load": 0,
+    "run": 0,
+    "write": 0
+  },
+  "controlled_exit_events": [],
+  "error_messages": [],
+  "output_exists": true,
+  "output_sha256": "43adb37efaf9e403832da4f6c1a015632fd2435a39f4b285fa68b1c9318062b7",
+  "vectors": [
+    "v(INA)",
+    "v(INB)",
+    "v(OUTA)",
+    "v(OUTB)"
+  ],
+  "scope": "Execution evidence only; output acceptance and model applicability require separate review"
+}

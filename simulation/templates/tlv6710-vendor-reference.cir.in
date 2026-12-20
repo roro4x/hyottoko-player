@@ -1,0 +1,11 @@
+TLV6710 manufacturer reference inputs, TI SNVMBJ4
+.include "@PROJECT_ROOT@/simulation/vendor/tlv6710/original/tlv6710.lib"
+V_INA INA 0 PULSE(350m 455.5m 0 10n 10n 50u 100u)
+V_INB INB 0 PULSE(344.5m 450m 0 10n 10n 50u 100u)
+V_SUPPLY VDD 0 12
+V_PULLUP VPU 0 3.3
+R_PULLA VPU OUTA 100k
+R_PULLB VPU OUTB 100k
+X_U901 INA INB VDD 0 OUTA OUTB TLV6710
+.tran 100n 300u 0 100n
+.end

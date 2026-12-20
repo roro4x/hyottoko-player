@@ -1,0 +1,16 @@
+TPS63031 integration-method diagnostic, Gear, same circuit
+.include "/Users/aldnsnk/Documents/dev/hyottoko-player/simulation/vendor/tps63031/original/SLVMBA5/TPS63031_TRANS.LIB"
+V_BAT VBUS_IN 0 3.7
+R_SOURCE VBUS_IN VSYS .05
+C_IN VSYS 0 30u
+V_ENABLE EN 0 PWL(0 0 50u 0 51u 3.3)
+R_VINA VSYS VINA .05
+C_VINA VINA 0 100n
+L_POWER L1 IND_DCR 1.5u IC=0
+R_DCR IND_DCR L2 .1
+C_OUT OUT 0 40u
+R_LOAD OUT 0 16.5
+X_U3 EN OUT L1 L2 0 VSYS OUT 0 VINA 0 0 TPS63031_TRANS
+.options method=gear maxord=2 reltol=.002 abstol=1n vntol=1u
+.tran 50n .8m 0 50n
+.end

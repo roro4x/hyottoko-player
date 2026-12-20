@@ -1,0 +1,659 @@
+{
+  "status": "LOCAL_ELASTIC_COMPARISON_COMPLETE_NOT_FULL_STRENGTH_PROOF",
+  "design_ready": false,
+  "axial_force_basis": {
+    "oem_max_kgf": 3.0,
+    "newton_conversion": 29.41995,
+    "rounded_scenario_N": 30.0,
+    "axis_above_pcb_mm": 1.375,
+    "moment_Nmm": 41.25,
+    "support_spacing_mm": 6.0,
+    "uplift_pair_N": 6.875
+  },
+  "models": [
+    {
+      "name": "old_printed_nut_lip",
+      "length": 1.2,
+      "height": 0.3,
+      "width": 1.0,
+      "E": 1500.0,
+      "nu": 0.35,
+      "mesh": [
+        0.05,
+        0.025,
+        0.0125
+      ],
+      "load_span": [
+        0,
+        1.2
+      ],
+      "load_scale": 0.5
+    },
+    {
+      "name": "new_printed_nut_lip",
+      "length": 1.2,
+      "height": 0.95,
+      "width": 1.0,
+      "E": 1500.0,
+      "nu": 0.35,
+      "mesh": [
+        0.05,
+        0.025,
+        0.0125
+      ],
+      "load_span": [
+        0,
+        1.2
+      ],
+      "load_scale": 0.5
+    },
+    {
+      "name": "old_printed_bridge_net_strip",
+      "length": 3.5,
+      "height": 1.7,
+      "width": 1.5,
+      "E": 1500.0,
+      "nu": 0.35,
+      "mesh": [
+        0.1,
+        0.05,
+        0.025
+      ],
+      "load_span": [
+        3.0,
+        3.5
+      ],
+      "load_scale": 1.0
+    },
+    {
+      "name": "new_fr4_bridge_net_strip",
+      "length": 3.5,
+      "height": 1.0,
+      "width": 3.6,
+      "E": 18000.0,
+      "nu": 0.17,
+      "mesh": [
+        0.1,
+        0.05,
+        0.025
+      ],
+      "load_span": [
+        3.0,
+        3.5
+      ],
+      "load_scale": 1.0
+    }
+  ],
+  "validation": {
+    "affine_patch": {
+      "affine_displacement_max_error_mm": 7.589415207398531e-19,
+      "uniform_stress_max_error_MPa": 8.881784197001252e-15,
+      "rigid_rotation_strain_error": 0.0
+    },
+    "slender_beam": {
+      "timoshenko_reference_mm": 0.516974358974359,
+      "mesh_results": [
+        {
+          "h_mm": 0.1,
+          "load_weighted_deflection_mm": 0.49776017196557965
+        },
+        {
+          "h_mm": 0.05,
+          "load_weighted_deflection_mm": 0.511069530531149
+        },
+        {
+          "h_mm": 0.025,
+          "load_weighted_deflection_mm": 0.5145654372785553
+        }
+      ],
+      "finest_relative_error": 0.0046596541085379695,
+      "reference_scope": "Slender beam check only; hook stub is solved with continuum elements, not this beam formula"
+    }
+  },
+  "mesh_results": [
+    {
+      "name": "old_printed_nut_lip",
+      "h_mm": 0.05,
+      "nodes": 175,
+      "elements": 288,
+      "load_weighted_deflection_mm_per_N": 0.025925817301246858,
+      "peak_von_mises_MPa_per_N": 37.70764506380327,
+      "root_region_mean_von_mises_MPa_per_N": 23.716384307984008,
+      "force_balance_N": 1.1648625892905522e-12,
+      "moment_balance_Nmm": 2.829125822501055e-13
+    },
+    {
+      "name": "old_printed_nut_lip",
+      "h_mm": 0.025,
+      "nodes": 637,
+      "elements": 1152,
+      "load_weighted_deflection_mm_per_N": 0.02779497146878824,
+      "peak_von_mises_MPa_per_N": 45.17582291354739,
+      "root_region_mean_von_mises_MPa_per_N": 24.739717679649072,
+      "force_balance_N": 4.615949661437365e-12,
+      "moment_balance_Nmm": 1.158503848408543e-12
+    },
+    {
+      "name": "old_printed_nut_lip",
+      "h_mm": 0.0125,
+      "nodes": 2425,
+      "elements": 4608,
+      "load_weighted_deflection_mm_per_N": 0.028341674774396274,
+      "peak_von_mises_MPa_per_N": 53.30655163373718,
+      "root_region_mean_von_mises_MPa_per_N": 25.170223315263357,
+      "force_balance_N": 6.85927846742895e-12,
+      "moment_balance_Nmm": 4.281158760832682e-13
+    },
+    {
+      "name": "new_printed_nut_lip",
+      "h_mm": 0.05,
+      "nodes": 500,
+      "elements": 912,
+      "load_weighted_deflection_mm_per_N": 0.0018793425591965974,
+      "peak_von_mises_MPa_per_N": 7.245929944390086,
+      "root_region_mean_von_mises_MPa_per_N": 2.720060480034126,
+      "force_balance_N": 1.248072411140239e-13,
+      "moment_balance_Nmm": 5.076494780098528e-14
+    },
+    {
+      "name": "new_printed_nut_lip",
+      "h_mm": 0.025,
+      "nodes": 1911,
+      "elements": 3648,
+      "load_weighted_deflection_mm_per_N": 0.0019009576222932404,
+      "peak_von_mises_MPa_per_N": 9.033757194371393,
+      "root_region_mean_von_mises_MPa_per_N": 2.7796355812254165,
+      "force_balance_N": 7.783476356817901e-13,
+      "moment_balance_Nmm": 1.9866053246886395e-13
+    },
+    {
+      "name": "new_printed_nut_lip",
+      "h_mm": 0.0125,
+      "nodes": 7469,
+      "elements": 14592,
+      "load_weighted_deflection_mm_per_N": 0.0019083984229542176,
+      "peak_von_mises_MPa_per_N": 11.166570610980628,
+      "root_region_mean_von_mises_MPa_per_N": 2.788622611206493,
+      "force_balance_N": 1.174583950402949e-12,
+      "moment_balance_Nmm": 5.022371407648052e-14
+    },
+    {
+      "name": "old_printed_bridge_net_strip",
+      "h_mm": 0.1,
+      "nodes": 648,
+      "elements": 1190,
+      "load_weighted_deflection_mm_per_N": 0.015181286285321274,
+      "peak_von_mises_MPa_per_N": 5.458684864541782,
+      "root_region_mean_von_mises_MPa_per_N": 3.211162145523318,
+      "force_balance_N": 1.2026252622619883e-12,
+      "moment_balance_Nmm": 9.737766148987248e-13
+    },
+    {
+      "name": "old_printed_bridge_net_strip",
+      "h_mm": 0.05,
+      "nodes": 2485,
+      "elements": 4760,
+      "load_weighted_deflection_mm_per_N": 0.01533995413209289,
+      "peak_von_mises_MPa_per_N": 6.413948179670107,
+      "root_region_mean_von_mises_MPa_per_N": 3.175002182128933,
+      "force_balance_N": 1.0661577753762263e-12,
+      "moment_balance_Nmm": 3.204103649068202e-13
+    },
+    {
+      "name": "old_printed_bridge_net_strip",
+      "h_mm": 0.025,
+      "nodes": 9729,
+      "elements": 19040,
+      "load_weighted_deflection_mm_per_N": 0.015385260363851317,
+      "peak_von_mises_MPa_per_N": 7.590513346306884,
+      "root_region_mean_von_mises_MPa_per_N": 3.1871283916603326,
+      "force_balance_N": 9.309441034628387e-12,
+      "moment_balance_Nmm": 3.778310997404333e-12
+    },
+    {
+      "name": "new_fr4_bridge_net_strip",
+      "h_mm": 0.1,
+      "nodes": 396,
+      "elements": 700,
+      "load_weighted_deflection_mm_per_N": 0.0021876040457694864,
+      "peak_von_mises_MPa_per_N": 5.539925134455925,
+      "root_region_mean_von_mises_MPa_per_N": 3.786626336100017,
+      "force_balance_N": 2.523157614251709e-12,
+      "moment_balance_Nmm": 2.900346629530759e-12
+    },
+    {
+      "name": "new_fr4_bridge_net_strip",
+      "h_mm": 0.05,
+      "nodes": 1491,
+      "elements": 2800,
+      "load_weighted_deflection_mm_per_N": 0.0022423605186785295,
+      "peak_von_mises_MPa_per_N": 6.161605297655885,
+      "root_region_mean_von_mises_MPa_per_N": 3.8414979734288432,
+      "force_balance_N": 3.004305521447139e-12,
+      "moment_balance_Nmm": 5.44375655664453e-12
+    },
+    {
+      "name": "new_fr4_bridge_net_strip",
+      "h_mm": 0.025,
+      "nodes": 5781,
+      "elements": 11200,
+      "load_weighted_deflection_mm_per_N": 0.0022567416227635938,
+      "peak_von_mises_MPa_per_N": 6.810235810523192,
+      "root_region_mean_von_mises_MPa_per_N": 3.8685573591003424,
+      "force_balance_N": 1.6991027627970805e-11,
+      "moment_balance_Nmm": 1.1341594330360749e-11
+    }
+  ],
+  "convergence": [
+    {
+      "name": "old_printed_nut_lip",
+      "compliance_last_relative_change": 0.019669144335044297,
+      "root_region_stress_last_relative_change": 0.017401396458473606
+    },
+    {
+      "name": "new_printed_nut_lip",
+      "compliance_last_relative_change": 0.003914238052293406,
+      "root_region_stress_last_relative_change": 0.003233168420269994
+    },
+    {
+      "name": "old_printed_bridge_net_strip",
+      "compliance_last_relative_change": 0.002953478958821698,
+      "root_region_stress_last_relative_change": 0.0038192759676367594
+    },
+    {
+      "name": "new_fr4_bridge_net_strip",
+      "compliance_last_relative_change": 0.006413377316123681,
+      "root_region_stress_last_relative_change": 0.007043967186411537
+    }
+  ],
+  "scaled_scenarios": [
+    {
+      "model": "old_printed_nut_lip",
+      "pair_load_share": 0.5,
+      "preload_assumption_N": 0.0,
+      "external_uplift_per_clamp_N": 3.4375,
+      "force_per_clamp_upper_scenario_N": 3.4375,
+      "local_model_load_N": 1.71875,
+      "load_weighted_deflection_mm": 0.04871225351849359,
+      "root_region_mean_von_mises_MPa": 43.261321323108895,
+      "raw_peak_von_mises_MPa": 91.62063562048577
+    },
+    {
+      "model": "old_printed_nut_lip",
+      "pair_load_share": 0.5,
+      "preload_assumption_N": 2.0,
+      "external_uplift_per_clamp_N": 3.4375,
+      "force_per_clamp_upper_scenario_N": 5.4375,
+      "local_model_load_N": 2.71875,
+      "load_weighted_deflection_mm": 0.07705392829288987,
+      "root_region_mean_von_mises_MPa": 68.43154463837224,
+      "raw_peak_von_mises_MPa": 144.92718725422296
+    },
+    {
+      "model": "old_printed_nut_lip",
+      "pair_load_share": 0.5,
+      "preload_assumption_N": 5.0,
+      "external_uplift_per_clamp_N": 3.4375,
+      "force_per_clamp_upper_scenario_N": 8.4375,
+      "local_model_load_N": 4.21875,
+      "load_weighted_deflection_mm": 0.11956644045448428,
+      "root_region_mean_von_mises_MPa": 106.18687961126729,
+      "raw_peak_von_mises_MPa": 224.88701470482872
+    },
+    {
+      "model": "old_printed_nut_lip",
+      "pair_load_share": 0.5,
+      "preload_assumption_N": 10.0,
+      "external_uplift_per_clamp_N": 3.4375,
+      "force_per_clamp_upper_scenario_N": 13.4375,
+      "local_model_load_N": 6.71875,
+      "load_weighted_deflection_mm": 0.19042062739047497,
+      "root_region_mean_von_mises_MPa": 169.1124378994257,
+      "raw_peak_von_mises_MPa": 358.1533937891717
+    },
+    {
+      "model": "old_printed_nut_lip",
+      "pair_load_share": 1.0,
+      "preload_assumption_N": 0.0,
+      "external_uplift_per_clamp_N": 6.875,
+      "force_per_clamp_upper_scenario_N": 6.875,
+      "local_model_load_N": 3.4375,
+      "load_weighted_deflection_mm": 0.09742450703698718,
+      "root_region_mean_von_mises_MPa": 86.52264264621779,
+      "raw_peak_von_mises_MPa": 183.24127124097154
+    },
+    {
+      "model": "old_printed_nut_lip",
+      "pair_load_share": 1.0,
+      "preload_assumption_N": 2.0,
+      "external_uplift_per_clamp_N": 6.875,
+      "force_per_clamp_upper_scenario_N": 8.875,
+      "local_model_load_N": 4.4375,
+      "load_weighted_deflection_mm": 0.12576618181138347,
+      "root_region_mean_von_mises_MPa": 111.69286596148115,
+      "raw_peak_von_mises_MPa": 236.54782287470874
+    },
+    {
+      "model": "old_printed_nut_lip",
+      "pair_load_share": 1.0,
+      "preload_assumption_N": 5.0,
+      "external_uplift_per_clamp_N": 6.875,
+      "force_per_clamp_upper_scenario_N": 11.875,
+      "local_model_load_N": 5.9375,
+      "load_weighted_deflection_mm": 0.16827869397297787,
+      "root_region_mean_von_mises_MPa": 149.4482009343762,
+      "raw_peak_von_mises_MPa": 316.5076503253145
+    },
+    {
+      "model": "old_printed_nut_lip",
+      "pair_load_share": 1.0,
+      "preload_assumption_N": 10.0,
+      "external_uplift_per_clamp_N": 6.875,
+      "force_per_clamp_upper_scenario_N": 16.875,
+      "local_model_load_N": 8.4375,
+      "load_weighted_deflection_mm": 0.23913288090896856,
+      "root_region_mean_von_mises_MPa": 212.37375922253457,
+      "raw_peak_von_mises_MPa": 449.77402940965743
+    },
+    {
+      "model": "new_printed_nut_lip",
+      "pair_load_share": 0.5,
+      "preload_assumption_N": 0.0,
+      "external_uplift_per_clamp_N": 3.4375,
+      "force_per_clamp_upper_scenario_N": 3.4375,
+      "local_model_load_N": 1.71875,
+      "load_weighted_deflection_mm": 0.0032800597894525616,
+      "root_region_mean_von_mises_MPa": 4.79294511301116,
+      "raw_peak_von_mises_MPa": 19.192543237622953
+    },
+    {
+      "model": "new_printed_nut_lip",
+      "pair_load_share": 0.5,
+      "preload_assumption_N": 2.0,
+      "external_uplift_per_clamp_N": 3.4375,
+      "force_per_clamp_upper_scenario_N": 5.4375,
+      "local_model_load_N": 2.71875,
+      "load_weighted_deflection_mm": 0.005188458212406779,
+      "root_region_mean_von_mises_MPa": 7.581567724217654,
+      "raw_peak_von_mises_MPa": 30.35911384860358
+    },
+    {
+      "model": "new_printed_nut_lip",
+      "pair_load_share": 0.5,
+      "preload_assumption_N": 5.0,
+      "external_uplift_per_clamp_N": 3.4375,
+      "force_per_clamp_upper_scenario_N": 8.4375,
+      "local_model_load_N": 4.21875,
+      "load_weighted_deflection_mm": 0.008051055846838106,
+      "root_region_mean_von_mises_MPa": 11.764501641027392,
+      "raw_peak_von_mises_MPa": 47.10896976507453
+    },
+    {
+      "model": "new_printed_nut_lip",
+      "pair_load_share": 0.5,
+      "preload_assumption_N": 10.0,
+      "external_uplift_per_clamp_N": 3.4375,
+      "force_per_clamp_upper_scenario_N": 13.4375,
+      "local_model_load_N": 6.71875,
+      "load_weighted_deflection_mm": 0.01282205190422365,
+      "root_region_mean_von_mises_MPa": 18.736058169043627,
+      "raw_peak_von_mises_MPa": 75.0253962925261
+    },
+    {
+      "model": "new_printed_nut_lip",
+      "pair_load_share": 1.0,
+      "preload_assumption_N": 0.0,
+      "external_uplift_per_clamp_N": 6.875,
+      "force_per_clamp_upper_scenario_N": 6.875,
+      "local_model_load_N": 3.4375,
+      "load_weighted_deflection_mm": 0.006560119578905123,
+      "root_region_mean_von_mises_MPa": 9.58589022602232,
+      "raw_peak_von_mises_MPa": 38.385086475245906
+    },
+    {
+      "model": "new_printed_nut_lip",
+      "pair_load_share": 1.0,
+      "preload_assumption_N": 2.0,
+      "external_uplift_per_clamp_N": 6.875,
+      "force_per_clamp_upper_scenario_N": 8.875,
+      "local_model_load_N": 4.4375,
+      "load_weighted_deflection_mm": 0.00846851800185934,
+      "root_region_mean_von_mises_MPa": 12.374512837228814,
+      "raw_peak_von_mises_MPa": 49.551657086226534
+    },
+    {
+      "model": "new_printed_nut_lip",
+      "pair_load_share": 1.0,
+      "preload_assumption_N": 5.0,
+      "external_uplift_per_clamp_N": 6.875,
+      "force_per_clamp_upper_scenario_N": 11.875,
+      "local_model_load_N": 5.9375,
+      "load_weighted_deflection_mm": 0.011331115636290667,
+      "root_region_mean_von_mises_MPa": 16.55744675403855,
+      "raw_peak_von_mises_MPa": 66.30151300269748
+    },
+    {
+      "model": "new_printed_nut_lip",
+      "pair_load_share": 1.0,
+      "preload_assumption_N": 10.0,
+      "external_uplift_per_clamp_N": 6.875,
+      "force_per_clamp_upper_scenario_N": 16.875,
+      "local_model_load_N": 8.4375,
+      "load_weighted_deflection_mm": 0.016102111693676213,
+      "root_region_mean_von_mises_MPa": 23.529003282054784,
+      "raw_peak_von_mises_MPa": 94.21793953014905
+    },
+    {
+      "model": "old_printed_bridge_net_strip",
+      "pair_load_share": 0.5,
+      "preload_assumption_N": 0.0,
+      "external_uplift_per_clamp_N": 3.4375,
+      "force_per_clamp_upper_scenario_N": 3.4375,
+      "local_model_load_N": 3.4375,
+      "load_weighted_deflection_mm": 0.0528868325007389,
+      "root_region_mean_von_mises_MPa": 10.955753846332394,
+      "raw_peak_von_mises_MPa": 26.092389627929915
+    },
+    {
+      "model": "old_printed_bridge_net_strip",
+      "pair_load_share": 0.5,
+      "preload_assumption_N": 2.0,
+      "external_uplift_per_clamp_N": 3.4375,
+      "force_per_clamp_upper_scenario_N": 5.4375,
+      "local_model_load_N": 5.4375,
+      "load_weighted_deflection_mm": 0.08365735322844153,
+      "root_region_mean_von_mises_MPa": 17.33001062965306,
+      "raw_peak_von_mises_MPa": 41.27341632054368
+    },
+    {
+      "model": "old_printed_bridge_net_strip",
+      "pair_load_share": 0.5,
+      "preload_assumption_N": 5.0,
+      "external_uplift_per_clamp_N": 3.4375,
+      "force_per_clamp_upper_scenario_N": 8.4375,
+      "local_model_load_N": 8.4375,
+      "load_weighted_deflection_mm": 0.12981313431999547,
+      "root_region_mean_von_mises_MPa": 26.891395804634055,
+      "raw_peak_von_mises_MPa": 64.04495635946434
+    },
+    {
+      "model": "old_printed_bridge_net_strip",
+      "pair_load_share": 0.5,
+      "preload_assumption_N": 10.0,
+      "external_uplift_per_clamp_N": 3.4375,
+      "force_per_clamp_upper_scenario_N": 13.4375,
+      "local_model_load_N": 13.4375,
+      "load_weighted_deflection_mm": 0.20673943613925208,
+      "root_region_mean_von_mises_MPa": 42.82703776293572,
+      "raw_peak_von_mises_MPa": 101.99752309099875
+    },
+    {
+      "model": "old_printed_bridge_net_strip",
+      "pair_load_share": 1.0,
+      "preload_assumption_N": 0.0,
+      "external_uplift_per_clamp_N": 6.875,
+      "force_per_clamp_upper_scenario_N": 6.875,
+      "local_model_load_N": 6.875,
+      "load_weighted_deflection_mm": 0.1057736650014778,
+      "root_region_mean_von_mises_MPa": 21.911507692664788,
+      "raw_peak_von_mises_MPa": 52.18477925585983
+    },
+    {
+      "model": "old_printed_bridge_net_strip",
+      "pair_load_share": 1.0,
+      "preload_assumption_N": 2.0,
+      "external_uplift_per_clamp_N": 6.875,
+      "force_per_clamp_upper_scenario_N": 8.875,
+      "local_model_load_N": 8.875,
+      "load_weighted_deflection_mm": 0.13654418572918042,
+      "root_region_mean_von_mises_MPa": 28.285764475985452,
+      "raw_peak_von_mises_MPa": 67.3658059484736
+    },
+    {
+      "model": "old_printed_bridge_net_strip",
+      "pair_load_share": 1.0,
+      "preload_assumption_N": 5.0,
+      "external_uplift_per_clamp_N": 6.875,
+      "force_per_clamp_upper_scenario_N": 11.875,
+      "local_model_load_N": 11.875,
+      "load_weighted_deflection_mm": 0.1826999668207344,
+      "root_region_mean_von_mises_MPa": 37.84714965096645,
+      "raw_peak_von_mises_MPa": 90.13734598739426
+    },
+    {
+      "model": "old_printed_bridge_net_strip",
+      "pair_load_share": 1.0,
+      "preload_assumption_N": 10.0,
+      "external_uplift_per_clamp_N": 6.875,
+      "force_per_clamp_upper_scenario_N": 16.875,
+      "local_model_load_N": 16.875,
+      "load_weighted_deflection_mm": 0.25962626863999094,
+      "root_region_mean_von_mises_MPa": 53.78279160926811,
+      "raw_peak_von_mises_MPa": 128.08991271892867
+    },
+    {
+      "model": "new_fr4_bridge_net_strip",
+      "pair_load_share": 0.5,
+      "preload_assumption_N": 0.0,
+      "external_uplift_per_clamp_N": 3.4375,
+      "force_per_clamp_upper_scenario_N": 3.4375,
+      "local_model_load_N": 3.4375,
+      "load_weighted_deflection_mm": 0.007757549328249853,
+      "root_region_mean_von_mises_MPa": 13.298165921907428,
+      "raw_peak_von_mises_MPa": 23.410185598673472
+    },
+    {
+      "model": "new_fr4_bridge_net_strip",
+      "pair_load_share": 0.5,
+      "preload_assumption_N": 2.0,
+      "external_uplift_per_clamp_N": 3.4375,
+      "force_per_clamp_upper_scenario_N": 5.4375,
+      "local_model_load_N": 5.4375,
+      "load_weighted_deflection_mm": 0.012271032573777041,
+      "root_region_mean_von_mises_MPa": 21.035280640108112,
+      "raw_peak_von_mises_MPa": 37.030657219719856
+    },
+    {
+      "model": "new_fr4_bridge_net_strip",
+      "pair_load_share": 0.5,
+      "preload_assumption_N": 5.0,
+      "external_uplift_per_clamp_N": 3.4375,
+      "force_per_clamp_upper_scenario_N": 8.4375,
+      "local_model_load_N": 8.4375,
+      "load_weighted_deflection_mm": 0.019041257442067822,
+      "root_region_mean_von_mises_MPa": 32.64095271740914,
+      "raw_peak_von_mises_MPa": 57.461364651289436
+    },
+    {
+      "model": "new_fr4_bridge_net_strip",
+      "pair_load_share": 0.5,
+      "preload_assumption_N": 10.0,
+      "external_uplift_per_clamp_N": 3.4375,
+      "force_per_clamp_upper_scenario_N": 13.4375,
+      "local_model_load_N": 13.4375,
+      "load_weighted_deflection_mm": 0.03032496555588579,
+      "root_region_mean_von_mises_MPa": 51.98373951291085,
+      "raw_peak_von_mises_MPa": 91.5125437039054
+    },
+    {
+      "model": "new_fr4_bridge_net_strip",
+      "pair_load_share": 1.0,
+      "preload_assumption_N": 0.0,
+      "external_uplift_per_clamp_N": 6.875,
+      "force_per_clamp_upper_scenario_N": 6.875,
+      "local_model_load_N": 6.875,
+      "load_weighted_deflection_mm": 0.015515098656499707,
+      "root_region_mean_von_mises_MPa": 26.596331843814855,
+      "raw_peak_von_mises_MPa": 46.820371197346944
+    },
+    {
+      "model": "new_fr4_bridge_net_strip",
+      "pair_load_share": 1.0,
+      "preload_assumption_N": 2.0,
+      "external_uplift_per_clamp_N": 6.875,
+      "force_per_clamp_upper_scenario_N": 8.875,
+      "local_model_load_N": 8.875,
+      "load_weighted_deflection_mm": 0.020028581902026894,
+      "root_region_mean_von_mises_MPa": 34.33344656201554,
+      "raw_peak_von_mises_MPa": 60.44084281839333
+    },
+    {
+      "model": "new_fr4_bridge_net_strip",
+      "pair_load_share": 1.0,
+      "preload_assumption_N": 5.0,
+      "external_uplift_per_clamp_N": 6.875,
+      "force_per_clamp_upper_scenario_N": 11.875,
+      "local_model_load_N": 11.875,
+      "load_weighted_deflection_mm": 0.026798806770317676,
+      "root_region_mean_von_mises_MPa": 45.93911863931657,
+      "raw_peak_von_mises_MPa": 80.87155024996291
+    },
+    {
+      "model": "new_fr4_bridge_net_strip",
+      "pair_load_share": 1.0,
+      "preload_assumption_N": 10.0,
+      "external_uplift_per_clamp_N": 6.875,
+      "force_per_clamp_upper_scenario_N": 16.875,
+      "local_model_load_N": 16.875,
+      "load_weighted_deflection_mm": 0.038082514884135645,
+      "root_region_mean_von_mises_MPa": 65.28190543481828,
+      "raw_peak_von_mises_MPa": 114.92272930257887
+    }
+  ],
+  "printed_foot_compression": {
+    "area_mm2": 4.0,
+    "height_mm": 1.52,
+    "E_assumption_MPa": 1500.0,
+    "max_scenario_force_N": 16.875,
+    "max_scenario_stress_MPa": 4.21875
+  },
+  "material_reference": {
+    "PETG_E_MPa": 1500.0,
+    "PETG_nu_assumption": 0.35,
+    "FR4_E_assumption_MPa": 18000.0,
+    "FR4_nu_assumption": 0.17,
+    "Isola_370HR_weak_direction_E_MPa": 21911.538677154,
+    "laminate_selected": false,
+    "allowable_stress_established": false
+  },
+  "limits": [
+    "2D homogeneous strips are not a 3D nut pocket or complete bolted joint",
+    "Net strip widths suppress hole geometry; notch, bearing and contact stresses are not qualified",
+    "Nut lip load sharing and beam fixed roots are sensitivity assumptions, not measured or solved contacts",
+    "Preload+external is a conservative additive scenario; actual load partition and torque are unknown",
+    "New retainer rests on a printed shoulder; its compression preload path is not resolved in these strip models",
+    "Isola properties are reference values; neither its use by a PCB factory nor incoming laminate is established",
+    "No allowable PETG stress, safety factor, creep or interlayer failure model is established",
+    "Deflections/stresses are linear scalings and do not prove survival when nonlinear or failure regimes are reached",
+    "PCB/solder, post-to-floor joint, thin panel impact, whole case, cable bending and assembly tolerances remain open"
+  ],
+  "sha256": {
+    "scripts/analyze_jack25_retention_loads.py": "025003a75246d36f9a531b3f0004ced0b700fdd4ae729c409111bfd0bf1ca81b",
+    "scripts/analyze_retention_fem.py": "a529e18a43dd9957a15fcf5bf928acd13e45d49a10c106c6fc5539ffe550583b",
+    "mechanical/build_jack25_fr4_retention.py": "70acf0c25cc68b47e2277523a382fc45043792b9e0711a6003b5a8f268dac77d",
+    "mechanical/jack25-fr4-retention/retention-study.json": "801048dff3873e628490f2bc818c8d776613cd10c2dbc5059ba482c12d0b2948",
+    "docs/research/sources/jack25-screen-2026-10-22/sj1-253x-smt.pdf": "3b70887696b4bbc8f781bd9196fb290436f0e483e4b408cf9226691b221322ed",
+    "docs/research/sources/jack25-fr4-retention-2026-10-22/isola-370hr.pdf": "610f5e2836499528af6a1c97a5726981e86005d319f2d51dd79d0a46a73aa938",
+    "docs/datasheets/prusament-petg-v1p1.pdf": "040164092e1986ed6a7daea37367ddcdfedc55105f9b7a01a23a4dc7682f34e9"
+  }
+}

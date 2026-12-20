@@ -1,0 +1,22 @@
+/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/artifacts/stm32-wired-controls/hyottoko-stm32-controls.elf  :
+section              size        addr
+.isr_vector           428   134217728
+.text              267628   134218160
+.ARM.exidx              8   134485788
+.data                  16   536870912
+.playlist_sram2     65536   268435456
+.bss               167944   536870928
+.ARM.attributes        50           0
+.debug_info         84455           0
+.debug_abbrev       15141           0
+.debug_loclists     49684           0
+.debug_aranges       1704           0
+.debug_rnglists      5557           0
+.debug_macro       134574           0
+.debug_line         68739           0
+.debug_str         738916           0
+.debug_frame         5100           0
+.debug_line_str       148           0
+Total             1605628
+
+

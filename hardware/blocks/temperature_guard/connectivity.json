@@ -1,0 +1,335 @@
+[
+  {
+    "reference": "R901",
+    "value": "3.3k 1%",
+    "mpn": "RC0603FR-073K3L",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000235308 checked 2026-10-21; MOQ 10; physical qualification open",
+    "pins": {
+      "1": "VBUS",
+      "2": "TEMP_REF"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "D901",
+    "value": "LM4040AIM3-2.5/NOPB",
+    "mpn": "LM4040AIM3-2.5/NOPB",
+    "footprint": "Hyottoko:TI_DBZ0003A",
+    "qualification": "ChipDip qty1 offer 9000038819 verified 2026-10-21; manufacturer land example reviewed; physical assembly/operation untested",
+    "pins": {
+      "1": "TEMP_REF",
+      "2": "GND",
+      "3": null
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "R902",
+    "value": "10k 1%",
+    "mpn": "RC0603FR-0710KL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000103483 checked 2026-10-21; MOQ 10; physical qualification open",
+    "pins": {
+      "1": "TEMP_REF",
+      "2": "GUARD_NTC"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "TH901",
+    "value": "103JT-025 / remote sensor",
+    "mpn": "103JT-025",
+    "footprint": "",
+    "qualification": "Off-board sensor; ChipDip qty1 offer verified; thermal attachment pending",
+    "pins": {
+      "1": "GUARD_NTC",
+      "2": "GND"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "J902",
+    "value": "NTC harness / wire lands",
+    "mpn": "",
+    "footprint": "Hyottoko:WirePads_1x02_P2mm_DRAFT",
+    "qualification": "Non-fitted wire lands; assembly envelope and strain relief open",
+    "pins": {
+      "1": "GUARD_NTC",
+      "2": "GND"
+    },
+    "in_bom": false
+  },
+  {
+    "reference": "R903",
+    "value": "130k 1%",
+    "mpn": "RC0603FR-07130KL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000176514 checked 2026-10-21; MOQ 10; physical qualification open",
+    "pins": {
+      "1": "GUARD_NTC",
+      "2": "TEMP_HOT"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "R904",
+    "value": "100k 1%",
+    "mpn": "RC0603FR-07100KL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000632023 checked 2026-10-21; MOQ 10; physical qualification open",
+    "pins": {
+      "1": "TEMP_HOT",
+      "2": "GND"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "R905",
+    "value": "294k 1%",
+    "mpn": "RC0603FR-07294KL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 8007699324 checked 2026-10-21; MOQ 1; physical qualification open",
+    "pins": {
+      "1": "GUARD_NTC",
+      "2": "TEMP_COLD"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "R906",
+    "value": "100k 1%",
+    "mpn": "RC0603FR-07100KL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000632023 checked 2026-10-21; MOQ 10; physical qualification open",
+    "pins": {
+      "1": "TEMP_COLD",
+      "2": "GND"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "U901",
+    "value": "TLV6710DDCR",
+    "mpn": "TLV6710DDCR",
+    "footprint": "Hyottoko:TI_DDC0006A",
+    "qualification": "ChipDip qty1 offer 8020505313 verified 2026-10-21; manufacturer land example reviewed; physical assembly/operation untested",
+    "pins": {
+      "1": "TEMP_WINDOW_OK",
+      "2": "GND",
+      "3": "TEMP_HOT",
+      "4": "TEMP_COLD",
+      "5": "VBUS",
+      "6": "TEMP_WINDOW_OK"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "R907",
+    "value": "100k 1%",
+    "mpn": "RC0603FR-07100KL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000632023 checked 2026-10-21; MOQ 10; physical qualification open",
+    "pins": {
+      "1": "VBUS",
+      "2": "TEMP_WINDOW_OK"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "U902",
+    "value": "TPS3808G25DBVR",
+    "mpn": "TPS3808G25DBVR",
+    "footprint": "Hyottoko:TI_DBV0006A",
+    "qualification": "ChipDip qty1 offer 8060016283 verified 2026-10-21; manufacturer land example reviewed; physical assembly/operation untested",
+    "pins": {
+      "1": "TEMP_READY",
+      "2": "GND",
+      "3": "TEMP_WINDOW_OK",
+      "4": null,
+      "5": "TEMP_REF",
+      "6": "VBUS"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "R908",
+    "value": "47k 1%",
+    "mpn": "RC0603FR-0747KL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9002235999 checked 2026-10-21; MOQ 1; physical qualification open",
+    "pins": {
+      "1": "TEMP_REF",
+      "2": "TEMP_READY"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "U904",
+    "value": "SN74LVC1G17DBVR",
+    "mpn": "SN74LVC1G17DBVR",
+    "footprint": "Hyottoko:TI_DBV0005A",
+    "qualification": "ChipDip qty1 offer 9000022735 verified 2026-10-21; manufacturer land example reviewed; physical assembly/operation untested",
+    "pins": {
+      "1": null,
+      "2": "TEMP_READY",
+      "3": "GND",
+      "4": "TEMP_READY_FAST",
+      "5": "TEMP_REF"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "U903",
+    "value": "SN74LVC1G06DBVR",
+    "mpn": "SN74LVC1G06DBVR",
+    "footprint": "Hyottoko:TI_DBV0005A",
+    "qualification": "ChipDip qty1 offer 9001599898 verified 2026-10-21; manufacturer land example reviewed; physical assembly/operation untested",
+    "pins": {
+      "2": "TEMP_READY_FAST",
+      "3": "GND",
+      "4": "CHG_DISABLE",
+      "5": "TEMP_REF",
+      "1": null
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "R909",
+    "value": "68k 1%",
+    "mpn": "RC0603FR-0768KL",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "qualification": "Yageo RC_L 1%, 100ppm/C; ChipDip 9000350305 checked 2026-10-21; MOQ 10; physical qualification open",
+    "pins": {
+      "1": "VBUS",
+      "2": "CHG_DISABLE"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "C901",
+    "value": "100n 16V X7R",
+    "mpn": "GRM188R71C104KA01D",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "qualification": "Murata X7R 10%; lifecycle/effective capacitance qualification open; ChipDip 9000121487 checked 2026-10-21; MOQ 5; physical qualification open",
+    "pins": {
+      "1": "TEMP_REF",
+      "2": "GND"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "C902",
+    "value": "100n 16V X7R",
+    "mpn": "GRM188R71C104KA01D",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "qualification": "Murata X7R 10%; lifecycle/effective capacitance qualification open; ChipDip 9000121487 checked 2026-10-21; MOQ 5; physical qualification open",
+    "pins": {
+      "1": "VBUS",
+      "2": "GND"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "C903",
+    "value": "100n 16V X7R",
+    "mpn": "GRM188R71C104KA01D",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "qualification": "Murata X7R 10%; lifecycle/effective capacitance qualification open; ChipDip 9000121487 checked 2026-10-21; MOQ 5; physical qualification open",
+    "pins": {
+      "1": "VBUS",
+      "2": "GND"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "C904",
+    "value": "100n 16V X7R",
+    "mpn": "GRM188R71C104KA01D",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "qualification": "Murata X7R 10%; lifecycle/effective capacitance qualification open; ChipDip 9000121487 checked 2026-10-21; MOQ 5; physical qualification open",
+    "pins": {
+      "1": "TEMP_REF",
+      "2": "GND"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "C905",
+    "value": "100n 16V X7R",
+    "mpn": "GRM188R71C104KA01D",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "qualification": "Murata X7R 10%; lifecycle/effective capacitance qualification open; ChipDip 9000121487 checked 2026-10-21; MOQ 5; physical qualification open",
+    "pins": {
+      "1": "TEMP_REF",
+      "2": "GND"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "TP901",
+    "value": "VBUS",
+    "mpn": "",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "VBUS"
+    },
+    "in_bom": false
+  },
+  {
+    "reference": "TP902",
+    "value": "GND",
+    "mpn": "",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "GND"
+    },
+    "in_bom": false
+  },
+  {
+    "reference": "TP903",
+    "value": "CHG_DISABLE",
+    "mpn": "",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "CHG_DISABLE"
+    },
+    "in_bom": false
+  },
+  {
+    "reference": "#FLG900",
+    "value": "PWR_FLAG",
+    "mpn": "",
+    "footprint": "",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "VBUS"
+    },
+    "in_bom": false
+  },
+  {
+    "reference": "#FLG901",
+    "value": "PWR_FLAG",
+    "mpn": "",
+    "footprint": "",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "GND"
+    },
+    "in_bom": false
+  },
+  {
+    "reference": "#FLG902",
+    "value": "PWR_FLAG",
+    "mpn": "",
+    "footprint": "",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "TEMP_REF"
+    },
+    "in_bom": false
+  }
+]

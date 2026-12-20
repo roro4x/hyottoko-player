@@ -1,0 +1,248 @@
+{
+  "status": "NATIVE_GUARD_INTERFACE_AND_TRUTH_TABLE_PASS",
+  "design_ready": false,
+  "components": 143,
+  "BOM_rows": 134,
+  "native_footprints_loaded": 142,
+  "unchanged_parent_pin_memberships": 447,
+  "intentionally_rewired_parent_pin": "U903.2",
+  "new_components": [
+    "C906",
+    "C907",
+    "C908",
+    "R910",
+    "R911",
+    "U905",
+    "U906"
+  ],
+  "independent_anchor_pins": 29,
+  "ERC_errors": 0,
+  "ERC_warnings": 0,
+  "valid_or_grounded_power_logic_states": 24,
+  "states": [
+    {
+      "reference_valid": 0,
+      "mcu_power": 0,
+      "raw_ready": 0,
+      "mcu_command": "low",
+      "effective_inhibit": 0,
+      "CE_high": true,
+      "temperature_ok": 0
+    },
+    {
+      "reference_valid": 0,
+      "mcu_power": 0,
+      "raw_ready": 0,
+      "mcu_command": "high",
+      "effective_inhibit": 0,
+      "CE_high": true,
+      "temperature_ok": 0
+    },
+    {
+      "reference_valid": 0,
+      "mcu_power": 0,
+      "raw_ready": 0,
+      "mcu_command": "reset_hiz",
+      "effective_inhibit": 0,
+      "CE_high": true,
+      "temperature_ok": 0
+    },
+    {
+      "reference_valid": 0,
+      "mcu_power": 0,
+      "raw_ready": 1,
+      "mcu_command": "low",
+      "effective_inhibit": 0,
+      "CE_high": true,
+      "temperature_ok": 0
+    },
+    {
+      "reference_valid": 0,
+      "mcu_power": 0,
+      "raw_ready": 1,
+      "mcu_command": "high",
+      "effective_inhibit": 0,
+      "CE_high": true,
+      "temperature_ok": 0
+    },
+    {
+      "reference_valid": 0,
+      "mcu_power": 0,
+      "raw_ready": 1,
+      "mcu_command": "reset_hiz",
+      "effective_inhibit": 0,
+      "CE_high": true,
+      "temperature_ok": 0
+    },
+    {
+      "reference_valid": 0,
+      "mcu_power": 1,
+      "raw_ready": 0,
+      "mcu_command": "low",
+      "effective_inhibit": 0,
+      "CE_high": true,
+      "temperature_ok": 0
+    },
+    {
+      "reference_valid": 0,
+      "mcu_power": 1,
+      "raw_ready": 0,
+      "mcu_command": "high",
+      "effective_inhibit": 1,
+      "CE_high": true,
+      "temperature_ok": 0
+    },
+    {
+      "reference_valid": 0,
+      "mcu_power": 1,
+      "raw_ready": 0,
+      "mcu_command": "reset_hiz",
+      "effective_inhibit": 0,
+      "CE_high": true,
+      "temperature_ok": 0
+    },
+    {
+      "reference_valid": 0,
+      "mcu_power": 1,
+      "raw_ready": 1,
+      "mcu_command": "low",
+      "effective_inhibit": 0,
+      "CE_high": true,
+      "temperature_ok": 0
+    },
+    {
+      "reference_valid": 0,
+      "mcu_power": 1,
+      "raw_ready": 1,
+      "mcu_command": "high",
+      "effective_inhibit": 1,
+      "CE_high": true,
+      "temperature_ok": 0
+    },
+    {
+      "reference_valid": 0,
+      "mcu_power": 1,
+      "raw_ready": 1,
+      "mcu_command": "reset_hiz",
+      "effective_inhibit": 0,
+      "CE_high": true,
+      "temperature_ok": 0
+    },
+    {
+      "reference_valid": 1,
+      "mcu_power": 0,
+      "raw_ready": 0,
+      "mcu_command": "low",
+      "effective_inhibit": 0,
+      "CE_high": true,
+      "temperature_ok": 0
+    },
+    {
+      "reference_valid": 1,
+      "mcu_power": 0,
+      "raw_ready": 0,
+      "mcu_command": "high",
+      "effective_inhibit": 0,
+      "CE_high": true,
+      "temperature_ok": 0
+    },
+    {
+      "reference_valid": 1,
+      "mcu_power": 0,
+      "raw_ready": 0,
+      "mcu_command": "reset_hiz",
+      "effective_inhibit": 0,
+      "CE_high": true,
+      "temperature_ok": 0
+    },
+    {
+      "reference_valid": 1,
+      "mcu_power": 0,
+      "raw_ready": 1,
+      "mcu_command": "low",
+      "effective_inhibit": 0,
+      "CE_high": false,
+      "temperature_ok": 0
+    },
+    {
+      "reference_valid": 1,
+      "mcu_power": 0,
+      "raw_ready": 1,
+      "mcu_command": "high",
+      "effective_inhibit": 0,
+      "CE_high": false,
+      "temperature_ok": 0
+    },
+    {
+      "reference_valid": 1,
+      "mcu_power": 0,
+      "raw_ready": 1,
+      "mcu_command": "reset_hiz",
+      "effective_inhibit": 0,
+      "CE_high": false,
+      "temperature_ok": 0
+    },
+    {
+      "reference_valid": 1,
+      "mcu_power": 1,
+      "raw_ready": 0,
+      "mcu_command": "low",
+      "effective_inhibit": 0,
+      "CE_high": true,
+      "temperature_ok": 0
+    },
+    {
+      "reference_valid": 1,
+      "mcu_power": 1,
+      "raw_ready": 0,
+      "mcu_command": "high",
+      "effective_inhibit": 1,
+      "CE_high": true,
+      "temperature_ok": 0
+    },
+    {
+      "reference_valid": 1,
+      "mcu_power": 1,
+      "raw_ready": 0,
+      "mcu_command": "reset_hiz",
+      "effective_inhibit": 0,
+      "CE_high": true,
+      "temperature_ok": 0
+    },
+    {
+      "reference_valid": 1,
+      "mcu_power": 1,
+      "raw_ready": 1,
+      "mcu_command": "low",
+      "effective_inhibit": 0,
+      "CE_high": false,
+      "temperature_ok": 1
+    },
+    {
+      "reference_valid": 1,
+      "mcu_power": 1,
+      "raw_ready": 1,
+      "mcu_command": "high",
+      "effective_inhibit": 1,
+      "CE_high": true,
+      "temperature_ok": 1
+    },
+    {
+      "reference_valid": 1,
+      "mcu_power": 1,
+      "raw_ready": 1,
+      "mcu_command": "reset_hiz",
+      "effective_inhibit": 0,
+      "CE_high": false,
+      "temperature_ok": 1
+    }
+  ],
+  "scope": "Static digital states and wiring only; no analog power-ramp or full charger qualification",
+  "sha256": {
+    "scripts/check_stm32_guard_interface.py": "92c8f0db81393da10f927b49280f80aa32307bd8c2748b05a67cefe8e798046e",
+    "hardware/stm32-jack25/system-passives/system.net": "9795a8647597ffe2f0930ac3844e5bb3bfaa8810c0b510d48549844d3a389baa",
+    "hardware/stm32-jack25/system-guard/system.net": "820a0f05979e91a9f21b683c3276b3f16338e377a53886f301cfebdbc1ed7c9c",
+    "hardware/stm32-jack25/system-guard/erc.json": "c9bc7967ea11939432b23d887c4d471f0db7f287266b64dade619000c34b21b7",
+    "hardware/stm32-jack25/system-guard/bom-draft.csv": "b57276c9fc5ed79677d61de9625ddcfd9feb2d44b0388be457210b6fd20f1ef1"
+  }
+}

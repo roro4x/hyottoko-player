@@ -1,0 +1,215 @@
+{
+  "status": "preliminary; no final case design; wired version",
+  "contact_closed_coupon_tolerance_sensitivity": [
+    {
+      "panel_inward_error_mm_each": 0,
+      "jack_vertical_position_error_mm": 0,
+      "minimum_one_sided_gap_mm": 0.1,
+      "collision_free_by_assumptions": true,
+      "retains_0p05_clearance": true,
+      "validated_print_profile": false
+    },
+    {
+      "panel_inward_error_mm_each": 0.025,
+      "jack_vertical_position_error_mm": 0.025,
+      "minimum_one_sided_gap_mm": 0.05,
+      "collision_free_by_assumptions": true,
+      "retains_0p05_clearance": true,
+      "validated_print_profile": false
+    },
+    {
+      "panel_inward_error_mm_each": 0.05,
+      "jack_vertical_position_error_mm": 0.05,
+      "minimum_one_sided_gap_mm": 0.0,
+      "collision_free_by_assumptions": true,
+      "retains_0p05_clearance": false,
+      "validated_print_profile": false
+    },
+    {
+      "panel_inward_error_mm_each": 0.1,
+      "jack_vertical_position_error_mm": 0.05,
+      "minimum_one_sided_gap_mm": -0.05,
+      "collision_free_by_assumptions": false,
+      "retains_0p05_clearance": false,
+      "validated_print_profile": false
+    },
+    {
+      "panel_inward_error_mm_each": 0.1,
+      "jack_vertical_position_error_mm": 0.1,
+      "minimum_one_sided_gap_mm": -0.1,
+      "collision_free_by_assumptions": false,
+      "retains_0p05_clearance": false,
+      "validated_print_profile": false
+    }
+  ],
+  "target_z_mm": 4.9,
+  "user_constraints": {
+    "fully_enclosed_printed_case": true,
+    "face_windows_allowed": false,
+    "film_panels_allowed": false,
+    "thickness_increase_allowed": false
+  },
+  "closed_panel_scenarios": [
+    {
+      "panel_mm_each": 0.6,
+      "clearance_mm_each": 0.2,
+      "maximum_component_z_mm": 3.3,
+      "print_and_strength_validated": false,
+      "results": [
+        {
+          "part": "Contact PJ-S3246-S124 body",
+          "margin_mm": -0.8,
+          "envelope_only_pass": false
+        },
+        {
+          "part": "SJ-3502-SMT-TR body",
+          "margin_mm": -0.95,
+          "envelope_only_pass": false
+        },
+        {
+          "part": "SJ-3502-SMT-TR front",
+          "margin_mm": -1.3,
+          "envelope_only_pass": false
+        },
+        {
+          "part": "USB4500 shell",
+          "margin_mm": -0.06,
+          "envelope_only_pass": false
+        }
+      ]
+    },
+    {
+      "panel_mm_each": 0.4,
+      "clearance_mm_each": 0.1,
+      "maximum_component_z_mm": 3.9,
+      "print_and_strength_validated": false,
+      "results": [
+        {
+          "part": "Contact PJ-S3246-S124 body",
+          "margin_mm": -0.2,
+          "envelope_only_pass": false
+        },
+        {
+          "part": "SJ-3502-SMT-TR body",
+          "margin_mm": -0.35,
+          "envelope_only_pass": false
+        },
+        {
+          "part": "SJ-3502-SMT-TR front",
+          "margin_mm": -0.7,
+          "envelope_only_pass": false
+        },
+        {
+          "part": "USB4500 shell",
+          "margin_mm": 0.54,
+          "envelope_only_pass": true
+        }
+      ]
+    },
+    {
+      "panel_mm_each": 0.3,
+      "clearance_mm_each": 0.1,
+      "maximum_component_z_mm": 4.1,
+      "print_and_strength_validated": false,
+      "results": [
+        {
+          "part": "Contact PJ-S3246-S124 body",
+          "margin_mm": 0.0,
+          "envelope_only_pass": true
+        },
+        {
+          "part": "SJ-3502-SMT-TR body",
+          "margin_mm": -0.15,
+          "envelope_only_pass": false
+        },
+        {
+          "part": "SJ-3502-SMT-TR front",
+          "margin_mm": -0.5,
+          "envelope_only_pass": false
+        },
+        {
+          "part": "USB4500 shell",
+          "margin_mm": 0.74,
+          "envelope_only_pass": true
+        }
+      ]
+    },
+    {
+      "panel_mm_each": 0.2,
+      "clearance_mm_each": 0.1,
+      "maximum_component_z_mm": 4.3,
+      "print_and_strength_validated": false,
+      "results": [
+        {
+          "part": "Contact PJ-S3246-S124 body",
+          "margin_mm": 0.2,
+          "envelope_only_pass": true
+        },
+        {
+          "part": "SJ-3502-SMT-TR body",
+          "margin_mm": 0.05,
+          "envelope_only_pass": true
+        },
+        {
+          "part": "SJ-3502-SMT-TR front",
+          "margin_mm": -0.3,
+          "envelope_only_pass": false
+        },
+        {
+          "part": "USB4500 shell",
+          "margin_mm": 0.94,
+          "envelope_only_pass": true
+        }
+      ]
+    }
+  ],
+  "assumptions": {
+    "panel_mm_each": 0.6,
+    "clearance_mm_each": 0.2,
+    "printer": "unknown FDM; user allows provisional 0.4 mm nozzle, PETG",
+    "panel_note": "Horizontal cover thickness, not vertical perimeter width.",
+    "excluded": [
+      "printed dimensional error",
+      "PCB bow and thickness tolerance",
+      "solder stand-off tolerance",
+      "decorative coating",
+      "assembly load and stiffness"
+    ]
+  },
+  "envelopes": [
+    {
+      "part": "Contact PJ-S3246-S124 body",
+      "max_z_mm": 4.1,
+      "source": "contact-pj-s3246.pdf R1, height3.9 general up to5 +/-0.2; datum tolerances still open",
+      "required_z_with_panels_mm": 5.7,
+      "excess_over_target_mm": 0.8,
+      "fits_assumed_continuous_panels": false
+    },
+    {
+      "part": "SJ-3502-SMT-TR body",
+      "max_z_mm": 4.25,
+      "source": "samesky-sj-3502.pdf p2, 4.15 with general X.XX +/-0.10",
+      "required_z_with_panels_mm": 5.85,
+      "excess_over_target_mm": 0.95,
+      "fits_assumed_continuous_panels": false
+    },
+    {
+      "part": "SJ-3502-SMT-TR front",
+      "max_z_mm": 4.6,
+      "source": "samesky-sj-3502.pdf p2, diameter 4.50 +/-0.10",
+      "required_z_with_panels_mm": 6.2,
+      "excess_over_target_mm": 1.3,
+      "fits_assumed_continuous_panels": false
+    },
+    {
+      "part": "USB4500 shell",
+      "max_z_mm": 3.3600000000000003,
+      "source": "gct-usb4500-drawing.pdf p1, 3.16 general X.XX +/-0.20",
+      "required_z_with_panels_mm": 4.96,
+      "excess_over_target_mm": 0.06,
+      "fits_assumed_continuous_panels": false
+    }
+  ],
+  "design_ready": false,
+  "interpretation": "Envelope-only screening. Mid-mount PCB placement and lower protrusion require separate stackup verification. Positive excess rejects this assumed enclosure stack, not every possible 4.9 mm design. Even a positive margin is not acceptance: nominal envelope must leave a separate tolerance budget for printing, soldering and assembly. The 0.6/0.2 scenario leaves 3.3 mm, less than the plug diameter, so it cannot be the universal jack selection requirement."
+}

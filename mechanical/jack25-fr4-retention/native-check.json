@@ -1,0 +1,43 @@
+{
+  "native_reopen": "PASS",
+  "valid_shapes": 20,
+  "nominal_contacts_mm": {
+    "pcb_to_foot_1": 0.0,
+    "pcb_to_foot_2": 0.0,
+    "pcb_to_foot_3": 0.0,
+    "pcb_to_foot_4": 0.0,
+    "foot_to_FR4_1": 0.0,
+    "FR4_to_post_1": 0.0,
+    "foot_to_FR4_2": 0.0,
+    "FR4_to_post_2": 0.0,
+    "foot_to_FR4_3": 0.0,
+    "FR4_to_post_3": 0.0,
+    "foot_to_FR4_4": 0.0,
+    "FR4_to_post_4": 0.0,
+    "pcb_to_lower": 0.0
+  },
+  "nominal_gaps_mm": {
+    "jack_to_foot_1": 0.75,
+    "jack_to_foot_2": 0.4549994490190006,
+    "jack_to_foot_3": 0.45500000000000185,
+    "jack_to_foot_4": 1.1999999999999993,
+    "jack_to_lower": 0.3549999999527951,
+    "jack_to_upper": 0.3999999999999986
+  },
+  "native_vertical_corner_checks": [
+    {
+      "mount_mm": 1.005,
+      "roof_gap_mm": 0.29499999999999993
+    },
+    {
+      "mount_mm": 1.205,
+      "roof_gap_mm": 0.09499999999999975
+    }
+  ],
+  "scope": "Local nominal geometry and two vertical endpoints; no full assembly tolerance or load proof",
+  "sha256": {
+    "mechanical/check_jack25_fr4_retention.py": "04838fb476a169736cc25a08804ecc4de76d953e216e3486f268580fb35e28bb",
+    "mechanical/jack25-fr4-retention/jack25-fr4-retention.FCStd": "1d78f2183e588a423eaee14401c57908874f5468c4d44a0a27da321d87ba974f",
+    "mechanical/jack25-fr4-retention/jack25-fr4-retention.step": "585296259ddc82b18f2d050788cc2cd87d0adbc83cb4ce27824bfa23410178ed"
+  }
+}

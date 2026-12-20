@@ -1,0 +1,205 @@
+{
+  "design_ready": false,
+  "board": "hardware/alps-rc-study/hyottoko-alps-rc.kicad_pcb",
+  "board_sha256": "7f078a37be56b0b619ed9825b95c6d38782d4a09913717085cceb34db9203a44",
+  "channels": [
+    {
+      "switch": "SW3",
+      "resistor": "R32",
+      "gpio_net": "KEY_PREV_N",
+      "switch_net": "KEY_PREV_SW_N",
+      "centre_mm": [
+        9.85,
+        49.5
+      ],
+      "angle_deg": 180,
+      "source_point_mm": [
+        3.6,
+        47.4
+      ],
+      "pads_world_mm": {
+        "1": [
+          10.36,
+          49.5
+        ],
+        "2": [
+          9.34,
+          49.5
+        ]
+      },
+      "switch_origin_mm": [
+        5.6,
+        49.5
+      ]
+    },
+    {
+      "switch": "SW4",
+      "resistor": "R33",
+      "gpio_net": "KEY_NEXT_N",
+      "switch_net": "KEY_SW_NEXT_SW_N",
+      "centre_mm": [
+        18.35,
+        49.5
+      ],
+      "angle_deg": 180,
+      "source_point_mm": [
+        12.1,
+        47.4
+      ],
+      "pads_world_mm": {
+        "1": [
+          18.86,
+          49.5
+        ],
+        "2": [
+          17.84,
+          49.5
+        ]
+      },
+      "switch_origin_mm": [
+        14.1,
+        49.5
+      ]
+    },
+    {
+      "switch": "SW5",
+      "resistor": "R34",
+      "gpio_net": "KEY_PLAY_N",
+      "switch_net": "KEY_PLAY_SW_N",
+      "centre_mm": [
+        26.85,
+        49.5
+      ],
+      "angle_deg": 180,
+      "source_point_mm": [
+        20.6,
+        46.1
+      ],
+      "pads_world_mm": {
+        "1": [
+          27.36,
+          49.5
+        ],
+        "2": [
+          26.34,
+          49.5
+        ]
+      },
+      "switch_origin_mm": [
+        22.6,
+        49.5
+      ]
+    },
+    {
+      "switch": "SW6",
+      "resistor": "R35",
+      "gpio_net": "KEY_VOL_DOWN_N",
+      "switch_net": "KEY_VOL_DOWN_SW_N",
+      "centre_mm": [
+        35.35,
+        49.5
+      ],
+      "angle_deg": 180,
+      "source_point_mm": [
+        27.9,
+        48.75
+      ],
+      "pads_world_mm": {
+        "1": [
+          35.86,
+          49.5
+        ],
+        "2": [
+          34.84,
+          49.5
+        ]
+      },
+      "switch_origin_mm": [
+        31.1,
+        49.5
+      ]
+    },
+    {
+      "switch": "SW7",
+      "resistor": "R36",
+      "gpio_net": "KEY_VOL_UP_N",
+      "switch_net": "KEY_VOL_UP_SW_N",
+      "centre_mm": [
+        43.0,
+        46.8
+      ],
+      "angle_deg": 0,
+      "source_point_mm": [
+        36.4,
+        48.75
+      ],
+      "pads_world_mm": {
+        "1": [
+          42.49,
+          46.8
+        ],
+        "2": [
+          43.51,
+          46.8
+        ]
+      },
+      "switch_origin_mm": [
+        39.6,
+        49.5
+      ]
+    }
+  ],
+  "removed_FCu_switch_fanout_segments": [
+    "3ce9c8bb-18a2-4646-83ad-d261be41469e",
+    "826ceefc-1fb6-4d14-929a-648457090737",
+    "8c4692b3-62da-5400-a9a8-a9e2eea2a90c",
+    "a9b0d520-3653-5580-bcda-68ca59c8a653",
+    "c6612921-9b6d-4b36-9a00-3d3856bf9726",
+    "2a953cdd-7cfd-439d-8a98-b1601431e691",
+    "81d160d5-0f10-4d09-8b05-01cd96042087",
+    "90c6da83-ce8a-5778-a0b1-dd26c89619b9",
+    "abbab240-ebf2-402b-bad3-18f6fdf56896",
+    "ce762857-cc33-5a42-a1fb-c14c79430ce0",
+    "02da1c3c-2aa8-473a-8829-033194992301",
+    "26a33866-9a35-417c-a4c8-6747c0b72eb4",
+    "b74734db-dfe8-58de-b0cd-3cf2eaf8f8a1",
+    "bdc584e9-80b5-43dc-bfca-ab6539fc0be9",
+    "c50e81be-86f3-5d1e-bca1-499b760f924b",
+    "dbfa5b94-333e-4b3c-b6d1-9b1c8bf4dd6a",
+    "1c852889-ff8a-52bd-a8f0-505d84263ab5",
+    "536e83ca-4548-4221-b256-3c04236ca159",
+    "5ff2fe53-951d-59e1-ac0b-0539353d72aa",
+    "77d5cab9-8a90-4aca-8a2e-501fe3119476",
+    "822d1df4-1e9c-45db-8e94-71d8939e6704",
+    "a5c15f39-992b-422f-b57e-8d8154e62674",
+    "7a07b3ec-0955-5048-aebf-d30461bacb0e",
+    "98b14086-b57c-44c8-b933-be0c351a2523",
+    "9cce1833-b6a6-4745-b844-da8c33fbeba8",
+    "df9ddacd-424c-5a33-a83f-6eccbb470b9c",
+    "e8277721-145e-4cd3-be88-19c0d782753a",
+    "f6bb7bea-7d2c-438b-8746-deb0d7c7be42"
+  ],
+  "removed_dangling_vias": [
+    "ce25b8d0-1ac5-4bb0-94b2-bdc39c697dc2"
+  ],
+  "moved_GPIO_route_objects": [
+    "536e83ca-4548-4221-b256-3c04236ca159",
+    "ce25b8d0-1ac5-4bb0-94b2-bdc39c697dc2",
+    "466986f8-cfaf-48d9-8ae1-b0ebdb2c4616",
+    "4ffb13ae-7478-412b-9eba-b5c0b6db4c20",
+    "77908666-657a-405d-8b1f-6550ed56f90b",
+    "78b2e89e-773f-4733-96f3-27c9ed44b027",
+    "e8277721-145e-4cd3-be88-19c0d782753a",
+    "5cc5ae51-86e8-4bd4-9313-c1573d581dc5",
+    "00af7d21-7dac-4537-9c24-a228c3b7a06f",
+    "2f276211-af58-4c9f-8176-0f2125d21122",
+    "4775408a-d672-4d25-b20a-c3027885fa5e",
+    "67dbd7c6-3f78-4315-93e6-9782708259ee",
+    "f34a8b30-f998-4634-9489-fe75c85f76d9"
+  ],
+  "new_resistor_MPN": "RC0402FR-07330RL",
+  "source_sha256": {
+    "hardware/alps-button-study/hyottoko-alps.kicad_pcb": "561b87e41931c3a5673259778c4a612805405a7c380fd09732a0a311c7876109",
+    "scripts/build_alps_rc_study.py": "688a9f003e58e1b09e2d4a184632e6cc8a7858df95fa5636e751522ccd18bf1d"
+  }
+}

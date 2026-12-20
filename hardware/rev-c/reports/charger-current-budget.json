@@ -1,0 +1,66 @@
+{
+  "status": "PASS",
+  "design_ready": false,
+  "hardware_tested": false,
+  "resistor_temperature_scenario_c": [
+    -40,
+    125
+  ],
+  "initial_plus_tcr_bound_fraction": 0.020100000000000007,
+  "r3_range_ohm": [
+    8485.934,
+    8834.066
+  ],
+  "r4_range_ohm": [
+    1156.282,
+    1203.718
+  ],
+  "nominal_programmed_charge_a": 0.10277136258660508,
+  "programmed_charge_factor_scenario_a": [
+    0.09021893202971315,
+    0.114896014981969
+  ],
+  "programmed_ilim_scenario_a": [
+    1.2461390458562553,
+    1.4875263992693826
+  ],
+  "current_netlist_mode": {
+    "en2": "GND",
+    "en1": "USB_ILIM_MODE with R5 pull-down",
+    "default": "USB100",
+    "usb100_ic_input_limits_a": [
+      0.09,
+      0.095,
+      0.1
+    ],
+    "usb500_ic_input_limits_a": [
+      0.45,
+      0.475,
+      0.5
+    ],
+    "resistor_programmed_ilim_mode_reachable": false
+  },
+  "notes": [
+    "KISET factor bounds are from ISET-mode test conditions, no OUT load or active DPPM/thermal limit; not a guaranteed USB100 charging current",
+    "In USB100 mode, the shared input limit supplies the load and charger; 103mA nominal programming does not imply 103mA battery charging",
+    "EN2 is grounded: R4 is populated within recommended limits but does not select programmable-ILIM mode in current wiring",
+    "Direct VBUS temperature-guard consumption is additional to BQ input current; USB100 IC mode alone does not prove total USB-current compliance",
+    "R7 is a VINA filter jumper, not the main converter load path; manufacturer jumper resistance/current specifications replace a percentage tolerance",
+    "No claim about acceptable battery charge current: exact protected battery still unselected",
+    "Resistor aging, soldering change, source negotiation, input transients, heat and startup unqualified"
+  ],
+  "sources": {
+    "bq24074_pdf": "docs/datasheets/bq24074.pdf",
+    "recommended_resistor_ranges_page": 10,
+    "usb_input_limits_and_kilim_page": 12,
+    "kiset_and_termination_page": 13,
+    "resistor_pdf": "docs/datasheets/yageo-rc-series.pdf",
+    "resistor_electrical_page": 5
+  },
+  "source_sha256": {
+    "scripts/charger_current_budget.py": "2354938f5e75d5c1e35f5dc7f0c47ed9a5a9d09cba2fac2b3c86516f8b2b0361",
+    "hardware/rev-c/reports/hyottoko-bt-rev-c.net": "18940ae68ee3da1d081dafd990441aa8aa6c616d27faac0807d68cfbfa202769",
+    "docs/datasheets/bq24074.pdf": "4fe4e4f9855501f83b400c6932e3098439e51c50539e40dc45b44a8d509e8db1",
+    "docs/datasheets/yageo-rc-series.pdf": "099eba204158f0f86e81ff723f4d0f1bf82eaf73548943fb9dea9a21ef9ddff1"
+  }
+}

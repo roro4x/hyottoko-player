@@ -1,0 +1,64 @@
+{
+  "status": "CONDITIONAL_I2C_TIMING_CHECK_PASS",
+  "TIMINGR": "0xf0943131",
+  "cases": [
+    {
+      "clock_sensitivity_ppm": -1000,
+      "kernel_hz": 78948172.8,
+      "presc_ns": 202.66460175757229,
+      "SDADEL_allowed": [
+        1.0460652000000001,
+        10.556031152
+      ],
+      "SDADEL": 4,
+      "setup_ns": 2026.646017575723,
+      "hold_counter_ns": 810.6584070302891,
+      "SCLH_counter_ns": 10133.230087878614,
+      "SCLL_counter_ns": 10133.230087878614,
+      "SCL_upper_bound_hz": 49342.608,
+      "result": "PASS"
+    },
+    {
+      "clock_sensitivity_ppm": 0,
+      "kernel_hz": 79027200.0,
+      "presc_ns": 202.4619371558147,
+      "SDADEL_allowed": [
+        1.0473000000000001,
+        10.566848
+      ],
+      "SDADEL": 4,
+      "setup_ns": 2024.619371558147,
+      "hold_counter_ns": 809.8477486232588,
+      "SCLH_counter_ns": 10123.096857790735,
+      "SCLL_counter_ns": 10123.096857790735,
+      "SCL_upper_bound_hz": 49392.0,
+      "result": "PASS"
+    },
+    {
+      "clock_sensitivity_ppm": 1000,
+      "kernel_hz": 79106227.19999999,
+      "presc_ns": 202.2596774783364,
+      "SDADEL_allowed": [
+        1.0485347999999999,
+        10.577664847999998
+      ],
+      "SDADEL": 4,
+      "setup_ns": 2022.5967747833643,
+      "hold_counter_ns": 809.0387099133457,
+      "SCLH_counter_ns": 10112.98387391682,
+      "SCLL_counter_ns": 10112.98387391682,
+      "SCL_upper_bound_hz": 49441.391999999985,
+      "result": "PASS"
+    }
+  ],
+  "pullups_ohms": 2200,
+  "pullup_tolerance_assumed_percent": 1,
+  "load_scenario_pF": 400,
+  "RC_rise_30_to_70_ns": 753.08024,
+  "limits": [
+    "Rise/fall limits and capacitance are assumptions until PCB/layout electrical analysis",
+    "RC rise scenario omits leakage, pin capacitance allocation and nonlinear drivers",
+    "+/-1000ppm is engineering sensitivity, not a sourced oscillator guarantee",
+    "No guarantee of actual SCL rate, I/O sink levels, glitches or analog rails"
+  ]
+}

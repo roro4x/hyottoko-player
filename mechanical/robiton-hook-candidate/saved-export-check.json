@@ -1,0 +1,28 @@
+{
+  "design_ready": false,
+  "valid_saved_shape_count": 122,
+  "battery_path_interval_count": 96,
+  "battery_path_distance_evaluations": 786,
+  "certified_subinterval_count": 441,
+  "unresolved": [],
+  "continuous_battery_clearance_proven_for_this_path": true,
+  "minimum_certified_clearance_lower_bound_mm": 0.0001225062960353851,
+  "minimum_certified_midpoint_distance_mm": 0.14684610648168928,
+  "limits": [
+    "Bound uses rigid rotation radius and translation triangle inequality; OCCT distances in mm",
+    "Only candidate battery envelope is continuously checked; other bodies retain sampled-path checks",
+    "No battery wiring, expansion, full manufacturing tolerance, structural or RF qualification"
+  ],
+  "source_sha256": {
+    "mechanical/verify_robiton_hook_candidate.py": "7e6a5a33569b666a28a93003f4f8162a1da01ea668d826a3742295cd7d0fc834",
+    "mechanical/robiton-hook-candidate/hook-fit-check.json": "ee0ccb9270b47c6e9128670478537eb0bbba992cd6139515c60198aadb90f1e8",
+    "mechanical/robiton-hook-candidate/robiton-hook-candidate.FCStd": "d7730048c314d2dc0d617df941648885fba56e69f140f3722e91be2336a8df8c"
+  },
+  "artifact_sha256": {
+    "mechanical/robiton-hook-candidate/saved-sections.json": "23d240dc86ce550a63fc5bb69644344a6d6ed39d13d109ce7a4050fc233d3d14",
+    "mechanical/robiton-hook-candidate/lower-hook-DRAFT.step": "69c80a2f9c55aadbd5283f3136bc946d4b0c54360b23d71a393af15ecf076490",
+    "mechanical/robiton-hook-candidate/lower-hook-DRAFT.stl": "7cc033086d2f6b84cc9239cd7a1f24f1e394f9310e36555b3207254932b6eadb",
+    "mechanical/robiton-hook-candidate/upper-hook-DRAFT.step": "60de50baa5c94c007fbfb071e8305443d26c077935a5b9016804ed64559e4ece",
+    "mechanical/robiton-hook-candidate/upper-hook-DRAFT.stl": "626b43cce4e0c7b89c19f8a4720210450beb210091353e289053fce53a194106"
+  }
+}

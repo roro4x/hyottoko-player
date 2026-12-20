@@ -1,0 +1,25 @@
+{
+  "deck": "/Users/aldnsnk/Documents/dev/hyottoko-player/simulation/power-load-step/vin3p0-effective-bounded.cir",
+  "deck_sha256": "e95ceeedfc151a362a62a2755a6e3aa2e937442af1f497093fc1e559055f58f2",
+  "engine": "/Applications/KiCad/KiCad.app/Contents/Frameworks/libngspice.0.dylib",
+  "engine_sha256": "8f1f7fc039c97666d09fcaefe35500710f74238f1e01d2de1fe20a82e06f4b71",
+  "elapsed_s": 177.656679791,
+  "command_status": {
+    "load": 0,
+    "run": 0,
+    "write": 0
+  },
+  "controlled_exit_events": [],
+  "error_messages": [],
+  "output_exists": true,
+  "output_sha256": "e6ca5a0bf3f390ca8668112242a1caf32bee504f62f59fd3a59c029ca48222c0",
+  "vectors": [
+    "v(VSYS)",
+    "v(OUT)",
+    "i(L_POWER)",
+    "i(V_BAT)",
+    "v(L1)",
+    "v(L2)"
+  ],
+  "scope": "Execution evidence only; output acceptance and model applicability require separate review"
+}

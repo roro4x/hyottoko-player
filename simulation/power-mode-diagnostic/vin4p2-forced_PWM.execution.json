@@ -1,0 +1,26 @@
+{
+  "deck": "/Users/aldnsnk/Documents/dev/hyottoko-player/simulation/power-mode-diagnostic/vin4p2-forced_PWM.cir",
+  "deck_sha256": "9a93085b4f6c5f1cab1db2d86fe7b054dcbc8b32dd7f9241f487ea0ff7d93a75",
+  "engine": "/Applications/KiCad/KiCad.app/Contents/Frameworks/libngspice.0.dylib",
+  "engine_sha256": "8f1f7fc039c97666d09fcaefe35500710f74238f1e01d2de1fe20a82e06f4b71",
+  "elapsed_s": 217.844327542,
+  "command_status": {
+    "load": 0,
+    "run": 0,
+    "write": 0
+  },
+  "controlled_exit_events": [],
+  "error_messages": [],
+  "output_exists": true,
+  "output_sha256": "8c43832a74305bf11664aa4725f2db8ef2f7163334c5a4b7850553e169734977",
+  "vectors": [
+    "v(VSYS)",
+    "v(OUT)",
+    "i(L_POWER)",
+    "i(V_BAT)",
+    "v(x_u3.psoff_n)",
+    "v(x_u3.buckdrv)",
+    "v(x_u3.boostdrv)"
+  ],
+  "scope": "Execution evidence only; output acceptance and model applicability require separate review"
+}

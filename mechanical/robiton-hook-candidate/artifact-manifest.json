@@ -1,0 +1,32 @@
+{
+  "design_ready": false,
+  "battery_selected": false,
+  "parent_manifest_sha256": {
+    "hardware/pwm-draft/artifact-manifest.json": "e668a9791be02dd476f5a222cadbc67a7fa8a4ca0fca5b95593cca1120e5cd9b",
+    "mechanical/pwm-draft/artifact-manifest.json": "ea9402769b56ef5b58a3b93658554f970c08ad4e45b4a1bb555c7e9e3723c139",
+    "mechanical/side-fastener-study/artifact-manifest.json": "d2496ce92b9d32ed427164fc387d4437e0a5418461dd692c5d76795eecd873fd",
+    "mechanical/five-screw-case-study/artifact-manifest.json": "5773ee25e4896186664e29e41976d1767212334608d5e192ed6a8948292ec454",
+    "mechanical/right-hook-study/artifact-manifest.json": "b01870808f63ea7a4e25d1ab5d24230ec92b052e4d760e2fdb4021d60ccc5a9c",
+    "simulation/pwm-operating-study/artifact-manifest.json": "f0d8a3d7c68a51bc752b3c6508e13e09ef743a04af0a0136d74f1a217eb3ee7d"
+  },
+  "files": {
+    "mechanical/build_robiton_hook_candidate.py": "258b198315315f496f4c4e73908204ab1cc69db890b2d02525c3edf09c99dc52",
+    "mechanical/reports/build_robiton_hook_candidate.execution.json": "4e8f1d99be896b389b4dd7e6f0470f37ea3c6b499f7833689a2e02d658f18852",
+    "mechanical/reports/verify_robiton_hook_candidate.execution.json": "9a662aea84c00533badfe50eee8b9235f3cc726703ed1ff9978eb1d32b216b9b",
+    "mechanical/robiton-hook-candidate/README.md": "796bde68f81179791dd0230cdd5a9866b83de6bf1c2abe0e3e01011a14d88d14",
+    "mechanical/robiton-hook-candidate/hook-fit-check.json": "ee0ccb9270b47c6e9128670478537eb0bbba992cd6139515c60198aadb90f1e8",
+    "mechanical/robiton-hook-candidate/hook-sections.png": "62f4ab8a47fafd2f9059b2db997105adcb9f2c0cf387915b94c9a97622e32d14",
+    "mechanical/robiton-hook-candidate/hook-sections.svg": "91fa09f9831b8b3e4d262fe4f113f8567856b9ca81b57c924c9eb82aa53aff6e",
+    "mechanical/robiton-hook-candidate/lower-hook-DRAFT.step": "69c80a2f9c55aadbd5283f3136bc946d4b0c54360b23d71a393af15ecf076490",
+    "mechanical/robiton-hook-candidate/lower-hook-DRAFT.stl": "7cc033086d2f6b84cc9239cd7a1f24f1e394f9310e36555b3207254932b6eadb",
+    "mechanical/robiton-hook-candidate/render-check.json": "6c4b95575c2cccbb507962f4b9cdaa2650db9671a121571410275b98f321ba5e",
+    "mechanical/robiton-hook-candidate/robiton-hook-candidate.FCStd": "d7730048c314d2dc0d617df941648885fba56e69f140f3722e91be2336a8df8c",
+    "mechanical/robiton-hook-candidate/saved-export-check.json": "ef2fb3d8585c05fcb5c4b7870188f5d10db511513763c58eafcd2a6e2f9b4f28",
+    "mechanical/robiton-hook-candidate/saved-sections.json": "23d240dc86ce550a63fc5bb69644344a6d6ed39d13d109ce7a4050fc233d3d14",
+    "mechanical/robiton-hook-candidate/upper-hook-DRAFT.step": "60de50baa5c94c007fbfb071e8305443d26c077935a5b9016804ed64559e4ece",
+    "mechanical/robiton-hook-candidate/upper-hook-DRAFT.stl": "626b43cce4e0c7b89c19f8a4720210450beb210091353e289053fce53a194106",
+    "mechanical/verify_robiton_hook_candidate.py": "7e6a5a33569b666a28a93003f4f8162a1da01ea668d826a3742295cd7d0fc834",
+    "scripts/collect_robiton_studies.py": "d6c6791a6021db250b44d1f3d11f990aff4baa5868c25d6d20857dd0b1817eed",
+    "scripts/render_robiton_hook_sections.py": "2c2016331f6424fcd771d0979a08d116783be1f14933c7d43da7ba6c373c3202"
+  }
+}

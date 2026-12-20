@@ -1,0 +1,37 @@
+{
+  "deck": "/Users/aldnsnk/Documents/dev/hyottoko-player/simulation/button-rc/button-rc.cir",
+  "deck_sha256": "f53df92bf166ac9d4f3eb98a0b3c60bc45f03e9a150d69bf73de2db6aa45280f",
+  "engine": "/Applications/KiCad/KiCad.app/Contents/Frameworks/libngspice.0.dylib",
+  "engine_sha256": "8f1f7fc039c97666d09fcaefe35500710f74238f1e01d2de1fe20a82e06f4b71",
+  "elapsed_s": 0.140512417,
+  "command_status": {
+    "load": 0,
+    "run": 0,
+    "write": 0
+  },
+  "controlled_exit_events": [],
+  "error_messages": [],
+  "output_exists": true,
+  "output_sha256": "42f8aa9df62937c2e52dc5eda7a656adf0736e243016d6b47dab847b79f458fb",
+  "vectors": [
+    "v(gpio0)",
+    "v(contact0)",
+    "v(gpio1)",
+    "v(contact1)",
+    "v(gpio2)",
+    "v(contact2)",
+    "v(gpio3)",
+    "v(contact3)",
+    "v(gpio4)",
+    "v(contact4)",
+    "v(gpio5)",
+    "v(contact5)",
+    "v(gpio6)",
+    "v(contact6)",
+    "v(gpio7)",
+    "v(contact7)",
+    "v(gpio8)",
+    "v(contact8)"
+  ],
+  "scope": "Execution evidence only; output acceptance and model applicability require separate review"
+}

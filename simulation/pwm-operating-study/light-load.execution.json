@@ -1,0 +1,23 @@
+{
+  "deck": "/Users/aldnsnk/Documents/dev/hyottoko-player/simulation/pwm-operating-study/light-load.cir",
+  "deck_sha256": "72ac718f80607a37d05d1ec01456114f3bacc42eede43f3f05a1f8126278ed3e",
+  "engine": "/Applications/KiCad/KiCad.app/Contents/Frameworks/libngspice.0.dylib",
+  "engine_sha256": "8f1f7fc039c97666d09fcaefe35500710f74238f1e01d2de1fe20a82e06f4b71",
+  "elapsed_s": 217.97688875,
+  "command_status": {
+    "load": 0,
+    "run": 0,
+    "write": 0
+  },
+  "controlled_exit_events": [],
+  "error_messages": [],
+  "output_exists": true,
+  "output_sha256": "a21c4728c85eaac46a6aec917078480a1d680e999875c3c5817b7a7594470712",
+  "vectors": [
+    "v(VSYS)",
+    "v(OUT)",
+    "i(L_POWER)",
+    "i(V_BAT)"
+  ],
+  "scope": "Execution evidence only; output acceptance and model applicability require separate review"
+}

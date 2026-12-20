@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "scope": "Actual playlist scanner on host POSIX filesystem under ASan/UBSan; no ESP32/FatFs/SD hardware proof",
+  "source_sha256": {
+    "firmware/bluetooth/main/playlist.c": "f8ec6f19c989e5a859fa0fd94cccec4be138cec3312d544d473cea88036bf836",
+    "firmware/bluetooth/main/playlist.h": "0c5e5f15f1dab248f99eac57206cc5a049edcab1ab7e90fc3e609ba220208500",
+    "firmware/tests/playlist_test.c": "ad3e2113faa7fbd5670d4f47932d26ec59b33235ede4cf7a7d7ce0506a96f788"
+  },
+  "checks": [
+    "Recursive scan and extension filter",
+    "Deterministic bytewise ordering",
+    "UTF-8 filename preservation",
+    "Previous/next wrap",
+    "Empty/missing directory",
+    "128th track accepted; 129th track, path overflow and ninth directory level reject partial list",
+    "Injected allocation failure discards partial list and frees owned paths; rescan and repeated clear"
+  ]
+}

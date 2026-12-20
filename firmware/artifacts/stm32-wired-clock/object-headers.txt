@@ -1,0 +1,12 @@
+
+/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/artifacts/stm32-wired-clock/test_stm32_wired_clock-m4f.o:     file format elf32-littlearm
+architecture: armv7e-m, flags 0x00000011:
+HAS_RELOC, HAS_SYMS
+start address 0x00000000
+
+
+/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/artifacts/stm32-wired-clock/aic3206-m4f.o:     file format elf32-littlearm
+architecture: armv7e-m, flags 0x00000011:
+HAS_RELOC, HAS_SYMS
+start address 0x00000000
+

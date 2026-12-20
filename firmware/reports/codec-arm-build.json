@@ -1,0 +1,83 @@
+{
+  "status": "cross_compile_pass",
+  "scope": "Muted codec sequence and endless-zero I2S/DMA qualification; no MP3/SD playback",
+  "target": "RP2354A A4, Cortex-M33",
+  "sdk": "2.2.0",
+  "sdk_commit": "a1438dff1d38bd9c65dbd693f0e5db4b9ae91779",
+  "compiler": "arm-none-eabi-gcc (xPack GNU Arm Embedded GCC arm64) 15.2.1 20251203",
+  "uf2_info": "File /Users/aldnsnk/Documents/dev/hyottoko-player/firmware/bringup/build/codec_probe.uf2 family ID 'rp2350-arm-s':\n\nProgram Information\n features:            UART stdin / stdout\n binary start:        0x10000000\n binary end:          0x10005574\n target chip:         RP2350\n image type:          ARM Secure\n\nFixed Pin Information\n 16:                  UART0 TX\n 17:                  UART0 RX\n\nBuild Information\n sdk version:         2.2.0\n pico_board:          hyottoko_rp2354\n boot2_name:          boot2_generic_03h\n build date:          Oct 21 2026\n build attributes:    Release\n\nMetadata Block 1\n address:             0x10000138\n next block address:  0x10005560\n block type:          image def\n target chip:         RP2350\n image type:          ARM Secure\n\nMetadata Block 2\n address:             0x10005560\n next block address:  0x10000138\n block type:          ignored\n",
+  "elf_size_output": "   text\t   data\t    bss\t    dec\t    hex\tfilename\n  25972\t      0\t   1248\t  27220\t   6a54\t/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/bringup/build/codec_probe.elf\n",
+  "source_sha256": {
+    "firmware/bringup/codec_probe.c": "d9d2900fb435cb26866210a211f2128429337137be3289e046388d8aebe2d299",
+    "firmware/bringup/CMakeLists.txt": "70cbc57c08b3ad6d5050b9aef7bab2ff15e11422ceb58410a2acb3c857603bca",
+    "firmware/bringup/hyottoko_rp2354.h": "6a7301a40ee1c964835296dee561d7ba843144bdd1497fb79f69e507bbb866ff",
+    "firmware/bringup/hyottoko_pinmap.h": "0b8d9a8b921987661fb64105e5b3056e9abbf2c46d114c21dc6e8347ad06811b",
+    "config/wired-pinmap.json": "59d07d766d5d1d425a87e317d64b3f4184a16d5bc4b5952dbcb1dfbe515f945c",
+    "firmware/src/aic3206.c": "27a112007b59f4e5fc860fcc047176c2febd397b5ef719af754d98d1ab1eaddb",
+    "firmware/src/aic3206.h": "f432f9313dab6eb5ab2b1ac89e7a8089d90a37c2ec1c423ac9adf9c8652ba41d",
+    "firmware/src/aic3206_pico.c": "c6edc5d7a06300348572596969b56ab601abbdefec0c72cf2ddebbdf3edea3c6",
+    "firmware/src/aic3206_pico.h": "9e82588af34e5f7237f24c32c5efd11ab288ed262d63edc390575f54a7367c5c",
+    "firmware/src/audio_i2s_64slot.pio": "d00544db16ed61374a580dc36445493364cb0fbf59df9f498c222f0f68325cab",
+    "firmware/src/i2s_clock.c": "eab42518c7d1a1f8712851cc09fc6dd18ca30261e932f0d37a70ccc089ec006b",
+    "firmware/src/i2s_clock.h": "285285e6e629c4514d8ee713546835988547ebc1da0ba3ee90d801baae42a18d",
+    "firmware/src/i2s_pcm.c": "a796ef0cc869aee2b41d865917acdb11fcdc3e68e1cf2d3461e9f9495bc7cee8",
+    "firmware/src/i2s_pcm.h": "5e2cbdd2014dc61a1937deb3e199e711cdbf2db78eb782f31cda9a4e220da73d",
+    "firmware/src/pcm_queue.c": "25c4d6e1cdd8756352407b908b4a9b96f914553447b32c137703ec734e06fca6",
+    "firmware/src/pcm_queue.h": "a1be65122a5f1fa89810ea69d179412a282483a8437d20e21c4ba007d5356244",
+    "firmware/src/sd_spi.c": "bc2e4480d9ff804e773a0557c4071551f96af25c3dde5c6768de761adeef5440",
+    "firmware/src/sd_spi.h": "6e6ad699cab203e3c9a4b26bd1e4d607b2d9461d5e99025445e1fad2f3d6aa66",
+    "firmware/src/sd_spi_pico.c": "df63d9c3dd481be84c09ebca2dd34adc82ab79457d26a1fbf45418e66a5dfc18",
+    "firmware/src/sd_spi_pico.h": "951766f8efe96fdd4821ed045ff82ab4bce434b34de99c1d588c75677702b4fe"
+  },
+  "stack_usage": {
+    "CMakeFiles/aic3206.dir/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/aic3206.c.su": "/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/aic3206.c:38:19:page\t16\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/aic3206.c:43:19:wr\t24\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/aic3206.c:48:19:poll\t48\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/aic3206.c:10:6:aic3206_plan\t32\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/aic3206.c:62:12:aic3206_bind\t16\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/aic3206.c:68:12:aic3206_start\t56\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/aic3206.c:117:12:aic3206_volume\t24\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/aic3206.c:124:12:aic3206_mute\t8\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/aic3206.c:133:12:aic3206_stop\t24\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/aic3206.c:148:6:aic3206_abort\t16\tstatic\n",
+    "CMakeFiles/aic3206_pico.dir/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/aic3206_pico.c.su": "/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/aic3206_pico.c:15:13:reset\t0\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/aic3206_pico.c:14:17:now_ms\t8\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/aic3206_pico.c:13:13:delay\t0\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/aic3206_pico.c:8:13:read_reg\t40\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/aic3206_pico.c:4:13:write_reg\t32\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/aic3206_pico.c:18:12:aic3206_pico_bind\t56\tstatic\n",
+    "CMakeFiles/aic3206_pico.dir/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/i2s_clock.c.su": "/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/i2s_clock.c:11:6:i2s_zero_clock_start\t104\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/i2s_clock.c:50:6:i2s_zero_clock_stop\t48\tstatic\n",
+    "CMakeFiles/codec_probe.dir/codec_probe.c.su": "/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/bringup/codec_probe.c:11:5:main\t168\tstatic\n"
+  },
+  "zero_dma_source_address": "0x200006cc",
+  "files": [
+    {
+      "file": "codec_probe.elf",
+      "bytes": 473896,
+      "sha256": "fccd56d4101d5a6d983e30ab4302ca97e98a469ab8bd0f06aa552327a23b9768"
+    },
+    {
+      "file": "codec_probe.bin",
+      "bytes": 21876,
+      "sha256": "23d2b9b15dcf84e9ee862abbd09f61fb25bdebe6434b4a5aa1f8172dbee04820"
+    },
+    {
+      "file": "codec_probe.hex",
+      "bytes": 61613,
+      "sha256": "df85c9f5399065657f11e53ce5733f4baf4b0d222b441252a263fde692efb9b9"
+    },
+    {
+      "file": "codec_probe.uf2",
+      "bytes": 44032,
+      "sha256": "c38a63b696ab7bf87bfdcce14ba11e47ce2d5f25d27f9f09c1980929cc1ced83"
+    }
+  ],
+  "sys_clock_hz": 120000000,
+  "bclk_per_frame": 128,
+  "provisional_gpio": {
+    "I2C0_SDA": 0,
+    "I2C0_SCL": 1,
+    "I2S_DATA": 2,
+    "I2S_BCLK": 3,
+    "I2S_WCLK": 4,
+    "CODEC_RESET_N": 5,
+    "UART0_TX": 16,
+    "UART0_RX": 17
+  },
+  "pio_upstream": {
+    "repository": "https://github.com/raspberrypi/pico-extras",
+    "commit": "4ccfef6fe068bbae8106d0d1f072c7f997472040",
+    "source": "src/rp2_common/pico_audio_i2s/audio_i2s.pio",
+    "source_sha256": "a0484a30baa3193cca17d986b4be39a60c96e4e00104856a2cf2632a639c2bcf",
+    "license_sha256": "483f865953435b66c443dee7558debe3cc3cf8fcbb6a112fd9fc6a795d53f1f6",
+    "adaptation": "firmware/src/audio_i2s_64slot.pio: 64-bit slots via Y loop count; reordered left/right loops; source not vendored in full"
+  },
+  "hardware_executed": false,
+  "player_firmware_complete": false
+}

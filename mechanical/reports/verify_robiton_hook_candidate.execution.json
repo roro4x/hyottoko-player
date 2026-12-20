@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "returncode": 0,
+  "output": "\u001b[32;1m\n*******************************************************************\n******        Statistics on Transfer (Write)                 ******\u001b[0m\n\u001b[32;1m\n*******************************************************************\n******        Transfer Mode = 0  I.E.  As Is       ******\u001b[0m\n\u001b[32;1m******        Transferring Shape, ShapeType = 0                      ******\u001b[0m\n\u001b[32;1m** WorkSession : Sending all data\u001b[0m\n\u001b[32;1m Step File Name : /Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/robiton-hook-candidate/lower-hook-DRAFT.step(4069 ents)  Write  Done\u001b[0m\nsaving......\n\u001b[32;1m\n*******************************************************************\n******        Statistics on Transfer (Write)                 ******\u001b[0m\n\u001b[32;1m\n*******************************************************************\n******        Transfer Mode = 0  I.E.  As Is       ******\u001b[0m\n\u001b[32;1m******        Transferring Shape, ShapeType = 0                      ******\u001b[0m\n\u001b[32;1m** WorkSession : Sending all data\u001b[0m\n\u001b[32;1m Step File Name : /Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/robiton-hook-candidate/upper-hook-DRAFT.step(6292 ents)  Write  Done\u001b[0m\n{\n  \"valid_saved_shape_count\": 122,\n  \"battery_path_distance_evaluations\": 786,\n  \"certified_subinterval_count\": 441,\n  \"continuous_battery_clearance_proven_for_this_path\": true,\n  \"minimum_certified_clearance_lower_bound_mm\": 0.0001225062960353851\n}\nsaving......",
+  "elapsed_s": 38.73422645800747,
+  "source": "/Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/verify_robiton_hook_candidate.py",
+  "source_sha256": "7e6a5a33569b666a28a93003f4f8162a1da01ea668d826a3742295cd7d0fc834",
+  "engine": "/Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd",
+  "engine_sha256": "67a66f17b663637bcf022330b37559813e65417e2a96f9da1bb3ae34cad08b60"
+}

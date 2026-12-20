@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "returncode": 0,
+  "output": "Recompute......\n\u001b[32;1m\n*******************************************************************\n******        Statistics on Transfer (Write)                 ******\u001b[0m\n\u001b[32;1m\n*******************************************************************\n******        Transfer Mode = 0  I.E.  As Is       ******\u001b[0m\n\u001b[32;1m******        Transferring Shape, ShapeType = 0                      ******\u001b[0m\n\u001b[32;1m** WorkSession : Sending all data\u001b[0m\n\u001b[32;1m Step File Name : /Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/side-fastener-study/lower-side-screws-DRAFT.step(2504 ents)  Write  Done\u001b[0m\nsaving......\n\u001b[32;1m\n*******************************************************************\n******        Statistics on Transfer (Write)                 ******\u001b[0m\n\u001b[32;1m\n*******************************************************************\n******        Transfer Mode = 0  I.E.  As Is       ******\u001b[0m\n\u001b[32;1m******        Transferring Shape, ShapeType = 0                      ******\u001b[0m\n\u001b[32;1m** WorkSession : Sending all data\u001b[0m\n\u001b[32;1m Step File Name : /Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/side-fastener-study/upper-side-screws-DRAFT.step(2768 ents)  Write  Done\u001b[0m\n{\n  \"status\": \"THREE_HORIZONTAL_SIDE_SCREWS_NOMINAL_GEOMETRY\",\n  \"screw_count\": 3,\n  \"case_conflicts\": [],\n  \"battery_shift_x_mm\": 0.9\n}\nsaving......",
+  "elapsed_s": 4.648663166997721,
+  "source": "/Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/build_side_fastener_study.py",
+  "source_sha256": "61bdf8a6085d5f2a81f45463904266ec42ee3e604445e78faf3ead019d0bc889",
+  "engine": "/Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd",
+  "engine_sha256": "67a66f17b663637bcf022330b37559813e65417e2a96f9da1bb3ae34cad08b60"
+}

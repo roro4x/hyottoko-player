@@ -1,0 +1,10 @@
+{
+  "retrieved_date": "2026-10-22",
+  "source_url": "https://www.ti.com/lit/zip/slvmba5",
+  "archive_sha256": "90829ce2c3826cd0e4f5670644d7bd096cab29f07a1419b2a61c866ba534715e",
+  "model_member": "SLVMBA5/TPS63031_TRANS.LIB",
+  "current_member_sha256": "549047c4c8a11f3f20d1dff78e21166d62e27fc29d864bd883376f444e3aba9f",
+  "existing_member_sha256": "549047c4c8a11f3f20d1dff78e21166d62e27fc29d864bd883376f444e3aba9f",
+  "byte_identical_to_existing": true,
+  "interpretation": "Current official download contains the same 25SEP2015 typical model; no newer model fix established."
+}

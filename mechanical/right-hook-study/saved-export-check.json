@@ -1,0 +1,99 @@
+{
+  "status": "SAVED_HOOK_GEOMETRY_AND_CONTINUOUS_HOOK_PACK_X_SEPARATION_PASS",
+  "design_ready": false,
+  "print_ready": false,
+  "case_checks": 200,
+  "panel_comparison": [
+    {
+      "name": "LowerShell",
+      "z_range_mm": [
+        0.0,
+        0.4
+      ],
+      "removed_mm3": 0.0,
+      "added_mm3": 0.0
+    },
+    {
+      "name": "UpperShell",
+      "z_range_mm": [
+        4.5,
+        4.9
+      ],
+      "removed_mm3": 0.0,
+      "added_mm3": 0.0
+    }
+  ],
+  "whole_lower_shell_removed_volume_mm3": 0.0,
+  "exports": [
+    {
+      "stem": "lower-right-hooks-DRAFT",
+      "valid_step_solid": true,
+      "closed_stl": true,
+      "stl_bbox_error_mm": 7.629394502828291e-07
+    },
+    {
+      "stem": "upper-right-hooks-DRAFT",
+      "valid_step_solid": true,
+      "closed_stl": true,
+      "stl_bbox_error_mm": 7.629394502828291e-07
+    }
+  ],
+  "actual_toe_blocking_volumes_at_0p25_lift_mm3": [
+    0.05200000000000056,
+    0.052000000000000574
+  ],
+  "conditional_card_access_checks": [
+    {
+      "envelope": "card_access_envelope_bbox_xyz_mm",
+      "shell": "base",
+      "intersection_mm3": 0.0
+    },
+    {
+      "envelope": "card_access_envelope_bbox_xyz_mm",
+      "shell": "lid",
+      "intersection_mm3": 0.0
+    },
+    {
+      "envelope": "withdrawal_sweep_bbox_xyz_mm",
+      "shell": "base",
+      "intersection_mm3": 0.0
+    },
+    {
+      "envelope": "withdrawal_sweep_bbox_xyz_mm",
+      "shell": "lid",
+      "intersection_mm3": 0.0
+    }
+  ],
+  "continuous_hook_pack_x_separation": [
+    {
+      "center_y_mm": -13.0,
+      "conservative_hook_x_min_mm": 84.74684610648168,
+      "pack_x_max_mm": 84.60000000000001,
+      "continuous_x_separation_lower_bound_mm": 0.14684610648167506,
+      "critical_envelope_angle_deg": 65.0,
+      "critical_phase": "engage",
+      "critical_shift_x_mm": 0.0,
+      "native_bbox_crosscheck_pass": true
+    },
+    {
+      "center_y_mm": -41.0,
+      "conservative_hook_x_min_mm": 84.74684610648168,
+      "pack_x_max_mm": 84.60000000000001,
+      "continuous_x_separation_lower_bound_mm": 0.14684610648167506,
+      "critical_envelope_angle_deg": 65.0,
+      "critical_phase": "engage",
+      "critical_shift_x_mm": 0.0,
+      "native_bbox_crosscheck_pass": true
+    }
+  ],
+  "continuous_whole_lid_path_certified": false,
+  "scope": "Continuous separation proof covers only the two hook solids and stated pack X extent; whole lid path remains sampled and mechanical strength unqualified",
+  "source_sha256": {
+    "mechanical/check_right_hook_study.py": "387826414d7ffaa2b0b2419fce045799a79b54fd32e600dfaca2362555710baa",
+    "mechanical/right-hook-study/right-hook-check.json": "3bd995183306c99473c0d680b2d978ea3f718b9aa467ef49ec2df5664de69a05",
+    "mechanical/side-fastener-study/side-fastener-study.FCStd": "9d714ab3fb4355ca065052eb628cbcc0aa63f3228fb115137f3bd0bfbbd7422a",
+    "mechanical/right-hook-study/right-hook-study.FCStd": "04966fe19508a452e5e71c23f07f90fb0400c4817889b8c66901f0f4554dc305",
+    "mechanical/side-fastener-study/artifact-manifest.json": "d2496ce92b9d32ed427164fc387d4437e0a5418461dd692c5d76795eecd873fd",
+    "mechanical/sd-card-access-study/access-coupon-check.json": "72af02551262523dfb550f8689b2841af4046c025b75aeed960c0189eafd8dec"
+  }
+}

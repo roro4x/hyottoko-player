@@ -1,0 +1,21 @@
+/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/artifacts/stm32-wired-fatfs/hyottoko-stm32-fatfs.elf  :
+section              size        addr
+.isr_vector           428   134217728
+.text               18784   134218160
+.ARM.exidx              8   134236944
+.data                1032   536870912
+.bss                14056   536871944
+.ARM.attributes        50           0
+.debug_info         56624           0
+.debug_abbrev       11071           0
+.debug_loclists     26631           0
+.debug_aranges       1312           0
+.debug_rnglists      2855           0
+.debug_macro       131726           0
+.debug_line         42451           0
+.debug_str         733057           0
+.debug_frame         3904           0
+.debug_line_str       148           0
+Total             1044137
+
+

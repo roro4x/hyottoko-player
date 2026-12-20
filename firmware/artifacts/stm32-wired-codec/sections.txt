@@ -1,0 +1,21 @@
+/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/artifacts/stm32-wired-codec/hyottoko-stm32-codec.elf  :
+section             size        addr
+.isr_vector          428   134217728
+.text               6924   134218160
+.ARM.exidx             8   134225084
+.data                  8   536870912
+.bss                2204   536870920
+.ARM.attributes       50           0
+.debug_info        26665           0
+.debug_abbrev       5004           0
+.debug_loclists     7249           0
+.debug_aranges       576           0
+.debug_rnglists      821           0
+.debug_macro      127408           0
+.debug_line        14670           0
+.debug_str        709000           0
+.debug_frame        1488           0
+.debug_line_str      148           0
+Total             902651
+
+

@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "returncode": 0,
+  "output": "{\n  \"status\": \"PWM_NATIVE_PCB_AND_SHIFTED_C5_FIT_IN_FULL_ASSEMBLY\",\n  \"checks\": 127,\n  \"body_difference_mm3\": 0.0\n}\nRecompute......",
+  "elapsed_s": 0.6273782500065863,
+  "source": "/Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/build_pwm_hardware_assembly.py",
+  "source_sha256": "396c0b47f5d1f057ef8732903708a54c86d1537e8e5c94b258fcce78b0ec1c7d",
+  "engine": "/Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd",
+  "engine_sha256": "67a66f17b663637bcf022330b37559813e65417e2a96f9da1bb3ae34cad08b60"
+}

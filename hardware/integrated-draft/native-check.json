@@ -1,0 +1,29 @@
+{
+  "status": "NATIVE_DRC_SCHEMATIC_PARITY_FIELDS_UUID_GRAPH_PASS",
+  "design_ready": false,
+  "print_ready": false,
+  "footprints": 96,
+  "complete_nets": 55,
+  "active_physical_pads": 310,
+  "numbered_pad_net_matches": 336,
+  "unnetted_mechanical_pads": 2,
+  "tracks_vias": 1208,
+  "linked_instance_paths": 96,
+  "native_schematic_parity_issues": 0,
+  "drc_errors": 0,
+  "drc_warnings": 2,
+  "erc_violations": 0,
+  "GUI_update_roundtrip_qualified": false,
+  "limits": [
+    "No manufacture release: USB edge-copper process, battery, power, RF and mechanics remain open",
+    "Native CLI parity plus UUID/netlist comparisons do not demonstrate all GUI update workflows"
+  ],
+  "source_sha256": {
+    "scripts/check_integrated_kicad_draft.py": "dc0f4bd9cbc576afaeab9dae21446b8653f358b5c0e4b3a2575fcd284497f739",
+    "hardware/integrated-draft/consolidation-check.json": "b668e77ec04411d5db5134706fb472d9b14d9f8a49e140857caed5a8fe5797d3",
+    "hardware/integrated-draft/hyottoko-player-draft.net": "cd7bf147d2b9be73de6de471df313a7b2dd3d5695a6a3ca2386dffb7e72bbe9c",
+    "hardware/integrated-draft/hyottoko-player-draft.kicad_pcb": "433589e4fb49bb20c196c55e839585ec21b674ece40428e5df4f60b65b9af808",
+    "hardware/integrated-draft/drc-schematic-parity.json": "48089394682b340044d6bee8432257ddd2845cb4fda915a2ccd046b123a5bc3e",
+    "hardware/integrated-draft/erc.json": "eb0372ab072a17ad2d71f5618571e9d3529b4876c342187a96d09f22b76f3f81"
+  }
+}

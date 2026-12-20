@@ -1,0 +1,3161 @@
+{
+  "status": "AKY0300_CANNOT_COVER_FULL_500MA_SOURCE_CAPABILITY",
+  "design_ready": false,
+  "battery_selected": false,
+  "pcb_modified": false,
+  "switching_simulation": false,
+  "actual_bt_consumption_bound_known": false,
+  "battery_cell_discharge_limit_a": 0.32,
+  "pack_pcm_trip_and_pulse_ratings_known": false,
+  "esp32_recommended_3p3v_source_capability_a": 0.5,
+  "recommendation_is_measured_load": false,
+  "ideal_min_battery_current_for_500ma_at4p2v_a": 0.3928571428571428,
+  "source_capability_at_low_battery_scenario_a": 0.23992666666666668,
+  "battery_needed_for_500ma_at3v_eta85_r0p25_iq1ma_a": 0.6873752727187875,
+  "analytic_max_power_residual_w": 4.440892098500626e-16,
+  "scenario_rows": [
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.14766666666666667,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.22099999999999997,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.29433333333333334,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.36766666666666664,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.4703333333333334,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.7343333333333333,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.8809999999999999,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.14951715521229714,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.22520777795616648,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.3019036596719714,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.3796459501246609,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.49032756621900264,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.7857133073346134,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.957286713810331,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.15146503180462875,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.2297599815211821,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.3103326724904267,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.3933942771724809,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.5143382494294544,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.8564383754192137,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 1.0725476535972158,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.13041176470588237,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.1951176470588235,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.25982352941176473,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.3245294117647059,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.41511764705882354,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.6480588235294118,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.777470588235294,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.1318494674218834,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.19838069018792773,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.2656837085170005,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.33378602196797574,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.43052796368831686,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.6873752727187875,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.8355843965098064,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.1333533937441033,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.20187634404926483,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.272119697782325,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.3442199358102759,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.4485802583844728,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.7389413983220487,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.9176709814321685,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.11678947368421054,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.17468421052631578,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.23257894736842108,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.29047368421052633,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.37152631578947376,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.5799473684210527,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.6957368421052631,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.11793877500714205,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.17728871036914798,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.23724979880458885,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.29784131834337435,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.38376745691711656,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.6110072753600113,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.7414926654608246,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.11913514842449416,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.180057661138575,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.24232550120746102,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.3060319365899246,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.3978393699402225,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.6503263809935904,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.803097169982613,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.111,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.16599999999999998,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.221,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.27599999999999997,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.35300000000000004,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.5509999999999999,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.6609999999999999,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.11203668178190994,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.1683477171802175,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.2252077779561665,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.28263324307045434,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.36401170940629024,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.5788766038205863,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.7020096253744122,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.1131135953080336,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.17083566478283504,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.22975998152118213,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.289964951342632,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.3765715996811193,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.6136610339195481,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.0,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.7561737648015605,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.13433333333333333,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.20099999999999998,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.26766666666666666,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.3343333333333333,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.42766666666666675,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.6676666666666666,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.8009999999999999,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.13571846850181643,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.20414164152757933,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.27330470903576426,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.3432322056667576,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.4424645786988202,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.7052985403380827,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.8565118166904276,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.13716311468411574,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.20749171517436762,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.2794570923272209,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.35317914030385894,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.45960221056793393,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.7535998743570644,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.9326528237658577,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.11864705882352942,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.1774705882352941,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.23629411764705885,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.29511764705882354,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.37747058823529417,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.5892352941176471,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.7068823529411764,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.11972388339718902,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.17990902367281164,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.24066368944460778,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.3020043614507814,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.3888988790896983,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.618134717969233,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.7493673582650281,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.12084126646196419,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.18248871592050536,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.2453798593951478,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.30959315099721557,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.4018806100753658,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.6539272523084636,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.8049285783435819,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.10626315789473685,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.15889473684210526,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.2115263157894737,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.26415789473684215,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.33784210526315794,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.5273157894736843,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.632578947368421,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.10712440900039469,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.16084242186090997,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.2150123223375533,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.26964571013724214,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.34693426031785335,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.550208120350939,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.6661459370259308,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.10801454069172983,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.16289024306047495,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.21874294179611334,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.2756267555917583,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.3571103969635353,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.5778145537036997,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.7085356489009302,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.101,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.151,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.201,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.251,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.321,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.501,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.601,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.1017770292926011,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.15275618917748876,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.20414164152757935,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.25594325819368213,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.3291843286276843,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.5215691523920097,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.6311281528120566,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.10257876113247594,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.15459786388705346,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.20749171517436765,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.26130598677873146,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.33828794648323673,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.5461034689972469,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.3,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.6686374940928239,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.11991891891891891,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.17937837837837836,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.23883783783783782,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.29829729729729726,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.38154054054054054,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.5955945945945945,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.7145135135135134,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.1208983453763076,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.18159424843349267,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.24280482277989152,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.3045433872521458,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.3918909903604981,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.6216652734411645,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.7527484816292959,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.12191085761441452,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.18392492615328912,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.2470524109956439,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.3113555283080657,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.4034861616911584,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.6531568539135602,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.8011379581018169,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.10592845786963434,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.15839268680445148,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.21085691573926868,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.26332114467408585,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.3367710651828299,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.5256422893481717,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.6305707472178059,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.10669035938492485,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.16011406516930773,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.21393490274673546,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.2681618624168183,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.3447797330609742,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.5457283504374081,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.6599545331125855,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.10747485929130939,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.16191350711233016,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.21720284449784388,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.2733840434832432,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.35362169811224553,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.5693744341972599,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.6959240364756566,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.09488335704125178,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.14182503556187764,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.18876671408250356,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.23570839260312945,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.30142674253200574,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.4704167852062589,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.5643001422475106,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.09549304820389143,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.14320093466693282,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.19122452450463318,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.23957016935135134,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.3078076719396382,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.48636723956305794,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.5875888641685011,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.0961188592360634,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.14463231589783343,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.1938168712030062,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.24370117091884533,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.3147737329690757,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.5047816082336535,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.615393973075087,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.0901891891891892,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.13478378378378375,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.1793783783783784,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.22397297297297294,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.28640540540540543,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.4469459459459459,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.536135135135135,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.09073938490459184,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.13602477807240365,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.1815942484334927,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.22745321010660075,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.2921527764887568,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.46129253444602647,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.557065171640779,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.09130337886670407,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.13731318901183623,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.18392492615328915,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.2311628514945394,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.29839767202689804,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.4777216567067476,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 3.7,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.5817983069873449,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.10576190476190477,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.1581428571428571,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.21052380952380953,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.26290476190476186,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.3362380952380953,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.5248095238095237,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.6295714285714284,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.106429814017728,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.1596505140549982,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.21321716318533426,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.2671365967085916,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.34322997535765837,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.542281356439616,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.6550755280940218,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.1071150620788179,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.16121785461822435,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.2160552143366323,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.2716578995841535,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.3508506328497916,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.5623960638816268,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.75,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.6854181730719269,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.09343697478991597,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.13965546218487393,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.18587394957983194,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.2320924369747899,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.2967983193277311,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.4631848739495798,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.5556218487394957,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.09395685176261714,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.14082758002509413,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.18796580542529345,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.2353761608397188,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.3022169421355666,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.4766818314876092,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.5752873389168219,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.09448859454035298,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.1420403947252279,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.19015599062506713,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.23885592469341524,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.3080593302341706,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.4919359505566674,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.85,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.5981428938001946,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.08370676691729324,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.12506015037593982,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.16641353383458649,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.20776691729323307,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.2656616541353384,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.41453383458646614,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.4972406015037593,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.0841229904008396,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.1259976147393485,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.1680852338709909,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.2103891314296798,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.26998436687276794,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.4252738697296257,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.5128667589867717,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.0845476912511806,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.12696406830109017,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.16982678504080742,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.21315023546505993,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.2746061711677482,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.43724130048521853,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 0.95,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.5307071996680219,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.07957142857142857,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.11885714285714284,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.15814285714285714,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.1974285714285714,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.25242857142857145,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.3938571428571428,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.0,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.47242857142857136,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.07994711873063087,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.11970292181966334,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.15965051405499822,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.19979269818755202,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.2563241515792404,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.4035255564995082,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.25,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.4864870956637933,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.1,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.08033007025195624,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.15,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.12057349943654005,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.2,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.16121785461822435,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.25,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.2022753627391069,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.32,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.26047458764540454,
+      "within_cell_320mA_limit": true
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.5,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.4142353169647529,
+      "within_cell_320mA_limit": false
+    },
+    {
+      "pack_terminal_v": 4.2,
+      "converter_efficiency_assumed": 1.0,
+      "downstream_r_ohm_assumed": 0.5,
+      "output_load_a_scenario": 0.6,
+      "input_iq_a_assumed": 0.001,
+      "pack_current_a": 0.5024193829771638,
+      "within_cell_320mA_limit": false
+    }
+  ],
+  "current_charger": {
+    "nominal_a": 0.10277136258660508,
+    "factor_scenario_a": [
+      0.09021893202971315,
+      0.114896014981969
+    ],
+    "reference_standard_current_a": 0.064,
+    "cell_max_a": 0.32,
+    "within_cell_max_in_factor_scenario": true,
+    "r_for_nominal64ma_ohm": 13906.25,
+    "bq24074_recommended_r_max_ohm": 8900,
+    "charge_current_alone_requires_replacement": false,
+    "temperature_intermediate_rate_handling": "Operating cell table permits0..45C; quick test method states10..45C. Protocol interpretation is distinct from current limit. Conservative10..45C envelope would need a colder trip revision; existing model lower limit~3.96C does not cover it.",
+    "other_unclosed_items": [
+      "CV tolerance and conflicting wording4.2V nominal/4.30V upper onp7",
+      "PCM current/thresholds/delay absent",
+      "thermal placement and full startup/fault qualification",
+      "USB input available current and charging timer at playback"
+    ]
+  },
+  "bq25185_candidate_only": {
+    "source_revision": "SLUSF65B August2026",
+    "source_pdf": "docs/datasheets/bq25185.pdf",
+    "charge_range_a": [
+      0.005,
+      1.0
+    ],
+    "candidate_r_iset_ohm": 5490.0,
+    "nominal_a": 0.0546448087431694,
+    "using_charge_accuracy_plus_minus10pct_and_resistor_bound": 0.0201,
+    "current_scenario_a": [
+      0.04821128111837316,
+      0.06134226922898902
+    ],
+    "kiset_plus_minus5pct_not_double_counted": true,
+    "vset_4p1_uses_500ma_or1100ma_input_only": true,
+    "vset_4p2_has_100ma_option": true,
+    "vset_4p2_plus_minus0p5pct_v": [
+      4.179,
+      4.221
+    ],
+    "vset_4p1_plus_minus0p5pct_v": [
+      4.0794999999999995,
+      4.120499999999999
+    ],
+    "qualified_retail_rf_offer_found": false,
+    "selected": false,
+    "replacement_decision": "Not adopted: exact64mA test protocol is not an operating current maximum, replacement does not solve discharge capability; current50mA-boundary stability and all pin/TS/powerpath/retail qualifications would need separate design"
+  },
+  "capacitor_energy_scenarios": [
+    {
+      "effective_output_cap_uf_scenario": 6.6096,
+      "constant_load_w_scenario": 1.65,
+      "available_continuous_output_w_scenario": 0.791758,
+      "energy_3p3_to3p0_j": 6.246071999999996e-06,
+      "ideal_energy_hold_us": 7.2777514966641075
+    },
+    {
+      "effective_output_cap_uf_scenario": 20.0,
+      "constant_load_w_scenario": 1.65,
+      "available_continuous_output_w_scenario": 0.791758,
+      "energy_3p3_to3p0_j": 1.8899999999999985e-05,
+      "ideal_energy_hold_us": 22.02176076211603
+    },
+    {
+      "effective_output_cap_uf_scenario": 47.0,
+      "constant_load_w_scenario": 1.65,
+      "available_continuous_output_w_scenario": 0.791758,
+      "energy_3p3_to3p0_j": 4.441499999999997e-05,
+      "ideal_energy_hold_us": 51.75113779097267
+    },
+    {
+      "effective_output_cap_uf_scenario": 100.0,
+      "constant_load_w_scenario": 1.65,
+      "available_continuous_output_w_scenario": 0.791758,
+      "energy_3p3_to3p0_j": 9.449999999999993e-05,
+      "ideal_energy_hold_us": 110.10880381058016
+    }
+  ],
+  "capacitor_model_effective_uf": 6.6096,
+  "effective_cap_is_guaranteed": false,
+  "runtime_scenarios_not_prediction": [
+    {
+      "average_battery_current_a_assumed": 0.06,
+      "usable_capacity_fraction_assumed": 0.8,
+      "hours": 4.266666666666667
+    },
+    {
+      "average_battery_current_a_assumed": 0.08,
+      "usable_capacity_fraction_assumed": 0.8,
+      "hours": 3.2
+    },
+    {
+      "average_battery_current_a_assumed": 0.1,
+      "usable_capacity_fraction_assumed": 0.8,
+      "hours": 2.56
+    },
+    {
+      "average_battery_current_a_assumed": 0.15,
+      "usable_capacity_fraction_assumed": 0.8,
+      "hours": 1.7066666666666668
+    },
+    {
+      "average_battery_current_a_assumed": 0.2,
+      "usable_capacity_fraction_assumed": 0.8,
+      "hours": 1.28
+    }
+  ],
+  "required_next_step": "Find documented thin RF-retail pack with approximately0.7A-or-more discharge capability, or validate a justified lower system load envelope including SD and CPU; do not accept130mA typical chip RF current as a maximum",
+  "source_sha256": {
+    "scripts/analyze_aky0300_power.py": "a6346e0b390336ea0ce6e3faf99456355b2b44a78feb2a75a01cc603b7ab0c1e",
+    "docs/datasheets/akyga-aky0300.pdf": "a4ea4ced88f24120c04c08f9cf13edca63d6c414b4e2542abb969790ab0cc081",
+    "docs/datasheets/bq24074.pdf": "4fe4e4f9855501f83b400c6932e3098439e51c50539e40dc45b44a8d509e8db1",
+    "docs/datasheets/esp32-mini-1.pdf": "a1a8d1c571ff339884d910035a193d1a6ca5c066cfec6fee0565064e51570292",
+    "docs/datasheets/bq25185.pdf": "c73ed7d63e6532bb05e26df30edd37c6ac2de310c1222a84a77625e15e133684",
+    "hardware/rev-c/reports/charger-current-budget.json": "1de44a70327c882508bdd0c1424f99cf5b1ba1c749339106ab0c408433810173",
+    "hardware/rev-c/reports/power-capacitance-budget.json": "048128a420d63f32e4733b6dd91cc5b7685237f4571b93ba9758d5ae468e8dce",
+    "hardware/reports/charging-temperature-budget.json": "ab7ed0ba14e68a0a31e70d3524da492286cfa730b5ebb8ea461940c769aa2474"
+  }
+}

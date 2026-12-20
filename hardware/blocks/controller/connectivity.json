@@ -1,0 +1,561 @@
+[
+  {
+    "reference": "U101",
+    "value": "RP2354A0A4 / SC1511(13)-A4",
+    "mpn": "SC1511(13)-A4",
+    "footprint": "Package_DFN_QFN:QFN-60-1EP_7x7mm_P0.4mm_EP3.4x3.4mm",
+    "qualification": "Candidate: 2MB internal flash, A4 required; RF unit procurement not qualified",
+    "pins": {
+      "1": "+3V3",
+      "11": "+3V3",
+      "20": "+3V3",
+      "30": "+3V3",
+      "38": "+3V3",
+      "45": "+3V3",
+      "53": "+3V3",
+      "54": "+3V3",
+      "44": "+3V3",
+      "49": "+3V3",
+      "46": "MCU_VREG_A",
+      "48": "MCU_LX",
+      "50": "+1V1_CORE",
+      "6": "+1V1_CORE",
+      "23": "+1V1_CORE",
+      "39": "+1V1_CORE",
+      "47": "GND",
+      "61": "GND",
+      "26": "MCU_RUN",
+      "24": "SWCLK",
+      "25": "SWDIO",
+      "21": "MCU_XIN",
+      "22": "MCU_XOUT",
+      "51": "USB_DM_MCU",
+      "52": "USB_DP_MCU",
+      "60": "QSPI_CS_N",
+      "56": null,
+      "57": null,
+      "59": null,
+      "58": null,
+      "55": null,
+      "2": "I2C_SDA",
+      "3": "I2C_SCL",
+      "4": "I2S_DOUT",
+      "5": "I2S_BCLK",
+      "7": "I2S_LRCLK",
+      "8": "AUDIO_RESET_N",
+      "9": null,
+      "10": null,
+      "12": null,
+      "13": null,
+      "14": "SD_SCK_MCU",
+      "15": "SD_MOSI_MCU",
+      "16": "SD_MISO",
+      "17": "SD_CS",
+      "18": "SD_DETECT_N",
+      "19": null,
+      "27": "UART_TX",
+      "28": "UART_RX",
+      "29": "KEY_PREV_N",
+      "31": "KEY_NEXT_N",
+      "32": "KEY_PLAY_N",
+      "33": "KEY_VOL_DOWN_N",
+      "34": "KEY_VOL_UP_N",
+      "35": "LED_STATUS",
+      "36": "BAT_SENSE_EN",
+      "37": null,
+      "40": "BAT_ADC",
+      "41": "USB_PGOOD_N",
+      "42": "CHARGE_N",
+      "43": null
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "L101",
+    "value": "3.3u / DOT at CORE",
+    "mpn": "AOTA-B201610S3R3-101-T",
+    "footprint": "Hyottoko:L_Abracon_AOTA_B201610",
+    "qualification": "Required exact inductor; RF listing ambiguous MOQ/stock, not qualified",
+    "pins": {
+      "1": "+1V1_CORE",
+      "2": "MCU_LX"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "C101",
+    "value": "4.7u 10V X5R / VIN",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "C102",
+    "value": "4.7u 10V X5R / VOUT",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "+1V1_CORE",
+      "2": "GND"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "R101",
+    "value": "33R 1% / AVDD filter",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "+3V3",
+      "2": "MCU_VREG_A"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "C103",
+    "value": "4.7u 10V X5R / AVDD",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "MCU_VREG_A",
+      "2": "GND"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "C104",
+    "value": "100n 10V X7R / pin1",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "C105",
+    "value": "100n 10V X7R / pin11",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "C106",
+    "value": "100n 10V X7R / pin20",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "C107",
+    "value": "100n 10V X7R / pin30",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "C108",
+    "value": "100n 10V X7R / pin38",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "C109",
+    "value": "100n 10V X7R / pin45",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "C110",
+    "value": "100n 10V X7R / pin53",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "C111",
+    "value": "100n 10V X7R / pin54",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "C112",
+    "value": "100n 10V X7R / pin44",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "C113",
+    "value": "4.7u 10V X5R / DVDD6",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "+1V1_CORE",
+      "2": "GND"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "C114",
+    "value": "100n 10V X7R / DVDD23",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "+1V1_CORE",
+      "2": "GND"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "C115",
+    "value": "100n 10V X7R / DVDD39",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "+1V1_CORE",
+      "2": "GND"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "Y101",
+    "value": "ABM8-272-T3 / 12MHz",
+    "mpn": "ABM8-272-T3",
+    "footprint": "Hyottoko:Crystal_ABM8_272",
+    "qualification": "Recommended crystal; Zener under order, RF shipment advertised",
+    "pins": {
+      "1": "MCU_XIN",
+      "2": "GND",
+      "3": "XTAL_OUT",
+      "4": "GND"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "R102",
+    "value": "1k / crystal drive",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "MCU_XOUT",
+      "2": "XTAL_OUT"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "C116",
+    "value": "15p C0G / XIN",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "MCU_XIN",
+      "2": "GND"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "C117",
+    "value": "15p C0G / XOUT",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "XTAL_OUT",
+      "2": "GND"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "R103",
+    "value": "10k / RUN pullup",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "+3V3",
+      "2": "MCU_RUN"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "R104",
+    "value": "10k / flash CS pullup",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "+3V3",
+      "2": "QSPI_CS_N"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "R105",
+    "value": "1k / BOOTSEL isolation",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "QSPI_CS_N",
+      "2": "BOOTSEL_FORCE_N"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "R106",
+    "value": "27R / USB DM",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "USB_DM_MCU",
+      "2": "JIG_USB_DM"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "R107",
+    "value": "27R / USB DP",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "USB_DP_MCU",
+      "2": "JIG_USB_DP"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "Q101",
+    "value": "BSS84,215",
+    "mpn": "BSS84,215",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "qualification": "Candidate transferred from Rev A; datasheet/procurement qualification open",
+    "pins": {
+      "1": "BAT_SENSE_GATE",
+      "2": "VBAT_PROTECTED",
+      "3": "VBAT_SENSE_SW"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "Q102",
+    "value": "2N7002,215",
+    "mpn": "2N7002,215",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "qualification": "Candidate transferred from Rev A; datasheet/procurement qualification open",
+    "pins": {
+      "1": "BAT_SENSE_EN",
+      "2": "GND",
+      "3": "BAT_SENSE_GATE"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "R108",
+    "value": "1M / PMOS gate pullup",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "VBAT_PROTECTED",
+      "2": "BAT_SENSE_GATE"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "R109",
+    "value": "100k / sense default OFF",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "BAT_SENSE_EN",
+      "2": "GND"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "R110",
+    "value": "100k 1% / ADC top",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "VBAT_SENSE_SW",
+      "2": "BAT_ADC"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "R111",
+    "value": "100k 1% / ADC bottom",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "BAT_ADC",
+      "2": "GND"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "C118",
+    "value": "100n 10V / ADC filter",
+    "mpn": "",
+    "footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "BAT_ADC",
+      "2": "GND"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "R112",
+    "value": "10k / charge pullup",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "+3V3",
+      "2": "CHARGE_N"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "R113",
+    "value": "10k / power-good pullup",
+    "mpn": "",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "+3V3",
+      "2": "USB_PGOOD_N"
+    },
+    "in_bom": true
+  },
+  {
+    "reference": "J101",
+    "value": "INTERNAL PROGRAMMING PADS",
+    "mpn": "",
+    "footprint": "Hyottoko:Jig_2x05_P2mm",
+    "qualification": "PCB copper only, no fitted connector; fixture VTREF is input only",
+    "pins": {
+      "1": "GND",
+      "2": "+3V3",
+      "3": "SWDIO",
+      "4": "SWCLK",
+      "5": "MCU_RUN",
+      "6": "UART_TX",
+      "7": "UART_RX",
+      "8": "BOOTSEL_FORCE_N",
+      "9": "JIG_USB_DM",
+      "10": "JIG_USB_DP"
+    },
+    "in_bom": false
+  },
+  {
+    "reference": "#FLG101",
+    "value": "PWR_FLAG",
+    "mpn": "",
+    "footprint": "",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "+3V3"
+    },
+    "in_bom": false
+  },
+  {
+    "reference": "#FLG102",
+    "value": "PWR_FLAG",
+    "mpn": "",
+    "footprint": "",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "GND"
+    },
+    "in_bom": false
+  },
+  {
+    "reference": "#FLG103",
+    "value": "PWR_FLAG",
+    "mpn": "",
+    "footprint": "",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "+1V1_CORE"
+    },
+    "in_bom": false
+  },
+  {
+    "reference": "#FLG104",
+    "value": "PWR_FLAG",
+    "mpn": "",
+    "footprint": "",
+    "qualification": "Exact MPN and procurement pending",
+    "pins": {
+      "1": "MCU_VREG_A"
+    },
+    "in_bom": false
+  }
+]

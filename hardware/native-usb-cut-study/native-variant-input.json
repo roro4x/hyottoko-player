@@ -1,0 +1,197 @@
+{
+  "status": "TWO_NATIVE_ROUTED_USB_CUT_VARIANTS_SAVED",
+  "design_ready": false,
+  "fabrication_ready": false,
+  "authoritative_source_board_modified": false,
+  "source_sha256": {
+    "scripts/build_native_usb_cut_study.py": "90599ba1c13ba5934bb749870ff96df331e51126d42f0b24ea663f0659e858b3",
+    "hardware/layout-study/hyottoko-xy-study.kicad_pcb": "277fd68799208ec378c56fd86d4c2a773f453c12963cfb8b0031d06b7ef94100"
+  },
+  "variants": [
+    {
+      "name": "oem-row",
+      "board": "hardware/native-usb-cut-study/oem-row/hyottoko-usb-cut.kicad_pcb",
+      "contact_row_shift_away_from_cut_mm": 0.0,
+      "nominal_contact_copper_to_flat_cut_mm": 0.0,
+      "changed_pad_objects": [],
+      "tracks_and_via_uuids_unchanged": true,
+      "changed_track_via_uuids": [],
+      "footprints": 91,
+      "track_via_objects": 1174,
+      "global_edge_rule_mm": 0.5,
+      "j1_smd_edge_rule_mm": 0.5,
+      "design_ready": false,
+      "main_source_modified": false,
+      "board_sha256": "d5b0ea763672ce90f78d499bd29773b0c2397c58aab28e8eae699603c66ecead"
+    },
+    {
+      "name": "clearance-row",
+      "board": "hardware/native-usb-cut-study/clearance-row/hyottoko-usb-cut.kicad_pcb",
+      "contact_row_shift_away_from_cut_mm": 0.2,
+      "nominal_contact_copper_to_flat_cut_mm": 0.2,
+      "changed_pad_objects": [
+        {
+          "ref": "J1",
+          "number": "A1",
+          "delta_xy_mm": [
+            0.0,
+            0.1999999999999993
+          ]
+        },
+        {
+          "ref": "J1",
+          "number": "A4",
+          "delta_xy_mm": [
+            0.0,
+            0.1999999999999993
+          ]
+        },
+        {
+          "ref": "J1",
+          "number": "A5",
+          "delta_xy_mm": [
+            0.0,
+            0.1999999999999993
+          ]
+        },
+        {
+          "ref": "J1",
+          "number": "A6",
+          "delta_xy_mm": [
+            0.0,
+            0.1999999999999993
+          ]
+        },
+        {
+          "ref": "J1",
+          "number": "A7",
+          "delta_xy_mm": [
+            0.0,
+            0.1999999999999993
+          ]
+        },
+        {
+          "ref": "J1",
+          "number": "A8",
+          "delta_xy_mm": [
+            0.0,
+            0.1999999999999993
+          ]
+        },
+        {
+          "ref": "J1",
+          "number": "A9",
+          "delta_xy_mm": [
+            0.0,
+            0.1999999999999993
+          ]
+        },
+        {
+          "ref": "J1",
+          "number": "A12",
+          "delta_xy_mm": [
+            0.0,
+            0.1999999999999993
+          ]
+        },
+        {
+          "ref": "J1",
+          "number": "B1",
+          "delta_xy_mm": [
+            0.0,
+            0.1999999999999993
+          ]
+        },
+        {
+          "ref": "J1",
+          "number": "B4",
+          "delta_xy_mm": [
+            0.0,
+            0.1999999999999993
+          ]
+        },
+        {
+          "ref": "J1",
+          "number": "B5",
+          "delta_xy_mm": [
+            0.0,
+            0.1999999999999993
+          ]
+        },
+        {
+          "ref": "J1",
+          "number": "B6",
+          "delta_xy_mm": [
+            0.0,
+            0.1999999999999993
+          ]
+        },
+        {
+          "ref": "J1",
+          "number": "B7",
+          "delta_xy_mm": [
+            0.0,
+            0.1999999999999993
+          ]
+        },
+        {
+          "ref": "J1",
+          "number": "B8",
+          "delta_xy_mm": [
+            0.0,
+            0.1999999999999993
+          ]
+        },
+        {
+          "ref": "J1",
+          "number": "B9",
+          "delta_xy_mm": [
+            0.0,
+            0.1999999999999993
+          ]
+        },
+        {
+          "ref": "J1",
+          "number": "B12",
+          "delta_xy_mm": [
+            0.0,
+            0.1999999999999993
+          ]
+        }
+      ],
+      "tracks_and_via_uuids_unchanged": true,
+      "changed_track_via_uuids": [
+        "366566b0-21c0-4bbc-b8b6-ff99dba95f3c",
+        "3969111d-6088-4d3c-9fef-be0d6863b91e",
+        "800e4cef-5d84-4d06-a2b9-451661c8a7aa",
+        "8f5e3b7f-e5b7-454b-9efa-38e640b8461e",
+        "fd03b950-f9e1-4018-94b5-98b2f0c38dbb",
+        "84011d20-8890-4fda-9551-3238ba7cca08",
+        "768dad6e-c946-40ae-bf7c-30d1e0176722",
+        "4a2e599d-1ecf-496b-ab9d-7cb4212a96dd",
+        "15c67b21-7f65-4409-ac58-8232c6770bd6"
+      ],
+      "footprints": 91,
+      "track_via_objects": 1174,
+      "global_edge_rule_mm": 0.5,
+      "j1_smd_edge_rule_mm": 0.2,
+      "design_ready": false,
+      "main_source_modified": false,
+      "board_sha256": "992c76b2d82c21660e391f18c788ded6bc6bc908d0cc83bce46b9118872465fe"
+    }
+  ],
+  "cut_corner_radius_mm": 0.5,
+  "cut_xy_bbox_mm": [
+    35.68,
+    1.2,
+    44.92,
+    8.45
+  ],
+  "copper_edge_rule_source": "https://jlcpcb.com/capabilities/pcb-capabilities/",
+  "limits": [
+    "Shifted land row is not manufacturer recommended geometry",
+    "Positive nominal solder overlap is not solder-joint qualification",
+    "Profile/body/placement tolerance chain remains open",
+    "No selected fabricator or approved panel/stackup process"
+  ]
+}

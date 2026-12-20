@@ -1,0 +1,792 @@
+{
+  "status": "LOCAL_CONTACT_MODEL_SOLVED_NOT_PRINTED_STRENGTH_QUALIFICATION",
+  "design_ready": false,
+  "validation": {
+    "affine_patch": {
+      "affine_displacement_max_error_mm": 7.589415207398531e-19,
+      "uniform_stress_max_error_MPa": 8.881784197001252e-15,
+      "rigid_rotation_strain_error": 0.0
+    },
+    "slender_beam_reference": {
+      "timoshenko_reference_mm": 0.516974358974359,
+      "mesh_results": [
+        {
+          "h_mm": 0.1,
+          "load_weighted_deflection_mm": 0.49776017196557965
+        },
+        {
+          "h_mm": 0.05,
+          "load_weighted_deflection_mm": 0.511069530531149
+        },
+        {
+          "h_mm": 0.025,
+          "load_weighted_deflection_mm": 0.5145654372785553
+        }
+      ],
+      "finest_relative_error": 0.0046596541085379695,
+      "reference_scope": "Slender beam check only; hook stub is solved with continuum elements, not this beam formula"
+    }
+  },
+  "reference_E_MPa": 1500.0,
+  "poisson_ratio_assumed": 0.35,
+  "rows": [
+    {
+      "h_mm": 0.08,
+      "mode": "plane_stress",
+      "penetration_after_first_touch_mm": 0.05,
+      "force_per_retainer_N": 0.2334680944488292,
+      "active_contact_nodes": 1,
+      "active_contact_u_interval_mm": [
+        1.5,
+        1.5
+      ],
+      "maximum_vm_MPa": 7.861909619214759,
+      "maximum_abs_principal_strain": 0.0052731985706543725,
+      "peak_vm_centroid_u_z_mm": [
+        -0.013333333333333336,
+        3.0875
+      ],
+      "maximum_vm_away_clamp_and_contact_MPa": 7.75297945004106,
+      "minimum_gap_entire_lower_boundary_mm": 0.0,
+      "minimum_gap_mm": 0.0,
+      "minimum_contact_multiplier_N": -1.1704459951716962e-13,
+      "free_residual_N": 6.913986268745263e-13,
+      "force_balance_N": 3.5601427782992933e-13,
+      "moment_balance_Nmm": 1.0990267844274774e-12,
+      "complementarity_Nmm": 5.403879973864982e-15,
+      "active_set_iterations": 4,
+      "nodes": 367,
+      "triangles": 552,
+      "polygon_area_error_from_CAD_mm2": -0.00020118350488340653
+    },
+    {
+      "h_mm": 0.08,
+      "mode": "plane_stress",
+      "penetration_after_first_touch_mm": 0.1,
+      "force_per_retainer_N": 0.4669361888976584,
+      "active_contact_nodes": 1,
+      "active_contact_u_interval_mm": [
+        1.5,
+        1.5
+      ],
+      "maximum_vm_MPa": 15.723819238429519,
+      "maximum_abs_principal_strain": 0.010546397141308745,
+      "peak_vm_centroid_u_z_mm": [
+        -0.013333333333333336,
+        3.0875
+      ],
+      "maximum_vm_away_clamp_and_contact_MPa": 15.50595890008212,
+      "minimum_gap_entire_lower_boundary_mm": 0.0,
+      "minimum_gap_mm": 0.0,
+      "minimum_contact_multiplier_N": -2.3408919903433924e-13,
+      "free_residual_N": 1.3827972537490527e-12,
+      "force_balance_N": 7.120285556598587e-13,
+      "moment_balance_Nmm": 2.1980535688549547e-12,
+      "complementarity_Nmm": 8.839119127451322e-15,
+      "active_set_iterations": 6,
+      "nodes": 367,
+      "triangles": 552,
+      "polygon_area_error_from_CAD_mm2": -0.00020118350488340653
+    },
+    {
+      "h_mm": 0.08,
+      "mode": "plane_stress",
+      "penetration_after_first_touch_mm": 0.15,
+      "force_per_retainer_N": 0.7213151352921641,
+      "active_contact_nodes": 1,
+      "active_contact_u_interval_mm": [
+        1.4609819355967744,
+        1.4609819355967744
+      ],
+      "maximum_vm_MPa": 23.757491405156614,
+      "maximum_abs_principal_strain": 0.015934873301767374,
+      "peak_vm_centroid_u_z_mm": [
+        -0.013333333333333336,
+        3.0875
+      ],
+      "maximum_vm_away_clamp_and_contact_MPa": 23.426286038289543,
+      "minimum_gap_entire_lower_boundary_mm": 0.0,
+      "minimum_gap_mm": 0.0,
+      "minimum_contact_multiplier_N": -3.2554163629752327e-13,
+      "free_residual_N": 2.0844903580152577e-12,
+      "force_balance_N": 1.226413142401286e-12,
+      "moment_balance_Nmm": 3.713946304480491e-12,
+      "complementarity_Nmm": 4.856552663328916e-14,
+      "active_set_iterations": 8,
+      "nodes": 367,
+      "triangles": 552,
+      "polygon_area_error_from_CAD_mm2": -0.00020118350488340653
+    },
+    {
+      "h_mm": 0.08,
+      "mode": "plane_strain",
+      "penetration_after_first_touch_mm": 0.05,
+      "force_per_retainer_N": 0.2687835691570871,
+      "active_contact_nodes": 1,
+      "active_contact_u_interval_mm": [
+        1.5,
+        1.5
+      ],
+      "maximum_vm_MPa": 7.729210446329412,
+      "maximum_abs_principal_strain": 0.005258359271932543,
+      "peak_vm_centroid_u_z_mm": [
+        0.01589068423420061,
+        2.3436042520507265
+      ],
+      "maximum_vm_away_clamp_and_contact_MPa": 7.729210446329412,
+      "minimum_gap_entire_lower_boundary_mm": 0.0,
+      "minimum_gap_mm": 0.0,
+      "minimum_contact_multiplier_N": -1.2154529100548756e-13,
+      "free_residual_N": 8.885211429242313e-13,
+      "force_balance_N": 1.5445058882240166e-12,
+      "moment_balance_Nmm": 3.0455445489918536e-12,
+      "complementarity_Nmm": 2.2310617645235686e-14,
+      "active_set_iterations": 4,
+      "nodes": 367,
+      "triangles": 552,
+      "polygon_area_error_from_CAD_mm2": -0.00020118350488340653
+    },
+    {
+      "h_mm": 0.08,
+      "mode": "plane_strain",
+      "penetration_after_first_touch_mm": 0.1,
+      "force_per_retainer_N": 0.5375671383141742,
+      "active_contact_nodes": 1,
+      "active_contact_u_interval_mm": [
+        1.5,
+        1.5
+      ],
+      "maximum_vm_MPa": 15.458420892658824,
+      "maximum_abs_principal_strain": 0.010516718543865086,
+      "peak_vm_centroid_u_z_mm": [
+        0.01589068423420061,
+        2.3436042520507265
+      ],
+      "maximum_vm_away_clamp_and_contact_MPa": 15.458420892658824,
+      "minimum_gap_entire_lower_boundary_mm": 0.0,
+      "minimum_gap_mm": 0.0,
+      "minimum_contact_multiplier_N": -2.430905820109751e-13,
+      "free_residual_N": 1.7770422858484626e-12,
+      "force_balance_N": 3.089011776448033e-12,
+      "moment_balance_Nmm": 6.091089097983707e-12,
+      "complementarity_Nmm": 4.480040103972573e-14,
+      "active_set_iterations": 6,
+      "nodes": 367,
+      "triangles": 552,
+      "polygon_area_error_from_CAD_mm2": -0.00020118350488340653
+    },
+    {
+      "h_mm": 0.08,
+      "mode": "plane_strain",
+      "penetration_after_first_touch_mm": 0.15,
+      "force_per_retainer_N": 0.8305003243319692,
+      "active_contact_nodes": 1,
+      "active_contact_u_interval_mm": [
+        1.4609819355967744,
+        1.4609819355967744
+      ],
+      "maximum_vm_MPa": 23.353740997181674,
+      "maximum_abs_principal_strain": 0.015889908122900354,
+      "peak_vm_centroid_u_z_mm": [
+        0.01589068423420061,
+        2.3436042520507265
+      ],
+      "maximum_vm_away_clamp_and_contact_MPa": 23.353740997181674,
+      "minimum_gap_entire_lower_boundary_mm": 0.0,
+      "minimum_gap_mm": 0.0,
+      "minimum_contact_multiplier_N": -1.4169790596856315e-13,
+      "free_residual_N": 2.6957297672844136e-12,
+      "force_balance_N": 5.120719300107136e-12,
+      "moment_balance_Nmm": 9.98153186921492e-12,
+      "complementarity_Nmm": 1.0403643795320327e-13,
+      "active_set_iterations": 8,
+      "nodes": 367,
+      "triangles": 552,
+      "polygon_area_error_from_CAD_mm2": -0.00020118350488340653
+    },
+    {
+      "h_mm": 0.04,
+      "mode": "plane_stress",
+      "penetration_after_first_touch_mm": 0.05,
+      "force_per_retainer_N": 0.21862843542448124,
+      "active_contact_nodes": 1,
+      "active_contact_u_interval_mm": [
+        1.5,
+        1.5
+      ],
+      "maximum_vm_MPa": 8.59010982086979,
+      "maximum_abs_principal_strain": 0.005739113924338987,
+      "peak_vm_centroid_u_z_mm": [
+        0.00973712147643289,
+        2.388898019045637
+      ],
+      "maximum_vm_away_clamp_and_contact_MPa": 8.59010982086979,
+      "minimum_gap_entire_lower_boundary_mm": 0.0,
+      "minimum_gap_mm": 0.0,
+      "minimum_contact_multiplier_N": -5.6818512544539425e-14,
+      "free_residual_N": 1.5689652860445345e-12,
+      "force_balance_N": 5.6606135662489535e-12,
+      "moment_balance_Nmm": 1.930167978982916e-12,
+      "complementarity_Nmm": 3.194897546141755e-14,
+      "active_set_iterations": 8,
+      "nodes": 1119,
+      "triangles": 1879,
+      "polygon_area_error_from_CAD_mm2": -5.042339549143904e-05
+    },
+    {
+      "h_mm": 0.04,
+      "mode": "plane_stress",
+      "penetration_after_first_touch_mm": 0.1,
+      "force_per_retainer_N": 0.44526139376162954,
+      "active_contact_nodes": 1,
+      "active_contact_u_interval_mm": [
+        1.480396571934088,
+        1.480396571934088
+      ],
+      "maximum_vm_MPa": 17.30045559116576,
+      "maximum_abs_principal_strain": 0.011558567420657032,
+      "peak_vm_centroid_u_z_mm": [
+        0.00973712147643289,
+        2.388898019045637
+      ],
+      "maximum_vm_away_clamp_and_contact_MPa": 17.30045559116576,
+      "minimum_gap_entire_lower_boundary_mm": 0.0,
+      "minimum_gap_mm": 0.0,
+      "minimum_contact_multiplier_N": -1.464199331750628e-13,
+      "free_residual_N": 3.000549754558214e-12,
+      "force_balance_N": 1.2173425172423456e-11,
+      "moment_balance_Nmm": 2.9802305536976553e-12,
+      "complementarity_Nmm": 6.280538435309097e-14,
+      "active_set_iterations": 9,
+      "nodes": 1119,
+      "triangles": 1879,
+      "polygon_area_error_from_CAD_mm2": -5.042339549143904e-05
+    },
+    {
+      "h_mm": 0.04,
+      "mode": "plane_stress",
+      "penetration_after_first_touch_mm": 0.15,
+      "force_per_retainer_N": 0.6700569951691098,
+      "active_contact_nodes": 1,
+      "active_contact_u_interval_mm": [
+        1.480396571934088,
+        1.480396571934088
+      ],
+      "maximum_vm_MPa": 26.03479989709329,
+      "maximum_abs_principal_strain": 0.01739405001840129,
+      "peak_vm_centroid_u_z_mm": [
+        0.00973712147643289,
+        2.388898019045637
+      ],
+      "maximum_vm_away_clamp_and_contact_MPa": 26.03479989709329,
+      "minimum_gap_entire_lower_boundary_mm": 0.0,
+      "minimum_gap_mm": 0.0,
+      "minimum_contact_multiplier_N": -3.6520449372362157e-13,
+      "free_residual_N": 4.551110046271582e-12,
+      "force_balance_N": 1.5595252987207932e-11,
+      "moment_balance_Nmm": 5.228893178507822e-12,
+      "complementarity_Nmm": 1.1249208297900266e-13,
+      "active_set_iterations": 9,
+      "nodes": 1119,
+      "triangles": 1879,
+      "polygon_area_error_from_CAD_mm2": -5.042339549143904e-05
+    },
+    {
+      "h_mm": 0.04,
+      "mode": "plane_strain",
+      "penetration_after_first_touch_mm": 0.05,
+      "force_per_retainer_N": 0.2505455877294325,
+      "active_contact_nodes": 1,
+      "active_contact_u_interval_mm": [
+        1.5,
+        1.5
+      ],
+      "maximum_vm_MPa": 8.67649049641189,
+      "maximum_abs_principal_strain": 0.005849546695046158,
+      "peak_vm_centroid_u_z_mm": [
+        0.00973712147643289,
+        2.388898019045637
+      ],
+      "maximum_vm_away_clamp_and_contact_MPa": 8.67649049641189,
+      "minimum_gap_entire_lower_boundary_mm": 0.0,
+      "minimum_gap_mm": 0.0,
+      "minimum_contact_multiplier_N": -9.637094219305107e-14,
+      "free_residual_N": 1.958327760830186e-12,
+      "force_balance_N": 1.7142551418442003e-12,
+      "moment_balance_Nmm": 3.769152214497537e-12,
+      "complementarity_Nmm": 3.915291990091815e-14,
+      "active_set_iterations": 8,
+      "nodes": 1119,
+      "triangles": 1879,
+      "polygon_area_error_from_CAD_mm2": -5.042339549143904e-05
+    },
+    {
+      "h_mm": 0.04,
+      "mode": "plane_strain",
+      "penetration_after_first_touch_mm": 0.1,
+      "force_per_retainer_N": 0.5102653447161883,
+      "active_contact_nodes": 1,
+      "active_contact_u_interval_mm": [
+        1.480396571934088,
+        1.480396571934088
+      ],
+      "maximum_vm_MPa": 17.474353261860113,
+      "maximum_abs_principal_strain": 0.011780954560035584,
+      "peak_vm_centroid_u_z_mm": [
+        0.00973712147643289,
+        2.388898019045637
+      ],
+      "maximum_vm_away_clamp_and_contact_MPa": 17.474353261860113,
+      "minimum_gap_entire_lower_boundary_mm": 0.0,
+      "minimum_gap_mm": 0.0,
+      "minimum_contact_multiplier_N": -1.4802271947040526e-13,
+      "free_residual_N": 3.90446848405095e-12,
+      "force_balance_N": 3.4167133386946974e-12,
+      "moment_balance_Nmm": 8.133290254748424e-12,
+      "complementarity_Nmm": 8.518535457755867e-16,
+      "active_set_iterations": 9,
+      "nodes": 1119,
+      "triangles": 1879,
+      "polygon_area_error_from_CAD_mm2": -5.042339549143904e-05
+    },
+    {
+      "h_mm": 0.04,
+      "mode": "plane_strain",
+      "penetration_after_first_touch_mm": 0.15,
+      "force_per_retainer_N": 0.7678789771800552,
+      "active_contact_nodes": 1,
+      "active_contact_u_interval_mm": [
+        1.480396571934088,
+        1.480396571934088
+      ],
+      "maximum_vm_MPa": 26.296491910649838,
+      "maximum_abs_principal_strain": 0.01772871199553223,
+      "peak_vm_centroid_u_z_mm": [
+        0.00973712147643289,
+        2.388898019045637
+      ],
+      "maximum_vm_away_clamp_and_contact_MPa": 26.296491910649838,
+      "minimum_gap_entire_lower_boundary_mm": 0.0,
+      "minimum_gap_mm": 0.0,
+      "minimum_contact_multiplier_N": -3.354282033825979e-13,
+      "free_residual_N": 5.958328620075285e-12,
+      "force_balance_N": 3.964487398263451e-12,
+      "moment_balance_Nmm": 7.297785066032265e-12,
+      "complementarity_Nmm": 5.764186751830279e-14,
+      "active_set_iterations": 10,
+      "nodes": 1119,
+      "triangles": 1879,
+      "polygon_area_error_from_CAD_mm2": -5.042339549143904e-05
+    },
+    {
+      "h_mm": 0.02,
+      "mode": "plane_stress",
+      "penetration_after_first_touch_mm": 0.05,
+      "force_per_retainer_N": 0.21561073869784844,
+      "active_contact_nodes": 1,
+      "active_contact_u_interval_mm": [
+        1.4950138616523854,
+        1.4950138616523854
+      ],
+      "maximum_vm_MPa": 9.356128113489703,
+      "maximum_abs_principal_strain": 0.006303816257660792,
+      "peak_vm_centroid_u_z_mm": [
+        -0.003333333333333334,
+        3.09672131147541
+      ],
+      "maximum_vm_away_clamp_and_contact_MPa": 8.665882085528082,
+      "minimum_gap_entire_lower_boundary_mm": 0.0,
+      "minimum_gap_mm": 0.0,
+      "minimum_contact_multiplier_N": -1.3202130180853854e-13,
+      "free_residual_N": 3.396771430271486e-12,
+      "force_balance_N": 3.42499816927131e-11,
+      "moment_balance_Nmm": 7.3541387400646e-12,
+      "complementarity_Nmm": 2.7778054090084882e-14,
+      "active_set_iterations": 9,
+      "nodes": 3885,
+      "triangles": 7059,
+      "polygon_area_error_from_CAD_mm2": -1.301735539849247e-05
+    },
+    {
+      "h_mm": 0.02,
+      "mode": "plane_stress",
+      "penetration_after_first_touch_mm": 0.1,
+      "force_per_retainer_N": 0.4353745074022558,
+      "active_contact_nodes": 1,
+      "active_contact_u_interval_mm": [
+        1.4850539812827153,
+        1.4850539812827153
+      ],
+      "maximum_vm_MPa": 18.787025075573105,
+      "maximum_abs_principal_strain": 0.012658018316718752,
+      "peak_vm_centroid_u_z_mm": [
+        -0.003333333333333334,
+        3.09672131147541
+      ],
+      "maximum_vm_away_clamp_and_contact_MPa": 17.39982602028685,
+      "minimum_gap_entire_lower_boundary_mm": 0.0,
+      "minimum_gap_mm": 0.0,
+      "minimum_contact_multiplier_N": -3.524796488582496e-13,
+      "free_residual_N": 6.937449817071679e-12,
+      "force_balance_N": 6.812238014227807e-11,
+      "moment_balance_Nmm": 1.1359683275841875e-11,
+      "complementarity_Nmm": 6.27054158316573e-14,
+      "active_set_iterations": 11,
+      "nodes": 3885,
+      "triangles": 7059,
+      "polygon_area_error_from_CAD_mm2": -1.301735539849247e-05
+    },
+    {
+      "h_mm": 0.02,
+      "mode": "plane_stress",
+      "penetration_after_first_touch_mm": 0.15,
+      "force_per_retainer_N": 0.6580301955952689,
+      "active_contact_nodes": 2,
+      "active_contact_u_interval_mm": [
+        1.475131259070503,
+        1.4850539812827153
+      ],
+      "maximum_vm_MPa": 28.28503665631117,
+      "maximum_abs_principal_strain": 0.01905744488964324,
+      "peak_vm_centroid_u_z_mm": [
+        -0.003333333333333334,
+        3.09672131147541
+      ],
+      "maximum_vm_away_clamp_and_contact_MPa": 26.19527388227668,
+      "minimum_gap_entire_lower_boundary_mm": 0.0,
+      "minimum_gap_mm": 0.0,
+      "minimum_contact_multiplier_N": -4.572318292359027e-13,
+      "free_residual_N": 1.0413187626861992e-11,
+      "force_balance_N": 9.472827951807737e-11,
+      "moment_balance_Nmm": 2.488547772668322e-11,
+      "complementarity_Nmm": 3.899273334652395e-14,
+      "active_set_iterations": 10,
+      "nodes": 3885,
+      "triangles": 7059,
+      "polygon_area_error_from_CAD_mm2": -1.301735539849247e-05
+    },
+    {
+      "h_mm": 0.02,
+      "mode": "plane_strain",
+      "penetration_after_first_touch_mm": 0.05,
+      "force_per_retainer_N": 0.24660798428607864,
+      "active_contact_nodes": 1,
+      "active_contact_u_interval_mm": [
+        1.4950138616523854,
+        1.4950138616523854
+      ],
+      "maximum_vm_MPa": 8.74062324515259,
+      "maximum_abs_principal_strain": 0.006749780228244035,
+      "peak_vm_centroid_u_z_mm": [
+        0.004669301218566531,
+        2.423781478417769
+      ],
+      "maximum_vm_away_clamp_and_contact_MPa": 8.74062324515259,
+      "minimum_gap_entire_lower_boundary_mm": 0.0,
+      "minimum_gap_mm": 0.0,
+      "minimum_contact_multiplier_N": -2.0240001543901526e-13,
+      "free_residual_N": 4.790711248551605e-12,
+      "force_balance_N": 2.142500353303493e-11,
+      "moment_balance_Nmm": 7.044129201474967e-13,
+      "complementarity_Nmm": 2.2848517087352932e-14,
+      "active_set_iterations": 9,
+      "nodes": 3885,
+      "triangles": 7059,
+      "polygon_area_error_from_CAD_mm2": -1.301735539849247e-05
+    },
+    {
+      "h_mm": 0.02,
+      "mode": "plane_strain",
+      "penetration_after_first_touch_mm": 0.1,
+      "force_per_retainer_N": 0.49797192004163093,
+      "active_contact_nodes": 1,
+      "active_contact_u_interval_mm": [
+        1.4850539812827153,
+        1.4850539812827153
+      ],
+      "maximum_vm_MPa": 17.55008100234864,
+      "maximum_abs_principal_strain": 0.013554094123351595,
+      "peak_vm_centroid_u_z_mm": [
+        0.004669301218566531,
+        2.423781478417769
+      ],
+      "maximum_vm_away_clamp_and_contact_MPa": 17.55008100234864,
+      "minimum_gap_entire_lower_boundary_mm": 0.0,
+      "minimum_gap_mm": 0.0,
+      "minimum_contact_multiplier_N": -3.1465453160947583e-13,
+      "free_residual_N": 9.154569454651904e-12,
+      "force_balance_N": 4.656461136739193e-11,
+      "moment_balance_Nmm": 9.263424602086448e-13,
+      "complementarity_Nmm": 6.277890374803444e-14,
+      "active_set_iterations": 10,
+      "nodes": 3885,
+      "triangles": 7059,
+      "polygon_area_error_from_CAD_mm2": -1.301735539849247e-05
+    },
+    {
+      "h_mm": 0.02,
+      "mode": "plane_strain",
+      "penetration_after_first_touch_mm": 0.15,
+      "force_per_retainer_N": 0.7526292618372256,
+      "active_contact_nodes": 2,
+      "active_contact_u_interval_mm": [
+        1.475131259070503,
+        1.4850539812827153
+      ],
+      "maximum_vm_MPa": 26.4219477261384,
+      "maximum_abs_principal_strain": 0.020407352445607308,
+      "peak_vm_centroid_u_z_mm": [
+        0.004669301218566531,
+        2.423781478417769
+      ],
+      "maximum_vm_away_clamp_and_contact_MPa": 26.4219477261384,
+      "minimum_gap_entire_lower_boundary_mm": 0.0,
+      "minimum_gap_mm": 0.0,
+      "minimum_contact_multiplier_N": -3.016668634357946e-13,
+      "free_residual_N": 1.3789111599903096e-11,
+      "force_balance_N": 6.765211691050741e-11,
+      "moment_balance_Nmm": 6.7668575390260645e-12,
+      "complementarity_Nmm": 2.174144302612279e-14,
+      "active_set_iterations": 11,
+      "nodes": 3885,
+      "triangles": 7059,
+      "polygon_area_error_from_CAD_mm2": -1.301735539849247e-05
+    },
+    {
+      "h_mm": 0.01,
+      "mode": "plane_stress",
+      "penetration_after_first_touch_mm": 0.05,
+      "force_per_retainer_N": 0.2147576956765138,
+      "active_contact_nodes": 2,
+      "active_contact_u_interval_mm": [
+        1.4900308228678605,
+        1.4950138616523854
+      ],
+      "maximum_vm_MPa": 10.994643706946174,
+      "maximum_abs_principal_strain": 0.007417571782403733,
+      "peak_vm_centroid_u_z_mm": [
+        -0.001666666666666667,
+        3.0983471074380167
+      ],
+      "maximum_vm_away_clamp_and_contact_MPa": 8.549422344846903,
+      "minimum_gap_entire_lower_boundary_mm": 0.0,
+      "minimum_gap_mm": 0.0,
+      "minimum_contact_multiplier_N": -1.7541031504475197e-13,
+      "free_residual_N": 7.416840958171501e-12,
+      "force_balance_N": 1.840290650268244e-10,
+      "moment_balance_Nmm": 8.124841900035912e-11,
+      "complementarity_Nmm": 7.462616342439188e-14,
+      "active_set_iterations": 10,
+      "nodes": 14466,
+      "triangles": 27515,
+      "polygon_area_error_from_CAD_mm2": -3.254870192481718e-06
+    },
+    {
+      "h_mm": 0.01,
+      "mode": "plane_stress",
+      "penetration_after_first_touch_mm": 0.1,
+      "force_per_retainer_N": 0.43264007965948076,
+      "active_contact_nodes": 3,
+      "active_contact_u_interval_mm": [
+        1.4800864306808366,
+        1.4900308228678605
+      ],
+      "maximum_vm_MPa": 22.067741865224793,
+      "maximum_abs_principal_strain": 0.014888076801988025,
+      "peak_vm_centroid_u_z_mm": [
+        -0.001666666666666667,
+        3.0983471074380167
+      ],
+      "maximum_vm_away_clamp_and_contact_MPa": 17.15904767701926,
+      "minimum_gap_entire_lower_boundary_mm": 0.0,
+      "minimum_gap_mm": 0.0,
+      "minimum_contact_multiplier_N": -4.0800191368866624e-13,
+      "free_residual_N": 1.4667410786862793e-11,
+      "force_balance_N": 3.685465391300927e-10,
+      "moment_balance_Nmm": 1.7476421539988952e-10,
+      "complementarity_Nmm": 1.8223238294021e-13,
+      "active_set_iterations": 11,
+      "nodes": 14466,
+      "triangles": 27515,
+      "polygon_area_error_from_CAD_mm2": -3.254870192481718e-06
+    },
+    {
+      "h_mm": 0.01,
+      "mode": "plane_stress",
+      "penetration_after_first_touch_mm": 0.15,
+      "force_per_retainer_N": 0.6540973459900998,
+      "active_contact_nodes": 3,
+      "active_contact_u_interval_mm": [
+        1.475131259070503,
+        1.4850539812827153
+      ],
+      "maximum_vm_MPa": 33.225178354076235,
+      "maximum_abs_principal_strain": 0.02241548541337436,
+      "peak_vm_centroid_u_z_mm": [
+        -0.001666666666666667,
+        3.0983471074380167
+      ],
+      "maximum_vm_away_clamp_and_contact_MPa": 25.833282189863564,
+      "minimum_gap_entire_lower_boundary_mm": 0.0,
+      "minimum_gap_mm": 0.0,
+      "minimum_contact_multiplier_N": -6.199922066942772e-13,
+      "free_residual_N": 2.2799635110365895e-11,
+      "force_balance_N": 5.558620789657974e-10,
+      "moment_balance_Nmm": 2.5385219420214533e-10,
+      "complementarity_Nmm": 2.1713014448500333e-14,
+      "active_set_iterations": 12,
+      "nodes": 14466,
+      "triangles": 27515,
+      "polygon_area_error_from_CAD_mm2": -3.254870192481718e-06
+    },
+    {
+      "h_mm": 0.01,
+      "mode": "plane_strain",
+      "penetration_after_first_touch_mm": 0.05,
+      "force_per_retainer_N": 0.2455001210159925,
+      "active_contact_nodes": 2,
+      "active_contact_u_interval_mm": [
+        1.4900308228678605,
+        1.4950138616523854
+      ],
+      "maximum_vm_MPa": 10.437660162917396,
+      "maximum_abs_principal_strain": 0.0084284355564714,
+      "peak_vm_centroid_u_z_mm": [
+        -0.001666666666666667,
+        3.0983471074380167
+      ],
+      "maximum_vm_away_clamp_and_contact_MPa": 8.600454547998897,
+      "minimum_gap_entire_lower_boundary_mm": 0.0,
+      "minimum_gap_mm": 0.0,
+      "minimum_contact_multiplier_N": -2.171134483547138e-13,
+      "free_residual_N": 9.938135722385217e-12,
+      "force_balance_N": 1.0766532617370662e-11,
+      "moment_balance_Nmm": 2.8157641584446664e-12,
+      "complementarity_Nmm": 7.631059215886523e-14,
+      "active_set_iterations": 11,
+      "nodes": 14466,
+      "triangles": 27515,
+      "polygon_area_error_from_CAD_mm2": -3.254870192481718e-06
+    },
+    {
+      "h_mm": 0.01,
+      "mode": "plane_strain",
+      "penetration_after_first_touch_mm": 0.1,
+      "force_per_retainer_N": 0.49461565386372025,
+      "active_contact_nodes": 3,
+      "active_contact_u_interval_mm": [
+        1.4800864306808366,
+        1.4900308228678605
+      ],
+      "maximum_vm_MPa": 20.95070721256417,
+      "maximum_abs_principal_strain": 0.01691770800992326,
+      "peak_vm_centroid_u_z_mm": [
+        -0.001666666666666667,
+        3.0983471074380167
+      ],
+      "maximum_vm_away_clamp_and_contact_MPa": 17.261845573054043,
+      "minimum_gap_entire_lower_boundary_mm": 0.0,
+      "minimum_gap_mm": 0.0,
+      "minimum_contact_multiplier_N": -6.448270855370419e-13,
+      "free_residual_N": 1.986100905892864e-11,
+      "force_balance_N": 2.644135401625171e-11,
+      "moment_balance_Nmm": 7.759856987434357e-13,
+      "complementarity_Nmm": 9.256264320124219e-14,
+      "active_set_iterations": 12,
+      "nodes": 14466,
+      "triangles": 27515,
+      "polygon_area_error_from_CAD_mm2": -3.254870192481718e-06
+    },
+    {
+      "h_mm": 0.01,
+      "mode": "plane_strain",
+      "penetration_after_first_touch_mm": 0.15,
+      "force_per_retainer_N": 0.7477363463554267,
+      "active_contact_nodes": 3,
+      "active_contact_u_interval_mm": [
+        1.475131259070503,
+        1.4850539812827153
+      ],
+      "maximum_vm_MPa": 31.54373682511752,
+      "maximum_abs_principal_strain": 0.025471522539849308,
+      "peak_vm_centroid_u_z_mm": [
+        -0.001666666666666667,
+        3.0983471074380167
+      ],
+      "maximum_vm_away_clamp_and_contact_MPa": 25.987779269681337,
+      "minimum_gap_entire_lower_boundary_mm": 0.0,
+      "minimum_gap_mm": 0.0,
+      "minimum_contact_multiplier_N": -6.408614679889683e-13,
+      "free_residual_N": 3.057737534871415e-11,
+      "force_balance_N": 3.872390296219784e-11,
+      "moment_balance_Nmm": 1.2017850630826544e-11,
+      "complementarity_Nmm": 1.6009826722510658e-13,
+      "active_set_iterations": 12,
+      "nodes": 14466,
+      "triangles": 27515,
+      "polygon_area_error_from_CAD_mm2": -3.254870192481718e-06
+    }
+  ],
+  "convergence": [
+    {
+      "mode": "plane_stress",
+      "delta_mm": 0.05,
+      "last_force_relative_change": 0.003956403222244331,
+      "last_peak_stress_relative_change": 0.1751275285653746,
+      "last_away_clamp_stress_relative_change": 0.013438878989095127
+    },
+    {
+      "mode": "plane_stress",
+      "delta_mm": 0.1,
+      "last_force_relative_change": 0.006280633560955429,
+      "last_peak_stress_relative_change": 0.17462673182446942,
+      "last_away_clamp_stress_relative_change": 0.013837974183584345
+    },
+    {
+      "mode": "plane_stress",
+      "delta_mm": 0.15,
+      "last_force_relative_change": 0.005976700813267843,
+      "last_peak_stress_relative_change": 0.17465565831829255,
+      "last_away_clamp_stress_relative_change": 0.013818969560689953
+    },
+    {
+      "mode": "plane_strain",
+      "delta_mm": 0.05,
+      "last_force_relative_change": 0.004492406331828014,
+      "last_peak_stress_relative_change": 0.19415513861736988,
+      "last_away_clamp_stress_relative_change": 0.016036464817474783
+    },
+    {
+      "mode": "plane_strain",
+      "delta_mm": 0.1,
+      "last_force_relative_change": 0.006739870347770016,
+      "last_peak_stress_relative_change": 0.1937669808908824,
+      "last_away_clamp_stress_relative_change": 0.01642359538147009
+    },
+    {
+      "mode": "plane_strain",
+      "delta_mm": 0.15,
+      "last_force_relative_change": 0.0065010965290598355,
+      "last_peak_stress_relative_change": 0.19384600832861,
+      "last_away_clamp_stress_relative_change": 0.016432113974230278
+    }
+  ],
+  "linear_E_scaling_scenarios_MPa": [
+    500,
+    1000,
+    1500
+  ],
+  "limits": [
+    "2D local isotropic small-strain elasticity with rigid clamp at root z3.1",
+    "Rigid PCB horizontal plane; unilateral frictionless nodal contact, no PCB flexure",
+    "No FDM anisotropy, thermal relaxation, creep, fatigue or whole lid compliance",
+    "Stress and force not compared to an approved design allowable; no failure load claimed",
+    "Force/stress scale linearly with E at prescribed displacement; E scenarios are not new solves"
+  ],
+  "source_sha256": {
+    "scripts/analyze_pcb_spring_contact.py": "518e9dc7906f7fd17eb760288b88bad6c57f97015f385ec81ece0b9bd8aaa7e2",
+    "scripts/linear_elasticity_2d.py": "feab55c9432fe9db93c79de84a08b6c8ca17b7b386a32c2a4533a053693625ca",
+    "mechanical/pcb-spring-retention/spring-local-model.json": "ef9182d0f138dcfc5f060031f855eb4e7b27e97480d7881ff9213d1f3af24202",
+    "docs/datasheets/prusament-petg-v1p1.pdf": "040164092e1986ed6a7daea37367ddcdfedc55105f9b7a01a23a4dc7682f34e9"
+  }
+}

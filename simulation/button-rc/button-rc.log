@@ -1,0 +1,76 @@
+stderr Warning: can't find the initialization file spinit.
+stdout ******
+stdout ** ngspice-45.2 shared library
+stdout ******
+COMMAND version
+stdout ******
+stdout ** ngspice-45.2 : Circuit level simulation program
+stdout ** Compiled with KLU Direct Linear Solver
+stdout ** The U. C. Berkeley CAD Group
+stdout ** Copyright 1985-1994, Regents of the University of California.
+stdout ** Copyright 2001-2025, The ngspice team.
+stdout ** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html
+stdout ** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html
+stdout ******
+COMMAND codemodel /Applications/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/analog.cm
+COMMAND codemodel /Applications/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/digital.cm
+COMMAND codemodel /Applications/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/spice2poly.cm
+COMMAND codemodel /Applications/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/table.cm
+COMMAND codemodel /Applications/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/tlines.cm
+COMMAND codemodel /Applications/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/xtradev.cm
+COMMAND codemodel /Applications/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/xtraevt.cm
+COMMAND set ngbehavior=ps
+COMMAND set noaskquit
+COMMAND set wr_singlescale
+COMMAND set wr_vecnames
+COMMAND set numdgt=12
+COMMAND source /Users/aldnsnk/Documents/dev/hyottoko-player/simulation/button-rc/button-rc.cir
+stdout Note: Compatibility modes selected: ps
+stdout Circuit: passive alps button rc: no contact arc, mechanical or gpio clamp model
+COMMAND run
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+stdout Using SPARSE 1.3 as Direct Linear Solver
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout ctrl                                         0
+stdout rail0                                        3
+stdout gpio0                                   2.9902
+stdout contact0                                2.9902
+stdout rail1                                        3
+stdout gpio1                                   3.0098
+stdout contact1                                3.0098
+stdout rail2                                        3
+stdout gpio2                                   2.9902
+stdout contact2                                2.9902
+stdout rail3                                        3
+stdout gpio3                                   3.0098
+stdout contact3                                3.0098
+stdout rail4                                      3.6
+stdout gpio4                                   3.5902
+stdout contact4                                3.5902
+stdout rail5                                      3.6
+stdout gpio5                                   3.6098
+stdout contact5                                3.6098
+stdout rail6                                      3.6
+stdout gpio6                                   3.5898
+stdout contact6                                3.5898
+stdout rail7                                      3.6
+stdout gpio7                                   3.6102
+stdout contact7                                3.6102
+stdout rail8                                      3.3
+stdout gpio8                                      3.3
+stdout contact8                                   3.3
+stdout vdd8#branch                           -3.3e-12
+stdout vdd7#branch                        9.99996e-07
+stdout vdd6#branch                             -1e-06
+stdout vdd5#branch                        9.99996e-07
+stdout vdd4#branch                             -1e-06
+stdout vdd3#branch                        9.99997e-07
+stdout vdd2#branch                             -1e-06
+stdout vdd1#branch                        9.99997e-07
+stdout vdd0#branch                             -1e-06
+stdout vctrl#branch                                 0
+stdout No. of Data Rows : 9039
+COMMAND wrdata /Users/aldnsnk/Documents/dev/hyottoko-player/simulation/button-rc/button-rc.dat v(gpio0) v(contact0) v(gpio1) v(contact1) v(gpio2) v(contact2) v(gpio3) v(contact3) v(gpio4) v(contact4) v(gpio5) v(contact5) v(gpio6) v(contact6) v(gpio7) v(contact7) v(gpio8) v(contact8)

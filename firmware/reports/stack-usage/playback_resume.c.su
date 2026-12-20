@@ -1,0 +1,13 @@
+firmware/bluetooth/main/playback_resume.c:15:13:valid	32	static
+firmware/bluetooth/main/playback_resume.c:6:10:playback_resume_crc	32	static
+firmware/bluetooth/main/playback_resume.c:18:6:playback_resume_encode	32	static
+firmware/bluetooth/main/playback_resume.c:25:6:playback_resume_decode	336	static
+firmware/bluetooth/main/playback_resume.c:35:6:playback_resume_same_file	32	static
+firmware/bluetooth/main/playback_resume.c:38:6:playback_resume_begin	32	static
+firmware/bluetooth/main/playback_resume.c:43:6:playback_resume_anchor	32	static
+firmware/bluetooth/main/playback_resume.c:49:6:playback_resume_poll	32	static
+firmware/bluetooth/main/playback_resume.c:71:6:playback_resume_store_init	304	static
+firmware/bluetooth/main/playback_resume.c:76:6:playback_resume_store_offer	320	static
+firmware/bluetooth/main/playback_resume.c:88:6:playback_resume_store_due	32	static
+firmware/bluetooth/main/playback_resume.c:89:6:playback_resume_store_soon	32	static
+firmware/bluetooth/main/playback_resume.c:93:6:playback_resume_store_result	32	static

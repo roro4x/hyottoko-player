@@ -1,0 +1,8 @@
+firmware/bluetooth/main/audio_output.c:5:6:audio_output_init	32	static
+firmware/bluetooth/main/audio_output.c:10:6:audio_output_volume	32	static
+firmware/bluetooth/main/audio_output.c:14:6:audio_output_pause	32	static
+firmware/bluetooth/main/audio_output.c:15:6:audio_output_online	32	static
+firmware/bluetooth/main/audio_output.c:16:6:audio_output_probe	32	static
+firmware/bluetooth/main/audio_output.c:17:6:audio_output_probe_ready	32	static
+firmware/bluetooth/main/audio_output.c:18:6:audio_output_flush	32	static
+firmware/bluetooth/main/audio_output.c:19:8:audio_output_render	48	static

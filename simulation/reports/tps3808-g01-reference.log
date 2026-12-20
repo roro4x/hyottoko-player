@@ -1,0 +1,141 @@
+stderr Warning: can't find the initialization file spinit.
+stdout ******
+stdout ** ngspice-45.2 shared library
+stdout ******
+COMMAND version
+stdout ******
+stdout ** ngspice-45.2 : Circuit level simulation program
+stdout ** Compiled with KLU Direct Linear Solver
+stdout ** The U. C. Berkeley CAD Group
+stdout ** Copyright 1985-1994, Regents of the University of California.
+stdout ** Copyright 2001-2025, The ngspice team.
+stdout ** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html
+stdout ** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html
+stdout ******
+COMMAND codemodel /Applications/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/analog.cm
+COMMAND codemodel /Applications/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/digital.cm
+COMMAND codemodel /Applications/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/spice2poly.cm
+COMMAND codemodel /Applications/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/table.cm
+COMMAND codemodel /Applications/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/tlines.cm
+COMMAND codemodel /Applications/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/xtradev.cm
+COMMAND codemodel /Applications/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/xtraevt.cm
+COMMAND set ngbehavior=ps
+COMMAND set noaskquit
+COMMAND set wr_singlescale
+COMMAND set wr_vecnames
+COMMAND set numdgt=12
+COMMAND source /Users/aldnsnk/Documents/dev/hyottoko-player/simulation/decks/tps3808-g01-reference.cir
+stdout Note: Compatibility modes selected: ps
+stderr warning, model type mismatch in line
+stderr c_c18 0 n19699488 cbreak 15p
+stderr warning, model type mismatch in line
+stderr c_c11 0 n17414385 cbreak 0.5u
+stderr warning, model type mismatch in line
+stderr c_c16 0 n19049316 cbreak 3.0n
+stderr warning, model type mismatch in line
+stderr c_c12 0 n17426080 cbreak 0.2u
+stderr warning, model type mismatch in line
+stderr c_c5 0 lp8cap cbreak 1n
+stderr warning, model type mismatch in line
+stderr c_c4 n16879715 0 cbreak 4n
+stderr warning, model type mismatch in line
+stderr c_c13 0 n17447515 cbreak 10n
+stderr warning, model type mismatch in line
+stderr c_c15 0 n18466066 cbreak 0.14p
+stderr warning, model type mismatch in line
+stderr c_c14 0 n17175144 cbreak 10p
+stderr warning, model type mismatch in line
+stderr c_c8 0 n16853518 cbreak 500p
+stdout Preparing expression for numparam
+stdout What is this?
+stdout "zero valued component") 
+stdout Preparing expression for numparam
+stdout What is this?
+stdout ") 
+stdout Preparing expression for numparam
+stdout What is this?
+stdout "zero valued component") 
+stdout Preparing expression for numparam
+stdout What is this?
+stdout ") 
+stdout Preparing expression for numparam
+stdout What is this?
+stdout "zero valued component") 
+stdout Preparing expression for numparam
+stdout What is this?
+stdout ") 
+stdout Preparing expression for numparam
+stdout What is this?
+stdout "zero valued component") 
+stdout Preparing expression for numparam
+stdout What is this?
+stdout ") 
+stdout Preparing expression for numparam
+stdout What is this?
+stdout "zero valued component") 
+stdout Preparing expression for numparam
+stdout What is this?
+stdout ") 
+stdout Preparing expression for numparam
+stdout What is this?
+stdout "zero valued component") 
+stdout Preparing expression for numparam
+stdout What is this?
+stdout ") 
+stdout Preparing expression for numparam
+stdout What is this?
+stdout "zero valued component") 
+stdout Preparing expression for numparam
+stdout What is this?
+stdout ") 
+stdout Preparing expression for numparam
+stdout What is this?
+stdout "zero valued component") 
+stdout Preparing expression for numparam
+stdout What is this?
+stdout ") 
+stdout Preparing expression for numparam
+stdout What is this?
+stdout "zero valued component") 
+stdout Preparing expression for numparam
+stdout What is this?
+stdout ") 
+stdout Circuit: ti tps3808g01 ct open timing reference: tps3808-g01-reference
+stderr Netlist line no. 683:
+stderr Undefined parameter [error]
+stderr Netlist line no. 683:
+stderr Cannot compute substitute
+stderr Netlist line no. 689:
+stderr Undefined parameter [error]
+stderr Netlist line no. 689:
+stderr Cannot compute substitute
+stderr Netlist line no. 695:
+stderr Undefined parameter [error]
+stderr Netlist line no. 695:
+stderr Cannot compute substitute
+stderr Netlist line no. 701:
+stderr Undefined parameter [error]
+stderr Netlist line no. 701:
+stderr Cannot compute substitute
+stderr Netlist line no. 707:
+stderr Undefined parameter [error]
+stderr Netlist line no. 707:
+stderr Cannot compute substitute
+stderr Netlist line no. 713:
+stderr Undefined parameter [error]
+stderr Netlist line no. 713:
+stderr Cannot compute substitute
+stderr Netlist line no. 719:
+stderr Undefined parameter [error]
+stderr Netlist line no. 719:
+stderr Cannot compute substitute
+stderr Netlist line no. 725:
+stderr Undefined parameter [error]
+stderr Netlist line no. 725:
+stderr Cannot compute substitute
+stderr Netlist line no. 731:
+stderr Undefined parameter [error]
+stderr Netlist line no. 731:
+stderr Cannot compute substitute
+stderr Please check your input netlist.
+stderr Error: ngspice.dll cannot recover and awaits to be reset or detached

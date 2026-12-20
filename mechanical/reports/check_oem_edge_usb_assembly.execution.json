@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "returncode": 0,
+  "output": "{\n  \"status\": \"NATIVE_USB_CUT_CLOSED_CASE_NOMINAL_FIT_PASS\",\n  \"overlap_fractions\": [\n    {\n      \"name\": \"oem-edge\",\n      \"min_fraction\": 0.7144769220070396\n    }\n  ]\n}\nRecompute......",
+  "elapsed_s": 1.8064109999977518,
+  "source": "/Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/check_oem_edge_usb_assembly.py",
+  "source_sha256": "752a0987a678671567389a36a2544ac4a63b1f5ec4b4e8b121de41e375db52e1",
+  "engine": "/Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd",
+  "engine_sha256": "67a66f17b663637bcf022330b37559813e65417e2a96f9da1bb3ae34cad08b60"
+}

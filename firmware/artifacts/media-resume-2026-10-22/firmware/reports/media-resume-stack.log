@@ -1,0 +1,31 @@
+{
+  "status": "XTENSA_STATIC_FRAMES_COLLECTED",
+  "largest_frames": [
+    {
+      "function_location": "firmware/third_party/minimp3/minimp3.h:1713:5:mp3dec_decode_frame",
+      "frame_bytes": 16624,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/main.c:195:6:app_main",
+      "frame_bytes": 976,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/audio_source.c:200:13:decode_task",
+      "frame_bytes": 736,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/audio_source.c:377:6:audio_source_start",
+      "frame_bytes": 336,
+      "kind": "static"
+    },
+    {
+      "function_location": "firmware/bluetooth/main/playback_resume.c:25:6:playback_resume_decode",
+      "frame_bytes": 336,
+      "kind": "static"
+    }
+  ],
+  "stack_sufficiency_proven": false
+}

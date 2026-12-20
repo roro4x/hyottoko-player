@@ -1,0 +1,21 @@
+/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/artifacts/stm32-wired-sd/hyottoko-stm32-sd.elf  :
+section             size        addr
+.isr_vector          428   134217728
+.text              12188   134218160
+.ARM.exidx             8   134230348
+.data                  8   536870912
+.bss               12068   536870920
+.ARM.attributes       50           0
+.debug_info        42127           0
+.debug_abbrev       8532           0
+.debug_loclists    13929           0
+.debug_aranges       944           0
+.debug_rnglists     1812           0
+.debug_macro      128655           0
+.debug_line        27497           0
+.debug_str        714770           0
+.debug_frame        2636           0
+.debug_line_str      148           0
+Total             965800
+
+

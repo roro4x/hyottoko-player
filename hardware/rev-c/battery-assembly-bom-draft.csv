@@ -1,0 +1,5 @@
+reference,value,mpn,quantity,scope,qualification
+BT1,"Protected 1S LiPo, factory AWG28 leads; pack MPN OPEN",,1,offboard protected battery,"Exact buyable pack, free-state/life dimensions, protection, current and lead OD unqualified"
+J2,BM02B-ACHSS-GAN-ETF(LF)(SN),BM02B-ACHSS-GAN-ETF(LF)(SN),1,on PCB (also in main BOM),"ChipDip 8075654448 checked 2026-10-22; wire OD, crimp, strain relief, tolerances and enclosure fit unqualified"
+P2,ACHR-02V-S,ACHR-02V-S,1,offboard harness,"ChipDip 8001990426 checked 2026-10-22; wire OD, crimp, strain relief, tolerances and enclosure fit unqualified"
+P2.contacts,SACH-003G-P0.2,SACH-003G-P0.2,2,offboard harness,"ChipDip 8037207390 checked 2026-10-22; wire OD, crimp, strain relief, tolerances and enclosure fit unqualified"

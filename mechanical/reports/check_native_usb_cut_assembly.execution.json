@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "returncode": 0,
+  "output": "{\n  \"status\": \"NATIVE_USB_CUT_CLOSED_CASE_NOMINAL_FIT_PASS\",\n  \"overlap_fractions\": [\n    {\n      \"name\": \"oem-row\",\n      \"min_fraction\": 0.7144769220070396\n    },\n    {\n      \"name\": \"clearance-row\",\n      \"min_fraction\": 0.4289538440140797\n    }\n  ]\n}\nRecompute......\nRecompute......",
+  "elapsed_s": 3.0118090829928406,
+  "source": "/Users/aldnsnk/Documents/dev/hyottoko-player/mechanical/check_native_usb_cut_assembly.py",
+  "source_sha256": "6d4026fa0a8bde9de7f9711a9302f471b470a6fa27a725e13e61ecacab31bb41",
+  "engine": "/Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd",
+  "engine_sha256": "67a66f17b663637bcf022330b37559813e65417e2a96f9da1bb3ae34cad08b60"
+}

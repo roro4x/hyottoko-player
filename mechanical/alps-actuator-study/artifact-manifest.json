@@ -1,0 +1,38 @@
+{
+  "status": "NOMINAL_DIRECT_ACTUATION_PASS_FULL_TOLERANCE_AND_LOADS_OPEN",
+  "design_ready": false,
+  "print_ready": false,
+  "full_Z_tolerance_qualified": false,
+  "PCB_upper_retention_designed": false,
+  "prior_manifests_unchanged": {
+    "hardware/alps-rc-study/artifact-manifest.json": 60,
+    "hardware/oem-edge-usb-study/artifact-manifest.json": 22,
+    "mechanical/five-screw-case-study/artifact-manifest.json": 30
+  },
+  "files": {
+    "mechanical/alps-actuator-study/README.md": "bba4f891b16460b1abce0bfe5a2f9bb7a249bdac52440e3514de2066cb9b8227",
+    "mechanical/alps-actuator-study/actuation-sections.png": "49195c8afda6884276764130b6a9c601b5824e23b01ba37968d58c602e488ca0",
+    "mechanical/alps-actuator-study/actuation-sections.svg": "ca86fb690c33f0f035c88d997acbedfee6cf3c0161dca2c074c0bd4bb0ad0b91",
+    "mechanical/alps-actuator-study/alps-actuator-study.FCStd": "0542cb8bd7fbcf4c15df16fac397fa39fc853a403fe40ad8d030e7a14c413f9a",
+    "mechanical/alps-actuator-study/assembly-check.json": "71ea33689fc47b5a205d95cbc27e555e19a473e480775b72feb262ca74d436e2",
+    "mechanical/alps-actuator-study/board-native.step": "cc341037bc91f674e0e5f7ea15c386f2edf98bc39c5fd1190c2dc17cb1a91a01",
+    "mechanical/alps-actuator-study/button-guided-DRAFT.step": "b632ace58bf35aacf8fe1e7d3ad332a1b1ea6f3573d654dd68055ec6fd9a4135",
+    "mechanical/alps-actuator-study/button-guided-DRAFT.stl": "47a66bea4f87ed1f11b4169b4f4f29d87f316bc372f0eb6bab7b83ff67893565",
+    "mechanical/alps-actuator-study/lower-eight-supports-DRAFT.step": "a799d1f32df81bd6685db6b9ea23e304500c41d8acfab31ebc77b5ba85c2d409",
+    "mechanical/alps-actuator-study/lower-eight-supports-DRAFT.stl": "b187c78fae8b261b50589899193e768059712465517bf76939c83a09716a3bcb",
+    "mechanical/alps-actuator-study/native-input.json": "821aa9d3ed36befae67c394c11460ffc7a417c72e089c998971e8420bfc3d0bf",
+    "mechanical/alps-actuator-study/saved-export-check.json": "9dc27ebdf8f493e85b825a17c57cd682d2aac3f928ac3e7fa956be3e039d23b4",
+    "mechanical/alps-actuator-study/saved-sections.json": "e42fbd643ef7068fd865850aa8dc78a4532ab965a3c3260703244b013eaf45df",
+    "mechanical/alps-actuator-study/scene-mesh.json": "b747eec60464b54e22859e076d38e74ad652aefea2725fad0d9740a16c70ac37",
+    "mechanical/alps-actuator-study/tolerance-sensitivity.json": "770537f080d30d23763f081f62deee35db049143612497f4d57b1ba7af631cd3",
+    "mechanical/alps-actuator-study/upper-guides-DRAFT.step": "5bb04bd4f2c84c5890aaabe2e318b97fb3b6a7076367d9c0d76fadce6ad7f50e",
+    "mechanical/alps-actuator-study/upper-guides-DRAFT.stl": "71bf59cfab8a7164bfdc5a9e3c0e7f26ba900ed492ea87ed698e6725658a7445",
+    "mechanical/build_alps_actuator_study.py": "f6775056f73d42b05af7f7499c96092c9c5a29ba5b4246cb89775a25a3d4c468",
+    "mechanical/check_alps_actuator_study.py": "c7d8f15dac7e13947eb874610253f9007a2872ebe105637de58d94356f7dc545",
+    "mechanical/reports/build_alps_actuator_study.execution.json": "b620f5a37966ebfd2213bf5895eb89521bc814a3a41c2208353d2c20327c9a17",
+    "mechanical/reports/check_alps_actuator_study.execution.json": "e5022aa7375c1a274addd5d46b8d7daef5d66a34cd3681c76b57da67ddf952da",
+    "scripts/collect_alps_actuator_study.py": "8ff6ad89d5025bb0aa3ed0ea0805c6a85e7b73f5059d38637399d5ae38b72a66",
+    "scripts/prepare_alps_actuator_study.py": "9e2f5efeabddba8224b5a61905478ea7786d94d0f2516ae0e3bf40ad660f9d25",
+    "scripts/render_alps_actuator_study.py": "f4cce226c4b068c2784e3992e7955ff6ed510f245f109080ceb85a786f451ce6"
+  }
+}

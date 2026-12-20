@@ -1,0 +1,78 @@
+{
+  "status": "CONDITIONAL_CARD_ACCESS_REFERENCE_COUPON_PASS",
+  "design_ready": false,
+  "complete_enclosure": false,
+  "reference_panel_thickness_mm": 0.4,
+  "reference_sidewall_thickness_mm": 0.4,
+  "card_access_envelope_bbox_xyz_mm": [
+    0.925,
+    29.275000000000002,
+    1.5200000000000002,
+    16.325,
+    40.675000000000004,
+    3.3000000000000003
+  ],
+  "withdrawal_sweep_bbox_xyz_mm": [
+    -19.075,
+    29.275000000000002,
+    1.5200000000000002,
+    16.325,
+    40.675000000000004,
+    3.3000000000000003
+  ],
+  "draft_port_cut_bbox_xyz_mm": [
+    -0.1,
+    29.075000000000003,
+    1.3200000000000003,
+    0.5,
+    40.87500000000001,
+    3.5000000000000004
+  ],
+  "port_margin_mm_each": 0.2,
+  "port_vertical_and_card_tolerance_qualified": false,
+  "conditional_intersections": [
+    {
+      "a": "InsertedCardAccessEnvelope",
+      "b": "TopReferencePanel",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "InsertedCardAccessEnvelope",
+      "b": "BottomReferencePanel",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "InsertedCardAccessEnvelope",
+      "b": "LeftWallWithDraftPort",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "WithdrawalSweptEnvelope",
+      "b": "TopReferencePanel",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "WithdrawalSweptEnvelope",
+      "b": "BottomReferencePanel",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "WithdrawalSweptEnvelope",
+      "b": "LeftWallWithDraftPort",
+      "intersection_mm3": 0.0
+    }
+  ],
+  "step_reload_solids": 5,
+  "step_sha256": "b2b8952953dbea2d724f0829b6e4372df1d59d634dea6b2abf1a41582228fbf0",
+  "limits": [
+    "Card XY includes assumed0.2mm reserve, not vendor maxima",
+    "Card/access Z conservatively uses whole socket envelope; actual card mating plane unqualified",
+    "No complete frame/fastening/corners/printed supports/pushers/battery/PCB/component maximum-body assembly",
+    "Reference sidewall opening proves only conditional coupon clearance, not manufacturability, forces or usability"
+  ],
+  "source_sha256": {
+    "mechanical/study_sd_card_access.py": "b049c0fbca894b966b283278da51c7c474ba680abdebce744ab1b98b48f9688a",
+    "hardware/layout-study/sd-card-access-check.json": "fb8e0c1788cbf153585b907db5a39a8f58c19ddaa1d096f4a4d47603767d67fa",
+    "hardware/reports/bluetooth-mechanical-budget.json": "238639a63cd5e2e9548f142b1b6ebc34dbe05a6a80f73cc30fc506c285a7f48f"
+  }
+}

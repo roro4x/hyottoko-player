@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "card_modes": 3,
+  "init_io_injections": 59,
+  "read_io_injections": 10,
+  "protocol_faults": 8,
+  "read_faults": 6,
+  "csd_clock_8mhz": true,
+  "capacity_2tib_boundary": true,
+  "write_commands": 0,
+  "scope": "Actual C protocol driver and byte-level card model; NOT physical SPI/card qualification",
+  "sanitizers": [
+    "address",
+    "undefined"
+  ],
+  "hardware_executed": false,
+  "source_sha256": {
+    "firmware/src/sd_spi.c": "bc2e4480d9ff804e773a0557c4071551f96af25c3dde5c6768de761adeef5440",
+    "firmware/src/sd_spi.h": "6e6ad699cab203e3c9a4b26bd1e4d607b2d9461d5e99025445e1fad2f3d6aa66",
+    "firmware/tests/sd_spi_test.c": "7427ecf84657d66baf21c38e3d3cd73e7a9b563f5527e841dac20c6121f498f6",
+    "scripts/verify_sd_spi.py": "4b088cb9dd4abdc7d8a780112b78432599956bacd6aad07fe4efdbfb4d87fc25"
+  }
+}

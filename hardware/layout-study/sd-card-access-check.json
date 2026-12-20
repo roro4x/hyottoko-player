@@ -1,0 +1,60 @@
+{
+  "status": "INSERTED_CARD_REFERENCE_AND_TOP_ACCESS_PASS",
+  "design_ready": false,
+  "j5_origin_mm": [
+    11.2,
+    35.0
+  ],
+  "math_rotation_deg": 90.0,
+  "inserted_card_reference_bbox_xy_mm": [
+    1.125,
+    29.475,
+    16.125,
+    40.475
+  ],
+  "inserted_card_reserved_bbox_xy_mm": [
+    0.925,
+    29.275000000000002,
+    16.325,
+    40.675000000000004
+  ],
+  "card_xy_allowance_mm_each": 0.2,
+  "allowance_is_manufacturer_tolerance": false,
+  "previous_x8p4_reference_card_tip_x_mm": -1.674999999999999,
+  "backside_unpopulated_testpads": [
+    "TP901",
+    "TP902",
+    "TP903"
+  ],
+  "top_components_overlapping_card_reserve": [],
+  "card_access_reservation_xy_mm": [
+    -25.0,
+    29.275,
+    4.725,
+    40.675
+  ],
+  "withdrawal_scenario_mm": 20.0,
+  "withdrawn_card_reserved_bbox_xy_mm": [
+    -19.075,
+    29.275000000000002,
+    -3.6750000000000007,
+    40.675000000000004
+  ],
+  "limits": [
+    "Reference card length/width and additional0.2mm are not qualified maximum dimensions",
+    "Exact slot/card mating height, insertion forces, nail/finger access and case opening not qualified",
+    "Courtyard exclusion is not complete maximum-body or 3D collision proof",
+    "Native keepout only protects top pads/tracks/vias/fills in defined access region; complete PCB routing unfinished"
+  ],
+  "source_sha256": {
+    "scripts/check_sd_card_access.py": "a27f6aba6e15d7132eff77dd15fb4369a69f283689f8461f0b42e6653e14cc4f",
+    "docs/research/sources/controls-z-and-card-access.json": "c69404e32b132f34868d261098a095f834a5e47ace353397d1ed0151fc68b121",
+    "hardware/layout-study/hyottoko-xy-study.kicad_pcb": "277fd68799208ec378c56fd86d4c2a773f453c12963cfb8b0031d06b7ef94100",
+    "hardware/layout-study/packing-report.json": "b99a55258d807145fa0b9893d4cc745dfdc21b9ec64a1bec33ad4b31737d334b",
+    "/Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/Connector_Card.pretty/microSD_HC_Hirose_DM3D-SF.kicad_mod": "59f4e884b32fcf675e26126635e6bad5c9b3dfc308d14b4fa9812c4f807bcfcf",
+    "scripts/build_pcb_placement_study.py": "49e8a1fe6a3de72b1503a05c2bbc5dbea226ecf0ed9096a16e27a4e2a4d1bd0a",
+    "docs/datasheets/hirose-dm3d-sf-drawing.pdf": "ea2cf1d30b80504654f23bd3facc30b8ab2783a5a5172952a8a1b0249e69d395",
+    "docs/datasheets/ck-pcm12smtr.pdf": "1c2ca483dd7a2399181d55c75a0352ecf0e76f002516d1d6ecd5e5bdaa26ed69",
+    "docs/datasheets/ck-pts841-2022-p2.png": "9089c410d4240767060caa99ea081e7b2f9ff46e9374600bce46e605bb8c21a5"
+  }
+}

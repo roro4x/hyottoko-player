@@ -1,0 +1,93 @@
+{
+  "status": "cross_compile_pass",
+  "scope": "Flash44100 stereo MP3 -> core1 decode -> SPSC PCM -> ping-pong DMA/PIO -> MUTED codec; NO SD",
+  "target": "RP2354A A4, Cortex-M33",
+  "sdk": "2.2.0",
+  "sdk_commit": "a1438dff1d38bd9c65dbd693f0e5db4b9ae91779",
+  "compiler": "arm-none-eabi-gcc (xPack GNU Arm Embedded GCC arm64) 15.2.1 20251203",
+  "files": [
+    {
+      "file": "stream_probe.elf",
+      "bytes": 626268,
+      "sha256": "26997e2ce26085dfae7f5972cfb3bd0af10bc0fe7bd96cc44f38d1d5ffcb013e"
+    },
+    {
+      "file": "stream_probe.bin",
+      "bytes": 47312,
+      "sha256": "4fc9123f0364a894c7347aa62741fccae5777806eb4aabe95dd5fbbf9552d1fb"
+    },
+    {
+      "file": "stream_probe.hex",
+      "bytes": 133155,
+      "sha256": "334f5c8779ebaeb8c2e3e38b8956b03a3ad47ddf4175a917e422231c0235df59"
+    },
+    {
+      "file": "stream_probe.uf2",
+      "bytes": 94720,
+      "sha256": "f5ba1389df4c26ef4a078261984add3b890f7cb18c71a1d4a693b129531247aa"
+    }
+  ],
+  "source_sha256": {
+    "firmware/bringup/stream_probe.c": "04a92ca8e396e29f308f7fe20b74f7443ee011f62d980f08fd324fe478c092ee",
+    "firmware/bringup/CMakeLists.txt": "70cbc57c08b3ad6d5050b9aef7bab2ff15e11422ceb58410a2acb3c857603bca",
+    "firmware/bringup/hyottoko_rp2354.h": "6a7301a40ee1c964835296dee561d7ba843144bdd1497fb79f69e507bbb866ff",
+    "firmware/bringup/hyottoko_pinmap.h": "0b8d9a8b921987661fb64105e5b3056e9abbf2c46d114c21dc6e8347ad06811b",
+    "config/wired-pinmap.json": "59d07d766d5d1d425a87e317d64b3f4184a16d5bc4b5952dbcb1dfbe515f945c",
+    "firmware/fixtures/vectors.h": "12807b40a8f6f16c9742ac9b46f18641c3d45e1747807f6c772247ee151295c9",
+    "firmware/third_party/minimp3/minimp3.h": "57e437c5c1f0e8b243885d3929c8973b5e6c778451e0100ab4251d19915cb3ad",
+    "firmware/src/aic3206.c": "27a112007b59f4e5fc860fcc047176c2febd397b5ef719af754d98d1ab1eaddb",
+    "firmware/src/aic3206.h": "f432f9313dab6eb5ab2b1ac89e7a8089d90a37c2ec1c423ac9adf9c8652ba41d",
+    "firmware/src/aic3206_pico.c": "c6edc5d7a06300348572596969b56ab601abbdefec0c72cf2ddebbdf3edea3c6",
+    "firmware/src/aic3206_pico.h": "9e82588af34e5f7237f24c32c5efd11ab288ed262d63edc390575f54a7367c5c",
+    "firmware/src/audio_i2s_64slot.pio": "d00544db16ed61374a580dc36445493364cb0fbf59df9f498c222f0f68325cab",
+    "firmware/src/i2s_clock.c": "eab42518c7d1a1f8712851cc09fc6dd18ca30261e932f0d37a70ccc089ec006b",
+    "firmware/src/i2s_clock.h": "285285e6e629c4514d8ee713546835988547ebc1da0ba3ee90d801baae42a18d",
+    "firmware/src/i2s_pcm.c": "a796ef0cc869aee2b41d865917acdb11fcdc3e68e1cf2d3461e9f9495bc7cee8",
+    "firmware/src/i2s_pcm.h": "5e2cbdd2014dc61a1937deb3e199e711cdbf2db78eb782f31cda9a4e220da73d",
+    "firmware/src/pcm_queue.c": "25c4d6e1cdd8756352407b908b4a9b96f914553447b32c137703ec734e06fca6",
+    "firmware/src/pcm_queue.h": "a1be65122a5f1fa89810ea69d179412a282483a8437d20e21c4ba007d5356244",
+    "firmware/src/sd_spi.c": "bc2e4480d9ff804e773a0557c4071551f96af25c3dde5c6768de761adeef5440",
+    "firmware/src/sd_spi.h": "6e6ad699cab203e3c9a4b26bd1e4d607b2d9461d5e99025445e1fad2f3d6aa66",
+    "firmware/src/sd_spi_pico.c": "df63d9c3dd481be84c09ebca2dd34adc82ab79457d26a1fbf45418e66a5dfc18",
+    "firmware/src/sd_spi_pico.h": "951766f8efe96fdd4821ed045ff82ab4bce434b34de99c1d588c75677702b4fe"
+  },
+  "uf2_info": "File /Users/aldnsnk/Documents/dev/hyottoko-player/firmware/bringup/build/stream_probe.uf2 family ID 'rp2350-arm-s':\n\nProgram Information\n features:            UART stdin / stdout\n binary start:        0x10000000\n binary end:          0x1000b8d0\n target chip:         RP2350\n image type:          ARM Secure\n\nFixed Pin Information\n 16:                  UART0 TX\n 17:                  UART0 RX\n\nBuild Information\n sdk version:         2.2.0\n pico_board:          hyottoko_rp2354\n boot2_name:          boot2_generic_03h\n build date:          Oct 21 2026\n build attributes:    Release\n\nMetadata Block 1\n address:             0x10000138\n next block address:  0x1000b8bc\n block type:          image def\n target chip:         RP2350\n image type:          ARM Secure\n\nMetadata Block 2\n address:             0x1000b8bc\n next block address:  0x10000138\n block type:          ignored\n",
+  "elf_size_output": "   text\t   data\t    bss\t    dec\t    hex\tfilename\n  51408\t      0\t 114956\t 166364\t  289dc\t/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/bringup/build/stream_probe.elf\n",
+  "stack_usage": {
+    "CMakeFiles/stream_probe.dir/stream_probe.c.su": "/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/bringup/../third_party/minimp3/minimp3.h:248:17:get_bits\t12\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/bringup/../third_party/minimp3/minimp3.h:1047:13:L3_dct3_9\t16\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/bringup/../third_party/minimp3/minimp3.h:1087:13:L3_imdct36\t120\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/bringup/../third_party/minimp3/minimp3.h:1153:13:L3_imdct12\t40\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/bringup/../third_party/minimp3/minimp3.h:1451:13:mp3d_synth_pair\t20\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/bringup/../third_party/minimp3/minimp3.h:301:12:hdr_frame_bytes\t16\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/bringup/../third_party/minimp3/minimp3.h:273:12:hdr_compare\t0\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/bringup/../third_party/minimp3/minimp3.h:1708:6:mp3dec_init\t0\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/bringup/../third_party/minimp3/minimp3.h:1713:5:mp3dec_decode_frame\t16632\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/bringup/stream_probe.c:34:13:worker\t88\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/bringup/stream_probe.c:55:5:main\t120\tstatic\n",
+    "CMakeFiles/aic3206_pico.dir/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/i2s_pcm.c.su": "/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/i2s_pcm.c:21:13:dma_handler\t48\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/i2s_pcm.c:39:6:i2s_pcm_start\t120\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/i2s_pcm.c:73:6:i2s_pcm_stop\t72\tstatic\n",
+    "CMakeFiles/pcm_queue.dir/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/pcm_queue.c.su": "/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/pcm_queue.c:6:6:pcm_queue_init\t8\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/pcm_queue.c:10:6:pcm_queue_push\t40\tstatic\n/Users/aldnsnk/Documents/dev/hyottoko-player/firmware/src/pcm_queue.c:24:6:pcm_queue_pop\t32\tstatic\n"
+  },
+  "sram_symbols": {
+    "stream": {
+      "address": "0x20002000",
+      "bytes": 32768
+    },
+    "queue": {
+      "address": "0x20014fd8",
+      "bytes": 32784
+    },
+    "worker_stack": {
+      "address": "0x2000a180",
+      "bytes": 32768
+    },
+    "pcm": {
+      "address": "0x20013db8",
+      "bytes": 4608
+    },
+    "staging": {
+      "address": "0x2001cfec",
+      "bytes": 2048
+    }
+  },
+  "irq_deadline_at_48000_ms": 10.666666666666666,
+  "queue_blocks": 4,
+  "frames_per_block": 512,
+  "hardware_executed": false,
+  "player_firmware_complete": false,
+  "limitations": [
+    "DMA IRQ deadline/clock waveform not measured",
+    "Late IRQ can replay stale samples before fault detection; ring limits read addresses",
+    "No SD/FAT filesystem, UI, file selection or normal unmute/playback"
+  ]
+}

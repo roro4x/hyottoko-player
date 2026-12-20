@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "bindings_checked": 17,
+  "errors": [],
+  "scope": "GPIO/net/pad consistency; no electrical or hardware execution proof",
+  "input_only_require_external_pull": [
+    34,
+    35,
+    36,
+    39
+  ]
+}
